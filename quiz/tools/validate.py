@@ -12,7 +12,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 KINDS = {"vocab", "collocation", "preposition", "confusable", "verb-form", "word-family",
          "connector", "cloze", "grammar", "redemittel", "translate", "reading"}
-GLOSS_KEYS = {"zh", "en", "ex", "exZh", "exSrc", "note"}
+GLOSS_KEYS = {"zh", "en", "ex", "exZh", "exSrc", "note", "pos", "de"}
 Q_KEYS = {"id", "kind", "prompt", "sub", "q", "hint", "passage", "opts", "ans", "why",
           "gloss", "legacy", "added"}
 
