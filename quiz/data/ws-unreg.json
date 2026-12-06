@@ -1,0 +1,4301 @@
+{
+  "topic": "ws-unreg",
+  "schema": 1,
+  "questions": [
+    {
+      "id": "ws-unreg-0001",
+      "kind": "verb-form",
+      "q": "Er ___ im Vorstellungsgespräch.",
+      "hint": "Präteritum von lügen",
+      "opts": [
+        "log",
+        "lügte",
+        "lag"
+      ],
+      "ans": 0,
+      "why": "lügen → log → hat gelogen；lügte 是常見錯誤。lag 是 liegen 的過去式。職場例句：Wer lügt, verliert das Vertrauen.",
+      "gloss": [
+        {
+          "zh": "lügen → log → hat gelogen 說謊",
+          "ex": "Wer im Vorstellungsgespräch lügt, schadet sich selbst.",
+          "en": "lied (past of lügen)",
+          "exZh": "在面試中說謊的人，只會害到自己。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；lügen 是不規則動詞",
+          "note": "lügen 的 Präteritum 是 log，不是 lügte",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "liegen 的 Präteritum（位於）",
+          "ex": "Das Büro lag im Zentrum der Stadt.",
+          "en": "lay, was located (past of liegen)",
+          "exZh": "辦公室當時位於市中心。",
+          "exSrc": "extra"
+        }
+      ],
+      "legacy": "D9"
+    },
+    {
+      "id": "ws-unreg-0002",
+      "kind": "verb-form",
+      "q": "Die Firma hat ihm ein Dienstfahrzeug ___.",
+      "opts": [
+        "geliehen",
+        "geleiht",
+        "gelehnt"
+      ],
+      "ans": 0,
+      "why": "leihen → lieh → hat geliehen。geleiht 是錯誤的規則變化；gelehnt 是 lehnen（靠）。職場例句：Kann ich mir Ihren Stift leihen?",
+      "gloss": [
+        {
+          "zh": "leihen → lieh → hat geliehen 借出、借入",
+          "ex": "Die Firma leiht dem Mitarbeiter ein Dienstfahrzeug.",
+          "en": "lent / borrowed (Partizip II)",
+          "exZh": "公司借給員工一輛公務車。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；leihen 是不規則動詞",
+          "note": "leihen 的 Partizip II 是 geliehen",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "lehnen 的 Partizip II（靠、倚）",
+          "ex": "Er hat die Leiter an die Wand gelehnt.",
+          "en": "leaned (Partizip II of lehnen)",
+          "exZh": "他把梯子靠在牆上。",
+          "exSrc": "extra"
+        }
+      ],
+      "legacy": "D10"
+    },
+    {
+      "id": "ws-unreg-0003",
+      "kind": "verb-form",
+      "q": "Der Berater ___ zur sofortigen Umstrukturierung.",
+      "hint": "Präteritum von raten",
+      "opts": [
+        "riet",
+        "ratete",
+        "rate"
+      ],
+      "ans": 0,
+      "why": "raten → riet → hat geraten。ratete 是常見錯誤。職場例句：Der Anwalt riet uns, den Vertrag zu prüfen.",
+      "gloss": [
+        {
+          "zh": "raten → riet → hat geraten 建議",
+          "ex": "Der Berater rät zur sofortigen Umstrukturierung.",
+          "en": "advised (past of raten)",
+          "exZh": "顧問建議立即重組。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；raten 是不規則動詞",
+          "note": "raten 的 Präteritum 是 riet",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "raten 的 ich-Form（Präsens）",
+          "ex": "Ich rate dir, den Vertrag genau zu lesen.",
+          "en": "advise (ich-form)",
+          "exZh": "我建議你仔細讀合約。",
+          "exSrc": "extra"
+        }
+      ],
+      "legacy": "D11"
+    },
+    {
+      "id": "ws-unreg-0004",
+      "kind": "verb-form",
+      "q": "Das neue Angebot ___ sehr attraktiv zu sein.",
+      "hint": "Präteritum von scheinen",
+      "opts": [
+        "schien",
+        "scheinte",
+        "schein"
+      ],
+      "ans": 0,
+      "why": "scheinen → schien → hat geschienen；scheinen + zu + Inf. 表示「似乎」。職場例句：Der Plan schien gut zu funktionieren.",
+      "gloss": [
+        {
+          "zh": "scheinen → schien → hat geschienen 似乎",
+          "ex": "Das neue Angebot scheint sehr attraktiv zu sein.",
+          "en": "seemed (past of scheinen)",
+          "exZh": "這個新方案看起來很有吸引力。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；scheinen 是不規則動詞",
+          "note": "scheinen 的 Präteritum 是 schien",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "scheinen 的詞幹（命令式 schein! 不用於此句）",
+          "note": "此處需要 Präteritum：schien",
+          "en": "(stem, not Präteritum)"
+        }
+      ],
+      "legacy": "D12"
+    },
+    {
+      "id": "ws-unreg-0005",
+      "kind": "verb-form",
+      "q": "Das Unternehmen ___ seinen Mitarbeitern flexible Arbeitszeiten.",
+      "hint": "Präteritum von bieten",
+      "opts": [
+        "bot",
+        "bietete",
+        "bat"
+      ],
+      "ans": 0,
+      "why": "bieten → bot → hat geboten；bietete 是常見錯誤。bat 是 bitten 的過去式，字形相近容易混淆。職場例句：Die Firma bot ihm eine Stelle in München an.",
+      "gloss": [
+        {
+          "zh": "bieten → bot → hat geboten 提供",
+          "ex": "Das Unternehmen bietet seinen Mitarbeitern flexible Arbeitszeiten.",
+          "en": "offered (past of bieten)",
+          "exZh": "公司為員工提供彈性工時。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；bieten 是不規則動詞",
+          "note": "bieten 的 Präteritum 是 bot",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "bitten → bat → hat gebeten 請求",
+          "ex": "Die Mitarbeiterin bittet um einen freien Tag.",
+          "en": "asked, requested (past of bitten)",
+          "exZh": "這位員工請求休一天假。",
+          "exSrc": "notes"
+        }
+      ],
+      "legacy": "D16"
+    },
+    {
+      "id": "ws-unreg-0006",
+      "kind": "verb-form",
+      "q": "Diese Regelung ___ bis letzten Monat für alle Mitarbeiter.",
+      "hint": "Präteritum von gelten",
+      "opts": [
+        "galt",
+        "geltete",
+        "gilt"
+      ],
+      "ans": 0,
+      "why": "gelten → galt → hat gegolten；geltete 是錯誤的規則變化，gilt 是現在式。職場例句：Die alte Regelung galt nur für Neueinsteiger.",
+      "gloss": [
+        {
+          "zh": "gelten → galt → hat gegolten 適用、有效",
+          "ex": "Diese Regelung gilt für alle Mitarbeiter.",
+          "en": "was valid (past of gelten)",
+          "exZh": "這項規定適用於所有員工。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；gelten 是不規則動詞",
+          "note": "gelten 的 Präteritum 是 galt",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "gelten 的 Präsens（現在式），此處需要 Präteritum",
+          "ex": "Diese Regelung gilt für alle Mitarbeiter.",
+          "en": "is valid (present tense)",
+          "exZh": "這項規定適用於所有員工。",
+          "exSrc": "notes"
+        }
+      ],
+      "legacy": "D17"
+    },
+    {
+      "id": "ws-unreg-0007",
+      "kind": "verb-form",
+      "q": "Es ist dem Team ___, den Auftrag rechtzeitig zu erfüllen.",
+      "opts": [
+        "gelungen",
+        "gelingt",
+        "gelangt"
+      ],
+      "ans": 0,
+      "why": "gelingen → gelang → ist gelungen，Perfekt 用 sein，並接 Dativ（dem Team）。gelangen 是「到達」，字形相近；gelingt 是現在式，不能與助動詞 ist 連用。職場例句：Es ist mir gelungen, den Kunden zu überzeugen.",
+      "gloss": [
+        {
+          "zh": "gelingen → gelang → ist gelungen 成功",
+          "ex": "Es gelingt dem Team, den Auftrag rechtzeitig zu erfüllen.",
+          "en": "succeeded",
+          "exZh": "團隊成功準時完成了訂單。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "gelingen 的 Präsens，不能與助動詞 ist 連用",
+          "ex": "Es gelingt dem Team, den Auftrag rechtzeitig zu erfüllen.",
+          "en": "succeeds (present tense)",
+          "exZh": "團隊成功準時完成了訂單。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "gelangen（到達、取得）的現在式；與 gelingen 字形相近",
+          "ex": "Die Nachricht gelangt schnell an die Öffentlichkeit.",
+          "en": "reaches (gelangen)",
+          "exZh": "消息很快傳到大眾。",
+          "exSrc": "extra"
+        }
+      ],
+      "legacy": "D18"
+    },
+    {
+      "id": "ws-unreg-0008",
+      "kind": "verb-form",
+      "q": "Letztes Jahr ___ viel Geld in die Forschungsabteilung.",
+      "hint": "Präteritum von fließen",
+      "opts": [
+        "floss",
+        "floh",
+        "flog"
+      ],
+      "ans": 0,
+      "why": "fließen → floss → ist geflossen（流入、流動）。fliehen → floh（逃跑），fliegen → flog（飛行），三個過去式字形相近，容易混淆。職場例句：Das Wasser floss durch das Rohr.",
+      "gloss": [
+        {
+          "zh": "fließen → floss → ist geflossen 流動、流入",
+          "ex": "Viel Geld fließt in die Forschungsabteilung.",
+          "en": "flowed (past of fließen)",
+          "exZh": "大量資金流入研發部門。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "fliehen → floh → ist geflohen 逃跑、逃避",
+          "ex": "Kein verantwortungsvoller Mitarbeiter flieht vor schwierigen Aufgaben.",
+          "en": "fled (past of fliehen)",
+          "exZh": "負責的員工不會逃避困難的任務。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "fliegen → flog → ist geflogen 飛行",
+          "ex": "Der Vertriebsleiter fliegt regelmäßig nach Asien.",
+          "en": "flew (past of fliegen)",
+          "exZh": "業務主管定期飛往亞洲。",
+          "exSrc": "notes"
+        }
+      ],
+      "legacy": "D19"
+    },
+    {
+      "id": "ws-unreg-0009",
+      "kind": "verb-form",
+      "q": "Der Chef ___ uns, den Bericht noch heute abzugeben.",
+      "hint": "Präteritum von befehlen",
+      "opts": [
+        "befahl",
+        "befehlte",
+        "befohl"
+      ],
+      "ans": 0,
+      "why": "befehlen → befahl → hat befohlen。befehlte 是錯誤的規則變化；befohl 是 Partizip II 的詞幹，不是 Präteritum。職場例句：Der Kommandant befahl den Rückzug.",
+      "gloss": [
+        {
+          "zh": "befehlen → befahl → hat befohlen 命令",
+          "ex": "Der Chef befahl uns, den Bericht noch heute abzugeben.",
+          "en": "ordered (past of befehlen)",
+          "exZh": "老闆命令我們今天就交出報告。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；befehlen 是不規則動詞",
+          "note": "befehlen 的 Präteritum 是 befahl",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "befohlen 的詞幹，不是 Präteritum",
+          "note": "befehlen 的 Präteritum 是 befahl",
+          "en": "(incorrect form)"
+        }
+      ],
+      "legacy": "D20"
+    },
+    {
+      "id": "ws-unreg-0010",
+      "kind": "verb-form",
+      "q": "Die Kollegin ___ mir ein gutes Seminar.",
+      "hint": "Präteritum von empfehlen",
+      "opts": [
+        "empfahl",
+        "empfehlte",
+        "empfohl"
+      ],
+      "ans": 0,
+      "why": "empfehlen → empfahl → hat empfohlen。empfehlte 是錯誤的規則變化；empfohl 是 Partizip II 的詞幹，Präteritum 要用 empfahl。職場例句：Der Arzt empfahl ihr mehr Bewegung.",
+      "gloss": [
+        {
+          "zh": "empfehlen → empfahl → hat empfohlen 推薦、建議",
+          "ex": "Die Kollegin empfahl mir ein gutes Seminar.",
+          "en": "recommended (past of empfehlen)",
+          "exZh": "同事向我推薦了一個不錯的研討會。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；empfehlen 是不規則動詞",
+          "note": "empfehlen 的 Präteritum 是 empfahl",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "empfohlen 的詞幹，不是 Präteritum",
+          "note": "empfehlen 的 Präteritum 是 empfahl",
+          "en": "(incorrect form)"
+        }
+      ],
+      "legacy": "D21"
+    },
+    {
+      "id": "ws-unreg-0011",
+      "kind": "verb-form",
+      "q": "Nach dem Meeting ___ der Mitarbeiter die Pause.",
+      "hint": "Präteritum von genießen",
+      "opts": [
+        "genoss",
+        "genießte",
+        "genossen"
+      ],
+      "ans": 0,
+      "why": "genießen → genoss → hat genossen。單數主詞用 genoss；genossen 是 Partizip II（或複數主詞的 Präteritum）；genießte 是錯誤的規則變化。職場例句：Sie genoss die ruhige Arbeitsatmosphäre.",
+      "gloss": [
+        {
+          "zh": "genießen → genoss → hat genossen 享受",
+          "ex": "Sie genoss die ruhige Arbeitsatmosphäre.",
+          "en": "enjoyed (past of genießen)",
+          "exZh": "她享受安靜的工作氛圍。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；genießen 是不規則動詞",
+          "note": "genießen 的 Präteritum 是 genoss",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "Partizip II（或複數主詞的 Präteritum）；單數主詞 der Mitarbeiter 要用 genoss",
+          "note": "Er hat die Pause genossen. / Sie genossen die Pause.",
+          "en": "(incorrect form)"
+        }
+      ],
+      "legacy": "D22"
+    },
+    {
+      "id": "ws-unreg-0012",
+      "kind": "verb-form",
+      "q": "Was ist gestern im Büro ___?",
+      "hint": "Partizip II von geschehen",
+      "opts": [
+        "geschehen",
+        "geschieht",
+        "geschah"
+      ],
+      "ans": 0,
+      "why": "geschehen → geschah → ist geschehen，Perfekt 用 sein。geschieht 是現在式，geschah 是 Präteritum，兩者都不能放在 ist 後面。職場例句：Es ist ein Fehler geschehen.",
+      "gloss": [
+        {
+          "zh": "geschehen → geschah → ist geschehen 發生",
+          "ex": "Was ist gestern im Büro geschehen?",
+          "en": "happened (Partizip II)",
+          "exZh": "昨天辦公室發生了什麼事？",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "geschehen 的現在式，不能與 ist 連用",
+          "note": "Perfekt：ist geschehen",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "geschehen 的 Präteritum，不能與 ist 連用",
+          "note": "Perfekt：ist geschehen",
+          "en": "(incorrect form)"
+        }
+      ],
+      "legacy": "D23"
+    },
+    {
+      "id": "ws-unreg-0013",
+      "kind": "verb-form",
+      "q": "Der Händler ___ seine Kunden jahrelang.",
+      "hint": "Präteritum von betrügen",
+      "opts": [
+        "betrog",
+        "betrügte",
+        "betrügt"
+      ],
+      "ans": 0,
+      "why": "betrügen → betrog → hat betrogen；betrügte 是常見的錯誤變化，betrügt 是現在式。職場例句：Er betrog das Unternehmen um mehrere tausend Euro.",
+      "gloss": [
+        {
+          "zh": "betrügen → betrog → hat betrogen 欺騙、詐騙",
+          "ex": "Der Händler betrog seine Kunden jahrelang.",
+          "en": "cheated (past of betrügen)",
+          "exZh": "這名商人多年來欺騙他的客戶。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；betrügen 是不規則動詞",
+          "note": "betrügen 的 Präteritum 是 betrog",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "betrügen 的現在式，此處需要 Präteritum",
+          "note": "betrog",
+          "en": "(incorrect form)"
+        }
+      ],
+      "legacy": "D24"
+    },
+    {
+      "id": "ws-unreg-0014",
+      "kind": "verb-form",
+      "q": "Er ___ einen ausführlichen Bericht über das Projekt.",
+      "hint": "Präteritum von schreiben",
+      "opts": [
+        "schrieb",
+        "schreibte",
+        "geschrieben"
+      ],
+      "ans": 0,
+      "why": "schreiben → schrieb → hat geschrieben；schreibte 是常見錯誤。geschrieben 是 Partizip II，不能單獨當 Präteritum。職場例句：Sie schrieb gestern eine E-Mail an den Kunden.",
+      "gloss": [
+        {
+          "zh": "schreiben → schrieb → hat geschrieben 寫、撰寫",
+          "ex": "Er schrieb einen ausführlichen Bericht über das Projekt.",
+          "en": "wrote (past of schreiben)",
+          "exZh": "他撰寫了一份關於這個專案的詳細報告。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；schreiben 是不規則動詞",
+          "note": "schreiben 的 Präteritum 是 schrieb",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "schreiben 的 Partizip II，需要助動詞 haben，不能單獨當 Präteritum",
+          "ex": "Er hat einen ausführlichen Bericht geschrieben.",
+          "en": "written (Partizip II)",
+          "exZh": "他寫了一份詳細的報告。",
+          "exSrc": "extra"
+        }
+      ],
+      "legacy": "D26"
+    },
+    {
+      "id": "ws-unreg-0015",
+      "kind": "verb-form",
+      "q": "Er ___ stundenlang an seinem Schreibtisch und arbeitete.",
+      "hint": "Präteritum von sitzen",
+      "opts": [
+        "saß",
+        "sitzte",
+        "gesessen"
+      ],
+      "ans": 0,
+      "why": "sitzen → saß → hat gesessen；sitzte 是錯誤的規則變化。注意 saß 的 ß。職場例句：Wir saßen den ganzen Tag in der Besprechung.",
+      "gloss": [
+        {
+          "zh": "sitzen → saß → hat gesessen 坐、位於",
+          "ex": "Er saß stundenlang an seinem Schreibtisch und arbeitete.",
+          "en": "sat (past of sitzen)",
+          "exZh": "他在辦公桌前坐了幾個小時工作。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；sitzen 是不規則動詞",
+          "note": "sitzen 的 Präteritum 是 saß",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "sitzen 的 Partizip II，不能單獨當 Präteritum",
+          "ex": "Er hat stundenlang am Schreibtisch gesessen.",
+          "en": "sat (Partizip II)",
+          "exZh": "他在辦公桌前坐了好幾個小時。",
+          "exSrc": "extra"
+        }
+      ],
+      "legacy": "D27"
+    },
+    {
+      "id": "ws-unreg-0016",
+      "kind": "verb-form",
+      "q": "Ein Mitarbeiter ___ vertrauliche Kundendaten.",
+      "hint": "Präteritum von stehlen",
+      "opts": [
+        "stahl",
+        "stehlte",
+        "gestohlen"
+      ],
+      "ans": 0,
+      "why": "stehlen → stahl → hat gestohlen；stehlte 是錯誤的規則變化，gestohlen 是 Partizip II。職場例句：Der Dieb stahl mehrere Laptops aus dem Büro.",
+      "gloss": [
+        {
+          "zh": "stehlen → stahl → hat gestohlen 竊取、盜取",
+          "ex": "Ein Mitarbeiter stahl vertrauliche Kundendaten.",
+          "en": "stole (past of stehlen)",
+          "exZh": "一名員工盜取了機密客戶資料。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；stehlen 是不規則動詞",
+          "note": "stehlen 的 Präteritum 是 stahl",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "stehlen 的 Partizip II，不能單獨當 Präteritum",
+          "ex": "Man hat ihm das Fahrrad gestohlen.",
+          "en": "stolen (Partizip II)",
+          "exZh": "有人偷走了他的腳踏車。",
+          "exSrc": "extra"
+        }
+      ],
+      "legacy": "D28"
+    },
+    {
+      "id": "ws-unreg-0017",
+      "kind": "verb-form",
+      "q": "Er ___ die Chance und nutzte sie sofort.",
+      "hint": "Präteritum von sehen",
+      "opts": [
+        "sah",
+        "sehte",
+        "gesehen"
+      ],
+      "ans": 0,
+      "why": "sehen → sah → hat gesehen；sehte 是錯誤的規則變化。職場例句：Sie sah sofort, dass etwas nicht stimmte.",
+      "gloss": [
+        {
+          "zh": "sehen → sah → hat gesehen 看到",
+          "ex": "Er sah die Chance und nutzte sie sofort.",
+          "en": "saw (past of sehen)",
+          "exZh": "他看到了機會，並立刻抓住了它。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；sehen 是不規則動詞",
+          "note": "sehen 的 Präteritum 是 sah",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "sehen 的 Partizip II，不能單獨當 Präteritum",
+          "ex": "Ich habe die Nachricht noch nicht gesehen.",
+          "en": "seen (Partizip II)",
+          "exZh": "我還沒看到那則訊息。",
+          "exSrc": "extra"
+        }
+      ],
+      "legacy": "D29"
+    },
+    {
+      "id": "ws-unreg-0018",
+      "kind": "verb-form",
+      "q": "Das neue Projekt ___ mit einer Planungssitzung.",
+      "hint": "Präteritum von beginnen",
+      "opts": [
+        "begann",
+        "beginnte",
+        "begonnen"
+      ],
+      "ans": 0,
+      "why": "beginnen → begann → hat begonnen；beginnte 是錯誤的規則變化，begonnen 是 Partizip II，不能單獨當 Präteritum。職場例句：Die Besprechung begann pünktlich.",
+      "gloss": [
+        {
+          "zh": "beginnen → begann → hat begonnen 開始",
+          "ex": "Das neue Projekt begann mit einer Planungssitzung.",
+          "en": "began (past of beginnen)",
+          "exZh": "新專案從一次規劃會議開始。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；beginnen 是不規則動詞",
+          "note": "beginnen 的 Präteritum 是 begann",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "beginnen 的 Partizip II，不能單獨當 Präteritum",
+          "ex": "Das Projekt hat mit einer Planungssitzung begonnen.",
+          "en": "begun (Partizip II)",
+          "exZh": "專案已經從一次規劃會議開始。",
+          "exSrc": "extra"
+        }
+      ],
+      "legacy": "D30"
+    },
+    {
+      "id": "ws-unreg-0019",
+      "kind": "verb-form",
+      "q": "Der Direktor ___ trotz des Angebots in seiner Stelle.",
+      "hint": "Präteritum von bleiben",
+      "opts": [
+        "blieb",
+        "bleibte",
+        "geblieben"
+      ],
+      "ans": 0,
+      "why": "bleiben → blieb → ist geblieben（助動詞用 sein）；bleibte 是錯誤的規則變化，geblieben 是 Partizip II。職場例句：Sie blieb bis zum Ende des Meetings.",
+      "gloss": [
+        {
+          "zh": "bleiben → blieb → ist geblieben 留下、保持",
+          "ex": "Der Direktor blieb trotz des Angebots in seiner Stelle.",
+          "en": "stayed (past of bleiben)",
+          "exZh": "儘管有其他機會，主任仍然留在他的職位上。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；bleiben 是不規則動詞",
+          "note": "bleiben 的 Präteritum 是 blieb",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "bleiben 的 Partizip II（ist geblieben），不能單獨當 Präteritum",
+          "ex": "Der Direktor ist in seiner Stelle geblieben.",
+          "en": "stayed (Partizip II)",
+          "exZh": "主任留在了他的職位上。",
+          "exSrc": "extra"
+        }
+      ],
+      "legacy": "D31"
+    },
+    {
+      "id": "ws-unreg-0020",
+      "kind": "verb-form",
+      "q": "Sie ___ frische Ideen in das Projekt ein.",
+      "hint": "Präteritum von einbringen",
+      "opts": [
+        "brachte",
+        "bringte",
+        "gebracht"
+      ],
+      "ans": 0,
+      "why": "bringen → brachte → hat gebracht（母音改變但詞尾像規則動詞）；bringte 是常見錯誤，gebracht 是 Partizip II；可分動詞 einbringen 的 Präteritum 把 ein 放句尾。職場例句：Er brachte seine Erfahrung in das Team ein.",
+      "gloss": [
+        {
+          "zh": "bringen → brachte → hat gebracht 帶來、提交",
+          "ex": "Sie brachte frische Ideen in das Projekt ein.",
+          "en": "brought (past of bringen)",
+          "exZh": "她為專案帶來了新思路。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；bringen 的 Präteritum 是 brachte",
+          "note": "bringen → brachte → hat gebracht",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "bringen 的 Partizip II，不能單獨當 Präteritum",
+          "ex": "Sie hat frische Ideen in das Projekt eingebracht.",
+          "en": "brought (Partizip II)",
+          "exZh": "她為專案帶來了新思路。",
+          "exSrc": "extra"
+        }
+      ],
+      "legacy": "D32"
+    },
+    {
+      "id": "ws-unreg-0021",
+      "kind": "verb-form",
+      "q": "Der Personalchef ___ mit dem Kandidaten über die Stelle.",
+      "hint": "Präteritum von sprechen",
+      "opts": [
+        "sprach",
+        "sprechte",
+        "gesprochen"
+      ],
+      "ans": 0,
+      "why": "sprechen → sprach → hat gesprochen；sprechte 是錯誤的規則變化，gesprochen 是 Partizip II。職場例句：Die Chefin sprach lange mit dem Kunden.",
+      "gloss": [
+        {
+          "zh": "sprechen → sprach → hat gesprochen 說話、談論",
+          "ex": "Der Personalchef sprach mit dem Kandidaten über die Stelle.",
+          "en": "spoke (past of sprechen)",
+          "exZh": "人事主管與應徵者談論了這個職位。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；sprechen 是不規則動詞",
+          "note": "sprechen 的 Präteritum 是 sprach",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "sprechen 的 Partizip II，不能單獨當 Präteritum",
+          "ex": "Der Personalchef hat mit dem Kandidaten gesprochen.",
+          "en": "spoken (Partizip II)",
+          "exZh": "人事主管已經和應徵者談過了。",
+          "exSrc": "extra"
+        }
+      ],
+      "legacy": "D33"
+    },
+    {
+      "id": "ws-unreg-0022",
+      "kind": "verb-form",
+      "q": "Die Firma ___ allen Mitarbeitern eine Prämie.",
+      "hint": "Präteritum von geben",
+      "opts": [
+        "gab",
+        "gebte",
+        "gegeben"
+      ],
+      "ans": 0,
+      "why": "geben → gab → hat gegeben；gebte 是錯誤的規則變化，gegeben 是 Partizip II。職場例句：Der Chef gab ihr einen Tag frei.",
+      "gloss": [
+        {
+          "zh": "geben → gab → hat gegeben 給予、提供",
+          "ex": "Die Firma gab allen Mitarbeitern eine Prämie.",
+          "en": "gave (past of geben)",
+          "exZh": "公司發給所有員工一筆獎金。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；geben 是不規則動詞",
+          "note": "geben 的 Präteritum 是 gab",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "geben 的 Partizip II，不能單獨當 Präteritum",
+          "ex": "Die Firma hat allen Mitarbeitern eine Prämie gegeben.",
+          "en": "given (Partizip II)",
+          "exZh": "公司已經發給所有員工一筆獎金。",
+          "exSrc": "extra"
+        }
+      ],
+      "legacy": "D34"
+    },
+    {
+      "id": "ws-unreg-0023",
+      "kind": "verb-form",
+      "q": "Die Geschäftsführung hat ___, alle Kosten zu reduzieren.",
+      "hint": "Partizip II von befehlen",
+      "opts": [
+        "befohlen",
+        "befehlt",
+        "befahl"
+      ],
+      "ans": 0,
+      "why": "befehlen → befiehlt → befahl → hat befohlen（命令，下令）。befehlt 是常見錯誤（把不規則動詞當規則動詞變化）；befahl 是 Präteritum，不能和 haben／sein 組成完成式。",
+      "gloss": [
+        {
+          "zh": "befehlen → befahl → hat befohlen 命令，下令",
+          "en": "to command, to order",
+          "ex": "Die Geschäftsführung hat befohlen, alle Kosten zu reduzieren.",
+          "exZh": "管理層已下令削減所有費用。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；befehlen 是不規則動詞",
+          "note": "befehlen 的 Partizip II 是 befohlen，不是 befehlt",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "befehlen 的 Präteritum（命令，下令）；單獨使用，不能放在 haben／sein 之後",
+          "ex": "Der Manager befahl den Mitarbeitern, Überstunden zu leisten.",
+          "exZh": "經理命令員工加班。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0024",
+      "kind": "verb-form",
+      "q": "Die Zusammenarbeit mit dem Kooperationspartner hat ___.",
+      "hint": "Partizip II von beginnen",
+      "opts": [
+        "begonnen",
+        "beginnt",
+        "begann"
+      ],
+      "ans": 0,
+      "why": "beginnen → beginnt → begann → hat begonnen（開始，著手）。beginnt 是常見錯誤（把不規則動詞當規則動詞變化）；begann 是 Präteritum，不能和 haben／sein 組成完成式。",
+      "gloss": [
+        {
+          "zh": "beginnen → begann → hat begonnen 開始，著手",
+          "en": "to begin, to start",
+          "ex": "Die Zusammenarbeit mit dem Kooperationspartner hat begonnen.",
+          "exZh": "與合作夥伴的合作已經開始。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；beginnen 是不規則動詞",
+          "note": "beginnen 的 Partizip II 是 begonnen，不是 beginnt",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "beginnen 的 Präteritum（開始，著手）；單獨使用，不能放在 haben／sein 之後",
+          "ex": "Das neue Projekt begann mit einer Planungssitzung.",
+          "exZh": "新項目從一次規劃會議開始。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0025",
+      "kind": "verb-form",
+      "q": "Die neue Kollegin ___ die Aufgaben sofort.",
+      "hint": "Präteritum von begreifen",
+      "opts": [
+        "begriff",
+        "begreifte",
+        "begriffen"
+      ],
+      "ans": 0,
+      "why": "begreifen → begreift → begriff → hat begriffen（理解，領悟）。begreifte 是常見錯誤（把不規則動詞當規則動詞變化）；begriffen 是 Partizip II，只能和 haben／sein 一起用在完成式。",
+      "gloss": [
+        {
+          "zh": "begreifen → begriff → hat begriffen 理解，領悟",
+          "en": "to understand, to grasp",
+          "ex": "Die neue Kollegin begriff die Aufgaben sofort.",
+          "exZh": "新同事立刻理解了工作任務。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；begreifen 是不規則動詞",
+          "note": "begreifen 的 Präteritum 是 begriff，不是 begreifte",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "begreifen 的 Partizip II（理解，領悟）；用在完成式，不能放在 Präteritum 的位置",
+          "ex": "Das Team hat den Sinn der Umstrukturierung nicht begriffen.",
+          "exZh": "團隊沒有理解重組的意義。",
+          "exSrc": "notes",
+          "en": "past participle"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0026",
+      "kind": "verb-form",
+      "q": "Ein Mitarbeiter hat die Buchhaltung ___.",
+      "hint": "Partizip II von betrügen",
+      "opts": [
+        "betrogen",
+        "betrügt",
+        "betrog"
+      ],
+      "ans": 0,
+      "why": "betrügen → betrügt → betrog → hat betrogen（欺騙，詐騙）。betrügt 是常見錯誤（把不規則動詞當規則動詞變化）；betrog 是 Präteritum，不能和 haben／sein 組成完成式。",
+      "gloss": [
+        {
+          "zh": "betrügen → betrog → hat betrogen 欺騙，詐騙",
+          "en": "to deceive, to cheat",
+          "ex": "Ein Mitarbeiter hat die Buchhaltung betrogen.",
+          "exZh": "一名員工欺騙了會計部門。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；betrügen 是不規則動詞",
+          "note": "betrügen 的 Partizip II 是 betrogen，不是 betrügt",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "betrügen 的 Präteritum（欺騙，詐騙）；單獨使用，不能放在 haben／sein 之後",
+          "ex": "Der Angestellte betrog das Unternehmen um eine große Summe.",
+          "exZh": "那名員工騙取了公司一大筆錢。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0027",
+      "kind": "verb-form",
+      "q": "Der Mechaniker hat das beschädigte Teil ___.",
+      "hint": "Partizip II von biegen",
+      "opts": [
+        "gebogen",
+        "gebiegt",
+        "bog"
+      ],
+      "ans": 0,
+      "why": "biegen → biegt → bog → hat gebogen（彎曲，轉彎）。gebiegt 是常見錯誤（把不規則動詞當規則動詞變化）；bog 是 Präteritum，不能和 haben／sein 組成完成式。",
+      "gloss": [
+        {
+          "zh": "biegen → bog → hat gebogen 彎曲，轉彎",
+          "en": "to bend, to turn",
+          "ex": "Der Mechaniker hat das beschädigte Teil gebogen.",
+          "exZh": "技師已將損壞的零件彎曲。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；biegen 是不規則動詞",
+          "note": "biegen 的 Partizip II 是 gebogen，不是 gebiegt",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "biegen 的 Präteritum（彎曲，轉彎）；單獨使用，不能放在 haben／sein 之後",
+          "ex": "Er bog um die Ecke und betrat das Büro.",
+          "exZh": "他轉過角落走進了辦公室。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0028",
+      "kind": "verb-form",
+      "q": "Die neue Stelle hat gute Entwicklungsmöglichkeiten ___.",
+      "hint": "Partizip II von bieten",
+      "opts": [
+        "geboten",
+        "gebietet",
+        "bot"
+      ],
+      "ans": 0,
+      "why": "bieten → bietet → bot → hat geboten（提供，出價）。gebietet 是常見錯誤（把不規則動詞當規則動詞變化）；bot 是 Präteritum，不能和 haben／sein 組成完成式。",
+      "gloss": [
+        {
+          "zh": "bieten → bot → hat geboten 提供，出價",
+          "en": "to offer, to bid",
+          "ex": "Die neue Stelle hat gute Entwicklungsmöglichkeiten geboten.",
+          "exZh": "新職位提供了良好的發展機會。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；bieten 是不規則動詞",
+          "note": "bieten 的 Partizip II 是 geboten，不是 gebietet",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "bieten 的 Präteritum（提供，出價）；單獨使用，不能放在 haben／sein 之後",
+          "ex": "Die Firma bot dem Bewerber ein attraktives Gehalt.",
+          "exZh": "公司向應聘者提出了有吸引力的薪資。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0029",
+      "kind": "verb-form",
+      "q": "Er ___ seinen Vorgesetzten um ein Feedback-Gespräch.",
+      "hint": "Präteritum von bitten",
+      "opts": [
+        "bat",
+        "bittete",
+        "gebeten"
+      ],
+      "ans": 0,
+      "why": "bitten → bittet → bat → hat gebeten（請求，要求）。bittete 是常見錯誤（把不規則動詞當規則動詞變化）；gebeten 是 Partizip II，只能和 haben／sein 一起用在完成式。",
+      "gloss": [
+        {
+          "zh": "bitten → bat → hat gebeten 請求，要求",
+          "en": "to ask, to request",
+          "ex": "Er bat seinen Vorgesetzten um ein Feedback-Gespräch.",
+          "exZh": "他請求上司進行一次反饋談話。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；bitten 是不規則動詞",
+          "note": "bitten 的 Präteritum 是 bat，不是 bittete",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "bitten 的 Partizip II（請求，要求）；用在完成式，不能放在 Präteritum 的位置",
+          "ex": "Die Kollegin hat um eine Gehaltserhöhung gebeten.",
+          "exZh": "同事已請求加薪。",
+          "exSrc": "notes",
+          "en": "past participle"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0030",
+      "kind": "verb-form",
+      "q": "Er ist der Firma zwanzig Jahre lang treu ___.",
+      "hint": "Partizip II von bleiben",
+      "opts": [
+        "geblieben",
+        "gebleibt",
+        "blieb"
+      ],
+      "ans": 0,
+      "why": "bleiben → bleibt → blieb → ist geblieben（留下，保持）。gebleibt 是常見錯誤（把不規則動詞當規則動詞變化）；blieb 是 Präteritum，不能和 haben／sein 組成完成式。",
+      "gloss": [
+        {
+          "zh": "bleiben → blieb → ist geblieben 留下，保持",
+          "en": "to stay, to remain",
+          "ex": "Er ist der Firma zwanzig Jahre lang treu geblieben.",
+          "exZh": "他在公司忠心耿耿地待了二十年。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；bleiben 是不規則動詞",
+          "note": "bleiben 的 Partizip II 是 geblieben，不是 gebleibt",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "bleiben 的 Präteritum（留下，保持）；單獨使用，不能放在 haben／sein 之後",
+          "ex": "Der Direktor blieb trotz des Angebots in seiner Stelle.",
+          "exZh": "儘管有其他機會，主任仍然留在了他的職位上。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0031",
+      "kind": "verb-form",
+      "q": "Er ___ nie seine Versprechen gegenüber Kollegen.",
+      "hint": "Präsens（er/sie/es）von brechen",
+      "opts": [
+        "bricht",
+        "brecht",
+        "brach"
+      ],
+      "ans": 0,
+      "why": "brechen 的第三人稱單數有母音變化：bricht（違反，打破）。brecht 是常見錯誤（沒有做母音變化）；brach 是 Präteritum，不是現在式。",
+      "gloss": [
+        {
+          "zh": "brechen → bricht → brach → hat gebrochen 違反，打破",
+          "en": "to break, to violate",
+          "ex": "Er bricht nie seine Versprechen gegenüber Kollegen.",
+          "exZh": "他從不違背對同事的承諾。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；brechen 的 er/sie/es 要做母音變化",
+          "note": "brechen 的第三人稱單數是 bricht，不是 brecht",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "brechen 的 Präteritum（違反，打破）；描述過去，不是現在式",
+          "ex": "Die Firma brach den Vertrag ohne Vorwarnung.",
+          "exZh": "公司在沒有預警的情況下違約了。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0032",
+      "kind": "verb-form",
+      "q": "Das neue Verfahren hat gute Ergebnisse ___.",
+      "hint": "Partizip II von bringen",
+      "opts": [
+        "gebracht",
+        "gebringt",
+        "brachte"
+      ],
+      "ans": 0,
+      "why": "bringen → bringt → brachte → hat gebracht（帶來，提交）。gebringt 是常見錯誤（把不規則動詞當規則動詞變化）；brachte 是 Präteritum，不能和 haben／sein 組成完成式。",
+      "gloss": [
+        {
+          "zh": "bringen → brachte → hat gebracht 帶來，提交",
+          "en": "to bring, to submit",
+          "ex": "Das neue Verfahren hat gute Ergebnisse gebracht.",
+          "exZh": "新流程帶來了良好的成果。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；bringen 是不規則動詞",
+          "note": "bringen 的 Partizip II 是 gebracht，不是 gebringt",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "bringen 的 Präteritum（帶來，提交）；單獨使用，不能放在 haben／sein 之後",
+          "ex": "Sie brachte frische Ideen in das Projekt ein.",
+          "exZh": "她為項目帶來了新思路。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0033",
+      "kind": "verb-form",
+      "q": "Das Team hat kreativ über das Problem ___.",
+      "hint": "Partizip II von denken",
+      "opts": [
+        "gedacht",
+        "gedenkt",
+        "dachte"
+      ],
+      "ans": 0,
+      "why": "denken → denkt → dachte → hat gedacht（思考，認為）。gedenkt 是常見錯誤（把不規則動詞當規則動詞變化）；dachte 是 Präteritum，不能和 haben／sein 組成完成式。",
+      "gloss": [
+        {
+          "zh": "denken → dachte → hat gedacht 思考，認為",
+          "en": "to think, to consider",
+          "ex": "Das Team hat kreativ über das Problem gedacht.",
+          "exZh": "團隊對問題進行了創造性思考。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；denken 是不規則動詞",
+          "note": "denken 的 Partizip II 是 gedacht，不是 gedenkt",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "denken 的 Präteritum（思考，認為）；單獨使用，不能放在 haben／sein 之後",
+          "ex": "Sie dachte lange über das Jobangebot nach.",
+          "exZh": "她對那份工作邀請思考了很久。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0034",
+      "kind": "verb-form",
+      "q": "Der Chef ___ die wichtigsten Kunden zum Abendessen ein.",
+      "hint": "Präteritum von einladen",
+      "opts": [
+        "lud",
+        "ladete",
+        "eingeladen"
+      ],
+      "ans": 0,
+      "why": "einladen → lädt ein → lud ein → hat eingeladen（邀請）。ladete 是常見錯誤（把不規則動詞當規則動詞變化）；eingeladen 是 Partizip II，只能和 haben／sein 一起用在完成式。",
+      "gloss": [
+        {
+          "zh": "einladen → lud ein → hat eingeladen 邀請",
+          "en": "to invite",
+          "ex": "Der Chef lud die wichtigsten Kunden zum Abendessen ein.",
+          "exZh": "老闆邀請了最重要的客戶共進晚餐。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；einladen 是不規則動詞",
+          "note": "einladen 的 Präteritum 是 lud ein，不是 ladete",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "einladen 的 Partizip II（邀請）；用在完成式，不能放在 Präteritum 的位置",
+          "ex": "Die Personalabteilung hat den Bewerber zum Vorstellungsgespräch eingeladen.",
+          "exZh": "人事部已邀請求職者參加面試。",
+          "exSrc": "notes",
+          "en": "past participle"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0035",
+      "kind": "verb-form",
+      "q": "Der Vorgesetzte hat eine Weiterbildung ___.",
+      "hint": "Partizip II von empfehlen",
+      "opts": [
+        "empfohlen",
+        "empfehlt",
+        "empfahl"
+      ],
+      "ans": 0,
+      "why": "empfehlen → empfiehlt → empfahl → hat empfohlen（推薦，建議）。empfehlt 是常見錯誤（把不規則動詞當規則動詞變化）；empfahl 是 Präteritum，不能和 haben／sein 組成完成式。",
+      "gloss": [
+        {
+          "zh": "empfehlen → empfahl → hat empfohlen 推薦，建議",
+          "en": "to recommend",
+          "ex": "Der Vorgesetzte hat eine Weiterbildung empfohlen.",
+          "exZh": "上司已推薦了一項進修課程。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；empfehlen 是不規則動詞",
+          "note": "empfehlen 的 Partizip II 是 empfohlen，不是 empfehlt",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "empfehlen 的 Präteritum（推薦，建議）；單獨使用，不能放在 haben／sein 之後",
+          "ex": "Die Kollegin empfahl einen Fachanwalt für Arbeitsrecht.",
+          "exZh": "同事推薦了一位勞動法專業律師。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0036",
+      "kind": "verb-form",
+      "q": "Das Komitee ___ sich für den günstigsten Anbieter.",
+      "hint": "Präteritum von entscheiden",
+      "opts": [
+        "entschied",
+        "entscheidete",
+        "entschieden"
+      ],
+      "ans": 0,
+      "why": "entscheiden → entscheidet → entschied → hat entschieden（決定，決策）。entscheidete 是常見錯誤（把不規則動詞當規則動詞變化）；entschieden 是 Partizip II，只能和 haben／sein 一起用在完成式。",
+      "gloss": [
+        {
+          "zh": "entscheiden → entschied → hat entschieden 決定，決策",
+          "en": "to decide",
+          "ex": "Das Komitee entschied sich für den günstigsten Anbieter.",
+          "exZh": "委員會選擇了最划算的供應商。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；entscheiden 是不規則動詞",
+          "note": "entscheiden 的 Präteritum 是 entschied，不是 entscheidete",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "entscheiden 的 Partizip II（決定，決策）；用在完成式，不能放在 Präteritum 的位置",
+          "ex": "Die Abteilung hat sich für eine neue Software entschieden.",
+          "exZh": "部門已決定使用一款新軟件。",
+          "exSrc": "notes",
+          "en": "past participle"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0037",
+      "kind": "verb-form",
+      "q": "Das Team ___ nach dem Seminar zusammen.",
+      "hint": "Präteritum von essen",
+      "opts": [
+        "aß",
+        "esste",
+        "gegessen"
+      ],
+      "ans": 0,
+      "why": "essen → isst → aß → hat gegessen（吃，進食）。esste 是常見錯誤（把不規則動詞當規則動詞變化）；gegessen 是 Partizip II，只能和 haben／sein 一起用在完成式。",
+      "gloss": [
+        {
+          "zh": "essen → aß → hat gegessen 吃，進食",
+          "en": "to eat",
+          "ex": "Das Team aß nach dem Seminar zusammen.",
+          "exZh": "研討會結束後，團隊一起吃飯。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；essen 是不規則動詞",
+          "note": "essen 的 Präteritum 是 aß，不是 esste",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "essen 的 Partizip II（吃，進食）；用在完成式，不能放在 Präteritum 的位置",
+          "ex": "Wir haben in der Mittagspause schnell gegessen.",
+          "exZh": "我們在午休時間快速吃了飯。",
+          "exSrc": "notes",
+          "en": "past participle"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0038",
+      "kind": "verb-form",
+      "q": "Die Delegation ist gestern nach Berlin ___.",
+      "hint": "Partizip II von fahren",
+      "opts": [
+        "gefahren",
+        "gefahrt",
+        "fuhr"
+      ],
+      "ans": 0,
+      "why": "fahren → fährt → fuhr → ist gefahren（乘車，前往）。gefahrt 是常見錯誤（把不規則動詞當規則動詞變化）；fuhr 是 Präteritum，不能和 haben／sein 組成完成式。",
+      "gloss": [
+        {
+          "zh": "fahren → fuhr → ist gefahren 乘車，前往",
+          "en": "to drive, to travel",
+          "ex": "Die Delegation ist gestern nach Berlin gefahren.",
+          "exZh": "代表團昨天去了柏林。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；fahren 是不規則動詞",
+          "note": "fahren 的 Partizip II 是 gefahren，不是 gefahrt",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "fahren 的 Präteritum（乘車，前往）；單獨使用，不能放在 haben／sein 之後",
+          "ex": "Sie fuhr zur Fachmesse nach München.",
+          "exZh": "她乘車去慕尼黑參加專業展覽。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0039",
+      "kind": "verb-form",
+      "q": "Der Umsatz ___ in diesem Quartal deutlich.",
+      "hint": "Präsens（er/sie/es）von fallen",
+      "opts": [
+        "fällt",
+        "fallt",
+        "fiel"
+      ],
+      "ans": 0,
+      "why": "fallen 的第三人稱單數有母音變化：fällt（下降，落下）。fallt 是常見錯誤（沒有做母音變化）；fiel 是 Präteritum，不是現在式。",
+      "gloss": [
+        {
+          "zh": "fallen → fällt → fiel → ist gefallen 下降，落下",
+          "en": "to fall, to drop",
+          "ex": "Der Umsatz fällt in diesem Quartal deutlich.",
+          "exZh": "這個季度銷售額明顯下降。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；fallen 的 er/sie/es 要做母音變化",
+          "note": "fallen 的第三人稱單數是 fällt，不是 fallt",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "fallen 的 Präteritum（下降，落下）；描述過去，不是現在式",
+          "ex": "Die Produktivität fiel nach dem Umzug vorübergehend.",
+          "exZh": "搬遷後生產力暫時下降了。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0040",
+      "kind": "verb-form",
+      "q": "Die IT-Abteilung ___ den Virus rechtzeitig ab.",
+      "hint": "Präteritum von fangen",
+      "opts": [
+        "fing",
+        "fangte",
+        "gefangen"
+      ],
+      "ans": 0,
+      "why": "fangen → fängt → fing → hat gefangen（抓住，捕捉）。fangte 是常見錯誤（把不規則動詞當規則動詞變化）；gefangen 是 Partizip II，只能和 haben／sein 一起用在完成式。",
+      "gloss": [
+        {
+          "zh": "fangen → fing → hat gefangen 抓住，捕捉",
+          "en": "to catch",
+          "ex": "Die IT-Abteilung fing den Virus rechtzeitig ab.",
+          "exZh": "IT部門及時截獲了病毒。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；fangen 是不規則動詞",
+          "note": "fangen 的 Präteritum 是 fing，不是 fangte",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "fangen 的 Partizip II（抓住，捕捉）；用在完成式，不能放在 Präteritum 的位置",
+          "ex": "Das Programm hat alle fehlerhaften Datensätze gefangen.",
+          "exZh": "程序已捕獲所有錯誤數據記錄。",
+          "exSrc": "notes",
+          "en": "past participle"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0041",
+      "kind": "verb-form",
+      "q": "Die Personalabteilung hat einen qualifizierten Kandidaten ___.",
+      "hint": "Partizip II von finden",
+      "opts": [
+        "gefunden",
+        "gefindet",
+        "fand"
+      ],
+      "ans": 0,
+      "why": "finden → findet → fand → hat gefunden（找到，發現）。gefindet 是常見錯誤（把不規則動詞當規則動詞變化）；fand 是 Präteritum，不能和 haben／sein 組成完成式。",
+      "gloss": [
+        {
+          "zh": "finden → fand → hat gefunden 找到，發現",
+          "en": "to find",
+          "ex": "Die Personalabteilung hat einen qualifizierten Kandidaten gefunden.",
+          "exZh": "人事部已找到了一位有資歷的候選人。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；finden 是不規則動詞",
+          "note": "finden 的 Partizip II 是 gefunden，不是 gefindet",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "finden 的 Präteritum（找到，發現）；單獨使用，不能放在 haben／sein 之後",
+          "ex": "Das Team fand einen neuen Ansatz für das Projekt.",
+          "exZh": "團隊找到了項目的新方向。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0042",
+      "kind": "verb-form",
+      "q": "Die Geschäftsdelegation ___ nach New York zur Konferenz.",
+      "hint": "Präteritum von fliegen",
+      "opts": [
+        "flog",
+        "fliegte",
+        "geflogen"
+      ],
+      "ans": 0,
+      "why": "fliegen → fliegt → flog → ist geflogen（飛行，乘飛機）。fliegte 是常見錯誤（把不規則動詞當規則動詞變化）；geflogen 是 Partizip II，只能和 haben／sein 一起用在完成式。",
+      "gloss": [
+        {
+          "zh": "fliegen → flog → ist geflogen 飛行，乘飛機",
+          "en": "to fly",
+          "ex": "Die Geschäftsdelegation flog nach New York zur Konferenz.",
+          "exZh": "商務代表團飛往紐約參加會議。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；fliegen 是不規則動詞",
+          "note": "fliegen 的 Präteritum 是 flog，不是 fliegte",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "fliegen 的 Partizip II（飛行，乘飛機）；用在完成式，不能放在 Präteritum 的位置",
+          "ex": "Er ist letzte Woche für ein Projekt nach Japan geflogen.",
+          "exZh": "他上週為了一個項目飛去了日本。",
+          "exSrc": "notes",
+          "en": "past participle"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0043",
+      "kind": "verb-form",
+      "q": "Er ___ vor der Verantwortung und kündigte.",
+      "hint": "Präteritum von fliehen",
+      "opts": [
+        "floh",
+        "fliehte",
+        "geflohen"
+      ],
+      "ans": 0,
+      "why": "fliehen → flieht → floh → ist geflohen（逃跑，逃避）。fliehte 是常見錯誤（把不規則動詞當規則動詞變化）；geflohen 是 Partizip II，只能和 haben／sein 一起用在完成式。",
+      "gloss": [
+        {
+          "zh": "fliehen → floh → ist geflohen 逃跑，逃避",
+          "en": "to flee, to escape",
+          "ex": "Er floh vor der Verantwortung und kündigte.",
+          "exZh": "他逃避責任，辭職了。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；fliehen 是不規則動詞",
+          "note": "fliehen 的 Präteritum 是 floh，不是 fliehte",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "fliehen 的 Partizip II（逃跑，逃避）；用在完成式，不能放在 Präteritum 的位置",
+          "ex": "Der Praktikant ist vor dem Druck geflohen.",
+          "exZh": "實習生在壓力下逃走了。",
+          "exSrc": "notes",
+          "en": "past participle"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0044",
+      "kind": "verb-form",
+      "q": "Das Kapital ist in ein neues Projekt ___.",
+      "hint": "Partizip II von fließen",
+      "opts": [
+        "geflossen",
+        "gefließt",
+        "floss"
+      ],
+      "ans": 0,
+      "why": "fließen → fließt → floss → ist geflossen（流動，流入）。gefließt 是常見錯誤（把不規則動詞當規則動詞變化）；floss 是 Präteritum，不能和 haben／sein 組成完成式。",
+      "gloss": [
+        {
+          "zh": "fließen → floss → ist geflossen 流動，流入",
+          "en": "to flow",
+          "ex": "Das Kapital ist in ein neues Projekt geflossen.",
+          "exZh": "資本已流入一個新項目。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；fließen 是不規則動詞",
+          "note": "fließen 的 Partizip II 是 geflossen，不是 gefließt",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "fließen 的 Präteritum（流動，流入）；單獨使用，不能放在 haben／sein 之後",
+          "ex": "Die Investitionen flossen in neue Infrastruktur.",
+          "exZh": "投資流入了新的基礎設施。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0045",
+      "kind": "verb-form",
+      "q": "Die Produktion ___ wegen des Schneesturms ein.",
+      "hint": "Präteritum von frieren",
+      "opts": [
+        "fror",
+        "frierte",
+        "gefroren"
+      ],
+      "ans": 0,
+      "why": "frieren → friert → fror → hat gefroren（凍結，感到寒冷）。frierte 是常見錯誤（把不規則動詞當規則動詞變化）；gefroren 是 Partizip II，只能和 haben／sein 一起用在完成式。",
+      "gloss": [
+        {
+          "zh": "frieren → fror → hat gefroren 凍結，感到寒冷",
+          "en": "to freeze, to be cold",
+          "ex": "Die Produktion fror wegen des Schneesturms ein.",
+          "exZh": "因為暴風雪，生產停頓了。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；frieren 是不規則動詞",
+          "note": "frieren 的 Präteritum 是 fror，不是 frierte",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "frieren 的 Partizip II（凍結，感到寒冷）；用在完成式，不能放在 Präteritum 的位置",
+          "ex": "Das Budget ist aufgrund der Krise eingefroren worden.",
+          "exZh": "由於危機，預算已被凍結。",
+          "exSrc": "notes",
+          "en": "past participle"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0046",
+      "kind": "verb-form",
+      "q": "Der Mentor hat dem Praktikanten wertvolle Tipps ___.",
+      "hint": "Partizip II von geben",
+      "opts": [
+        "gegeben",
+        "gebt",
+        "gab"
+      ],
+      "ans": 0,
+      "why": "geben → gibt → gab → hat gegeben（給予，提供）。gebt 是常見錯誤（把不規則動詞當規則動詞變化）；gab 是 Präteritum，不能和 haben／sein 組成完成式。",
+      "gloss": [
+        {
+          "zh": "geben → gab → hat gegeben 給予，提供",
+          "en": "to give",
+          "ex": "Der Mentor hat dem Praktikanten wertvolle Tipps gegeben.",
+          "exZh": "導師向實習生提供了寶貴的建議。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；geben 是不規則動詞",
+          "note": "geben 的 Partizip II 是 gegeben，不是 gebt",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "geben 的 Präteritum（給予，提供）；單獨使用，不能放在 haben／sein 之後",
+          "ex": "Die Firma gab allen Mitarbeitern eine Prämie.",
+          "exZh": "公司向所有員工發放了獎金。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0047",
+      "kind": "verb-form",
+      "q": "Das Projekt ist nach Plan ___.",
+      "hint": "Partizip II von gehen",
+      "opts": [
+        "gegangen",
+        "geht",
+        "ging"
+      ],
+      "ans": 0,
+      "why": "gehen → geht → ging → ist gegangen（去，進行（情況））。geht 是常見錯誤（把不規則動詞當規則動詞變化）；ging 是 Präteritum，不能和 haben／sein 組成完成式。",
+      "gloss": [
+        {
+          "zh": "gehen → ging → ist gegangen 去，進行（情況）",
+          "en": "to go, to work out",
+          "ex": "Das Projekt ist nach Plan gegangen.",
+          "exZh": "項目按計劃進行了。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；gehen 是不規則動詞",
+          "note": "gehen 的 Partizip II 是 gegangen，不是 geht",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "gehen 的 Präteritum（去，進行（情況））；單獨使用，不能放在 haben／sein 之後",
+          "ex": "Die Zusammenarbeit mit dem neuen Kollegen ging gut.",
+          "exZh": "與新同事的合作進行得很順利。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0048",
+      "kind": "verb-form",
+      "q": "Die Einführung des neuen Systems ist reibungslos ___.",
+      "hint": "Partizip II von gelingen",
+      "opts": [
+        "gelungen",
+        "gelingt",
+        "gelang"
+      ],
+      "ans": 0,
+      "why": "gelingen → gelingt → gelang → ist gelungen（成功，完成）。gelingt 是常見錯誤（把不規則動詞當規則動詞變化）；gelang 是 Präteritum，不能和 haben／sein 組成完成式。",
+      "gloss": [
+        {
+          "zh": "gelingen → gelang → ist gelungen 成功，完成",
+          "en": "to succeed, to manage",
+          "ex": "Die Einführung des neuen Systems ist reibungslos gelungen.",
+          "exZh": "新系統的引入已順利成功。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；gelingen 是不規則動詞",
+          "note": "gelingen 的 Partizip II 是 gelungen，不是 gelingt",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "gelingen 的 Präteritum（成功，完成）；單獨使用，不能放在 haben／sein 之後",
+          "ex": "Die Präsentation gelang trotz technischer Probleme.",
+          "exZh": "儘管有技術問題，演示仍然成功了。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0049",
+      "kind": "verb-form",
+      "q": "Der Vertrag hat bis zum Jahresende ___.",
+      "hint": "Partizip II von gelten",
+      "opts": [
+        "gegolten",
+        "geltet",
+        "galt"
+      ],
+      "ans": 0,
+      "why": "gelten → gilt → galt → hat gegolten（適用，有效，被視為）。geltet 是常見錯誤（把不規則動詞當規則動詞變化）；galt 是 Präteritum，不能和 haben／sein 組成完成式。",
+      "gloss": [
+        {
+          "zh": "gelten → galt → hat gegolten 適用，有效，被視為",
+          "en": "to be valid, to apply, to be considered",
+          "ex": "Der Vertrag hat bis zum Jahresende gegolten.",
+          "exZh": "合同一直有效到年底。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；gelten 是不規則動詞",
+          "note": "gelten 的 Partizip II 是 gegolten，不是 geltet",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "gelten 的 Präteritum（適用，有效，被視為）；單獨使用，不能放在 haben／sein 之後",
+          "ex": "Die alte Betriebsordnung galt bis zur Umstrukturierung.",
+          "exZh": "舊的企業規章在重組前一直有效。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0050",
+      "kind": "verb-form",
+      "q": "Das Team hat den gemeinsamen Erfolg ___.",
+      "hint": "Partizip II von genießen",
+      "opts": [
+        "genossen",
+        "genießt",
+        "genoss"
+      ],
+      "ans": 0,
+      "why": "genießen → genießt → genoss → hat genossen（享受，享有）。genießt 是常見錯誤（把不規則動詞當規則動詞變化）；genoss 是 Präteritum，不能和 haben／sein 組成完成式。",
+      "gloss": [
+        {
+          "zh": "genießen → genoss → hat genossen 享受，享有",
+          "en": "to enjoy",
+          "ex": "Das Team hat den gemeinsamen Erfolg genossen.",
+          "exZh": "團隊享受了共同的成功。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；genießen 是不規則動詞",
+          "note": "genießen 的 Partizip II 是 genossen，不是 genießt",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "genießen 的 Präteritum（享受，享有）；單獨使用，不能放在 haben／sein 之後",
+          "ex": "Die Mitarbeiterin genoss das Vertrauen der Führungskraft.",
+          "exZh": "員工享有領導的信任。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0051",
+      "kind": "verb-form",
+      "q": "Im Büro ___ immer etwas Interessantes.",
+      "hint": "Präsens（er/sie/es）von geschehen",
+      "opts": [
+        "geschieht",
+        "gescheht",
+        "geschah"
+      ],
+      "ans": 0,
+      "why": "geschehen 的第三人稱單數有母音變化：geschieht（發生，出現）。gescheht 是常見錯誤（沒有做母音變化）；geschah 是 Präteritum，不是現在式。",
+      "gloss": [
+        {
+          "zh": "geschehen → geschieht → geschah → ist geschehen 發生，出現",
+          "en": "to happen, to occur",
+          "ex": "Im Büro geschieht immer etwas Interessantes.",
+          "exZh": "辦公室裡總是發生有趣的事情。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；geschehen 的 er/sie/es 要做母音變化",
+          "note": "geschehen 的第三人稱單數是 geschieht，不是 gescheht",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "geschehen 的 Präteritum（發生，出現）；描述過去，不是現在式",
+          "ex": "Der Unfall geschah aufgrund mangelnder Sicherheitsvorkehrungen.",
+          "exZh": "事故是由於安全措施不足而發生的。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0052",
+      "kind": "verb-form",
+      "q": "Das Team ___ den Innovationspreis der Branche.",
+      "hint": "Präteritum von gewinnen",
+      "opts": [
+        "gewann",
+        "gewinnte",
+        "gewonnen"
+      ],
+      "ans": 0,
+      "why": "gewinnen → gewinnt → gewann → hat gewonnen（贏得，獲得）。gewinnte 是常見錯誤（把不規則動詞當規則動詞變化）；gewonnen 是 Partizip II，只能和 haben／sein 一起用在完成式。",
+      "gloss": [
+        {
+          "zh": "gewinnen → gewann → hat gewonnen 贏得，獲得",
+          "en": "to win, to gain",
+          "ex": "Das Team gewann den Innovationspreis der Branche.",
+          "exZh": "團隊贏得了行業創新獎。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；gewinnen 是不規則動詞",
+          "note": "gewinnen 的 Präteritum 是 gewann，不是 gewinnte",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "gewinnen 的 Partizip II（贏得，獲得）；用在完成式，不能放在 Präteritum 的位置",
+          "ex": "Die Firma hat durch Networking neue Kunden gewonnen.",
+          "exZh": "公司通過人際網絡獲得了新客戶。",
+          "exSrc": "notes",
+          "en": "past participle"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0053",
+      "kind": "verb-form",
+      "q": "Das Unternehmen ___ über 500 Mitarbeiter.",
+      "hint": "Präsens（er/sie/es）von haben",
+      "opts": [
+        "hat",
+        "habt",
+        "hatte"
+      ],
+      "ans": 0,
+      "why": "haben 的第三人稱單數有母音變化：hat（有，擁有）。habt 是常見錯誤（沒有做母音變化）；hatte 是 Präteritum，不是現在式。",
+      "gloss": [
+        {
+          "zh": "haben → hat → hatte → hat gehabt 有，擁有",
+          "en": "to have",
+          "ex": "Das Unternehmen hat über 500 Mitarbeiter.",
+          "exZh": "公司擁有500多名員工。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；haben 的 er/sie/es 要做母音變化",
+          "note": "haben 的第三人稱單數是 hat，不是 habt",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "haben 的 Präteritum（有，擁有）；描述過去，不是現在式",
+          "ex": "Die Abteilung hatte früher ein größeres Budget.",
+          "exZh": "這個部門以前有更大的預算。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0054",
+      "kind": "verb-form",
+      "q": "Er ___ eine Präsentation vor dem Vorstand.",
+      "hint": "Präsens（er/sie/es）von halten",
+      "opts": [
+        "hält",
+        "haltet",
+        "hielt"
+      ],
+      "ans": 0,
+      "why": "halten 的第三人稱單數有母音變化：hält（舉辦，保持，遵守）。haltet 是常見錯誤（沒有做母音變化）；hielt 是 Präteritum，不是現在式。",
+      "gloss": [
+        {
+          "zh": "halten → hält → hielt → hat gehalten 舉辦，保持，遵守",
+          "en": "to hold, to keep, to maintain",
+          "ex": "Er hält eine Präsentation vor dem Vorstand.",
+          "exZh": "他在董事會前做演示。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；halten 的 er/sie/es 要做母音變化",
+          "note": "halten 的第三人稱單數是 hält，不是 haltet",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "halten 的 Präteritum（舉辦，保持，遵守）；描述過去，不是現在式",
+          "ex": "Die Teamleiterin hielt ihr Versprechen gegenüber den Mitarbeitern.",
+          "exZh": "團隊負責人遵守了對員工的承諾。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0055",
+      "kind": "verb-form",
+      "q": "Die Maßnahmen haben die Produktionseffizienz ___.",
+      "hint": "Partizip II von heben",
+      "opts": [
+        "gehoben",
+        "gehebt",
+        "hob"
+      ],
+      "ans": 0,
+      "why": "heben → hebt → hob → hat gehoben（提升，舉起）。gehebt 是常見錯誤（把不規則動詞當規則動詞變化）；hob 是 Präteritum，不能和 haben／sein 組成完成式。",
+      "gloss": [
+        {
+          "zh": "heben → hob → hat gehoben 提升，舉起",
+          "en": "to lift, to raise",
+          "ex": "Die Maßnahmen haben die Produktionseffizienz gehoben.",
+          "exZh": "這些措施已提升了生產效率。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；heben 是不規則動詞",
+          "note": "heben 的 Partizip II 是 gehoben，不是 gehebt",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "heben 的 Präteritum（提升，舉起）；單獨使用，不能放在 haben／sein 之後",
+          "ex": "Die Gehaltsrunde hob die Motivation der Belegschaft.",
+          "exZh": "薪資談判提升了員工的積極性。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0056",
+      "kind": "verb-form",
+      "q": "Das Projekt ___ zunächst intern \"Phase Alpha\".",
+      "hint": "Präteritum von heißen",
+      "opts": [
+        "hieß",
+        "heißte",
+        "geheißen"
+      ],
+      "ans": 0,
+      "why": "heißen → heißt → hieß → hat geheißen（叫做，意思是）。heißte 是常見錯誤（把不規則動詞當規則動詞變化）；geheißen 是 Partizip II，只能和 haben／sein 一起用在完成式。",
+      "gloss": [
+        {
+          "zh": "heißen → hieß → hat geheißen 叫做，意思是",
+          "en": "to be called, to mean",
+          "ex": "Das Projekt hieß zunächst intern \"Phase Alpha\".",
+          "exZh": "該項目最初內部稱為「Alpha階段」。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；heißen 是不規則動詞",
+          "note": "heißen 的 Präteritum 是 hieß，不是 heißte",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "heißen 的 Partizip II（叫做，意思是）；用在完成式，不能放在 Präteritum 的位置",
+          "ex": "Die Abteilung hat früher anders geheißen.",
+          "exZh": "這個部門以前叫做別的名字。",
+          "exSrc": "notes",
+          "en": "past participle"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0057",
+      "kind": "verb-form",
+      "q": "Die IT-Abteilung ___ bei der Systemumstellung.",
+      "hint": "Präteritum von helfen",
+      "opts": [
+        "half",
+        "helfte",
+        "geholfen"
+      ],
+      "ans": 0,
+      "why": "helfen → hilft → half → hat geholfen（幫助，協助）。helfte 是常見錯誤（把不規則動詞當規則動詞變化）；geholfen 是 Partizip II，只能和 haben／sein 一起用在完成式。",
+      "gloss": [
+        {
+          "zh": "helfen → half → hat geholfen 幫助，協助",
+          "en": "to help",
+          "ex": "Die IT-Abteilung half bei der Systemumstellung.",
+          "exZh": "IT部門幫助了系統轉換。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；helfen 是不規則動詞",
+          "note": "helfen 的 Präteritum 是 half，不是 helfte",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "helfen 的 Partizip II（幫助，協助）；用在完成式，不能放在 Präteritum 的位置",
+          "ex": "Das Team hat dem Praktikanten bei der Aufgabe geholfen.",
+          "exZh": "團隊幫助了實習生完成任務。",
+          "exSrc": "notes",
+          "en": "past participle"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0058",
+      "kind": "verb-form",
+      "q": "Die Personalabteilung hat auf die Kündigungsfrist ___.",
+      "hint": "Partizip II von hinweisen",
+      "opts": [
+        "hingewiesen",
+        "hingeweist",
+        "wies"
+      ],
+      "ans": 0,
+      "why": "hinweisen → weist hin → wies hin → hat hingewiesen（指出，提示）。hingeweist 是常見錯誤（把不規則動詞當規則動詞變化）；wies 是 Präteritum，不能和 haben／sein 組成完成式。",
+      "gloss": [
+        {
+          "zh": "hinweisen → wies hin → hat hingewiesen 指出，提示",
+          "en": "to point out, to refer to",
+          "ex": "Die Personalabteilung hat auf die Kündigungsfrist hingewiesen.",
+          "exZh": "人事部已提示了解雇通知期限。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；hinweisen 是不規則動詞",
+          "note": "hinweisen 的 Partizip II 是 hingewiesen，不是 hingeweist",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "hinweisen 的 Präteritum（指出，提示）；單獨使用，不能放在 haben／sein 之後",
+          "ex": "Der Vorgesetzte wies auf die Fehler im Bericht hin.",
+          "exZh": "上司指出了報告中的錯誤。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0059",
+      "kind": "verb-form",
+      "q": "Sie ___ das System bereits aus einer früheren Stelle.",
+      "hint": "Präteritum von kennen",
+      "opts": [
+        "kannte",
+        "kennte",
+        "gekannt"
+      ],
+      "ans": 0,
+      "why": "kennen → kennt → kannte → hat gekannt（認識，了解）。kennte 是常見錯誤（把不規則動詞當規則動詞變化）；gekannt 是 Partizip II，只能和 haben／sein 一起用在完成式。",
+      "gloss": [
+        {
+          "zh": "kennen → kannte → hat gekannt 認識，了解",
+          "en": "to know (a person/thing)",
+          "ex": "Sie kannte das System bereits aus einer früheren Stelle.",
+          "exZh": "她已經從以前的職位了解了這個系統。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；kennen 是不規則動詞",
+          "note": "kennen 的 Präteritum 是 kannte，不是 kennte",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "kennen 的 Partizip II（認識，了解）；用在完成式，不能放在 Präteritum 的位置",
+          "ex": "Der neue Mitarbeiter hat alle Kollegen schnell gekannt.",
+          "exZh": "新員工很快就認識了所有同事。",
+          "exSrc": "notes",
+          "en": "past participle"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0060",
+      "kind": "verb-form",
+      "q": "Das Angebot ___ zunächst attraktiv, aber die Details fehlten.",
+      "hint": "Präteritum von klingen",
+      "opts": [
+        "klang",
+        "klingte",
+        "geklungen"
+      ],
+      "ans": 0,
+      "why": "klingen → klingt → klang → hat geklungen（聽起來，響起）。klingte 是常見錯誤（把不規則動詞當規則動詞變化）；geklungen 是 Partizip II，只能和 haben／sein 一起用在完成式。",
+      "gloss": [
+        {
+          "zh": "klingen → klang → hat geklungen 聽起來，響起",
+          "en": "to sound",
+          "ex": "Das Angebot klang zunächst attraktiv, aber die Details fehlten.",
+          "exZh": "這個提案起初聽起來很吸引人，但缺少細節。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；klingen 是不規則動詞",
+          "note": "klingen 的 Präteritum 是 klang，不是 klingte",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "klingen 的 Partizip II（聽起來，響起）；用在完成式，不能放在 Präteritum 的位置",
+          "ex": "Die Präsentation hat überzeugend geklungen.",
+          "exZh": "演示聽起來很有說服力。",
+          "exSrc": "notes",
+          "en": "past participle"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0061",
+      "kind": "verb-form",
+      "q": "Der neue Vorgesetzte ___ aus einer anderen Branche.",
+      "hint": "Präteritum von kommen",
+      "opts": [
+        "kam",
+        "kommte",
+        "gekommen"
+      ],
+      "ans": 0,
+      "why": "kommen → kommt → kam → ist gekommen（來，到來）。kommte 是常見錯誤（把不規則動詞當規則動詞變化）；gekommen 是 Partizip II，只能和 haben／sein 一起用在完成式。",
+      "gloss": [
+        {
+          "zh": "kommen → kam → ist gekommen 來，到來",
+          "en": "to come",
+          "ex": "Der neue Vorgesetzte kam aus einer anderen Branche.",
+          "exZh": "新上司來自另一個行業。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；kommen 是不規則動詞",
+          "note": "kommen 的 Präteritum 是 kam，不是 kommte",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "kommen 的 Partizip II（來，到來）；用在完成式，不能放在 Präteritum 的位置",
+          "ex": "Der Personalchef ist heute zu uns ins Team gekommen.",
+          "exZh": "人事總監今天來到了我們的團隊。",
+          "exSrc": "notes",
+          "en": "past participle"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0062",
+      "kind": "verb-form",
+      "q": "Sie ___ alle Mitarbeiter am Entscheidungsprozess teilhaben.",
+      "hint": "Präteritum von lassen",
+      "opts": [
+        "ließ",
+        "lasste",
+        "gelassen"
+      ],
+      "ans": 0,
+      "why": "lassen → lässt → ließ → hat gelassen（讓，允許，放棄）。lasste 是常見錯誤（把不規則動詞當規則動詞變化）；gelassen 是 Partizip II，只能和 haben／sein 一起用在完成式。",
+      "gloss": [
+        {
+          "zh": "lassen → ließ → hat gelassen 讓，允許，放棄",
+          "en": "to let, to leave, to have done",
+          "ex": "Sie ließ alle Mitarbeiter am Entscheidungsprozess teilhaben.",
+          "exZh": "她讓所有員工參與決策過程。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；lassen 是不規則動詞",
+          "note": "lassen 的 Präteritum 是 ließ，不是 lasste",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "lassen 的 Partizip II（讓，允許，放棄）；用在完成式，不能放在 Präteritum 的位置",
+          "ex": "Das Unternehmen hat die Räume renovieren lassen.",
+          "exZh": "公司讓人翻新了房間。",
+          "exSrc": "notes",
+          "en": "past participle"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0063",
+      "kind": "verb-form",
+      "q": "Die Pilotphase ist erfolgreich ___.",
+      "hint": "Partizip II von laufen",
+      "opts": [
+        "gelaufen",
+        "gelauft",
+        "lief"
+      ],
+      "ans": 0,
+      "why": "laufen → läuft → lief → ist gelaufen（運行，進行）。gelauft 是常見錯誤（把不規則動詞當規則動詞變化）；lief 是 Präteritum，不能和 haben／sein 組成完成式。",
+      "gloss": [
+        {
+          "zh": "laufen → lief → ist gelaufen 運行，進行",
+          "en": "to run, to work (process)",
+          "ex": "Die Pilotphase ist erfolgreich gelaufen.",
+          "exZh": "試點階段已順利完成。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；laufen 是不規則動詞",
+          "note": "laufen 的 Partizip II 是 gelaufen，不是 gelauft",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "laufen 的 Präteritum（運行，進行）；單獨使用，不能放在 haben／sein 之後",
+          "ex": "Das Projekt lief besser als erwartet.",
+          "exZh": "項目的進展比預期更好。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0064",
+      "kind": "verb-form",
+      "q": "Das Team ___ unter der schlechten Kommunikation.",
+      "hint": "Präteritum von leiden",
+      "opts": [
+        "litt",
+        "leidete",
+        "gelitten"
+      ],
+      "ans": 0,
+      "why": "leiden → leidet → litt → hat gelitten（受苦，遭受）。leidete 是常見錯誤（把不規則動詞當規則動詞變化）；gelitten 是 Partizip II，只能和 haben／sein 一起用在完成式。",
+      "gloss": [
+        {
+          "zh": "leiden → litt → hat gelitten 受苦，遭受",
+          "en": "to suffer",
+          "ex": "Das Team litt unter der schlechten Kommunikation.",
+          "exZh": "團隊因溝通不良而受苦。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；leiden 是不規則動詞",
+          "note": "leiden 的 Präteritum 是 litt，不是 leidete",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "leiden 的 Partizip II（受苦，遭受）；用在完成式，不能放在 Präteritum 的位置",
+          "ex": "Die Arbeitsmoral hat unter dem Konflikt gelitten.",
+          "exZh": "工作積極性因衝突而受損。",
+          "exSrc": "notes",
+          "en": "past participle"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0065",
+      "kind": "verb-form",
+      "q": "Das Unternehmen hat der Abteilung Equipment ___.",
+      "hint": "Partizip II von leihen",
+      "opts": [
+        "geliehen",
+        "geleiht",
+        "lieh"
+      ],
+      "ans": 0,
+      "why": "leihen → leiht → lieh → hat geliehen（借出，借入）。geleiht 是常見錯誤（把不規則動詞當規則動詞變化）；lieh 是 Präteritum，不能和 haben／sein 組成完成式。",
+      "gloss": [
+        {
+          "zh": "leihen → lieh → hat geliehen 借出，借入",
+          "en": "to lend, to borrow",
+          "ex": "Das Unternehmen hat der Abteilung Equipment geliehen.",
+          "exZh": "公司已借給部門設備。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；leihen 是不規則動詞",
+          "note": "leihen 的 Partizip II 是 geliehen，不是 geleiht",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "leihen 的 Präteritum（借出，借入）；單獨使用，不能放在 haben／sein 之後",
+          "ex": "Der Kollege lieh mir sein Fachbuch für die Weiterbildung.",
+          "exZh": "同事把他的專業書借給我進修用。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0066",
+      "kind": "verb-form",
+      "q": "Das Team hat die neuen Betriebsanweisungen ___.",
+      "hint": "Partizip II von lesen",
+      "opts": [
+        "gelesen",
+        "gelest",
+        "las"
+      ],
+      "ans": 0,
+      "why": "lesen → liest → las → hat gelesen（閱讀，讀取）。gelest 是常見錯誤（把不規則動詞當規則動詞變化）；las 是 Präteritum，不能和 haben／sein 組成完成式。",
+      "gloss": [
+        {
+          "zh": "lesen → las → hat gelesen 閱讀，讀取",
+          "en": "to read",
+          "ex": "Das Team hat die neuen Betriebsanweisungen gelesen.",
+          "exZh": "團隊已閱讀了新的操作指南。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；lesen 是不規則動詞",
+          "note": "lesen 的 Partizip II 是 gelesen，不是 gelest",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "lesen 的 Präteritum（閱讀，讀取）；單獨使用，不能放在 haben／sein 之後",
+          "ex": "Die Managerin las alle Bewerbungsunterlagen sorgfältig.",
+          "exZh": "女經理仔細閱讀了所有申請材料。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0067",
+      "kind": "verb-form",
+      "q": "Die Ursache des Problems ___ in der fehlenden Kommunikation.",
+      "hint": "Präteritum von liegen",
+      "opts": [
+        "lag",
+        "liegte",
+        "gelegen"
+      ],
+      "ans": 0,
+      "why": "liegen → liegt → lag → hat gelegen（位於，在於）。liegte 是常見錯誤（把不規則動詞當規則動詞變化）；gelegen 是 Partizip II，只能和 haben／sein 一起用在完成式。",
+      "gloss": [
+        {
+          "zh": "liegen → lag → hat gelegen 位於，在於",
+          "en": "to lie, to be located",
+          "ex": "Die Ursache des Problems lag in der fehlenden Kommunikation.",
+          "exZh": "問題的原因在於缺乏溝通。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；liegen 是不規則動詞",
+          "note": "liegen 的 Präteritum 是 lag，不是 liegte",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "liegen 的 Partizip II（位於，在於）；用在完成式，不能放在 Präteritum 的位置",
+          "ex": "Die Priorität hat auf der Kundenzufriedenheit gelegen.",
+          "exZh": "重點一直在於客戶滿意度。",
+          "exSrc": "notes",
+          "en": "past participle"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0068",
+      "kind": "verb-form",
+      "q": "Der Mitarbeiter hat über seine Arbeitszeiten ___.",
+      "hint": "Partizip II von lügen",
+      "opts": [
+        "gelogen",
+        "gelügt",
+        "log"
+      ],
+      "ans": 0,
+      "why": "lügen → lügt → log → hat gelogen（說謊，撒謊）。gelügt 是常見錯誤（把不規則動詞當規則動詞變化）；log 是 Präteritum，不能和 haben／sein 組成完成式。",
+      "gloss": [
+        {
+          "zh": "lügen → log → hat gelogen 說謊，撒謊",
+          "en": "to lie, to tell lies",
+          "ex": "Der Mitarbeiter hat über seine Arbeitszeiten gelogen.",
+          "exZh": "員工謊報了自己的工作時間。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；lügen 是不規則動詞",
+          "note": "lügen 的 Partizip II 是 gelogen，不是 gelügt",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "lügen 的 Präteritum（說謊，撒謊）；單獨使用，不能放在 haben／sein 之後",
+          "ex": "Er log über seine Qualifikationen im Lebenslauf.",
+          "exZh": "他在簡歷中謊報了自己的資格。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0069",
+      "kind": "verb-form",
+      "q": "Der Mitarbeiter hat Überstunden nach Möglichkeit ___.",
+      "hint": "Partizip II von meiden",
+      "opts": [
+        "gemieden",
+        "gemeidet",
+        "mied"
+      ],
+      "ans": 0,
+      "why": "meiden → meidet → mied → hat gemieden（避免，迴避）。gemeidet 是常見錯誤（把不規則動詞當規則動詞變化）；mied 是 Präteritum，不能和 haben／sein 組成完成式。",
+      "gloss": [
+        {
+          "zh": "meiden → mied → hat gemieden 避免，迴避",
+          "en": "to avoid, to shun",
+          "ex": "Der Mitarbeiter hat Überstunden nach Möglichkeit gemieden.",
+          "exZh": "員工盡可能地避免了加班。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；meiden 是不規則動詞",
+          "note": "meiden 的 Partizip II 是 gemieden，不是 gemeidet",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "meiden 的 Präteritum（避免，迴避）；單獨使用，不能放在 haben／sein 之後",
+          "ex": "Sie mied nach dem Streit den Kontakt mit dem Kollegen.",
+          "exZh": "爭吵後，她迴避了與同事的接觸。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0070",
+      "kind": "verb-form",
+      "q": "Die Abteilung ___ den Fortschritt mit klaren KPIs.",
+      "hint": "Präsens（er/sie/es）von messen",
+      "opts": [
+        "misst",
+        "messt",
+        "maß"
+      ],
+      "ans": 0,
+      "why": "messen 的第三人稱單數有母音變化：misst（測量，衡量）。messt 是常見錯誤（沒有做母音變化）；maß 是 Präteritum，不是現在式。",
+      "gloss": [
+        {
+          "zh": "messen → misst → maß → hat gemessen 測量，衡量",
+          "en": "to measure",
+          "ex": "Die Abteilung misst den Fortschritt mit klaren KPIs.",
+          "exZh": "部門通過明確的關鍵績效指標衡量進展。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；messen 的 er/sie/es 要做母音變化",
+          "note": "messen 的第三人稱單數是 misst，不是 messt",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "messen 的 Präteritum（測量，衡量）；描述過去，不是現在式",
+          "ex": "Das Labor maß die Genauigkeit des neuen Geräts.",
+          "exZh": "實驗室測量了新設備的精確度。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0071",
+      "kind": "verb-form",
+      "q": "Sie ___ an der Weiterbildung teil.",
+      "hint": "Präsens（er/sie/es）von nehmen",
+      "opts": [
+        "nimmt",
+        "nehmt",
+        "nahm"
+      ],
+      "ans": 0,
+      "why": "nehmen 的第三人稱單數有母音變化：nimmt（拿，接受，採取）。nehmt 是常見錯誤（沒有做母音變化）；nahm 是 Präteritum，不是現在式。",
+      "gloss": [
+        {
+          "zh": "nehmen → nimmt → nahm → hat genommen 拿，接受，採取",
+          "en": "to take",
+          "ex": "Sie nimmt an der Weiterbildung teil.",
+          "exZh": "她參加了進修培訓。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；nehmen 的 er/sie/es 要做母音變化",
+          "note": "nehmen 的第三人稱單數是 nimmt，不是 nehmt",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "nehmen 的 Präteritum（拿，接受，採取）；描述過去，不是現在式",
+          "ex": "Das Unternehmen nahm einen neuen Kredit auf.",
+          "exZh": "公司申請了新的貸款。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0072",
+      "kind": "verb-form",
+      "q": "Im Interview ___ er seine Stärken und Schwächen.",
+      "hint": "Präteritum von nennen",
+      "opts": [
+        "nannte",
+        "nennte",
+        "genannt"
+      ],
+      "ans": 0,
+      "why": "nennen → nennt → nannte → hat genannt（稱為，說出，提到）。nennte 是常見錯誤（把不規則動詞當規則動詞變化）；genannt 是 Partizip II，只能和 haben／sein 一起用在完成式。",
+      "gloss": [
+        {
+          "zh": "nennen → nannte → hat genannt 稱為，說出，提到",
+          "en": "to name, to call, to mention",
+          "ex": "Im Interview nannte er seine Stärken und Schwächen.",
+          "exZh": "在面試中，他提到了自己的優缺點。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；nennen 是不規則動詞",
+          "note": "nennen 的 Präteritum 是 nannte，不是 nennte",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "nennen 的 Partizip II（稱為，說出，提到）；用在完成式，不能放在 Präteritum 的位置",
+          "ex": "Die Personalabteilung hat klare Kriterien für die Stelle genannt.",
+          "exZh": "人事部已說明了職位的明確標準。",
+          "exSrc": "notes",
+          "en": "past participle"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0073",
+      "kind": "verb-form",
+      "q": "Das Team ist beim Ausflug ___.",
+      "hint": "Partizip II von reiten",
+      "opts": [
+        "geritten",
+        "gereitet",
+        "ritt"
+      ],
+      "ans": 0,
+      "why": "reiten → reitet → ritt → ist geritten（騎馬）。gereitet 是常見錯誤（把不規則動詞當規則動詞變化）；ritt 是 Präteritum，不能和 haben／sein 組成完成式。",
+      "gloss": [
+        {
+          "zh": "reiten → ritt → ist geritten 騎馬",
+          "en": "to ride (a horse)",
+          "ex": "Das Team ist beim Ausflug geritten.",
+          "exZh": "團隊在郊遊時騎了馬。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；reiten 是不規則動詞",
+          "note": "reiten 的 Partizip II 是 geritten，不是 gereitet",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "reiten 的 Präteritum（騎馬）；單獨使用，不能放在 haben／sein 之後",
+          "ex": "Die Kolleginnen ritten beim Teambuildingevent.",
+          "exZh": "女同事們在團隊建設活動中騎了馬。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0074",
+      "kind": "verb-form",
+      "q": "Er ___ zum Meeting, weil er sich verspätet hatte.",
+      "hint": "Präteritum von rennen",
+      "opts": [
+        "rannte",
+        "rennte",
+        "gerannt"
+      ],
+      "ans": 0,
+      "why": "rennen → rennt → rannte → ist gerannt（跑，奔跑）。rennte 是常見錯誤（把不規則動詞當規則動詞變化）；gerannt 是 Partizip II，只能和 haben／sein 一起用在完成式。",
+      "gloss": [
+        {
+          "zh": "rennen → rannte → ist gerannt 跑，奔跑",
+          "en": "to run, to sprint",
+          "ex": "Er rannte zum Meeting, weil er sich verspätet hatte.",
+          "exZh": "他跑去參加會議，因為他遲到了。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；rennen 是不規則動詞",
+          "note": "rennen 的 Präteritum 是 rannte，不是 rennte",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "rennen 的 Partizip II（跑，奔跑）；用在完成式，不能放在 Präteritum 的位置",
+          "ex": "Die Kollegin ist wegen des Notfalls sofort gerannt.",
+          "exZh": "同事因為緊急情況立刻跑了過去。",
+          "exSrc": "notes",
+          "en": "past participle"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0075",
+      "kind": "verb-form",
+      "q": "Das Team hat die Unregelmäßigkeit früh ___.",
+      "hint": "Partizip II von riechen",
+      "opts": [
+        "gerochen",
+        "geriecht",
+        "roch"
+      ],
+      "ans": 0,
+      "why": "riechen → riecht → roch → hat gerochen（聞到，嗅出）。geriecht 是常見錯誤（把不規則動詞當規則動詞變化）；roch 是 Präteritum，不能和 haben／sein 組成完成式。",
+      "gloss": [
+        {
+          "zh": "riechen → roch → hat gerochen 聞到，嗅出",
+          "en": "to smell, to detect",
+          "ex": "Das Team hat die Unregelmäßigkeit früh gerochen.",
+          "exZh": "團隊很早就察覺到了不規則情況。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；riechen 是不規則動詞",
+          "note": "riechen 的 Partizip II 是 gerochen，不是 geriecht",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "riechen 的 Präteritum（聞到，嗅出）；單獨使用，不能放在 haben／sein 之後",
+          "ex": "Er roch das Problem in der Produktion sofort.",
+          "exZh": "他立刻察覺到了生產中的問題。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0076",
+      "kind": "verb-form",
+      "q": "Der Chef ___ alle Teamleiter zu einer Dringlichkeitssitzung.",
+      "hint": "Präteritum von rufen",
+      "opts": [
+        "rief",
+        "rufte",
+        "gerufen"
+      ],
+      "ans": 0,
+      "why": "rufen → ruft → rief → hat gerufen（打電話，呼叫）。rufte 是常見錯誤（把不規則動詞當規則動詞變化）；gerufen 是 Partizip II，只能和 haben／sein 一起用在完成式。",
+      "gloss": [
+        {
+          "zh": "rufen → rief → hat gerufen 打電話，呼叫",
+          "en": "to call, to shout",
+          "ex": "Der Chef rief alle Teamleiter zu einer Dringlichkeitssitzung.",
+          "exZh": "老闆召集所有團隊負責人開緊急會議。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；rufen 是不規則動詞",
+          "note": "rufen 的 Präteritum 是 rief，不是 rufte",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "rufen 的 Partizip II（打電話，呼叫）；用在完成式，不能放在 Präteritum 的位置",
+          "ex": "Die Personalabteilung hat den Bewerber zur zweiten Runde gerufen.",
+          "exZh": "人事部已通知求職者進入第二輪。",
+          "exSrc": "notes",
+          "en": "past participle"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0077",
+      "kind": "verb-form",
+      "q": "Die Lösung hat zunächst einfach ___.",
+      "hint": "Partizip II von scheinen",
+      "opts": [
+        "geschienen",
+        "gescheint",
+        "schien"
+      ],
+      "ans": 0,
+      "why": "scheinen → scheint → schien → hat geschienen（似乎，看來）。gescheint 是常見錯誤（把不規則動詞當規則動詞變化）；schien 是 Präteritum，不能和 haben／sein 組成完成式。",
+      "gloss": [
+        {
+          "zh": "scheinen → schien → hat geschienen 似乎，看來",
+          "en": "to seem, to appear",
+          "ex": "Die Lösung hat zunächst einfach geschienen.",
+          "exZh": "這個解決方案起初看起來很簡單。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；scheinen 是不規則動詞",
+          "note": "scheinen 的 Partizip II 是 geschienen，不是 gescheint",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "scheinen 的 Präteritum（似乎，看來）；單獨使用，不能放在 haben／sein 之後",
+          "ex": "Der Kandidat schien für die Stelle gut geeignet zu sein.",
+          "exZh": "候選人看起來非常適合這個職位。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0078",
+      "kind": "verb-form",
+      "q": "Das Projekt wurde mehrfach ___.",
+      "hint": "Partizip II von schieben",
+      "opts": [
+        "geschoben",
+        "geschiebt",
+        "schob"
+      ],
+      "ans": 0,
+      "why": "schieben → schiebt → schob → hat geschoben（推遲，推動）。geschiebt 是常見錯誤（把不規則動詞當規則動詞變化）；schob 是 Präteritum，不能和 haben／sein 組成完成式。",
+      "gloss": [
+        {
+          "zh": "schieben → schob → hat geschoben 推遲，推動",
+          "en": "to push, to postpone",
+          "ex": "Das Projekt wurde mehrfach geschoben.",
+          "exZh": "項目被多次推遲了。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；schieben 是不規則動詞",
+          "note": "schieben 的 Partizip II 是 geschoben，不是 geschiebt",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "schieben 的 Präteritum（推遲，推動）；單獨使用，不能放在 haben／sein 之後",
+          "ex": "Das Management schob die Entscheidung auf den nächsten Monat.",
+          "exZh": "管理層把決定推遲到下個月。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0079",
+      "kind": "verb-form",
+      "q": "Die Anfragen sind nach der Produkteinführung in die Höhe ___.",
+      "hint": "Partizip II von schießen",
+      "opts": [
+        "geschossen",
+        "geschießt",
+        "schoss"
+      ],
+      "ans": 0,
+      "why": "schießen → schießt → schoss → hat geschossen（迅速增長，飆升）。geschießt 是常見錯誤（把不規則動詞當規則動詞變化）；schoss 是 Präteritum，不能和 haben／sein 組成完成式。",
+      "gloss": [
+        {
+          "zh": "schießen → schoss → hat geschossen 迅速增長，飆升",
+          "en": "to shoot up (figurative: rise fast)",
+          "ex": "Die Anfragen sind nach der Produkteinführung in die Höhe geschossen.",
+          "exZh": "產品推出後，查詢量急劇上升。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；schießen 是不規則動詞",
+          "note": "schießen 的 Partizip II 是 geschossen，不是 geschießt",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "schießen 的 Präteritum（迅速增長，飆升）；單獨使用，不能放在 haben／sein 之後",
+          "ex": "Die Kosten schossen nach der Expansion stark in die Höhe.",
+          "exZh": "擴張後成本急劇飆升。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0080",
+      "kind": "verb-form",
+      "q": "Nach dem Nachtdienst ___ er zwölf Stunden.",
+      "hint": "Präteritum von schlafen",
+      "opts": [
+        "schlief",
+        "schlafte",
+        "geschlafen"
+      ],
+      "ans": 0,
+      "why": "schlafen → schläft → schlief → hat geschlafen（睡覺，休息）。schlafte 是常見錯誤（把不規則動詞當規則動詞變化）；geschlafen 是 Partizip II，只能和 haben／sein 一起用在完成式。",
+      "gloss": [
+        {
+          "zh": "schlafen → schlief → hat geschlafen 睡覺，休息",
+          "en": "to sleep",
+          "ex": "Nach dem Nachtdienst schlief er zwölf Stunden.",
+          "exZh": "夜班後，他睡了十二個小時。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；schlafen 是不規則動詞",
+          "note": "schlafen 的 Präteritum 是 schlief，不是 schlafte",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "schlafen 的 Partizip II（睡覺，休息）；用在完成式，不能放在 Präteritum 的位置",
+          "ex": "Der erschöpfte Mitarbeiter hat im Urlaub endlich gut geschlafen.",
+          "exZh": "精疲力竭的員工終於在假期好好睡了。",
+          "exSrc": "notes",
+          "en": "past participle"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0081",
+      "kind": "verb-form",
+      "q": "Die Abteilung ___ eine neue Methode vor.",
+      "hint": "Präsens（er/sie/es）von schlagen",
+      "opts": [
+        "schlägt",
+        "schlagt",
+        "schlug"
+      ],
+      "ans": 0,
+      "why": "schlagen 的第三人稱單數有母音變化：schlägt（提議，超越）。schlagt 是常見錯誤（沒有做母音變化）；schlug 是 Präteritum，不是現在式。",
+      "gloss": [
+        {
+          "zh": "schlagen → schlägt → schlug → hat geschlagen 提議，超越",
+          "en": "to propose, to beat, to strike",
+          "ex": "Die Abteilung schlägt eine neue Methode vor.",
+          "exZh": "部門提議了一種新方法。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；schlagen 的 er/sie/es 要做母音變化",
+          "note": "schlagen 的第三人稱單數是 schlägt，不是 schlagt",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "schlagen 的 Präteritum（提議，超越）；描述過去，不是現在式",
+          "ex": "Das Unternehmen schlug alle Konkurrenten auf dem Markt.",
+          "exZh": "公司在市場上超越了所有競爭對手。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0082",
+      "kind": "verb-form",
+      "q": "Das Unternehmen ___ eine Filiale in der Innenstadt.",
+      "hint": "Präteritum von schließen",
+      "opts": [
+        "schloss",
+        "schließte",
+        "geschlossen"
+      ],
+      "ans": 0,
+      "why": "schließen → schließt → schloss → hat geschlossen（關閉，簽訂）。schließte 是常見錯誤（把不規則動詞當規則動詞變化）；geschlossen 是 Partizip II，只能和 haben／sein 一起用在完成式。",
+      "gloss": [
+        {
+          "zh": "schließen → schloss → hat geschlossen 關閉，簽訂",
+          "en": "to close, to conclude",
+          "ex": "Das Unternehmen schloss eine Filiale in der Innenstadt.",
+          "exZh": "公司關閉了市中心的一個分店。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；schließen 是不規則動詞",
+          "note": "schließen 的 Präteritum 是 schloss，不是 schließte",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "schließen 的 Partizip II（關閉，簽訂）；用在完成式，不能放在 Präteritum 的位置",
+          "ex": "Die Firma hat einen wichtigen Deal geschlossen.",
+          "exZh": "公司已簽訂了一個重要協議。",
+          "exSrc": "notes",
+          "en": "past participle"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0083",
+      "kind": "verb-form",
+      "q": "Die Managerin hat das Projekt auf das Wesentliche ___.",
+      "hint": "Partizip II von schneiden",
+      "opts": [
+        "geschnitten",
+        "geschneidet",
+        "schnitt"
+      ],
+      "ans": 0,
+      "why": "schneiden → schneidet → schnitt → hat geschnitten（剪裁，削減）。geschneidet 是常見錯誤（把不規則動詞當規則動詞變化）；schnitt 是 Präteritum，不能和 haben／sein 組成完成式。",
+      "gloss": [
+        {
+          "zh": "schneiden → schnitt → hat geschnitten 剪裁，削減",
+          "en": "to cut",
+          "ex": "Die Managerin hat das Projekt auf das Wesentliche geschnitten.",
+          "exZh": "女經理已將項目精簡到核心。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；schneiden 是不規則動詞",
+          "note": "schneiden 的 Partizip II 是 geschnitten，不是 geschneidet",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "schneiden 的 Präteritum（剪裁，削減）；單獨使用，不能放在 haben／sein 之後",
+          "ex": "Das Budget wurde im letzten Quartal stark geschnitten.",
+          "exZh": "上個季度預算被大幅削減。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0084",
+      "kind": "verb-form",
+      "q": "Der Mitarbeiter hat seine Bewerbungsunterlagen sorgfältig ___.",
+      "hint": "Partizip II von schreiben",
+      "opts": [
+        "geschrieben",
+        "geschreibt",
+        "schrieb"
+      ],
+      "ans": 0,
+      "why": "schreiben → schreibt → schrieb → hat geschrieben（寫，撰寫）。geschreibt 是常見錯誤（把不規則動詞當規則動詞變化）；schrieb 是 Präteritum，不能和 haben／sein 組成完成式。",
+      "gloss": [
+        {
+          "zh": "schreiben → schrieb → hat geschrieben 寫，撰寫",
+          "en": "to write",
+          "ex": "Der Mitarbeiter hat seine Bewerbungsunterlagen sorgfältig geschrieben.",
+          "exZh": "員工認真撰寫了自己的申請材料。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；schreiben 是不規則動詞",
+          "note": "schreiben 的 Partizip II 是 geschrieben，不是 geschreibt",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "schreiben 的 Präteritum（寫，撰寫）；單獨使用，不能放在 haben／sein 之後",
+          "ex": "Er schrieb einen ausführlichen Bericht über das Projekt.",
+          "exZh": "他撰寫了一份關於項目的詳細報告。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0085",
+      "kind": "verb-form",
+      "q": "Der Kunde ___ vor Wut über den schlechten Service.",
+      "hint": "Präteritum von schreien",
+      "opts": [
+        "schrie",
+        "schreite",
+        "geschrien"
+      ],
+      "ans": 0,
+      "why": "schreien → schreit → schrie → hat geschrien（大叫，呼喊）。schreite 是常見錯誤（把不規則動詞當規則動詞變化）；geschrien 是 Partizip II，只能和 haben／sein 一起用在完成式。",
+      "gloss": [
+        {
+          "zh": "schreien → schrie → hat geschrien 大叫，呼喊",
+          "en": "to shout, to scream",
+          "ex": "Der Kunde schrie vor Wut über den schlechten Service.",
+          "exZh": "客戶因為服務差勁而憤怒地大叫。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；schreien 是不規則動詞",
+          "note": "schreien 的 Präteritum 是 schrie，不是 schreite",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "schreien 的 Partizip II（大叫，呼喊）；用在完成式，不能放在 Präteritum 的位置",
+          "ex": "Der Teamleiter hat nie seine Mitarbeiter angeschrien.",
+          "exZh": "團隊負責人從未對員工大喊大叫。",
+          "exSrc": "notes",
+          "en": "past participle"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0086",
+      "kind": "verb-form",
+      "q": "Der Mitarbeiter ___ bei der Befragung zu den Vorfällen.",
+      "hint": "Präteritum von schweigen",
+      "opts": [
+        "schwieg",
+        "schweigte",
+        "geschwiegen"
+      ],
+      "ans": 0,
+      "why": "schweigen → schweigt → schwieg → hat geschwiegen（沉默，保持沉默）。schweigte 是常見錯誤（把不規則動詞當規則動詞變化）；geschwiegen 是 Partizip II，只能和 haben／sein 一起用在完成式。",
+      "gloss": [
+        {
+          "zh": "schweigen → schwieg → hat geschwiegen 沉默，保持沉默",
+          "en": "to be silent, to keep quiet",
+          "ex": "Der Mitarbeiter schwieg bei der Befragung zu den Vorfällen.",
+          "exZh": "員工在詢問事件時保持了沉默。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；schweigen 是不規則動詞",
+          "note": "schweigen 的 Präteritum 是 schwieg，不是 schweigte",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "schweigen 的 Partizip II（沉默，保持沉默）；用在完成式，不能放在 Präteritum 的位置",
+          "ex": "Das Team hat bei dem Konflikt leider geschwiegen.",
+          "exZh": "在衝突中，團隊遺憾地保持了沉默。",
+          "exSrc": "notes",
+          "en": "past participle"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0087",
+      "kind": "verb-form",
+      "q": "Der Praktikant ist anfangs in der Fülle der Informationen ___.",
+      "hint": "Partizip II von schwimmen",
+      "opts": [
+        "geschwommen",
+        "geschwimmt",
+        "schwamm"
+      ],
+      "ans": 0,
+      "why": "schwimmen → schwimmt → schwamm → ist geschwommen（游泳，漂浮）。geschwimmt 是常見錯誤（把不規則動詞當規則動詞變化）；schwamm 是 Präteritum，不能和 haben／sein 組成完成式。",
+      "gloss": [
+        {
+          "zh": "schwimmen → schwamm → ist geschwommen 游泳，漂浮",
+          "en": "to swim, to float (figurative: to struggle)",
+          "ex": "Der Praktikant ist anfangs in der Fülle der Informationen geschwommen.",
+          "exZh": "實習生起初在大量信息中掙扎。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；schwimmen 是不規則動詞",
+          "note": "schwimmen 的 Partizip II 是 geschwommen，不是 geschwimmt",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "schwimmen 的 Präteritum（游泳，漂浮）；單獨使用，不能放在 haben／sein 之後",
+          "ex": "Ohne klare Anleitung schwamm er in den ersten Wochen.",
+          "exZh": "沒有明確指導，他在最初幾週很吃力。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0088",
+      "kind": "verb-form",
+      "q": "Die Führungskraft ___ das Potenzial der Mitarbeiter.",
+      "hint": "Präsens（er/sie/es）von sehen",
+      "opts": [
+        "sieht",
+        "seht",
+        "sah"
+      ],
+      "ans": 0,
+      "why": "sehen 的第三人稱單數有母音變化：sieht（看到，見到）。seht 是常見錯誤（沒有做母音變化）；sah 是 Präteritum，不是現在式。",
+      "gloss": [
+        {
+          "zh": "sehen → sieht → sah → hat gesehen 看到，見到",
+          "en": "to see",
+          "ex": "Die Führungskraft sieht das Potenzial der Mitarbeiter.",
+          "exZh": "領導看到了員工的潛力。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；sehen 的 er/sie/es 要做母音變化",
+          "note": "sehen 的第三人稱單數是 sieht，不是 seht",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "sehen 的 Präteritum（看到，見到）；描述過去，不是現在式",
+          "ex": "Er sah die Chance und nutzte sie sofort.",
+          "exZh": "他看到了機會並立刻抓住了它。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0089",
+      "kind": "verb-form",
+      "q": "Die Zusammenarbeit ___ sehr erfolgreich.",
+      "hint": "Präteritum von sein",
+      "opts": [
+        "war",
+        "seite",
+        "gewesen"
+      ],
+      "ans": 0,
+      "why": "sein → ist → war → ist gewesen（是，成為）。seite 是常見錯誤（把不規則動詞當規則動詞變化）；gewesen 是 Partizip II，只能和 haben／sein 一起用在完成式。",
+      "gloss": [
+        {
+          "zh": "sein → war → ist gewesen 是，成為",
+          "en": "to be",
+          "ex": "Die Zusammenarbeit war sehr erfolgreich.",
+          "exZh": "這次合作非常成功。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；sein 是不規則動詞",
+          "note": "sein 的 Präteritum 是 war，不是 seite",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "sein 的 Partizip II（是，成為）；用在完成式，不能放在 Präteritum 的位置",
+          "ex": "Das Ergebnis der Verhandlung ist positiv gewesen.",
+          "exZh": "談判結果是積極的。",
+          "exSrc": "notes",
+          "en": "past participle"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0090",
+      "kind": "verb-form",
+      "q": "Das Ensemble hat beim Firmenjubiläum ___.",
+      "hint": "Partizip II von singen",
+      "opts": [
+        "gesungen",
+        "gesingt",
+        "sang"
+      ],
+      "ans": 0,
+      "why": "singen → singt → sang → hat gesungen（唱歌）。gesingt 是常見錯誤（把不規則動詞當規則動詞變化）；sang 是 Präteritum，不能和 haben／sein 組成完成式。",
+      "gloss": [
+        {
+          "zh": "singen → sang → hat gesungen 唱歌",
+          "en": "to sing",
+          "ex": "Das Ensemble hat beim Firmenjubiläum gesungen.",
+          "exZh": "合唱團在公司周年紀念活動上唱了歌。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；singen 是不規則動詞",
+          "note": "singen 的 Partizip II 是 gesungen，不是 gesingt",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "singen 的 Präteritum（唱歌）；單獨使用，不能放在 haben／sein 之後",
+          "ex": "Beim Teambuilding sang die Gruppe ein Lied zusammen.",
+          "exZh": "在團隊建設中，小組一起唱了一首歌。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0091",
+      "kind": "verb-form",
+      "q": "Der Aktienkurs ___ nach der Bekanntgabe schlechter Ergebnisse.",
+      "hint": "Präteritum von sinken",
+      "opts": [
+        "sank",
+        "sinkte",
+        "gesunken"
+      ],
+      "ans": 0,
+      "why": "sinken → sinkt → sank → ist gesunken（下降，下沉）。sinkte 是常見錯誤（把不規則動詞當規則動詞變化）；gesunken 是 Partizip II，只能和 haben／sein 一起用在完成式。",
+      "gloss": [
+        {
+          "zh": "sinken → sank → ist gesunken 下降，下沉",
+          "en": "to sink, to drop",
+          "ex": "Der Aktienkurs sank nach der Bekanntgabe schlechter Ergebnisse.",
+          "exZh": "公佈不良業績後，股價下跌了。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；sinken 是不規則動詞",
+          "note": "sinken 的 Präteritum 是 sank，不是 sinkte",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "sinken 的 Partizip II（下降，下沉）；用在完成式，不能放在 Präteritum 的位置",
+          "ex": "Die Produktivität ist nach dem Umzug vorübergehend gesunken.",
+          "exZh": "搬遷後生產率暫時下降了。",
+          "exSrc": "notes",
+          "en": "past participle"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0092",
+      "kind": "verb-form",
+      "q": "Das Komitee hat lange über den Antrag ___.",
+      "hint": "Partizip II von sitzen",
+      "opts": [
+        "gesessen",
+        "gesitzt",
+        "saß"
+      ],
+      "ans": 0,
+      "why": "sitzen → sitzt → saß → hat gesessen（坐，位於）。gesitzt 是常見錯誤（把不規則動詞當規則動詞變化）；saß 是 Präteritum，不能和 haben／sein 組成完成式。",
+      "gloss": [
+        {
+          "zh": "sitzen → saß → hat gesessen 坐，位於",
+          "en": "to sit",
+          "ex": "Das Komitee hat lange über den Antrag gesessen.",
+          "exZh": "委員會就申請書開了很長時間的會。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；sitzen 是不規則動詞",
+          "note": "sitzen 的 Partizip II 是 gesessen，不是 gesitzt",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "sitzen 的 Präteritum（坐，位於）；單獨使用，不能放在 haben／sein 之後",
+          "ex": "Er saß stundenlang an seinem Schreibtisch und arbeitete.",
+          "exZh": "他在辦公桌前坐了幾個小時工作。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0093",
+      "kind": "verb-form",
+      "q": "Die Teamleiterin ___ klar und deutlich mit ihren Mitarbeitern.",
+      "hint": "Präsens（er/sie/es）von sprechen",
+      "opts": [
+        "spricht",
+        "sprecht",
+        "sprach"
+      ],
+      "ans": 0,
+      "why": "sprechen 的第三人稱單數有母音變化：spricht（說話，談論）。sprecht 是常見錯誤（沒有做母音變化）；sprach 是 Präteritum，不是現在式。",
+      "gloss": [
+        {
+          "zh": "sprechen → spricht → sprach → hat gesprochen 說話，談論",
+          "en": "to speak, to talk",
+          "ex": "Die Teamleiterin spricht klar und deutlich mit ihren Mitarbeitern.",
+          "exZh": "女團隊負責人與員工清楚明確地交流。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；sprechen 的 er/sie/es 要做母音變化",
+          "note": "sprechen 的第三人稱單數是 spricht，不是 sprecht",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "sprechen 的 Präteritum（說話，談論）；描述過去，不是現在式",
+          "ex": "Der Personalchef sprach mit dem Kandidaten über die Stelle.",
+          "exZh": "人事主任與候選人談論了職位情況。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0094",
+      "kind": "verb-form",
+      "q": "Die Mitarbeiterin ___ kurzfristig für eine Kollegin ein.",
+      "hint": "Präteritum von springen",
+      "opts": [
+        "sprang",
+        "springte",
+        "gesprungen"
+      ],
+      "ans": 0,
+      "why": "springen → springt → sprang → ist gesprungen（跳，跳躍（轉換））。springte 是常見錯誤（把不規則動詞當規則動詞變化）；gesprungen 是 Partizip II，只能和 haben／sein 一起用在完成式。",
+      "gloss": [
+        {
+          "zh": "springen → sprang → ist gesprungen 跳，跳躍（轉換）",
+          "en": "to jump, to switch (figurative)",
+          "ex": "Die Mitarbeiterin sprang kurzfristig für eine Kollegin ein.",
+          "exZh": "員工臨時頂替了一位同事。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；springen 是不規則動詞",
+          "note": "springen 的 Präteritum 是 sprang，不是 springte",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "springen 的 Partizip II（跳，跳躍（轉換））；用在完成式，不能放在 Präteritum 的位置",
+          "ex": "Der Freelancer ist von Auftrag zu Auftrag gesprungen.",
+          "exZh": "自由職業者從一個合同跳到另一個合同。",
+          "exSrc": "notes",
+          "en": "past participle"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0095",
+      "kind": "verb-form",
+      "q": "Das Angebot hat durch sein einzigartiges Konzept ___.",
+      "hint": "Partizip II von stechen",
+      "opts": [
+        "gestochen",
+        "gestecht",
+        "stach"
+      ],
+      "ans": 0,
+      "why": "stechen → sticht → stach → hat gestochen（突出，刺痛）。gestecht 是常見錯誤（把不規則動詞當規則動詞變化）；stach 是 Präteritum，不能和 haben／sein 組成完成式。",
+      "gloss": [
+        {
+          "zh": "stechen → stach → hat gestochen 突出，刺痛",
+          "en": "to sting, to stand out",
+          "ex": "Das Angebot hat durch sein einzigartiges Konzept gestochen.",
+          "exZh": "這個提案因其獨特理念而脫穎而出。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；stechen 是不規則動詞",
+          "note": "stechen 的 Partizip II 是 gestochen，不是 gestecht",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "stechen 的 Präteritum（突出，刺痛）；單獨使用，不能放在 haben／sein 之後",
+          "ex": "Das innovative Konzept stach aus der Masse der Angebote heraus.",
+          "exZh": "這個創新概念在衆多提案中脫穎而出。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0096",
+      "kind": "verb-form",
+      "q": "Das Team ___ unter enormem Druck in der Abschlussphase.",
+      "hint": "Präteritum von stehen",
+      "opts": [
+        "stand",
+        "stehte",
+        "gestanden"
+      ],
+      "ans": 0,
+      "why": "stehen → steht → stand → hat gestanden（站立，處於）。stehte 是常見錯誤（把不規則動詞當規則動詞變化）；gestanden 是 Partizip II，只能和 haben／sein 一起用在完成式。",
+      "gloss": [
+        {
+          "zh": "stehen → stand → hat gestanden 站立，處於",
+          "en": "to stand, to be in a state",
+          "ex": "Das Team stand unter enormem Druck in der Abschlussphase.",
+          "exZh": "在最後階段，團隊承受了巨大的壓力。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；stehen 是不規則動詞",
+          "note": "stehen 的 Präteritum 是 stand，不是 stehte",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "stehen 的 Partizip II（站立，處於）；用在完成式，不能放在 Präteritum 的位置",
+          "ex": "Das Unternehmen hat seit Jahren gut im Wettbewerb gestanden.",
+          "exZh": "公司多年來在競爭中表現良好。",
+          "exSrc": "notes",
+          "en": "past participle"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0097",
+      "kind": "verb-form",
+      "q": "Geistiges Eigentum wurde aus dem System ___.",
+      "hint": "Partizip II von stehlen",
+      "opts": [
+        "gestohlen",
+        "gestehlt",
+        "stahl"
+      ],
+      "ans": 0,
+      "why": "stehlen → stiehlt → stahl → hat gestohlen（竊取，盜取）。gestehlt 是常見錯誤（把不規則動詞當規則動詞變化）；stahl 是 Präteritum，不能和 haben／sein 組成完成式。",
+      "gloss": [
+        {
+          "zh": "stehlen → stahl → hat gestohlen 竊取，盜取",
+          "en": "to steal",
+          "ex": "Geistiges Eigentum wurde aus dem System gestohlen.",
+          "exZh": "知識產權被從系統中竊取了。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；stehlen 是不規則動詞",
+          "note": "stehlen 的 Partizip II 是 gestohlen，不是 gestehlt",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "stehlen 的 Präteritum（竊取，盜取）；單獨使用，不能放在 haben／sein 之後",
+          "ex": "Ein Mitarbeiter stahl vertrauliche Kundendaten.",
+          "exZh": "一名員工盜取了機密客戶數據。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0098",
+      "kind": "verb-form",
+      "q": "Der Unternehmensgewinn ist im letzten Jahr stark ___.",
+      "hint": "Partizip II von steigen",
+      "opts": [
+        "gestiegen",
+        "gesteigt",
+        "stieg"
+      ],
+      "ans": 0,
+      "why": "steigen → steigt → stieg → ist gestiegen（上升，增加）。gesteigt 是常見錯誤（把不規則動詞當規則動詞變化）；stieg 是 Präteritum，不能和 haben／sein 組成完成式。",
+      "gloss": [
+        {
+          "zh": "steigen → stieg → ist gestiegen 上升，增加",
+          "en": "to rise, to increase",
+          "ex": "Der Unternehmensgewinn ist im letzten Jahr stark gestiegen.",
+          "exZh": "去年公司利潤大幅上升。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；steigen 是不規則動詞",
+          "note": "steigen 的 Partizip II 是 gestiegen，不是 gesteigt",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "steigen 的 Präteritum（上升，增加）；單獨使用，不能放在 haben／sein 之後",
+          "ex": "Die Produktivität stieg nach der Einführung neuer Software.",
+          "exZh": "引入新軟件後，生產率上升了。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0099",
+      "kind": "verb-form",
+      "q": "Das Startup ___, weil es keine Investoren fand.",
+      "hint": "Präteritum von sterben",
+      "opts": [
+        "starb",
+        "sterbte",
+        "gestorben"
+      ],
+      "ans": 0,
+      "why": "sterben → stirbt → starb → ist gestorben（死亡，消亡）。sterbte 是常見錯誤（把不規則動詞當規則動詞變化）；gestorben 是 Partizip II，只能和 haben／sein 一起用在完成式。",
+      "gloss": [
+        {
+          "zh": "sterben → starb → ist gestorben 死亡，消亡",
+          "en": "to die",
+          "ex": "Das Startup starb, weil es keine Investoren fand.",
+          "exZh": "這家初創公司因找不到投資者而倒閉了。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；sterben 是不規則動詞",
+          "note": "sterben 的 Präteritum 是 starb，不是 sterbte",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "sterben 的 Partizip II（死亡，消亡）；用在完成式，不能放在 Präteritum 的位置",
+          "ex": "Viele Familienunternehmen sind nach dem Generationswechsel gestorben.",
+          "exZh": "許多家族企業在代際交替後消亡了。",
+          "exSrc": "notes",
+          "en": "past participle"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0100",
+      "kind": "verb-form",
+      "q": "Das Projekt ___ auf Widerstand im Management.",
+      "hint": "Präteritum von stoßen",
+      "opts": [
+        "stieß",
+        "stoßte",
+        "gestoßen"
+      ],
+      "ans": 0,
+      "why": "stoßen → stößt → stieß → hat gestoßen（遇到，撞上）。stoßte 是常見錯誤（把不規則動詞當規則動詞變化）；gestoßen 是 Partizip II，只能和 haben／sein 一起用在完成式。",
+      "gloss": [
+        {
+          "zh": "stoßen → stieß → hat gestoßen 遇到，撞上",
+          "en": "to encounter, to push against",
+          "ex": "Das Projekt stieß auf Widerstand im Management.",
+          "exZh": "該項目在管理層遇到了阻力。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；stoßen 是不規則動詞",
+          "note": "stoßen 的 Präteritum 是 stieß，不是 stoßte",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "stoßen 的 Partizip II（遇到，撞上）；用在完成式，不能放在 Präteritum 的位置",
+          "ex": "Der Vorschlag ist auf großes Interesse gestoßen.",
+          "exZh": "這個建議引起了極大的興趣。",
+          "exSrc": "notes",
+          "en": "past participle"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0101",
+      "kind": "verb-form",
+      "q": "Mehrere Projektziele wurden aus dem Plan ___.",
+      "hint": "Partizip II von streichen",
+      "opts": [
+        "gestrichen",
+        "gestreicht",
+        "strich"
+      ],
+      "ans": 0,
+      "why": "streichen → streicht → strich → hat gestrichen（刪除，取消）。gestreicht 是常見錯誤（把不規則動詞當規則動詞變化）；strich 是 Präteritum，不能和 haben／sein 組成完成式。",
+      "gloss": [
+        {
+          "zh": "streichen → strich → hat gestrichen 刪除，取消",
+          "en": "to delete, to cancel",
+          "ex": "Mehrere Projektziele wurden aus dem Plan gestrichen.",
+          "exZh": "幾個項目目標已從計劃中刪除。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；streichen 是不規則動詞",
+          "note": "streichen 的 Partizip II 是 gestrichen，不是 gestreicht",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "streichen 的 Präteritum（刪除，取消）；單獨使用，不能放在 haben／sein 之後",
+          "ex": "Das Unternehmen strich das Bonusprogramm wegen der Krise.",
+          "exZh": "公司因危機取消了獎金計劃。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0102",
+      "kind": "verb-form",
+      "q": "Die Kollegen haben lange über die beste Strategie ___.",
+      "hint": "Partizip II von streiten",
+      "opts": [
+        "gestritten",
+        "gestreitet",
+        "stritt"
+      ],
+      "ans": 0,
+      "why": "streiten → streitet → stritt → hat gestritten（爭論，爭吵）。gestreitet 是常見錯誤（把不規則動詞當規則動詞變化）；stritt 是 Präteritum，不能和 haben／sein 組成完成式。",
+      "gloss": [
+        {
+          "zh": "streiten → stritt → hat gestritten 爭論，爭吵",
+          "en": "to argue, to dispute",
+          "ex": "Die Kollegen haben lange über die beste Strategie gestritten.",
+          "exZh": "同事們為最佳策略爭論了很長時間。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；streiten 是不規則動詞",
+          "note": "streiten 的 Partizip II 是 gestritten，不是 gestreitet",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "streiten 的 Präteritum（爭論，爭吵）；單獨使用，不能放在 haben／sein 之後",
+          "ex": "Die Abteilungen stritten über die Budgetverteilung.",
+          "exZh": "各部門為預算分配爭吵了起來。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0103",
+      "kind": "verb-form",
+      "q": "Sie ___ die schwere Last der Umstrukturierung allein.",
+      "hint": "Präteritum von tragen",
+      "opts": [
+        "trug",
+        "tragte",
+        "getragen"
+      ],
+      "ans": 0,
+      "why": "tragen → trägt → trug → hat getragen（承擔，攜帶）。tragte 是常見錯誤（把不規則動詞當規則動詞變化）；getragen 是 Partizip II，只能和 haben／sein 一起用在完成式。",
+      "gloss": [
+        {
+          "zh": "tragen → trug → hat getragen 承擔，攜帶",
+          "en": "to carry, to bear (responsibility)",
+          "ex": "Sie trug die schwere Last der Umstrukturierung allein.",
+          "exZh": "她獨自承擔了重組的沉重負擔。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；tragen 是不規則動詞",
+          "note": "tragen 的 Präteritum 是 trug，不是 tragte",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "tragen 的 Partizip II（承擔，攜帶）；用在完成式，不能放在 Präteritum 的位置",
+          "ex": "Das Team hat gemeinsam die Kosten des Fehlers getragen.",
+          "exZh": "團隊共同承擔了錯誤的代價。",
+          "exSrc": "notes",
+          "en": "past participle"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0104",
+      "kind": "verb-form",
+      "q": "Das Team hat sich zur Projektbesprechung ___.",
+      "hint": "Partizip II von treffen",
+      "opts": [
+        "getroffen",
+        "getrefft",
+        "traf"
+      ],
+      "ans": 0,
+      "why": "treffen → trifft → traf → hat getroffen（見面，作出（決定））。getrefft 是常見錯誤（把不規則動詞當規則動詞變化）；traf 是 Präteritum，不能和 haben／sein 組成完成式。",
+      "gloss": [
+        {
+          "zh": "treffen → traf → hat getroffen 見面，作出（決定）",
+          "en": "to meet, to make (decision)",
+          "ex": "Das Team hat sich zur Projektbesprechung getroffen.",
+          "exZh": "團隊已開過項目討論會。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；treffen 是不規則動詞",
+          "note": "treffen 的 Partizip II 是 getroffen，不是 getrefft",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "treffen 的 Präteritum（見面，作出（決定））；單獨使用，不能放在 haben／sein 之後",
+          "ex": "Der Vorstand traf sich zu einer außerordentlichen Sitzung.",
+          "exZh": "董事會召開了一次特別會議。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0105",
+      "kind": "verb-form",
+      "q": "Der Wettbewerb ___ die Firma zu mehr Innovation.",
+      "hint": "Präteritum von treiben",
+      "opts": [
+        "trieb",
+        "treibte",
+        "getrieben"
+      ],
+      "ans": 0,
+      "why": "treiben → treibt → trieb → hat getrieben（推動，驅動）。treibte 是常見錯誤（把不規則動詞當規則動詞變化）；getrieben 是 Partizip II，只能和 haben／sein 一起用在完成式。",
+      "gloss": [
+        {
+          "zh": "treiben → trieb → hat getrieben 推動，驅動",
+          "en": "to drive, to push forward",
+          "ex": "Der Wettbewerb trieb die Firma zu mehr Innovation.",
+          "exZh": "競爭推動公司進行更多創新。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；treiben 是不規則動詞",
+          "note": "treiben 的 Präteritum 是 trieb，不是 treibte",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "treiben 的 Partizip II（推動，驅動）；用在完成式，不能放在 Präteritum 的位置",
+          "ex": "Die Nachfrage hat die Entwicklung neuer Produkte getrieben.",
+          "exZh": "市場需求推動了新產品的開發。",
+          "exSrc": "notes",
+          "en": "past participle"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0106",
+      "kind": "verb-form",
+      "q": "Nach dem erfolgreichen Abschluss haben wir zusammen ___.",
+      "hint": "Partizip II von trinken",
+      "opts": [
+        "getrunken",
+        "getrinkt",
+        "trank"
+      ],
+      "ans": 0,
+      "why": "trinken → trinkt → trank → hat getrunken（喝，飲用）。getrinkt 是常見錯誤（把不規則動詞當規則動詞變化）；trank 是 Präteritum，不能和 haben／sein 組成完成式。",
+      "gloss": [
+        {
+          "zh": "trinken → trank → hat getrunken 喝，飲用",
+          "en": "to drink",
+          "ex": "Nach dem erfolgreichen Abschluss haben wir zusammen getrunken.",
+          "exZh": "成功完成後，我們一起喝了酒。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；trinken 是不規則動詞",
+          "note": "trinken 的 Partizip II 是 getrunken，不是 getrinkt",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "trinken 的 Präteritum（喝，飲用）；單獨使用，不能放在 haben／sein 之後",
+          "ex": "Beim Firmenjubiläum trank man auf den gemeinsamen Erfolg.",
+          "exZh": "在公司周年紀念日，大家為共同的成功乾杯。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0107",
+      "kind": "verb-form",
+      "q": "Er ___ sein Bestes, um den Auftrag rechtzeitig abzuliefern.",
+      "hint": "Präteritum von tun",
+      "opts": [
+        "tat",
+        "tute",
+        "getan"
+      ],
+      "ans": 0,
+      "why": "tun → tut → tat → hat getan（做，進行）。tute 是常見錯誤（把不規則動詞當規則動詞變化）；getan 是 Partizip II，只能和 haben／sein 一起用在完成式。",
+      "gloss": [
+        {
+          "zh": "tun → tat → hat getan 做，進行",
+          "en": "to do",
+          "ex": "Er tat sein Bestes, um den Auftrag rechtzeitig abzuliefern.",
+          "exZh": "他盡了最大努力按時完成任務。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；tun 是不規則動詞",
+          "note": "tun 的 Präteritum 是 tat，不是 tute",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "tun 的 Partizip II（做，進行）；用在完成式，不能放在 Präteritum 的位置",
+          "ex": "Das Team hat alles Nötige für das Projekt getan.",
+          "exZh": "團隊已為項目做了一切必要的工作。",
+          "exSrc": "notes",
+          "en": "past participle"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0108",
+      "kind": "verb-form",
+      "q": "Der Kandidat ___ sich positiv von anderen Bewerbern.",
+      "hint": "Präteritum von unterscheiden",
+      "opts": [
+        "unterschied",
+        "unterscheidete",
+        "unterschieden"
+      ],
+      "ans": 0,
+      "why": "unterscheiden → unterscheidet → unterschied → hat unterschieden（區分，辨別）。unterscheidete 是常見錯誤（把不規則動詞當規則動詞變化）；unterschieden 是 Partizip II，只能和 haben／sein 一起用在完成式。",
+      "gloss": [
+        {
+          "zh": "unterscheiden → unterschied → hat unterschieden 區分，辨別",
+          "en": "to distinguish, to differentiate",
+          "ex": "Der Kandidat unterschied sich positiv von anderen Bewerbern.",
+          "exZh": "候選人與其他求職者相比有積極的差異。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；unterscheiden 是不規則動詞",
+          "note": "unterscheiden 的 Präteritum 是 unterschied，不是 unterscheidete",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "unterscheiden 的 Partizip II（區分，辨別）；用在完成式，不能放在 Präteritum 的位置",
+          "ex": "Man hat klar zwischen Pflicht- und Zusatzaufgaben unterschieden.",
+          "exZh": "已明確區分了必要任務和附加任務。",
+          "exSrc": "notes",
+          "en": "past participle"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0109",
+      "kind": "verb-form",
+      "q": "Die Fehler wurden lange vor dem Vorstand ___.",
+      "hint": "Partizip II von verbergen",
+      "opts": [
+        "verborgen",
+        "verbergt",
+        "verbarg"
+      ],
+      "ans": 0,
+      "why": "verbergen → verbirgt → verbarg → hat verborgen（隱瞞，藏匿）。verbergt 是常見錯誤（把不規則動詞當規則動詞變化）；verbarg 是 Präteritum，不能和 haben／sein 組成完成式。",
+      "gloss": [
+        {
+          "zh": "verbergen → verbarg → hat verborgen 隱瞞，藏匿",
+          "en": "to hide, to conceal",
+          "ex": "Die Fehler wurden lange vor dem Vorstand verborgen.",
+          "exZh": "這些錯誤被董事會長期隱瞞了。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；verbergen 是不規則動詞",
+          "note": "verbergen 的 Partizip II 是 verborgen，不是 verbergt",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "verbergen 的 Präteritum（隱瞞，藏匿）；單獨使用，不能放在 haben／sein 之後",
+          "ex": "Er verbarg seine Unsicherheit hinter einem professionellen Auftreten.",
+          "exZh": "他以專業的外表掩藏了自己的不確定性。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0110",
+      "kind": "verb-form",
+      "q": "Das Projekt ___ die Expertise mehrerer Abteilungen.",
+      "hint": "Präteritum von verbinden",
+      "opts": [
+        "verband",
+        "verbindete",
+        "verbunden"
+      ],
+      "ans": 0,
+      "why": "verbinden → verbindet → verband → hat verbunden（連接，聯繫）。verbindete 是常見錯誤（把不規則動詞當規則動詞變化）；verbunden 是 Partizip II，只能和 haben／sein 一起用在完成式。",
+      "gloss": [
+        {
+          "zh": "verbinden → verband → hat verbunden 連接，聯繫",
+          "en": "to connect, to link",
+          "ex": "Das Projekt verband die Expertise mehrerer Abteilungen.",
+          "exZh": "項目匯集了多個部門的專業知識。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；verbinden 是不規則動詞",
+          "note": "verbinden 的 Präteritum 是 verband，不是 verbindete",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "verbinden 的 Partizip II（連接，聯繫）；用在完成式，不能放在 Präteritum 的位置",
+          "ex": "Das Kooperationsabkommen hat die beiden Firmen verbunden.",
+          "exZh": "合作協議已將兩家公司聯繫起來。",
+          "exSrc": "notes",
+          "en": "past participle"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0111",
+      "kind": "verb-form",
+      "q": "Der Mitarbeiter ___, den Bericht abzugeben.",
+      "hint": "Präteritum von vergessen",
+      "opts": [
+        "vergaß",
+        "vergesste",
+        "vergessen"
+      ],
+      "ans": 0,
+      "why": "vergessen → vergisst → vergaß → hat vergessen（忘記）。vergesste 是常見錯誤（把不規則動詞當規則動詞變化）；vergessen 是 Partizip II，只能和 haben／sein 一起用在完成式。",
+      "gloss": [
+        {
+          "zh": "vergessen → vergaß → hat vergessen 忘記",
+          "en": "to forget",
+          "ex": "Der Mitarbeiter vergaß, den Bericht abzugeben.",
+          "exZh": "員工忘記提交報告了。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；vergessen 是不規則動詞",
+          "note": "vergessen 的 Präteritum 是 vergaß，不是 vergesste",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "vergessen 的 Partizip II（忘記）；用在完成式，不能放在 Präteritum 的位置",
+          "ex": "Das Team hat die Deadline leider vergessen.",
+          "exZh": "團隊遺憾地忘記了截止日期。",
+          "exSrc": "notes",
+          "en": "past participle"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0112",
+      "kind": "verb-form",
+      "q": "Man hat die Angebote aller Dienstleister ___.",
+      "hint": "Partizip II von vergleichen",
+      "opts": [
+        "verglichen",
+        "vergleicht",
+        "verglich"
+      ],
+      "ans": 0,
+      "why": "vergleichen → vergleicht → verglich → hat verglichen（比較，對比）。vergleicht 是常見錯誤（把不規則動詞當規則動詞變化）；verglich 是 Präteritum，不能和 haben／sein 組成完成式。",
+      "gloss": [
+        {
+          "zh": "vergleichen → verglich → hat verglichen 比較，對比",
+          "en": "to compare",
+          "ex": "Man hat die Angebote aller Dienstleister verglichen.",
+          "exZh": "已比較了所有服務提供商的報價。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；vergleichen 是不規則動詞",
+          "note": "vergleichen 的 Partizip II 是 verglichen，不是 vergleicht",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "vergleichen 的 Präteritum（比較，對比）；單獨使用，不能放在 haben／sein 之後",
+          "ex": "Das Team verglich mehrere Software-Lösungen.",
+          "exZh": "團隊比較了幾種軟件解決方案。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0113",
+      "kind": "verb-form",
+      "q": "Die Firma ___ einen wichtigen Auftrag an die Konkurrenz.",
+      "hint": "Präteritum von verlieren",
+      "opts": [
+        "verlor",
+        "verlierte",
+        "verloren"
+      ],
+      "ans": 0,
+      "why": "verlieren → verliert → verlor → hat verloren（失去，損失）。verlierte 是常見錯誤（把不規則動詞當規則動詞變化）；verloren 是 Partizip II，只能和 haben／sein 一起用在完成式。",
+      "gloss": [
+        {
+          "zh": "verlieren → verlor → hat verloren 失去，損失",
+          "en": "to lose",
+          "ex": "Die Firma verlor einen wichtigen Auftrag an die Konkurrenz.",
+          "exZh": "公司將一個重要合同輸給了競爭對手。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；verlieren 是不規則動詞",
+          "note": "verlieren 的 Präteritum 是 verlor，不是 verlierte",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "verlieren 的 Partizip II（失去，損失）；用在完成式，不能放在 Präteritum 的位置",
+          "ex": "Man hat durch schlechte Planung viel Zeit verloren.",
+          "exZh": "因為計劃不周，浪費了大量時間。",
+          "exSrc": "notes",
+          "en": "past participle"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0114",
+      "kind": "verb-form",
+      "q": "Das Projektbudget ___ ohne klare Abrechnung.",
+      "hint": "Präteritum von verschwinden",
+      "opts": [
+        "verschwand",
+        "verschwindete",
+        "verschwunden"
+      ],
+      "ans": 0,
+      "why": "verschwinden → verschwindet → verschwand → ist verschwunden（消失，不見了）。verschwindete 是常見錯誤（把不規則動詞當規則動詞變化）；verschwunden 是 Partizip II，只能和 haben／sein 一起用在完成式。",
+      "gloss": [
+        {
+          "zh": "verschwinden → verschwand → ist verschwunden 消失，不見了",
+          "en": "to disappear, to vanish",
+          "ex": "Das Projektbudget verschwand ohne klare Abrechnung.",
+          "exZh": "項目預算在沒有明確核算的情況下消失了。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；verschwinden 是不規則動詞",
+          "note": "verschwinden 的 Präteritum 是 verschwand，不是 verschwindete",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "verschwinden 的 Partizip II（消失，不見了）；用在完成式，不能放在 Präteritum 的位置",
+          "ex": "Die alten Arbeitsmethoden sind durch neue Technologien verschwunden.",
+          "exZh": "舊的工作方式已隨著新技術的出現而消失。",
+          "exSrc": "notes",
+          "en": "past participle"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0115",
+      "kind": "verb-form",
+      "q": "Das Management hat dem Mitarbeiter nach der Entschuldigung ___.",
+      "hint": "Partizip II von verzeihen",
+      "opts": [
+        "verziehen",
+        "verzeiht",
+        "verzieh"
+      ],
+      "ans": 0,
+      "why": "verzeihen → verzeiht → verzieh → hat verziehen（原諒，寬恕）。verzeiht 是常見錯誤（把不規則動詞當規則動詞變化）；verzieh 是 Präteritum，不能和 haben／sein 組成完成式。",
+      "gloss": [
+        {
+          "zh": "verzeihen → verzieh → hat verziehen 原諒，寬恕",
+          "en": "to forgive, to pardon",
+          "ex": "Das Management hat dem Mitarbeiter nach der Entschuldigung verziehen.",
+          "exZh": "管理層在道歉後原諒了員工。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；verzeihen 是不規則動詞",
+          "note": "verzeihen 的 Partizip II 是 verziehen，不是 verzeiht",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "verzeihen 的 Präteritum（原諒，寬恕）；單獨使用，不能放在 haben／sein 之後",
+          "ex": "Die Teamleiterin verzieh dem Kollegen seinen Fehler.",
+          "exZh": "女團隊負責人原諒了同事的錯誤。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0116",
+      "kind": "verb-form",
+      "q": "Das Unternehmen ___ jährlich um zehn Prozent.",
+      "hint": "Präsens（er/sie/es）von wachsen",
+      "opts": [
+        "wächst",
+        "wachst",
+        "wuchs"
+      ],
+      "ans": 0,
+      "why": "wachsen 的第三人稱單數有母音變化：wächst（成長，增長）。wachst 是常見錯誤（沒有做母音變化）；wuchs 是 Präteritum，不是現在式。",
+      "gloss": [
+        {
+          "zh": "wachsen → wächst → wuchs → ist gewachsen 成長，增長",
+          "en": "to grow",
+          "ex": "Das Unternehmen wächst jährlich um zehn Prozent.",
+          "exZh": "公司每年增長百分之十。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；wachsen 的 er/sie/es 要做母音變化",
+          "note": "wachsen 的第三人稱單數是 wächst，不是 wachst",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "wachsen 的 Präteritum（成長，增長）；描述過去，不是現在式",
+          "ex": "Das Startup wuchs innerhalb von zwei Jahren stark.",
+          "exZh": "這家初創公司在兩年內快速成長。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0117",
+      "kind": "verb-form",
+      "q": "Die Firma ___ auf Jobmessen intensiv um Absolventen.",
+      "hint": "Präteritum von werben",
+      "opts": [
+        "warb",
+        "werbte",
+        "geworben"
+      ],
+      "ans": 0,
+      "why": "werben → wirbt → warb → hat geworben（招聘，宣傳）。werbte 是常見錯誤（把不規則動詞當規則動詞變化）；geworben 是 Partizip II，只能和 haben／sein 一起用在完成式。",
+      "gloss": [
+        {
+          "zh": "werben → warb → hat geworben 招聘，宣傳",
+          "en": "to recruit, to advertise",
+          "ex": "Die Firma warb auf Jobmessen intensiv um Absolventen.",
+          "exZh": "公司在招聘會上積極招募應屆畢業生。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；werben 是不規則動詞",
+          "note": "werben 的 Präteritum 是 warb，不是 werbte",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "werben 的 Partizip II（招聘，宣傳）；用在完成式，不能放在 Präteritum 的位置",
+          "ex": "Man hat durch Social Media um qualifizierte Bewerber geworben.",
+          "exZh": "已通過社交媒體招募有資歷的求職者。",
+          "exSrc": "notes",
+          "en": "past participle"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0118",
+      "kind": "verb-form",
+      "q": "Der Praktikant ist nach zwei Jahren Festangestellter ___.",
+      "hint": "Partizip II von werden",
+      "opts": [
+        "geworden",
+        "gewerdet",
+        "wurde"
+      ],
+      "ans": 0,
+      "why": "werden → wird → wurde → ist geworden（成為，變成）。gewerdet 是常見錯誤（把不規則動詞當規則動詞變化）；wurde 是 Präteritum，不能和 haben／sein 組成完成式。",
+      "gloss": [
+        {
+          "zh": "werden → wurde → ist geworden 成為，變成",
+          "en": "to become",
+          "ex": "Der Praktikant ist nach zwei Jahren Festangestellter geworden.",
+          "exZh": "實習生兩年後成為了正式員工。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；werden 是不規則動詞",
+          "note": "werden 的 Partizip II 是 geworden，不是 gewerdet",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "werden 的 Präteritum（成為，變成）；單獨使用，不能放在 haben／sein 之後",
+          "ex": "Das Startup wurde zu einem international bekannten Unternehmen.",
+          "exZh": "這家初創公司成為了一家國際知名企業。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0119",
+      "kind": "verb-form",
+      "q": "Das Projekt ___ neue ethische Fragen auf.",
+      "hint": "Präsens（er/sie/es）von werfen",
+      "opts": [
+        "wirft",
+        "werft",
+        "warf"
+      ],
+      "ans": 0,
+      "why": "werfen 的第三人稱單數有母音變化：wirft（提出，拋出）。werft 是常見錯誤（沒有做母音變化）；warf 是 Präteritum，不是現在式。",
+      "gloss": [
+        {
+          "zh": "werfen → wirft → warf → hat geworfen 提出，拋出",
+          "en": "to throw, to raise (a question)",
+          "ex": "Das Projekt wirft neue ethische Fragen auf.",
+          "exZh": "這個項目提出了新的倫理問題。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；werfen 的 er/sie/es 要做母音變化",
+          "note": "werfen 的第三人稱單數是 wirft，不是 werft",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "werfen 的 Präteritum（提出，拋出）；描述過去，不是現在式",
+          "ex": "Der Bericht warf ein schlechtes Licht auf die Abteilung.",
+          "exZh": "報告使這個部門形象受損。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0120",
+      "kind": "verb-form",
+      "q": "Der Verlust ___ schwerer als die Gewinne des Vorjahres.",
+      "hint": "Präteritum von wiegen",
+      "opts": [
+        "wog",
+        "wiegte",
+        "gewogen"
+      ],
+      "ans": 0,
+      "why": "wiegen → wiegt → wog → hat gewogen（重量，衡量）。wiegte 是常見錯誤（把不規則動詞當規則動詞變化）；gewogen 是 Partizip II，只能和 haben／sein 一起用在完成式。",
+      "gloss": [
+        {
+          "zh": "wiegen → wog → hat gewogen 重量，衡量",
+          "en": "to weigh",
+          "ex": "Der Verlust wog schwerer als die Gewinne des Vorjahres.",
+          "exZh": "這次損失比前一年的利潤更重。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；wiegen 是不規則動詞",
+          "note": "wiegen 的 Präteritum 是 wog，不是 wiegte",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "wiegen 的 Partizip II（重量，衡量）；用在完成式，不能放在 Präteritum 的位置",
+          "ex": "Die Vor- und Nachteile wurden sorgfältig gewogen.",
+          "exZh": "利弊已被仔細衡量。",
+          "exSrc": "notes",
+          "en": "past participle"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0121",
+      "kind": "verb-form",
+      "q": "Das Team hat von den neuen Richtlinien rechtzeitig ___.",
+      "hint": "Partizip II von wissen",
+      "opts": [
+        "gewusst",
+        "gewisst",
+        "wusste"
+      ],
+      "ans": 0,
+      "why": "wissen → weiß → wusste → hat gewusst（知道，了解）。gewisst 是常見錯誤（把不規則動詞當規則動詞變化）；wusste 是 Präteritum，不能和 haben／sein 組成完成式。",
+      "gloss": [
+        {
+          "zh": "wissen → wusste → hat gewusst 知道，了解",
+          "en": "to know (a fact)",
+          "ex": "Das Team hat von den neuen Richtlinien rechtzeitig gewusst.",
+          "exZh": "團隊及時知道了新的指導方針。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；wissen 是不規則動詞",
+          "note": "wissen 的 Partizip II 是 gewusst，不是 gewisst",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "wissen 的 Präteritum（知道，了解）；單獨使用，不能放在 haben／sein 之後",
+          "ex": "Die Managerin wusste früh von den Problemen im Team.",
+          "exZh": "女經理很早就知道了團隊中的問題。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0122",
+      "kind": "verb-form",
+      "q": "Die Firma ___ ihren Hauptsitz nach München.",
+      "hint": "Präteritum von ziehen",
+      "opts": [
+        "zog",
+        "ziehte",
+        "gezogen"
+      ],
+      "ans": 0,
+      "why": "ziehen → zieht → zog → hat gezogen（吸引，遷移）。ziehte 是常見錯誤（把不規則動詞當規則動詞變化）；gezogen 是 Partizip II，只能和 haben／sein 一起用在完成式。",
+      "gloss": [
+        {
+          "zh": "ziehen → zog → hat gezogen 吸引，遷移",
+          "en": "to pull, to move, to attract",
+          "ex": "Die Firma zog ihren Hauptsitz nach München.",
+          "exZh": "公司將總部遷移到了慕尼黑。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；ziehen 是不規則動詞",
+          "note": "ziehen 的 Präteritum 是 zog，不是 ziehte",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "ziehen 的 Partizip II（吸引，遷移）；用在完成式，不能放在 Präteritum 的位置",
+          "ex": "Das neue Bürogebäude hat viele Mitarbeiter angezogen.",
+          "exZh": "新辦公樓吸引了許多員工。",
+          "exSrc": "notes",
+          "en": "past participle"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-unreg-0123",
+      "kind": "verb-form",
+      "q": "Die Krise hat viele Firmen zur Kurzarbeit ___.",
+      "hint": "Partizip II von zwingen",
+      "opts": [
+        "gezwungen",
+        "gezwingt",
+        "zwang"
+      ],
+      "ans": 0,
+      "why": "zwingen → zwingt → zwang → hat gezwungen（強迫，迫使）。gezwingt 是常見錯誤（把不規則動詞當規則動詞變化）；zwang 是 Präteritum，不能和 haben／sein 組成完成式。",
+      "gloss": [
+        {
+          "zh": "zwingen → zwang → hat gezwungen 強迫，迫使",
+          "en": "to force, to compel",
+          "ex": "Die Krise hat viele Firmen zur Kurzarbeit gezwungen.",
+          "exZh": "危機迫使許多公司實行短時工作制。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤的規則變化；zwingen 是不規則動詞",
+          "note": "zwingen 的 Partizip II 是 gezwungen，不是 gezwingt",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "zwingen 的 Präteritum（強迫，迫使）；單獨使用，不能放在 haben／sein 之後",
+          "ex": "Der Marktdruck zwang das Unternehmen zur Preissenkung.",
+          "exZh": "市場壓力迫使公司降價。",
+          "exSrc": "notes",
+          "en": "simple past"
+        }
+      ],
+      "added": "2026-11-14"
+    }
+  ]
+}

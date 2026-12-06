@@ -1,0 +1,1738 @@
+{
+  "topic": "sr-forum",
+  "schema": 1,
+  "questions": [
+    {
+      "id": "sr-forum-0001",
+      "kind": "connector",
+      "q": "Das ist ___ eine gute berufliche Chance, aber der Arbeitsweg ist sehr lang.",
+      "opts": [
+        "zwar",
+        "nur",
+        "sowohl"
+      ],
+      "ans": 0,
+      "why": "zwar … aber … = 雖然…但是…（先承認，再轉折），zwar 可放在句中，動詞仍在第二位。sowohl 必須搭配 als auch，nur 不能與 aber 組成讓步結構。職場例句：Die Stelle ist zwar gut bezahlt, aber die Arbeitszeiten sind lang.",
+      "gloss": [
+        {
+          "zh": "zwar … aber 雖然…但是（讓步＋轉折）",
+          "ex": "Das ist zwar eine gute berufliche Chance, aber der Arbeitsweg ist sehr lang.",
+          "en": "admittedly … but",
+          "exZh": "這雖然是一個好的工作機會，但通勤距離很長。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "nur 只是；不能與 aber 組成讓步結構",
+          "note": "正確：zwar … aber …",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "sowohl … als auch 不論…還是…；必須搭配 als auch",
+          "ex": "Die Stelle passt sowohl zu meiner Ausbildung als auch zu meinen Interessen.",
+          "en": "both … and",
+          "exZh": "這個職位既符合我的學歷，也符合我的興趣。",
+          "exSrc": "notes"
+        }
+      ],
+      "legacy": "C30"
+    },
+    {
+      "id": "sr-forum-0002",
+      "kind": "connector",
+      "q": "___ ist Pendeln flexibel, andererseits kostet es viel Zeit.",
+      "opts": [
+        "Einerseits",
+        "Zwar",
+        "Deswegen"
+      ],
+      "ans": 0,
+      "why": "einerseits … andererseits … = 一方面…另一方面…，用來比較兩個面向。zwar 要搭配 aber，deswegen 表示因果，兩者都不能和 andererseits 配成一組。職場例句：Einerseits sind Überstunden anstrengend, andererseits werden sie gut bezahlt.",
+      "gloss": [
+        {
+          "zh": "einerseits … andererseits 一方面…另一方面",
+          "ex": "Einerseits ist Pendeln flexibel, andererseits kostet es viel Zeit.",
+          "en": "on the one hand … on the other hand",
+          "exZh": "一方面通勤比較彈性，另一方面很花時間。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "zwar 要搭配 aber，不與 andererseits 成對",
+          "ex": "Das ist zwar eine gute berufliche Chance, aber der Arbeitsweg ist sehr lang.",
+          "en": "admittedly",
+          "exZh": "這雖然是一個好的工作機會，但通勤距離很長。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "因此（副詞）",
+          "ex": "Ich werde Ende des Jahres umziehen, deswegen bitte ich um eine schnelle Bearbeitung.",
+          "en": "for that reason",
+          "exZh": "我年底要搬家，因此請求盡快處理。",
+          "exSrc": "notes"
+        }
+      ],
+      "legacy": "C31"
+    },
+    {
+      "id": "sr-forum-0003",
+      "kind": "grammar",
+      "q": "Sehr geehrte ___ und Herren, ich möchte meine Ansicht zum Thema Pendeln oder Umziehen darstellen.",
+      "opts": [
+        "Damen",
+        "Frauen",
+        "Mädchen"
+      ],
+      "ans": 0,
+      "why": "正式問候語固定寫成 Sehr geehrte Damen und Herren。",
+      "gloss": [
+        {
+          "zh": "Damen = 女士們（書面問候語）",
+          "ex": "Sehr geehrte Damen und Herren, ich möchte meine Ansicht zum Thema Pendeln oder Umziehen darstellen.",
+          "exSrc": "notes",
+          "exZh": "尊敬的女士們先生們，我想表達我對通勤或搬家這個主題的看法。"
+        },
+        {
+          "zh": "Frauen 不用在正式稱呼"
+        },
+        {
+          "zh": "Mädchen 是「女孩」，不是正式稱呼"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0004",
+      "kind": "grammar",
+      "q": "Auch ich möchte meine Meinung zum Thema Pendeln oder Umziehen ___.",
+      "opts": [
+        "äußern",
+        "geäußert",
+        "zu äußern"
+      ],
+      "ans": 0,
+      "why": "情態動詞 möchte 後面接原形動詞，放句尾：meine Meinung äußern = 表達我的看法。",
+      "gloss": [
+        {
+          "zh": "möchte + 不定詞（äußern）",
+          "ex": "Auch ich möchte meine Meinung zum Thema Pendeln oder Umziehen äußern.",
+          "exSrc": "notes",
+          "exZh": "我也想對通勤或搬家這個主題發表看法。"
+        },
+        {
+          "zh": "Partizip II 要搭配 haben，不能接在 möchte 後面"
+        },
+        {
+          "zh": "情態動詞 möchte 後面接不帶 zu 的不定詞"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0005",
+      "kind": "grammar",
+      "q": "Ich habe ___, dass wir in Zukunft an einem neuen Standort arbeiten sollen.",
+      "opts": [
+        "gehört",
+        "hören",
+        "gehören"
+      ],
+      "ans": 0,
+      "why": "Ich habe gehört, dass … = 我聽說…；完成式 haben + Partizip II，dass 子句動詞放句尾。",
+      "gloss": [
+        {
+          "zh": "hören → hat gehört（現在完成式）",
+          "ex": "Ich habe gehört, dass wir in Zukunft an einem neuen Standort arbeiten sollen.",
+          "exSrc": "notes",
+          "exZh": "我聽說未來我們要在新的工作地點上班。"
+        },
+        {
+          "zh": "不定詞，不能直接搭配 habe 構成完成式"
+        },
+        {
+          "zh": "gehören 是「屬於」，語意不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0006",
+      "kind": "grammar",
+      "q": "Den Vorschlag, näher an den Arbeitsplatz zu ziehen, finde ich ___.",
+      "opts": [
+        "ausgezeichnet",
+        "ausgezeichnete",
+        "auszeichnen"
+      ],
+      "ans": 0,
+      "why": "etw. finden + 形容詞：Den Vorschlag finde ich ausgezeichnet。述語位置的形容詞不加詞尾。",
+      "gloss": [
+        {
+          "zh": "finde ich + 形容詞（述語形容詞不變尾）",
+          "ex": "Den Vorschlag, näher an den Arbeitsplatz zu ziehen, finde ich ausgezeichnet.",
+          "exSrc": "notes",
+          "exZh": "我覺得搬到工作地點附近這個建議很棒。"
+        },
+        {
+          "zh": "述語形容詞不加詞尾"
+        },
+        {
+          "zh": "auszeichnen 是動詞，不是形容詞"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0007",
+      "kind": "grammar",
+      "q": "Die Idee, täglich 75 km zu pendeln, finde ich ___.",
+      "opts": [
+        "problematisch",
+        "Problem",
+        "problematische"
+      ],
+      "ans": 0,
+      "why": "finden 後面接形容詞表達評價：problematisch = 有問題的。",
+      "gloss": [
+        {
+          "zh": "finde ich + 形容詞",
+          "ex": "Die Idee, täglich 75 km zu pendeln, finde ich problematisch.",
+          "exSrc": "notes",
+          "exZh": "我覺得每天通勤75公里這個想法有問題。"
+        },
+        {
+          "zh": "Problem 是名詞，不能當述語形容詞"
+        },
+        {
+          "zh": "述語形容詞不加詞尾"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0008",
+      "kind": "grammar",
+      "q": "___ Meinung nach ist ein Umzug eine gute Idee, weil man Zeit und Energie spart.",
+      "opts": [
+        "Meiner",
+        "Mein",
+        "Meine"
+      ],
+      "ans": 0,
+      "why": "nach 後面接 Dativ；Meinung 是陰性，所以 Meiner Meinung nach（這裡 nach 放在名詞後面）。",
+      "gloss": [
+        {
+          "zh": "meiner Meinung nach = 依我看（nach 後接 Dativ 陰性）",
+          "ex": "Meiner Meinung nach ist ein Umzug eine gute Idee, weil man Zeit und Energie spart.",
+          "exSrc": "notes",
+          "exZh": "在我看來搬家是個好主意，因為可以節省時間和精力。"
+        },
+        {
+          "zh": "Nominativ，nach 後面要接 Dativ"
+        },
+        {
+          "zh": "Nominativ／Akkusativ 陰性，nach 後面要接 Dativ"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0009",
+      "kind": "grammar",
+      "q": "Ich bin der Meinung, ___ ein Umzug langfristig sinnvoller ist als tägliches Pendeln.",
+      "opts": [
+        "dass",
+        "ob",
+        "wenn"
+      ],
+      "ans": 0,
+      "why": "Ich bin der Meinung, dass … = 我認為…；dass 子句動詞放句尾（ist）。",
+      "gloss": [
+        {
+          "zh": "dass 引導內容子句",
+          "ex": "Ich bin der Meinung, dass ein Umzug langfristig sinnvoller ist als tägliches Pendeln.",
+          "exSrc": "notes",
+          "exZh": "我認為從長遠來看搬家比每天通勤更合理。"
+        },
+        {
+          "zh": "ob 是「是否」，不表示意見內容"
+        },
+        {
+          "zh": "wenn 是「如果」，不引導內容"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0010",
+      "kind": "grammar",
+      "q": "Ich bin ___ Auffassung, dass man bei so einer weiten Strecke ernsthaft über einen Umzug nachdenken sollte.",
+      "opts": [
+        "der",
+        "die",
+        "dem"
+      ],
+      "ans": 0,
+      "why": "der Meinung／der Auffassung sein = 持…的看法，固定用 Genitiv 陰性 der。",
+      "gloss": [
+        {
+          "zh": "der Auffassung sein（Genitiv 陰性）",
+          "ex": "Ich bin der Auffassung, dass man bei so einer weiten Strecke ernsthaft über einen Umzug nachdenken sollte.",
+          "exSrc": "notes",
+          "exZh": "我的看法是，面對如此遠的距離，應該認真考慮搬家。"
+        },
+        {
+          "zh": "Nominativ／Akkusativ，這個固定搭配用 Genitiv"
+        },
+        {
+          "zh": "Dativ，這個固定搭配用 Genitiv"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0011",
+      "kind": "grammar",
+      "q": "Ich finde die Idee des Pendelns nicht so gut, ___ es auf Dauer sehr anstrengend ist.",
+      "opts": [
+        "weil",
+        "denn",
+        "deshalb"
+      ],
+      "ans": 0,
+      "why": "weil 是從屬連接詞，動詞放句尾（anstrengend ist）；denn 要接主句語序。",
+      "gloss": [
+        {
+          "zh": "weil 引導原因子句，動詞放句尾",
+          "ex": "Ich finde die Idee des Pendelns nicht so gut, weil es auf Dauer sehr anstrengend ist.",
+          "exSrc": "notes",
+          "exZh": "我覺得通勤這個想法不太好，因為長期來說非常累。"
+        },
+        {
+          "zh": "denn 是並列連接詞，動詞要在第二位，這句動詞在句尾"
+        },
+        {
+          "zh": "deshalb 是「因此」，語意相反"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0012",
+      "kind": "grammar",
+      "q": "Ich bin damit einverstanden, umzuziehen, ___ ich näher bei meinen Kollegen sein möchte.",
+      "opts": [
+        "weil",
+        "obwohl",
+        "sodass"
+      ],
+      "ans": 0,
+      "why": "Ich bin damit einverstanden, …, weil … = 我同意…，因為…；weil 子句動詞放句尾。",
+      "gloss": [
+        {
+          "zh": "weil = 因為（說明同意的理由）",
+          "ex": "Ich bin damit einverstanden, umzuziehen, weil ich näher bei meinen Kollegen sein möchte.",
+          "exSrc": "notes",
+          "exZh": "我同意搬家，因為我想更靠近我的同事。"
+        },
+        {
+          "zh": "obwohl 是「儘管」，語意不符"
+        },
+        {
+          "zh": "sodass 是「以致於」，語意不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0013",
+      "kind": "grammar",
+      "q": "Ich möchte hiermit zum Ausdruck ___, dass diese Maßnahme sowohl für die Firma als auch für uns Mitarbeitende sinnvoll ist.",
+      "opts": [
+        "bringen",
+        "machen",
+        "setzen"
+      ],
+      "ans": 0,
+      "why": "zum Ausdruck bringen, dass … = 表達…；möchte 之後動詞 bringen 放在 dass 子句前。",
+      "gloss": [
+        {
+          "zh": "zum Ausdruck bringen = 表達",
+          "ex": "Ich möchte hiermit zum Ausdruck bringen, dass diese Maßnahme sowohl für die Firma als auch für uns Mitarbeitende sinnvoll ist.",
+          "exSrc": "notes",
+          "exZh": "我想藉此表達，這項措施對公司和我們員工雙方都是有意義的。"
+        },
+        {
+          "zh": "zum Ausdruck machen 不是固定搭配"
+        },
+        {
+          "zh": "zum Ausdruck setzen 不是固定搭配"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0014",
+      "kind": "grammar",
+      "q": "Ich habe die Erfahrung ___, dass tägliches Pendeln auf Dauer sehr ermüdend ist.",
+      "opts": [
+        "gemacht",
+        "getan",
+        "gehabt"
+      ],
+      "ans": 0,
+      "why": "eine Erfahrung machen 是固定搭配；完成式 haben + gemacht，dass 子句接在後面。",
+      "gloss": [
+        {
+          "zh": "Erfahrungen machen = 獲得經驗",
+          "ex": "Ich habe die Erfahrung gemacht, dass tägliches Pendeln auf Dauer sehr ermüdend ist.",
+          "exSrc": "notes",
+          "exZh": "我的經驗是每天通勤長期下來非常累。"
+        },
+        {
+          "zh": "Erfahrung 不搭配 tun"
+        },
+        {
+          "zh": "Erfahrung 不用 gehabt，要用 machen"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0015",
+      "kind": "grammar",
+      "q": "Ich kann mir nicht ___, dass ich jeden Tag 75 km pendeln kann.",
+      "opts": [
+        "vorstellen",
+        "vorstellt",
+        "vorgestellt"
+      ],
+      "ans": 0,
+      "why": "Ich kann mir (nicht) vorstellen, dass … = 我（無法）想像…；können 後面用不定詞 vorstellen。",
+      "gloss": [
+        {
+          "zh": "sich (Dat.) etw. vorstellen；können + 不定詞",
+          "ex": "Ich kann mir nicht vorstellen, dass ich jeden Tag 75 km pendeln kann.",
+          "exSrc": "notes",
+          "exZh": "我無法想像我每天都能通勤75公里。"
+        },
+        {
+          "zh": "第三人稱單數，不能接在 kann 後面"
+        },
+        {
+          "zh": "Partizip II，不能接在 kann 後面"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0016",
+      "kind": "grammar",
+      "q": "Ich kann mir überhaupt nicht vorstellen, jeden Tag zwei Stunden im Auto ___ sitzen.",
+      "opts": [
+        "zu",
+        "um",
+        "dass"
+      ],
+      "ans": 0,
+      "why": "vorstellen 後面如果主詞相同，可以用 zu + Infinitiv：… im Auto zu sitzen。",
+      "gloss": [
+        {
+          "zh": "vorstellen, … zu + Infinitiv",
+          "ex": "Ich kann mir überhaupt nicht vorstellen, jeden Tag zwei Stunden im Auto zu sitzen.",
+          "exSrc": "notes",
+          "exZh": "我完全無法想像每天要在車上坐兩小時。"
+        },
+        {
+          "zh": "um 要搭配 zu 構成 um … zu"
+        },
+        {
+          "zh": "dass 後面要有主詞和變位動詞"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0017",
+      "kind": "grammar",
+      "q": "Es ___ nicht, dass Pendeln immer günstiger ist als Umziehen.",
+      "opts": [
+        "stimmt",
+        "stimmen",
+        "gestimmt"
+      ],
+      "ans": 0,
+      "why": "Es stimmt (nicht), dass … 用來反駁或確認某個說法；es 是第三人稱單數，所以 stimmt。",
+      "gloss": [
+        {
+          "zh": "Es stimmt (nicht), dass … = …（不）是真的",
+          "ex": "Es stimmt nicht, dass Pendeln immer günstiger ist als Umziehen.",
+          "exSrc": "notes",
+          "exZh": "通勤一定比搬家便宜這件事並不總是正確。"
+        },
+        {
+          "zh": "不定詞，與主詞 es 不符"
+        },
+        {
+          "zh": "Partizip II，缺少助動詞"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0018",
+      "kind": "grammar",
+      "q": "Es klingt zunächst gut, dass der neue Standort moderner ist, ___ der Weg ist sehr weit.",
+      "opts": [
+        "aber",
+        "sondern",
+        "weil"
+      ],
+      "ans": 0,
+      "why": "Es klingt zunächst gut, …, aber … 用來先肯定再轉折；aber 後面是主句語序（der Weg ist）。",
+      "gloss": [
+        {
+          "zh": "aber = 但是（並列連接詞，後面主句語序）",
+          "ex": "Es klingt zunächst gut, dass der neue Standort moderner ist, aber der Weg ist sehr weit.",
+          "exSrc": "notes",
+          "exZh": "乍聽之下新地點更現代化不錯，但路程太遠。"
+        },
+        {
+          "zh": "sondern 前面必須有否定"
+        },
+        {
+          "zh": "weil 是「因為」，語意不符，動詞也要放句尾"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0019",
+      "kind": "grammar",
+      "q": "Ich ___, dass ich durch das lange Pendeln weniger Zeit für Erholung habe.",
+      "opts": [
+        "befürchte",
+        "befürchten",
+        "befürchtet"
+      ],
+      "ans": 0,
+      "why": "Ich befürchte, dass … = 我擔心…；主詞 ich 搭配 befürchte，dass 子句動詞放句尾。",
+      "gloss": [
+        {
+          "zh": "befürchten（第一人稱現在式）",
+          "ex": "Ich befürchte, dass ich durch das lange Pendeln weniger Zeit für Erholung habe.",
+          "exSrc": "notes",
+          "exZh": "我擔心因為長時間通勤，我休息時間會變少。"
+        },
+        {
+          "zh": "不定詞，與主詞 ich 不符"
+        },
+        {
+          "zh": "第三人稱形式，與主詞 ich 不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0020",
+      "kind": "grammar",
+      "q": "Ein großer Nachteil ___, dass ich täglich im Stau stehen könnte.",
+      "opts": [
+        "wäre",
+        "hätte",
+        "würde"
+      ],
+      "ans": 0,
+      "why": "Ein großer Vor-／Nachteil wäre, dass … 用 Konjunktiv II 表示假設；wäre 是 sein 的 Konjunktiv II。",
+      "gloss": [
+        {
+          "zh": "Konjunktiv II（wäre）表示推測、不確定",
+          "ex": "Ein großer Nachteil wäre, dass ich täglich im Stau stehen könnte.",
+          "exSrc": "notes",
+          "exZh": "一個很大的缺點是我每天可能都會塞車。"
+        },
+        {
+          "zh": "Nachteil 搭配 sein，不是 haben"
+        },
+        {
+          "zh": "würde 後面要接不定詞"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0021",
+      "kind": "grammar",
+      "q": "Ich vertrete den Standpunkt, ___ ein Umzug langfristig sinnvoller ist.",
+      "opts": [
+        "dass",
+        "wenn",
+        "ob"
+      ],
+      "ans": 0,
+      "why": "den Standpunkt vertreten, dass … = 持…的立場；dass 子句動詞放句尾。",
+      "gloss": [
+        {
+          "zh": "dass 引導內容子句",
+          "ex": "Ich vertrete den Standpunkt, dass ein Umzug langfristig sinnvoller ist.",
+          "exSrc": "notes",
+          "exZh": "我的立場是從長遠來看搬家更合理。"
+        },
+        {
+          "zh": "wenn 是「如果」，語意不符"
+        },
+        {
+          "zh": "ob 是「是否」，語意不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0022",
+      "kind": "grammar",
+      "q": "Ich kann allen nur raten, über einen Umzug ___, wenn der Arbeitsplatz sehr weit entfernt ist.",
+      "opts": [
+        "nachzudenken",
+        "nachdenken",
+        "nachgedacht"
+      ],
+      "ans": 0,
+      "why": "可分動詞的 zu 插在字首與動詞之間：nach|zu|denken → nachzudenken。",
+      "gloss": [
+        {
+          "zh": "raten, … zu + Infinitiv；nachdenken 是可分動詞，zu 插在中間",
+          "ex": "Ich kann allen nur raten, über einen Umzug nachzudenken, wenn der Arbeitsplatz sehr weit entfernt ist.",
+          "exSrc": "notes",
+          "exZh": "如果工作地點很遠，我只能建議大家考慮搬家。"
+        },
+        {
+          "zh": "raten 後面要接 zu + 不定詞"
+        },
+        {
+          "zh": "Partizip II 不能接在 raten 後面"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0023",
+      "kind": "grammar",
+      "q": "Ein kurzer Arbeitsweg ist mir einen Umzug ___.",
+      "opts": [
+        "wert",
+        "wertvoll",
+        "Wert"
+      ],
+      "ans": 0,
+      "why": "etw. ist mir … wert：etw. 值得我付出…；einen Umzug 是 Akkusativ，補充「值得的代價」。",
+      "gloss": [
+        {
+          "zh": "jmdm. etw. wert sein = 對某人來說值得",
+          "ex": "Ein kurzer Arbeitsweg ist mir einen Umzug wert.",
+          "exSrc": "notes",
+          "exZh": "對我來說，為了更短的通勤距離而搬家是值得的。"
+        },
+        {
+          "zh": "wertvoll 是「珍貴的」，不是 etw. wert sein"
+        },
+        {
+          "zh": "Wert 是名詞，這裡要用形容詞 wert"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0024",
+      "kind": "grammar",
+      "q": "Viele denken, dass Pendeln günstiger ist, ___ langfristig kann es sehr teuer werden.",
+      "opts": [
+        "aber",
+        "denn",
+        "dass"
+      ],
+      "ans": 0,
+      "why": "Viele denken, dass …, aber … 用來反駁多數人的想法；aber 後面動詞在第二位（kann es）。",
+      "gloss": [
+        {
+          "zh": "aber 引出轉折，後面主句語序（kann es）",
+          "ex": "Viele denken, dass Pendeln günstiger ist, aber langfristig kann es sehr teuer werden.",
+          "exSrc": "notes",
+          "exZh": "很多人認為通勤比較便宜，但長期其實可能很貴。"
+        },
+        {
+          "zh": "denn 是「因為」，語意不符"
+        },
+        {
+          "zh": "dass 引導子句，動詞要放句尾，這句動詞在第二位"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0025",
+      "kind": "grammar",
+      "q": "Ein weiterer ___ dabei ist, dass ein Umzug mehr Freizeit ermöglichen kann.",
+      "opts": [
+        "Aspekt",
+        "Aspekte",
+        "Aspekten"
+      ],
+      "ans": 0,
+      "why": "ein weiterer + 陽性名詞單數：Ein weiterer Aspekt ist, dass …；補充另一個論點時使用。",
+      "gloss": [
+        {
+          "zh": "ein weiterer Aspekt（陽性單數 Nominativ）",
+          "ex": "Ein weiterer Aspekt dabei ist, dass ein Umzug mehr Freizeit ermöglichen kann.",
+          "exSrc": "notes",
+          "exZh": "另一個重點是搬家可能讓人有更多的自由時間。"
+        },
+        {
+          "zh": "複數形，與 ein weiterer 不符"
+        },
+        {
+          "zh": "Dativ 複數，這裡是主詞要用 Nominativ"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0026",
+      "kind": "grammar",
+      "q": "Es wäre doch völlig unlogisch, jeden Tag 150 Kilometer ___ fahren, wenn man auch umziehen könnte.",
+      "opts": [
+        "zu",
+        "um",
+        "an"
+      ],
+      "ans": 0,
+      "why": "Es ist (adj.), … zu + Infinitiv：Es wäre unlogisch, jeden Tag zu fahren。",
+      "gloss": [
+        {
+          "zh": "unlogisch sein, … zu + Infinitiv",
+          "ex": "Es wäre doch völlig unlogisch, jeden Tag 150 Kilometer zu fahren, wenn man auch umziehen könnte.",
+          "exSrc": "notes",
+          "exZh": "如果可以搬家，卻每天開150公里通勤，那完全不合理。"
+        },
+        {
+          "zh": "um 要搭配 zu 構成 um … zu 表示目的"
+        },
+        {
+          "zh": "an 不能接在這個位置"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0027",
+      "kind": "grammar",
+      "q": "Dafür ___, dass man beim Umzug Zeit spart; dagegen spricht, dass die Miete teurer sein kann.",
+      "opts": [
+        "spricht",
+        "spreche",
+        "sprechen"
+      ],
+      "ans": 0,
+      "why": "Dafür spricht, dass … 中的主詞是後面的 dass 子句（單數），所以動詞用 spricht。",
+      "gloss": [
+        {
+          "zh": "Dafür／Dagegen spricht, dass … = 支持／反對的理由是…",
+          "ex": "Dafür spricht, dass man beim Umzug Zeit spart; dagegen spricht, dass die Miete teurer sein kann.",
+          "exSrc": "notes",
+          "exZh": "支持的理由是搬家可以省時間；反對的理由是房租可能更貴。"
+        },
+        {
+          "zh": "第一人稱，與 es 型句式不符"
+        },
+        {
+          "zh": "複數形，與單數的 dass 子句不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0028",
+      "kind": "grammar",
+      "q": "Ich kann zwar verstehen, dass manche nicht umziehen wollen, ___ ist tägliches Pendeln sehr belastend.",
+      "opts": [
+        "jedoch",
+        "sondern",
+        "weil"
+      ],
+      "ans": 0,
+      "why": "zwar …, jedoch … 是讓步轉折結構；jedoch 是副詞，佔第一位，動詞緊接第二位（jedoch ist）。",
+      "gloss": [
+        {
+          "zh": "jedoch = 然而（主句副詞，動詞第二位）",
+          "ex": "Ich kann zwar verstehen, dass manche nicht umziehen wollen, jedoch ist tägliches Pendeln sehr belastend.",
+          "exSrc": "notes",
+          "exZh": "我雖然理解有些人不想搬家，但每天通勤真的很累。"
+        },
+        {
+          "zh": "sondern 前面必須有否定，且後面不倒裝"
+        },
+        {
+          "zh": "weil 是從屬連接詞，動詞要放句尾"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0029",
+      "kind": "grammar",
+      "q": "Hervorragend finde ich die moderne Ausstattung, ___ gut finde ich die 75 km Entfernung.",
+      "opts": [
+        "weniger",
+        "wenige",
+        "wenig"
+      ],
+      "ans": 0,
+      "why": "Hervorragend finde ich …, weniger gut finde ich … 是對比優缺點的固定句型；weniger 是 wenig 的比較級。",
+      "gloss": [
+        {
+          "zh": "weniger gut = 不太好",
+          "ex": "Hervorragend finde ich die moderne Ausstattung, weniger gut finde ich die 75 km Entfernung.",
+          "exSrc": "notes",
+          "exZh": "我覺得現代化設備很棒，但75公里的距離不太好。"
+        },
+        {
+          "zh": "wenige 是複數形容詞，不能修飾 gut"
+        },
+        {
+          "zh": "wenig 單獨使用沒有「不太好」的對比語氣"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0030",
+      "kind": "grammar",
+      "q": "Das wird sich negativ ___ meine Work-Life-Balance auswirken.",
+      "opts": [
+        "auf",
+        "an",
+        "für"
+      ],
+      "ans": 0,
+      "why": "sich positiv／negativ auf + Akkusativ auswirken = 對…造成正面／負面影響。",
+      "gloss": [
+        {
+          "zh": "sich auswirken auf + Akk.",
+          "ex": "Das wird sich negativ auf meine Work-Life-Balance auswirken.",
+          "exSrc": "notes",
+          "exZh": "這會對我的工作生活平衡造成負面影響。"
+        },
+        {
+          "zh": "sich auswirken 搭配 auf"
+        },
+        {
+          "zh": "sich auswirken 搭配 auf"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0031",
+      "kind": "grammar",
+      "q": "Ein Umzug hat den entscheidenden Vorteil, ___ ich weniger Pendelzeit habe.",
+      "opts": [
+        "dass",
+        "wenn",
+        "weil"
+      ],
+      "ans": 0,
+      "why": "einen Vorteil haben, dass … 中，dass 子句說明優點的內容，動詞放句尾（habe）。",
+      "gloss": [
+        {
+          "zh": "Vorteil, dass … = 優點是…",
+          "ex": "Ein Umzug hat den entscheidenden Vorteil, dass ich weniger Pendelzeit habe.",
+          "exSrc": "notes",
+          "exZh": "搬家的決定性優點是我通勤時間會變少。"
+        },
+        {
+          "zh": "wenn 是「如果」，語意不符"
+        },
+        {
+          "zh": "weil 是「因為」，不能接在 Vorteil 後面說明內容"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0032",
+      "kind": "grammar",
+      "q": "Ein Argument, ___ gegen tägliches Pendeln spricht, ist der hohe Zeitverlust.",
+      "opts": [
+        "das",
+        "dass",
+        "was"
+      ],
+      "ans": 0,
+      "why": "關係子句的關係代名詞要與先行詞一致：Argument 是中性，主詞用 das；dass 是連接詞，不能取代。",
+      "gloss": [
+        {
+          "zh": "關係代名詞 das（先行詞 Argument 是中性）",
+          "ex": "Ein Argument, das gegen tägliches Pendeln spricht, ist der hohe Zeitverlust.",
+          "exSrc": "notes",
+          "exZh": "一個反對每天通勤的理由是時間浪費很大。"
+        },
+        {
+          "zh": "dass 是連接詞，不是關係代名詞"
+        },
+        {
+          "zh": "was 不能指代具體的中性名詞 Argument"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0033",
+      "kind": "grammar",
+      "q": "Beispielsweise ___ ich nach einem Umzug pro Woche etwa zehn Stunden Pendelzeit.",
+      "opts": [
+        "spare",
+        "sparen",
+        "gespart"
+      ],
+      "ans": 0,
+      "why": "Beispielsweise 是副詞，佔第一位，動詞緊接第二位：Beispielsweise spare ich …",
+      "gloss": [
+        {
+          "zh": "Beispielsweise 在句首，動詞緊接第二位",
+          "ex": "Beispielsweise spare ich nach einem Umzug pro Woche etwa zehn Stunden Pendelzeit.",
+          "exSrc": "notes",
+          "exZh": "例如，搬家後我每週大約能省下十小時通勤時間。"
+        },
+        {
+          "zh": "不定詞，與主詞 ich 不符"
+        },
+        {
+          "zh": "Partizip II，缺少助動詞"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0034",
+      "kind": "grammar",
+      "q": "Exemplarisch wird dies ___ meinen Benzinkosten verdeutlicht, die durch Pendeln stark steigen.",
+      "opts": [
+        "an",
+        "in",
+        "mit"
+      ],
+      "ans": 0,
+      "why": "etw. wird an + Dativ verdeutlicht = 這一點可由…看出。",
+      "gloss": [
+        {
+          "zh": "verdeutlichen an + Dativ = 以…來說明",
+          "ex": "Exemplarisch wird dies an meinen Benzinkosten verdeutlicht, die durch Pendeln stark steigen.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "verdeutlichen 搭配 an"
+        },
+        {
+          "zh": "verdeutlichen 搭配 an"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0035",
+      "kind": "grammar",
+      "q": "Dies zeigt sich zum Beispiel ___ den häufigen Verspätungen, wenn der Verkehr stockt.",
+      "opts": [
+        "an",
+        "auf",
+        "über"
+      ],
+      "ans": 0,
+      "why": "Dies zeigt sich an + Dativ：用來舉出證據；den häufigen Verspätungen 是 Dativ 複數。",
+      "gloss": [
+        {
+          "zh": "sich zeigen an + Dativ = 從…看出",
+          "ex": "Dies zeigt sich zum Beispiel an den häufigen Verspätungen, wenn der Verkehr stockt.",
+          "exSrc": "notes",
+          "exZh": "這可以從交通堵塞時經常遲到看出。"
+        },
+        {
+          "zh": "sich zeigen 不搭配 auf"
+        },
+        {
+          "zh": "sich zeigen 不搭配 über"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0036",
+      "kind": "grammar",
+      "q": "Klar wird dies, wenn man sich vor ___ führt, dass Pendeln langfristig Stress und Gesundheitsprobleme verursachen kann.",
+      "opts": [
+        "Augen",
+        "Ohren",
+        "Händen"
+      ],
+      "ans": 0,
+      "why": "sich etw. vor Augen führen = 讓自己清楚意識到…；固定搭配。",
+      "gloss": [
+        {
+          "zh": "sich (Dat.) etw. vor Augen führen = 想到、清楚意識到",
+          "ex": "Klar wird dies, wenn man sich vor Augen führt, dass Pendeln langfristig Stress und Gesundheitsprobleme verursachen kann.",
+          "exSrc": "notes",
+          "exZh": "當你想到長期通勤可能帶來壓力和健康問題，就很清楚。"
+        },
+        {
+          "zh": "vor Ohren führen 不是這個慣用語"
+        },
+        {
+          "zh": "vor Händen führen 不是這個慣用語"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0037",
+      "kind": "grammar",
+      "q": "Zahlreiche Studien ___, dass regelmäßige Bewegung die Konzentration und Leistungsfähigkeit bei der Arbeit deutlich verbessert.",
+      "opts": [
+        "zeigen",
+        "zeigt",
+        "gezeigt"
+      ],
+      "ans": 0,
+      "why": "Zahlreiche Studien zeigen, dass … 引出研究證據；主詞複數，動詞用 zeigen。",
+      "gloss": [
+        {
+          "zh": "主詞 Studien 是複數 → zeigen",
+          "ex": "Zahlreiche Studien zeigen, dass regelmäßige Bewegung die Konzentration und Leistungsfähigkeit bei der Arbeit deutlich verbessert.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "單數形，與複數主詞 Studien 不符"
+        },
+        {
+          "zh": "Partizip II，缺少助動詞"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0038",
+      "kind": "grammar",
+      "q": "Zahlreiche Studien zeigen, dass ein täglicher Arbeitsweg von mehr als 45 Minuten die Arbeitszufriedenheit erheblich ___.",
+      "opts": [
+        "verschlechtert",
+        "verbessert",
+        "erhöht"
+      ],
+      "ans": 0,
+      "why": "通勤超過45分鐘會讓滿意度變差：die Arbeitszufriedenheit verschlechtern；dass 子句動詞放句尾。",
+      "gloss": [
+        {
+          "zh": "verschlechtern = 使變差",
+          "ex": "Zahlreiche Studien zeigen, dass ein täglicher Arbeitsweg von mehr als 45 Minuten die Arbeitszufriedenheit erheblich verschlechtert.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "verbessern 是「改善」，與長通勤的影響相反"
+        },
+        {
+          "zh": "erhöhen 是「提高」，與長通勤的影響相反"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0039",
+      "kind": "grammar",
+      "q": "Zahlreiche Studien zeigen, dass Personen, die sich kaum bewegen, körperlich so leistungsfähig sind, ___ ob sie zehn Jahre älter wären.",
+      "opts": [
+        "als",
+        "wie",
+        "wenn"
+      ],
+      "ans": 0,
+      "why": "als ob 引導非真實的比較，後面用 Konjunktiv II：als ob sie älter wären。",
+      "gloss": [
+        {
+          "zh": "so … als ob … = 好像…一樣",
+          "ex": "Zahlreiche Studien zeigen, dass Personen, die sich kaum bewegen, körperlich so leistungsfähig sind, als ob sie zehn Jahre älter wären.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "so … wie 後面不接 ob"
+        },
+        {
+          "zh": "wenn 不能與 ob 連用"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0040",
+      "kind": "grammar",
+      "q": "Zahlreiche Studien zeigen, dass Personen, die sich kaum bewegen, körperlich so leistungsfähig sind, als ob sie zehn Jahre älter ___.",
+      "opts": [
+        "wären",
+        "waren",
+        "werden"
+      ],
+      "ans": 0,
+      "why": "als ob 後面的非真實比較用 Konjunktiv II；sein 的 Konjunktiv II 複數是 wären，放在句尾。",
+      "gloss": [
+        {
+          "zh": "als ob + Konjunktiv II（wären）",
+          "ex": "Zahlreiche Studien zeigen, dass Personen, die sich kaum bewegen, körperlich so leistungsfähig sind, als ob sie zehn Jahre älter wären.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "waren 是直說法過去式，不用於 als ob"
+        },
+        {
+          "zh": "werden 是不同動詞，語意不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0041",
+      "kind": "grammar",
+      "q": "Was ___ ihr davon, erst zu pendeln und später zu entscheiden, ob man umzieht?",
+      "opts": [
+        "haltet",
+        "denkt",
+        "glaubt"
+      ],
+      "ans": 0,
+      "why": "halten von = 對…的看法；Was haltet ihr davon? 是論壇結尾徵求意見的常見句。",
+      "gloss": [
+        {
+          "zh": "Was haltet ihr davon? = 你們覺得這樣如何？",
+          "ex": "Was haltet ihr davon, erst zu pendeln und später zu entscheiden, ob man umzieht?",
+          "exSrc": "notes",
+          "exZh": "你們覺得先通勤、之後再決定要不要搬家如何？"
+        },
+        {
+          "zh": "denken 搭配 über／an，不搭配 davon"
+        },
+        {
+          "zh": "glauben 不搭配 davon"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0042",
+      "kind": "grammar",
+      "q": "Was denkt ihr ___?",
+      "opts": [
+        "darüber",
+        "dafür",
+        "darin"
+      ],
+      "ans": 0,
+      "why": "Was denkt ihr darüber? 是論壇結尾徵求意見的句型；darüber 回指前面討論的主題。",
+      "gloss": [
+        {
+          "zh": "denken über + Akk. → darüber",
+          "ex": "Was denkt ihr darüber?",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "denken 不搭配 für"
+        },
+        {
+          "zh": "denken 不搭配 in"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0043",
+      "kind": "grammar",
+      "q": "Wie ___ ihr es, wegen eines neuen Standorts umzuziehen?",
+      "opts": [
+        "findet",
+        "gefällt",
+        "denkt"
+      ],
+      "ans": 0,
+      "why": "Wie findet ihr …? 用來問對方的評價；ihr 搭配 findet。",
+      "gloss": [
+        {
+          "zh": "Wie findet ihr …? = 你們覺得…如何？",
+          "ex": "Wie findet ihr es, wegen eines neuen Standorts umzuziehen?",
+          "exSrc": "notes",
+          "exZh": "你們覺得因為新地點而搬家怎麼樣？"
+        },
+        {
+          "zh": "gefallen 的主詞是人或事物，後面不用 es 接不定詞"
+        },
+        {
+          "zh": "denken 不用於 Wie … es 這個句型"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0044",
+      "kind": "grammar",
+      "q": "Ich bin gespannt ___ eure Antwort.",
+      "opts": [
+        "auf",
+        "über",
+        "an"
+      ],
+      "ans": 0,
+      "why": "gespannt auf + Akkusativ = 期待…；論壇文章結尾常用。",
+      "gloss": [
+        {
+          "zh": "gespannt auf + Akk.",
+          "ex": "Ich bin gespannt auf eure Antwort.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "gespannt 搭配 auf"
+        },
+        {
+          "zh": "gespannt 搭配 auf"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0045",
+      "kind": "grammar",
+      "q": "Abschließend möchte ich sagen, ___ jeder individuell entscheiden sollte, ob er pendeln oder umziehen möchte.",
+      "opts": [
+        "dass",
+        "ob",
+        "wenn"
+      ],
+      "ans": 0,
+      "why": "Abschließend möchte ich sagen, dass … 引導結論；dass 子句動詞放句尾（sollte）。",
+      "gloss": [
+        {
+          "zh": "sagen, dass … = 說…",
+          "ex": "Abschließend möchte ich sagen, dass jeder individuell entscheiden sollte, ob er pendeln oder umziehen möchte.",
+          "exSrc": "notes",
+          "exZh": "最後我想說，每個人都應該依自身情況決定通勤或搬家。"
+        },
+        {
+          "zh": "ob 是「是否」，語意不符"
+        },
+        {
+          "zh": "wenn 是「如果」，語意不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0046",
+      "kind": "grammar",
+      "q": "Zusammenfassend ___ sich sagen, dass ein Umzug bei großer Entfernung oft die bessere Lösung ist.",
+      "opts": [
+        "lässt",
+        "lasst",
+        "lassen"
+      ],
+      "ans": 0,
+      "why": "Zusammenfassend lässt sich sagen, dass … = 總結來說…；sich lassen 帶有「可以」的意思。",
+      "gloss": [
+        {
+          "zh": "sich lassen + Infinitiv = 可以被…",
+          "ex": "Zusammenfassend lässt sich sagen, dass ein Umzug bei großer Entfernung oft die bessere Lösung ist.",
+          "exSrc": "notes",
+          "exZh": "總結來說，距離很遠時搬家往往是更好的解決方案。"
+        },
+        {
+          "zh": "lasst 是 ihr 的命令式，與 sich 不符"
+        },
+        {
+          "zh": "複數形，與單數主詞 es 不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0047",
+      "kind": "grammar",
+      "q": "Ein entscheidender Vorteil ___ darin, dass man Zeit spart.",
+      "opts": [
+        "besteht",
+        "besitzt",
+        "bestellt"
+      ],
+      "ans": 0,
+      "why": "bestehen darin, dass … = 在於…；Ein Vorteil besteht darin, dass … 是介紹論點的句型。",
+      "gloss": [
+        {
+          "zh": "bestehen in + Dat. / bestehen darin, dass …",
+          "ex": "Ein entscheidender Vorteil besteht darin, dass man Zeit spart.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "besitzen 是「擁有」，不能接 darin"
+        },
+        {
+          "zh": "bestellen 是「訂購」，語意不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0048",
+      "kind": "grammar",
+      "q": "Auf der anderen Seite soll man auch in ___ ziehen, dass nicht alle Mitarbeitenden gleich viel Zeit haben.",
+      "opts": [
+        "Betracht",
+        "Frage",
+        "Acht"
+      ],
+      "ans": 0,
+      "why": "in Betracht ziehen = 納入考量；Auf der anderen Seite soll man auch in Betracht ziehen, dass … 用來銜接反方意見。",
+      "gloss": [
+        {
+          "zh": "in Betracht ziehen = 考慮到",
+          "ex": "Auf der anderen Seite soll man auch in Betracht ziehen, dass nicht alle Mitarbeitenden gleich viel Zeit haben.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "in Frage ziehen 是「質疑」，語意不同"
+        },
+        {
+          "zh": "in Acht ziehen 不是固定搭配"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0049",
+      "kind": "grammar",
+      "q": "Deshalb ___ ich, dass die Firma flexible Arbeitszeiten einführt.",
+      "opts": [
+        "empfehle",
+        "empfehlen",
+        "empfohlen"
+      ],
+      "ans": 0,
+      "why": "Deshalb empfehle ich, dass … = 因此我建議…；Deshalb 在句首，動詞緊接第二位。",
+      "gloss": [
+        {
+          "zh": "empfehlen（第一人稱現在式）",
+          "ex": "Deshalb empfehle ich, dass die Firma flexible Arbeitszeiten einführt.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "不定詞，與主詞 ich 不符"
+        },
+        {
+          "zh": "Partizip II，缺少助動詞"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0050",
+      "kind": "grammar",
+      "q": "Darüber ___ ermöglicht es, dass Mitarbeitende ihre Zeit besser einteilen können.",
+      "opts": [
+        "hinaus",
+        "hin",
+        "heraus"
+      ],
+      "ans": 0,
+      "why": "Darüber hinaus = 此外，用來補充第二個論點；後面動詞緊接第二位。",
+      "gloss": [
+        {
+          "zh": "darüber hinaus = 此外",
+          "ex": "Darüber hinaus ermöglicht es, dass Mitarbeitende ihre Zeit besser einteilen können.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "darüber hin 不是固定搭配"
+        },
+        {
+          "zh": "darüber heraus 不是固定搭配"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0051",
+      "kind": "grammar",
+      "q": "Ich bin der Auffassung, dass wir durch flexible Arbeitszeiten zwei Fliegen mit einer ___ schlagen können.",
+      "opts": [
+        "Klappe",
+        "Tür",
+        "Hand"
+      ],
+      "ans": 0,
+      "why": "zwei Fliegen mit einer Klappe schlagen 是固定慣用語，意思是一石二鳥；可用來收束個人論點。",
+      "gloss": [
+        {
+          "zh": "zwei Fliegen mit einer Klappe schlagen = 一石二鳥",
+          "ex": "Ich bin der Auffassung, dass wir durch flexible Arbeitszeiten zwei Fliegen mit einer Klappe schlagen können.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "這個慣用語沒有 Tür"
+        },
+        {
+          "zh": "這個慣用語沒有 Hand"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0052",
+      "kind": "translate",
+      "prompt": "中翻德",
+      "q": "工作效率",
+      "opts": [
+        "die Arbeitseffizienz",
+        "die Kreativität",
+        "die Gesundheit"
+      ],
+      "ans": 0,
+      "why": "工作效率 = die Arbeitseffizienz。論壇文章常用「Das wird sich positiv auf … auswirken」，… 可以填入這類正面名詞；注意 auf 後面接 Akkusativ，所以陽性名詞用 den（den Zusammenhalt）。",
+      "gloss": [
+        {
+          "zh": "工作效率",
+          "ex": "Das wird sich positiv auf die Arbeitseffizienz auswirken.",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "創造力"
+        },
+        {
+          "zh": "健康"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0053",
+      "kind": "translate",
+      "prompt": "中翻德",
+      "q": "競爭力",
+      "opts": [
+        "die Wettbewerbsfähigkeit",
+        "die Zufriedenheit",
+        "die Konzentration"
+      ],
+      "ans": 0,
+      "why": "競爭力 = die Wettbewerbsfähigkeit。論壇文章常用「Das wird sich positiv auf … auswirken」，… 可以填入這類正面名詞；注意 auf 後面接 Akkusativ，所以陽性名詞用 den（den Zusammenhalt）。",
+      "gloss": [
+        {
+          "zh": "競爭力",
+          "ex": "Das wird sich positiv auf die Wettbewerbsfähigkeit auswirken.",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "滿意度"
+        },
+        {
+          "zh": "專注力"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0054",
+      "kind": "translate",
+      "prompt": "中翻德",
+      "q": "工作與生活平衡",
+      "opts": [
+        "die Work-Life-Balance",
+        "die Arbeitsleistung",
+        "den Zusammenhalt"
+      ],
+      "ans": 0,
+      "why": "工作與生活平衡 = die Work-Life-Balance。論壇文章常用「Das wird sich positiv auf … auswirken」，… 可以填入這類正面名詞；注意 auf 後面接 Akkusativ，所以陽性名詞用 den（den Zusammenhalt）。",
+      "gloss": [
+        {
+          "zh": "工作與生活平衡",
+          "ex": "Das wird sich positiv auf die Work-Life-Balance auswirken.",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "工作表現"
+        },
+        {
+          "zh": "凝聚力"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0055",
+      "kind": "translate",
+      "prompt": "中翻德",
+      "q": "健康",
+      "opts": [
+        "die Gesundheit",
+        "die Teamarbeit",
+        "die Wettbewerbsfähigkeit"
+      ],
+      "ans": 0,
+      "why": "健康 = die Gesundheit。論壇文章常用「Das wird sich positiv auf … auswirken」，… 可以填入這類正面名詞；注意 auf 後面接 Akkusativ，所以陽性名詞用 den（den Zusammenhalt）。",
+      "gloss": [
+        {
+          "zh": "健康",
+          "ex": "Das wird sich positiv auf die Gesundheit auswirken.",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "團隊合作"
+        },
+        {
+          "zh": "競爭力"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0056",
+      "kind": "translate",
+      "prompt": "中翻德",
+      "q": "工作氣氛",
+      "opts": [
+        "das Arbeitsklima",
+        "die Produktivität",
+        "die Konzentration"
+      ],
+      "ans": 0,
+      "why": "工作氣氛 = das Arbeitsklima。論壇文章常用「Das wird sich positiv auf … auswirken」，… 可以填入這類正面名詞；注意 auf 後面接 Akkusativ，所以陽性名詞用 den（den Zusammenhalt）。",
+      "gloss": [
+        {
+          "zh": "工作氣氛",
+          "ex": "Das wird sich positiv auf das Arbeitsklima auswirken.",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "生產力"
+        },
+        {
+          "zh": "專注力"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0057",
+      "kind": "translate",
+      "prompt": "中翻德",
+      "q": "生產力",
+      "opts": [
+        "die Produktivität",
+        "die Zufriedenheit",
+        "die Kreativität"
+      ],
+      "ans": 0,
+      "why": "生產力 = die Produktivität。論壇文章常用「Das wird sich positiv auf … auswirken」，… 可以填入這類正面名詞；注意 auf 後面接 Akkusativ，所以陽性名詞用 den（den Zusammenhalt）。",
+      "gloss": [
+        {
+          "zh": "生產力",
+          "ex": "Das wird sich positiv auf die Produktivität auswirken.",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "滿意度"
+        },
+        {
+          "zh": "創造力"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0058",
+      "kind": "translate",
+      "prompt": "中翻德",
+      "q": "團隊合作",
+      "opts": [
+        "die Teamarbeit",
+        "die Gesundheit",
+        "die Arbeitseffizienz"
+      ],
+      "ans": 0,
+      "why": "團隊合作 = die Teamarbeit。論壇文章常用「Das wird sich positiv auf … auswirken」，… 可以填入這類正面名詞；注意 auf 後面接 Akkusativ，所以陽性名詞用 den（den Zusammenhalt）。",
+      "gloss": [
+        {
+          "zh": "團隊合作",
+          "ex": "Das wird sich positiv auf die Teamarbeit auswirken.",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "健康"
+        },
+        {
+          "zh": "工作效率"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0059",
+      "kind": "translate",
+      "prompt": "中翻德",
+      "q": "凝聚力",
+      "opts": [
+        "den Zusammenhalt",
+        "die Konzentration",
+        "die Wettbewerbsfähigkeit"
+      ],
+      "ans": 0,
+      "why": "凝聚力 = den Zusammenhalt。論壇文章常用「Das wird sich positiv auf … auswirken」，… 可以填入這類正面名詞；注意 auf 後面接 Akkusativ，所以陽性名詞用 den（den Zusammenhalt）。",
+      "gloss": [
+        {
+          "zh": "凝聚力",
+          "ex": "Das wird sich positiv auf den Zusammenhalt auswirken.",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "專注力"
+        },
+        {
+          "zh": "競爭力"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0060",
+      "kind": "translate",
+      "prompt": "中翻德",
+      "q": "工作表現",
+      "opts": [
+        "die Arbeitsleistung",
+        "die Work-Life-Balance",
+        "das Arbeitsklima"
+      ],
+      "ans": 0,
+      "why": "工作表現 = die Arbeitsleistung。論壇文章常用「Das wird sich positiv auf … auswirken」，… 可以填入這類正面名詞；注意 auf 後面接 Akkusativ，所以陽性名詞用 den（den Zusammenhalt）。",
+      "gloss": [
+        {
+          "zh": "工作表現",
+          "ex": "Das wird sich positiv auf die Arbeitsleistung auswirken.",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "工作與生活平衡"
+        },
+        {
+          "zh": "工作氣氛"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0061",
+      "kind": "translate",
+      "prompt": "中翻德",
+      "q": "積極性",
+      "opts": [
+        "die Motivation",
+        "die Teamarbeit",
+        "die Produktivität"
+      ],
+      "ans": 0,
+      "why": "積極性 = die Motivation。論壇文章常用「Das wird sich positiv auf … auswirken」，… 可以填入這類正面名詞；注意 auf 後面接 Akkusativ，所以陽性名詞用 den（den Zusammenhalt）。",
+      "gloss": [
+        {
+          "zh": "積極性",
+          "ex": "Das wird sich positiv auf die Motivation auswirken.",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "團隊合作"
+        },
+        {
+          "zh": "生產力"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0062",
+      "kind": "translate",
+      "prompt": "中翻德",
+      "q": "滿意度",
+      "opts": [
+        "die Zufriedenheit",
+        "die Arbeitseffizienz",
+        "den Zusammenhalt"
+      ],
+      "ans": 0,
+      "why": "滿意度 = die Zufriedenheit。論壇文章常用「Das wird sich positiv auf … auswirken」，… 可以填入這類正面名詞；注意 auf 後面接 Akkusativ，所以陽性名詞用 den（den Zusammenhalt）。",
+      "gloss": [
+        {
+          "zh": "滿意度",
+          "ex": "Das wird sich positiv auf die Zufriedenheit auswirken.",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "工作效率"
+        },
+        {
+          "zh": "凝聚力"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0063",
+      "kind": "translate",
+      "prompt": "中翻德",
+      "q": "專注力",
+      "opts": [
+        "die Konzentration",
+        "das Arbeitsklima",
+        "die Wettbewerbsfähigkeit"
+      ],
+      "ans": 0,
+      "why": "專注力 = die Konzentration。論壇文章常用「Das wird sich positiv auf … auswirken」，… 可以填入這類正面名詞；注意 auf 後面接 Akkusativ，所以陽性名詞用 den（den Zusammenhalt）。",
+      "gloss": [
+        {
+          "zh": "專注力",
+          "ex": "Das wird sich positiv auf die Konzentration auswirken.",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "工作氣氛"
+        },
+        {
+          "zh": "競爭力"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-forum-0064",
+      "kind": "translate",
+      "prompt": "中翻德",
+      "q": "創造力",
+      "opts": [
+        "die Kreativität",
+        "die Gesundheit",
+        "die Arbeitsleistung"
+      ],
+      "ans": 0,
+      "why": "創造力 = die Kreativität。論壇文章常用「Das wird sich positiv auf … auswirken」，… 可以填入這類正面名詞；注意 auf 後面接 Akkusativ，所以陽性名詞用 den（den Zusammenhalt）。",
+      "gloss": [
+        {
+          "zh": "創造力",
+          "ex": "Das wird sich positiv auf die Kreativität auswirken.",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "健康"
+        },
+        {
+          "zh": "工作表現"
+        }
+      ],
+      "added": "2026-11-14"
+    }
+  ]
+}

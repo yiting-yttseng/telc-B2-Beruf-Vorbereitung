@@ -1,0 +1,368 @@
+{
+  "schema": 1,
+  "groups": [
+    {
+      "id": "wortschatz",
+      "title": "Wortschatz 單字"
+    },
+    {
+      "id": "sprachbausteine",
+      "title": "Sprachbausteine 語言要素"
+    },
+    {
+      "id": "schreiben",
+      "title": "Schreiben 寫作"
+    },
+    {
+      "id": "lesen",
+      "title": "Lesen 閱讀"
+    },
+    {
+      "id": "modelltest",
+      "title": "ModellTest 模擬考"
+    },
+    {
+      "id": "sprechen",
+      "title": "Sprechen 口說"
+    }
+  ],
+  "topics": [
+    {
+      "id": "ws-nvv",
+      "group": "wortschatz",
+      "title": "名動搭配",
+      "titleDe": "Nomen-Verben-Verbindungen",
+      "source": "Wortschatz_Nomen-Verben-Verbindungen.html",
+      "kinds": [
+        "collocation"
+      ],
+      "target": 202,
+      "count": 202
+    },
+    {
+      "id": "ws-praep",
+      "group": "wortschatz",
+      "title": "動詞/名詞/形容詞＋介系詞",
+      "titleDe": "Verben, Nomen, Adjektive mit Präpositionen",
+      "source": "Wortschatz_Verben-Nomen-Adjektive-mit-Praepositionen.html",
+      "kinds": [
+        "preposition"
+      ],
+      "target": 175,
+      "count": 175
+    },
+    {
+      "id": "ws-klett",
+      "group": "wortschatz",
+      "title": "Klett Aspekte Beruf B2 單字",
+      "titleDe": "Klett Aspekte Beruf B2",
+      "source": "Wortschatz_Klett-Aspekte-Beruf-B2.html",
+      "kinds": [
+        "vocab"
+      ],
+      "target": 203,
+      "count": 203,
+      "subs": [
+        {
+          "id": "b1-k1",
+          "title": "B1/B2 Kapitel 1 · Das bin ich"
+        },
+        {
+          "id": "b1-k2",
+          "title": "B1/B2 Kapitel 2 · Im Unternehmen"
+        },
+        {
+          "id": "b1-k3",
+          "title": "B1/B2 Kapitel 3 · Teamarbeit"
+        },
+        {
+          "id": "b1-k4",
+          "title": "B1/B2 Kapitel 4 · Kaufen und Verkaufen"
+        },
+        {
+          "id": "b2-k1",
+          "title": "B2 Kapitel 1 · Im Beruf ankommen"
+        },
+        {
+          "id": "b2-k2",
+          "title": "B2 Kapitel 2 · Mein Weg in den Beruf"
+        },
+        {
+          "id": "b2-k3",
+          "title": "B2 Kapitel 3 · Neu in der Firma"
+        },
+        {
+          "id": "b2-k4",
+          "title": "B2 Kapitel 4 · Meetings & Kommunikation"
+        },
+        {
+          "id": "b2-k5",
+          "title": "B2 Kapitel 5 · Kennen Sie schon …?"
+        },
+        {
+          "id": "b2-k6",
+          "title": "B2 Kapitel 6 · Kommunikation ist alles"
+        },
+        {
+          "id": "b2-k7",
+          "title": "B2 Kapitel 7 · Was kann ich für Sie tun?"
+        },
+        {
+          "id": "b2-k8",
+          "title": "B2 Kapitel 8 · Arbeitssicherheit"
+        },
+        {
+          "id": "b2-k9",
+          "title": "B2 Kapitel 9 · Karriere & Gespräche"
+        },
+        {
+          "id": "b2-k10",
+          "title": "B2 Kapitel 10 · Arbeit im Wandel"
+        }
+      ]
+    },
+    {
+      "id": "ws-arbeit",
+      "group": "wortschatz",
+      "title": "職場形容詞與名詞",
+      "titleDe": "Adjektive & Nomen für die Arbeit",
+      "source": "Wortschatz_Adj_Nomen_für_Arbeit.html",
+      "kinds": [
+        "vocab"
+      ],
+      "target": 84,
+      "count": 84,
+      "subs": [
+        {
+          "id": "soft-skills",
+          "title": "Soft Skills"
+        },
+        {
+          "id": "anforderungen",
+          "title": "Tätigkeitsanforderungen"
+        },
+        {
+          "id": "emotionen",
+          "title": "Emotionen"
+        }
+      ]
+    },
+    {
+      "id": "ws-upgrade",
+      "group": "wortschatz",
+      "title": "A2→B2 用字升級",
+      "titleDe": "A2-B2-Upgrade",
+      "source": "Wortschatz_A2-B2-Upgrade.html",
+      "kinds": [
+        "vocab"
+      ],
+      "target": 47,
+      "count": 47
+    },
+    {
+      "id": "ws-verw",
+      "group": "wortschatz",
+      "title": "易混淆字",
+      "titleDe": "Verwechslungswörter",
+      "source": "Wortschatz_Verwechslungswoerter_Vergleich.html",
+      "kinds": [
+        "confusable"
+      ],
+      "target": 59,
+      "count": 59
+    },
+    {
+      "id": "ws-unreg",
+      "group": "wortschatz",
+      "title": "不規則動詞",
+      "titleDe": "Unregelmäßige Verben",
+      "source": "Wortschatz_unregelmaessige-Verben.html",
+      "kinds": [
+        "verb-form"
+      ],
+      "target": 123,
+      "count": 123
+    },
+    {
+      "id": "ws-wf",
+      "group": "wortschatz",
+      "title": "字族",
+      "titleDe": "Wortfamilien",
+      "source": "wortfamilien/index.html",
+      "kinds": [
+        "word-family"
+      ],
+      "target": 73,
+      "count": 73
+    },
+    {
+      "id": "sb-konn",
+      "group": "sprachbausteine",
+      "title": "Teil 1 連接詞",
+      "titleDe": "Sprachbausteine Teil 1 · Konnektoren",
+      "source": "SprachbausteineI_Konnektoren.html",
+      "kinds": [
+        "connector",
+        "translate"
+      ],
+      "target": 100,
+      "count": 100
+    },
+    {
+      "id": "sb-anfr",
+      "group": "sprachbausteine",
+      "title": "Teil 2 詢問與回覆",
+      "titleDe": "Sprachbausteine Teil 2 · Anfragen & Reagieren",
+      "source": "SprachbausteineII_Anfragen_Reagieren.html",
+      "kinds": [
+        "cloze"
+      ],
+      "target": 89,
+      "count": 89
+    },
+    {
+      "id": "sr-beschw",
+      "group": "schreiben",
+      "title": "Teil 1 回覆客訴",
+      "titleDe": "Schreiben Teil 1 · Beschwerde beantworten",
+      "source": "SchreibenI_Beschwerde_beantworten_index.html",
+      "kinds": [
+        "grammar",
+        "redemittel",
+        "translate",
+        "vocab"
+      ],
+      "target": 73,
+      "count": 73
+    },
+    {
+      "id": "sr-forum",
+      "group": "schreiben",
+      "title": "Teil 2 論壇發文",
+      "titleDe": "Schreiben Teil 2 · Forumsbeitrag",
+      "source": "SchreibenII_Forumsbeitrag_Redemittel.html",
+      "kinds": [
+        "connector",
+        "grammar",
+        "translate"
+      ],
+      "target": 64,
+      "count": 64
+    },
+    {
+      "id": "sr-gram",
+      "group": "schreiben",
+      "title": "寫作文法 B2",
+      "titleDe": "Grammatik B2 für das Schreiben",
+      "source": "Schreiben_Grammatik_B2.html",
+      "kinds": [
+        "grammar",
+        "translate"
+      ],
+      "target": 89,
+      "count": 89
+    },
+    {
+      "id": "le-einw",
+      "group": "lesen",
+      "title": "Teil 2 指示與說明",
+      "titleDe": "Lesen Teil 2 · Einweisungen und Unterweisungen",
+      "source": "LesenII_Einweisungen und Unterweisungen verstehen.html",
+      "kinds": [
+        "reading",
+        "translate"
+      ],
+      "target": 177,
+      "count": 177
+    },
+    {
+      "id": "mt-vok",
+      "group": "modelltest",
+      "title": "模擬考單字",
+      "titleDe": "ModellTest Vokabeln",
+      "source": "ModellTest/index_ModellTest_Vokabeln.html",
+      "kinds": [
+        "translate",
+        "vocab"
+      ],
+      "target": 1030,
+      "count": 1030,
+      "subs": [
+        {
+          "id": "pt",
+          "title": "Preparation Training"
+        },
+        {
+          "id": "ws1",
+          "title": "Cornelsen Wortschatz"
+        },
+        {
+          "id": "mt1",
+          "title": "ModellTest 1"
+        },
+        {
+          "id": "mt2",
+          "title": "ModellTest 2"
+        },
+        {
+          "id": "mt3",
+          "title": "ModellTest 3"
+        },
+        {
+          "id": "mt4",
+          "title": "ModellTest 4"
+        },
+        {
+          "id": "mt5",
+          "title": "ModellTest 5"
+        },
+        {
+          "id": "mt6",
+          "title": "ModellTest 6"
+        },
+        {
+          "id": "mt7",
+          "title": "ModellTest 7"
+        },
+        {
+          "id": "mt8",
+          "title": "ModellTest 8"
+        },
+        {
+          "id": "mt9",
+          "title": "ModellTest 9"
+        },
+        {
+          "id": "mt10",
+          "title": "ModellTest 10"
+        },
+        {
+          "id": "mt11",
+          "title": "ModellTest 11"
+        },
+        {
+          "id": "mt12",
+          "title": "ModellTest 12"
+        }
+      ]
+    },
+    {
+      "id": "sp-dialog",
+      "group": "sprechen",
+      "title": "口說 Teil 3 對話",
+      "titleDe": "Sprechen Teil 3 · Lösungswege diskutieren",
+      "source": "Sprechen_Teil3_Dialog.docx",
+      "kinds": [
+        "collocation",
+        "vocab",
+        "confusable",
+        "connector",
+        "redemittel",
+        "grammar",
+        "translate"
+      ],
+      "target": 45,
+      "count": 45
+    }
+  ]
+}

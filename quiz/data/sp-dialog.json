@@ -1,0 +1,1196 @@
+{
+  "topic": "sp-dialog",
+  "schema": 1,
+  "questions": [
+    {
+      "id": "sp-dialog-0001",
+      "kind": "collocation",
+      "q": "Wir sind mit einem ernsthaften Problem ___.",
+      "opts": [
+        "konfrontiert",
+        "beschäftigt",
+        "verbunden"
+      ],
+      "ans": 0,
+      "why": "「mit etwas konfrontiert sein」= 面臨某事，是開場點出問題的固定說法。",
+      "gloss": [
+        {
+          "zh": "面臨",
+          "ex": "Wir sind mit einem ernsthaften Problem konfrontiert.",
+          "exSrc": "notes",
+          "exZh": "我們正面臨一個嚴重的問題。"
+        },
+        {
+          "zh": "忙於（要接 mit，但意思是「在處理」）"
+        },
+        {
+          "zh": "相連的"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sp-dialog-0002",
+      "kind": "collocation",
+      "q": "Ich bin nicht sicher, wie wir am besten ___ sollen.",
+      "opts": [
+        "vorgehen",
+        "vorgeben",
+        "vorsehen"
+      ],
+      "ans": 0,
+      "why": "「vorgehen」= 採取做法／著手進行；「wie wir vorgehen sollen」問的是處理方式。",
+      "gloss": [
+        {
+          "zh": "處理、進行",
+          "ex": "Ich bin nicht sicher, wie wir am besten vorgehen sollen.",
+          "exSrc": "notes",
+          "exZh": "我不確定我們最好怎麼處理。"
+        },
+        {
+          "zh": "規定、假裝"
+        },
+        {
+          "zh": "預計、規劃"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sp-dialog-0003",
+      "kind": "vocab",
+      "q": "Wie können wir das Problem ___ lösen?",
+      "opts": [
+        "unverzüglich",
+        "unverständlich",
+        "unvermeidlich"
+      ],
+      "ans": 0,
+      "why": "unverzüglich = sofort，正式用語，強調需要立刻處理。",
+      "gloss": [
+        {
+          "zh": "立刻、毫不延遲",
+          "ex": "Wie können wir das Problem unverzüglich lösen?",
+          "exSrc": "notes",
+          "exZh": "我們要怎麼立刻解決這個問題？"
+        },
+        {
+          "zh": "無法理解的"
+        },
+        {
+          "zh": "無法避免的"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sp-dialog-0004",
+      "kind": "vocab",
+      "q": "Das ist wirklich ___.",
+      "opts": [
+        "bedauerlich",
+        "bedenklich",
+        "erfreulich"
+      ],
+      "ans": 0,
+      "why": "bedauerlich = 令人遺憾；對夥伴講的問題表示遺憾的第一反應。",
+      "gloss": [
+        {
+          "zh": "令人遺憾的",
+          "ex": "Das ist wirklich bedauerlich.",
+          "exSrc": "notes",
+          "exZh": "這真的很令人遺憾。"
+        },
+        {
+          "zh": "令人擔憂的"
+        },
+        {
+          "zh": "令人高興的"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sp-dialog-0005",
+      "kind": "vocab",
+      "q": "Könntest du mir kurz ___, was genau vorgefallen ist?",
+      "opts": [
+        "schildern",
+        "schalten",
+        "schälen"
+      ],
+      "ans": 0,
+      "why": "etwas schildern = 描述經過；請對方說明事情經過。",
+      "gloss": [
+        {
+          "zh": "描述、陳述",
+          "ex": "Könntest du mir kurz schildern, was genau vorgefallen ist?",
+          "exSrc": "notes",
+          "exZh": "你可以簡短地描述一下到底發生了什麼嗎？"
+        },
+        {
+          "zh": "切換、開關"
+        },
+        {
+          "zh": "削皮"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sp-dialog-0006",
+      "kind": "confusable",
+      "q": "Könntest du mir kurz schildern, was genau ___ ist?  （最正式的說法）",
+      "opts": [
+        "vorgefallen",
+        "aufgetreten",
+        "vorgekommen"
+      ],
+      "ans": 0,
+      "why": "三者都可用：vorgefallen 最正式、aufgetreten 常指問題「出現」、vorgekommen 較口語。此題要求最正式者。",
+      "gloss": [
+        {
+          "zh": "發生（最正式）",
+          "ex": "Könntest du mir kurz schildern, was genau vorgefallen ist?  （最正式的說法）",
+          "exSrc": "notes",
+          "exZh": "你可以簡短描述一下到底發生了什麼嗎？"
+        },
+        {
+          "zh": "出現（常用於問題出現）"
+        },
+        {
+          "zh": "發生過（較口語）"
+        }
+      ],
+      "hint": "最正式",
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sp-dialog-0007",
+      "kind": "confusable",
+      "q": "Seit gestern ist ein technischer Fehler ___.  （問題出現）",
+      "opts": [
+        "aufgetreten",
+        "vorgefallen",
+        "vorgenommen"
+      ],
+      "ans": 0,
+      "why": "aufgetreten 常搭配 Problem / Fehler / Schwierigkeit，表示「出現」。vorgenommen 是 vornehmen 的過去分詞，不是同義。",
+      "gloss": [
+        {
+          "zh": "出現（問題、錯誤）",
+          "ex": "Seit gestern ist ein technischer Fehler aufgetreten.  （問題出現）",
+          "exSrc": "notes",
+          "exZh": "從昨天起出現了一個技術錯誤。"
+        },
+        {
+          "zh": "發生（事件）"
+        },
+        {
+          "zh": "進行、著手（vornehmen）"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sp-dialog-0008",
+      "kind": "connector",
+      "q": "___ geht darum, dass die Lieferung zu spät angekommen ist.",
+      "opts": [
+        "Es",
+        "Das",
+        "Man"
+      ],
+      "ans": 0,
+      "why": "「Es geht darum, dass …」= 問題在於……；固定句型，主詞一定是 es。",
+      "gloss": [
+        {
+          "zh": "（虛主詞）",
+          "ex": "Es geht darum, dass die Lieferung zu spät angekommen ist.",
+          "exSrc": "notes",
+          "exZh": "問題在於貨物太晚到了。"
+        },
+        {
+          "zh": "那個（句型為 Es geht darum, dass …）"
+        },
+        {
+          "zh": "人們"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sp-dialog-0009",
+      "kind": "connector",
+      "q": "Es geht ___, dass die Lieferung zu spät angekommen ist.",
+      "opts": [
+        "darum",
+        "davon",
+        "dafür"
+      ],
+      "ans": 0,
+      "why": "gehen um + Akk. → Es geht darum, dass …（da(r)+um）。",
+      "gloss": [
+        {
+          "zh": "關於這件事",
+          "ex": "Es geht darum, dass die Lieferung zu spät angekommen ist.",
+          "exSrc": "notes",
+          "exZh": "問題在於貨物太晚到了。"
+        },
+        {
+          "zh": "關於那個（不搭配 gehen）"
+        },
+        {
+          "zh": "為了那個"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sp-dialog-0010",
+      "kind": "collocation",
+      "q": "Welchen Schritt sollten wir zuerst in ___ nehmen?",
+      "opts": [
+        "Angriff",
+        "Anspruch",
+        "Anlauf"
+      ],
+      "ans": 0,
+      "why": "「etwas in Angriff nehmen」= 著手處理某事；注意別與 in Anspruch nehmen（使用、佔用）混淆。",
+      "gloss": [
+        {
+          "zh": "著手",
+          "ex": "Welchen Schritt sollten wir zuerst in Angriff nehmen?",
+          "exSrc": "notes",
+          "exZh": "我們應該先著手哪一步？"
+        },
+        {
+          "zh": "要求（in Anspruch nehmen = 利用）"
+        },
+        {
+          "zh": "助跑"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sp-dialog-0011",
+      "kind": "collocation",
+      "q": "Soll ich eine Beschwerde per E-Mail ___?",
+      "opts": [
+        "verfassen",
+        "verfahren",
+        "verlassen"
+      ],
+      "ans": 0,
+      "why": "eine Beschwerde verfassen = 寫投訴信；verfassen 偏正式的「撰寫」。",
+      "gloss": [
+        {
+          "zh": "撰寫",
+          "ex": "Soll ich eine Beschwerde per E-Mail verfassen?",
+          "exSrc": "notes",
+          "exZh": "要我用電子郵件寫一封投訴信嗎？"
+        },
+        {
+          "zh": "（sich verfahren）迷路；procedure"
+        },
+        {
+          "zh": "離開"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sp-dialog-0012",
+      "kind": "collocation",
+      "q": "Ich würde vorschlagen, zunächst Kontakt mit dem Anbieter ___.",
+      "opts": [
+        "aufzunehmen",
+        "aufzubauen",
+        "aufzugeben"
+      ],
+      "ans": 0,
+      "why": "Kontakt aufnehmen (mit jdm.) = 與某人取得聯繫；zu-Infinitiv：aufzunehmen。",
+      "gloss": [
+        {
+          "zh": "建立聯繫（aufnehmen）",
+          "ex": "Ich würde vorschlagen, zunächst Kontakt mit dem Anbieter aufzunehmen.",
+          "exSrc": "notes",
+          "exZh": "我建議先與供應商取得聯繫。"
+        },
+        {
+          "zh": "建造、建立（不搭配 Kontakt 的固定說法）"
+        },
+        {
+          "zh": "放棄"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sp-dialog-0013",
+      "kind": "collocation",
+      "q": "Anschließend könnten wir ein Gespräch ___, um die Situation gemeinsam zu klären.",
+      "opts": [
+        "durchführen",
+        "durchsetzen",
+        "durchlaufen"
+      ],
+      "ans": 0,
+      "why": "ein Gespräch durchführen = 進行會談（正式）；對照 durchsetzen = 貫徹。",
+      "gloss": [
+        {
+          "zh": "進行、實施",
+          "ex": "Anschließend könnten wir ein Gespräch durchführen, um die Situation gemeinsam zu klären.",
+          "exSrc": "notes",
+          "exZh": "接著我們可以進行一次會談，一起釐清情況。"
+        },
+        {
+          "zh": "貫徹、強行實現"
+        },
+        {
+          "zh": "走過、經歷"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sp-dialog-0014",
+      "kind": "vocab",
+      "q": "Was sollen wir in dem Gespräch von ihm ___?",
+      "opts": [
+        "fordern",
+        "fördern",
+        "füllen"
+      ],
+      "ans": 0,
+      "why": "fordern = 要求（強硬）；fördern = 促進。兩字只差一個 Umlaut 位置，很容易混淆。",
+      "gloss": [
+        {
+          "zh": "要求",
+          "ex": "Was sollen wir in dem Gespräch von ihm fordern?",
+          "exSrc": "notes",
+          "exZh": "我們在會談中要向他要求什麼？"
+        },
+        {
+          "zh": "促進、資助"
+        },
+        {
+          "zh": "填滿"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sp-dialog-0015",
+      "kind": "collocation",
+      "q": "Erstens sollten wir die Ursache ___ und das Problem so schnell wie möglich beheben.",
+      "opts": [
+        "klären",
+        "klagen",
+        "klingen"
+      ],
+      "ans": 0,
+      "why": "die Ursache klären = 釐清原因；klären 也可用於 die Situation klären。",
+      "gloss": [
+        {
+          "zh": "釐清",
+          "ex": "Erstens sollten wir die Ursache klären und das Problem so schnell wie möglich beheben.",
+          "exSrc": "notes",
+          "exZh": "第一，我們應該釐清原因，並盡快排除問題。"
+        },
+        {
+          "zh": "抱怨、控告"
+        },
+        {
+          "zh": "聽起來"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sp-dialog-0016",
+      "kind": "collocation",
+      "q": "Erstens sollten wir die Ursache klären und das Problem so schnell wie möglich ___.",
+      "opts": [
+        "beheben",
+        "behalten",
+        "behandeln"
+      ],
+      "ans": 0,
+      "why": "ein Problem beheben = 排除問題（Fehler/Schaden/Mangel beheben）。behandeln 多指處理主題或治療。",
+      "gloss": [
+        {
+          "zh": "排除、解決",
+          "ex": "Erstens sollten wir die Ursache klären und das Problem so schnell wie möglich beheben.",
+          "exSrc": "notes",
+          "exZh": "第一，我們應該釐清原因並盡快排除問題。"
+        },
+        {
+          "zh": "保留"
+        },
+        {
+          "zh": "處理（議題）、治療"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sp-dialog-0017",
+      "kind": "collocation",
+      "q": "Wäre es sinnvoll, den Vertrag mit der aktuellen Firma zu ___?",
+      "opts": [
+        "kündigen",
+        "kürzen",
+        "kennen"
+      ],
+      "ans": 0,
+      "why": "einen Vertrag kündigen = 終止合約；也可以 den Vertrag auflösen / beenden。",
+      "gloss": [
+        {
+          "zh": "終止（合約）",
+          "ex": "Wäre es sinnvoll, den Vertrag mit der aktuellen Firma zu kündigen?",
+          "exSrc": "notes",
+          "exZh": "與目前的公司終止合約會有意義嗎？"
+        },
+        {
+          "zh": "縮減"
+        },
+        {
+          "zh": "認識"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sp-dialog-0018",
+      "kind": "vocab",
+      "q": "…und einen ___ Anbieter suchen.",
+      "opts": [
+        "alternativen",
+        "alternierenden",
+        "anderthalben"
+      ],
+      "ans": 0,
+      "why": "alternativer Anbieter = 替代供應商；alternativ = 作為替代方案的。",
+      "gloss": [
+        {
+          "zh": "替代的",
+          "ex": "…und einen alternativen Anbieter suchen.",
+          "exSrc": "notes",
+          "exZh": "……並尋找另一家供應商。"
+        },
+        {
+          "zh": "交替的"
+        },
+        {
+          "zh": "一個半的"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sp-dialog-0019",
+      "kind": "connector",
+      "q": "___ sollten wir langfristig in Betracht ziehen, einen zuverlässigeren Anbieter zu finden.",
+      "opts": [
+        "Einerseits",
+        "Zweitens",
+        "Deshalb"
+      ],
+      "ans": 0,
+      "why": "einerseits … andererseits … 是對比兩個論點的標準結構，第一個論點用 einerseits。",
+      "gloss": [
+        {
+          "zh": "一方面",
+          "ex": "Einerseits sollten wir langfristig in Betracht ziehen, einen zuverlässigeren Anbieter zu finden.",
+          "exSrc": "notes",
+          "exZh": "一方面，我們長期應該考慮找一個更可靠的供應商。"
+        },
+        {
+          "zh": "第二（順序，不是對比）"
+        },
+        {
+          "zh": "因此"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sp-dialog-0020",
+      "kind": "connector",
+      "q": "Einerseits sollten wir langfristig einen zuverlässigeren Anbieter finden. ___ erfordert die Suche viel Zeit.",
+      "opts": [
+        "Andererseits",
+        "Außerdem",
+        "Deshalb"
+      ],
+      "ans": 0,
+      "why": "與 einerseits 呼應的是 andererseits（對比）；außerdem 只是補充。",
+      "gloss": [
+        {
+          "zh": "另一方面",
+          "ex": "Einerseits sollten wir langfristig einen zuverlässigeren Anbieter finden. Andererseits erfordert die Suche viel Zeit.",
+          "exSrc": "notes",
+          "exZh": "另一方面，找新供應商需要很多時間。"
+        },
+        {
+          "zh": "此外（補充，不是對比）"
+        },
+        {
+          "zh": "因此"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sp-dialog-0021",
+      "kind": "collocation",
+      "q": "Wir sollten einen zuverlässigeren Anbieter in ___ ziehen.",
+      "opts": [
+        "Betracht",
+        "Betrieb",
+        "Besitz"
+      ],
+      "ans": 0,
+      "why": "in Betracht ziehen = 考慮；固定說法，也可說 in Erwägung ziehen。",
+      "gloss": [
+        {
+          "zh": "考慮",
+          "ex": "Wir sollten einen zuverlässigeren Anbieter in Betracht ziehen.",
+          "exSrc": "notes",
+          "exZh": "我們應該考慮一個更可靠的供應商。"
+        },
+        {
+          "zh": "營運"
+        },
+        {
+          "zh": "持有"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sp-dialog-0022",
+      "kind": "vocab",
+      "q": "Wir wollen einen ___ Anbieter finden.",
+      "opts": [
+        "zuverlässigen",
+        "zuvorkommenden",
+        "zufälligen"
+      ],
+      "ans": 0,
+      "why": "zuverlässig = 可靠；形容供應商、同事、服務。zuvorkommend 是「殷勤有禮」。",
+      "gloss": [
+        {
+          "zh": "可靠的",
+          "ex": "Wir wollen einen zuverlässigen Anbieter finden.",
+          "exSrc": "notes",
+          "exZh": "我們想找一個可靠的供應商。"
+        },
+        {
+          "zh": "殷勤的、周到的"
+        },
+        {
+          "zh": "隨機的、偶然的"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sp-dialog-0023",
+      "kind": "collocation",
+      "q": "Die Suche nach einem neuen Anbieter ___ viel Zeit.",
+      "opts": [
+        "erfordert",
+        "erfolgt",
+        "erfüllt"
+      ],
+      "ans": 0,
+      "why": "etwas erfordert etwas = 某事需要某物（事物當主詞）；比 brauchen 更正式。",
+      "gloss": [
+        {
+          "zh": "需要、要求",
+          "ex": "Die Suche nach einem neuen Anbieter erfordert viel Zeit.",
+          "exSrc": "notes",
+          "exZh": "尋找新供應商需要很多時間。"
+        },
+        {
+          "zh": "進行、發生"
+        },
+        {
+          "zh": "滿足、實現"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sp-dialog-0024",
+      "kind": "collocation",
+      "q": "…, um solche Situationen künftig zu ___.",
+      "opts": [
+        "vermeiden",
+        "vermitteln",
+        "vermieten"
+      ],
+      "ans": 0,
+      "why": "etwas vermeiden = 避免；künftig = 今後、未來（= in Zukunft）。",
+      "gloss": [
+        {
+          "zh": "避免",
+          "ex": "…, um solche Situationen künftig zu vermeiden.",
+          "exSrc": "notes",
+          "exZh": "……以便未來避免這類情況。"
+        },
+        {
+          "zh": "調解、傳達"
+        },
+        {
+          "zh": "出租"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sp-dialog-0025",
+      "kind": "collocation",
+      "q": "Dann können wir die Aufgaben ___.",
+      "opts": [
+        "aufteilen",
+        "aufstellen",
+        "aufgeben"
+      ],
+      "ans": 0,
+      "why": "die Aufgaben aufteilen = 把任務分配（切分）給幾個人；aufteilen 強調「分成幾份」。",
+      "gloss": [
+        {
+          "zh": "分配",
+          "ex": "Dann können wir die Aufgaben aufteilen.",
+          "exSrc": "notes",
+          "exZh": "那我們就來分配任務吧。"
+        },
+        {
+          "zh": "架設、擬定"
+        },
+        {
+          "zh": "放棄、託運"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sp-dialog-0026",
+      "kind": "collocation",
+      "q": "Ich ___ die Suche nach einem neuen Anbieter.",
+      "opts": [
+        "übernehme",
+        "übernachte",
+        "überlege"
+      ],
+      "ans": 0,
+      "why": "etwas übernehmen = 接下（任務）；übernachten 是「過夜」。",
+      "gloss": [
+        {
+          "zh": "負責、接手",
+          "ex": "Ich übernehme die Suche nach einem neuen Anbieter.",
+          "exSrc": "notes",
+          "exZh": "我來負責尋找新的供應商。"
+        },
+        {
+          "zh": "過夜"
+        },
+        {
+          "zh": "考慮"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sp-dialog-0027",
+      "kind": "collocation",
+      "q": "Könntest du dich ___ kümmern, mit dem aktuellen Anbieter Kontakt aufzunehmen?",
+      "opts": [
+        "darum",
+        "davon",
+        "dazu"
+      ],
+      "ans": 0,
+      "why": "sich um etwas kümmern → sich darum kümmern, zu + Inf. …；da(r)+um 預告後面的 zu-Satz。",
+      "gloss": [
+        {
+          "zh": "負責這件事",
+          "ex": "Könntest du dich darum kümmern, mit dem aktuellen Anbieter Kontakt aufzunehmen?",
+          "exSrc": "notes",
+          "exZh": "你可以負責跟目前的供應商聯繫嗎？"
+        },
+        {
+          "zh": "關於那個"
+        },
+        {
+          "zh": "對此"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sp-dialog-0028",
+      "kind": "collocation",
+      "q": "Ich werde dich auf dem ___ halten.",
+      "opts": [
+        "Laufenden",
+        "Weiteren",
+        "Folgenden"
+      ],
+      "ans": 0,
+      "why": "jdn. auf dem Laufenden halten = 讓某人隨時掌握最新進展。",
+      "gloss": [
+        {
+          "zh": "（隨時）知情",
+          "ex": "Ich werde dich auf dem Laufenden halten.",
+          "exSrc": "notes",
+          "exZh": "我會隨時讓你知道進展。"
+        },
+        {
+          "zh": "其他的"
+        },
+        {
+          "zh": "以下的"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sp-dialog-0029",
+      "kind": "redemittel",
+      "q": "Was sollten wir unseren Gästen anbieten, um ihr ___ in uns wiederherzustellen?",
+      "opts": [
+        "Vertrauen",
+        "Vertrag",
+        "Vertreter"
+      ],
+      "ans": 0,
+      "why": "das Vertrauen wiederherstellen = 重建信任；Vertrag（合約）與 Vertrauen（信任）字形相近。",
+      "gloss": [
+        {
+          "zh": "信任",
+          "ex": "Was sollten wir unseren Gästen anbieten, um ihr Vertrauen in uns wiederherzustellen?",
+          "exSrc": "notes",
+          "exZh": "我們要向客人提供什麼，才能重新建立他們對我們的信任？"
+        },
+        {
+          "zh": "合約"
+        },
+        {
+          "zh": "代表"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sp-dialog-0030",
+      "kind": "collocation",
+      "q": "Was sollten wir unseren Gästen anbieten, um ihr Vertrauen in uns ___?",
+      "opts": [
+        "wiederherzustellen",
+        "wiederzugeben",
+        "wiederzusehen"
+      ],
+      "ans": 0,
+      "why": "wiederherstellen = 恢復、重建（Vertrauen / Ordnung / Verbindung）。",
+      "gloss": [
+        {
+          "zh": "重新建立",
+          "ex": "Was sollten wir unseren Gästen anbieten, um ihr Vertrauen in uns wiederherzustellen?",
+          "exSrc": "notes",
+          "exZh": "……才能重新建立他們對我們的信任？"
+        },
+        {
+          "zh": "重現、歸還"
+        },
+        {
+          "zh": "再見面"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sp-dialog-0031",
+      "kind": "grammar",
+      "q": "Ich würde zwei Punkte ___.",
+      "opts": [
+        "ansprechen",
+        "anbieten",
+        "ansehen"
+      ],
+      "ans": 0,
+      "why": "einen Punkt ansprechen = 提出一個重點／議題；用於「Ich würde zwei Punkte ansprechen」的開場。",
+      "gloss": [
+        {
+          "zh": "提出、談到",
+          "ex": "Ich würde zwei Punkte ansprechen.",
+          "exSrc": "notes",
+          "exZh": "我想提出兩個重點。"
+        },
+        {
+          "zh": "提供"
+        },
+        {
+          "zh": "觀看"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sp-dialog-0032",
+      "kind": "grammar",
+      "q": "Als nächsten Punkt möchte ich ___, ob es sinnvoll wäre, den Vertrag zu kündigen.",
+      "opts": [
+        "nachfragen",
+        "nachgeben",
+        "nachlassen"
+      ],
+      "ans": 0,
+      "why": "nachfragen, ob … = 詢問是否……；間接問句 ob 動詞放句尾。",
+      "gloss": [
+        {
+          "zh": "詢問",
+          "ex": "Als nächsten Punkt möchte ich nachfragen, ob es sinnvoll wäre, den Vertrag zu kündigen.",
+          "exSrc": "notes",
+          "exZh": "下一個重點我想問，終止合約是否有意義。"
+        },
+        {
+          "zh": "讓步"
+        },
+        {
+          "zh": "減弱"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sp-dialog-0033",
+      "kind": "translate",
+      "prompt": "德翻中",
+      "q": "konfrontiert sein mit",
+      "opts": [
+        "面臨（某事）",
+        "與…相連",
+        "忙於…"
+      ],
+      "ans": 0,
+      "why": "konfrontiert sein mit = 面臨；開場點題用語。",
+      "gloss": [
+        {
+          "zh": "面臨（某事）"
+        },
+        {
+          "zh": "干擾項：不是這個意思"
+        },
+        {
+          "zh": "干擾項：不是這個意思"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sp-dialog-0034",
+      "kind": "translate",
+      "prompt": "德翻中",
+      "q": "unverzüglich",
+      "opts": [
+        "立刻、毫不延遲",
+        "無法避免地",
+        "不可信地"
+      ],
+      "ans": 0,
+      "why": "unverzüglich = sofort（正式）。",
+      "gloss": [
+        {
+          "zh": "立刻、毫不延遲"
+        },
+        {
+          "zh": "干擾項：不是這個意思"
+        },
+        {
+          "zh": "干擾項：不是這個意思"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sp-dialog-0035",
+      "kind": "translate",
+      "prompt": "德翻中",
+      "q": "schildern",
+      "opts": [
+        "描述、陳述",
+        "切換",
+        "抱怨"
+      ],
+      "ans": 0,
+      "why": "etwas schildern = 描述（經過、情況）。",
+      "gloss": [
+        {
+          "zh": "描述、陳述"
+        },
+        {
+          "zh": "干擾項：不是這個意思"
+        },
+        {
+          "zh": "干擾項：不是這個意思"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sp-dialog-0036",
+      "kind": "translate",
+      "prompt": "德翻中",
+      "q": "in Angriff nehmen",
+      "opts": [
+        "著手處理",
+        "接受邀請",
+        "利用機會"
+      ],
+      "ans": 0,
+      "why": "etwas in Angriff nehmen = 著手做某事。",
+      "gloss": [
+        {
+          "zh": "著手處理"
+        },
+        {
+          "zh": "干擾項：不是這個意思"
+        },
+        {
+          "zh": "干擾項：不是這個意思"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sp-dialog-0037",
+      "kind": "translate",
+      "prompt": "德翻中",
+      "q": "Kontakt aufnehmen",
+      "opts": [
+        "取得聯繫",
+        "保持聯絡",
+        "中斷聯繫"
+      ],
+      "ans": 0,
+      "why": "Kontakt aufnehmen = 開始聯繫；與 Kontakt halten（保持聯絡）不同。",
+      "gloss": [
+        {
+          "zh": "取得聯繫"
+        },
+        {
+          "zh": "干擾項：不是這個意思"
+        },
+        {
+          "zh": "干擾項：不是這個意思"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sp-dialog-0038",
+      "kind": "translate",
+      "prompt": "德翻中",
+      "q": "die Ursache klären",
+      "opts": [
+        "釐清原因",
+        "消除影響",
+        "抱怨原因"
+      ],
+      "ans": 0,
+      "why": "die Ursache klären = 把原因弄清楚。",
+      "gloss": [
+        {
+          "zh": "釐清原因"
+        },
+        {
+          "zh": "干擾項：不是這個意思"
+        },
+        {
+          "zh": "干擾項：不是這個意思"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sp-dialog-0039",
+      "kind": "translate",
+      "prompt": "德翻中",
+      "q": "einen alternativen Anbieter suchen",
+      "opts": [
+        "尋找替代供應商",
+        "更換合約",
+        "比較價格"
+      ],
+      "ans": 0,
+      "why": "alternativer Anbieter = 替代供應商（Anbieter = 提供者、供應商）。",
+      "gloss": [
+        {
+          "zh": "尋找替代供應商"
+        },
+        {
+          "zh": "干擾項：不是這個意思"
+        },
+        {
+          "zh": "干擾項：不是這個意思"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sp-dialog-0040",
+      "kind": "translate",
+      "prompt": "德翻中",
+      "q": "in Betracht ziehen",
+      "opts": [
+        "考慮",
+        "拉近關係",
+        "期待"
+      ],
+      "ans": 0,
+      "why": "in Betracht ziehen = 考慮。",
+      "gloss": [
+        {
+          "zh": "考慮"
+        },
+        {
+          "zh": "干擾項：不是這個意思"
+        },
+        {
+          "zh": "干擾項：不是這個意思"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sp-dialog-0041",
+      "kind": "translate",
+      "prompt": "德翻中",
+      "q": "künftig",
+      "opts": [
+        "今後、未來",
+        "終於",
+        "剛才"
+      ],
+      "ans": 0,
+      "why": "künftig = in Zukunft。",
+      "gloss": [
+        {
+          "zh": "今後、未來"
+        },
+        {
+          "zh": "干擾項：不是這個意思"
+        },
+        {
+          "zh": "干擾項：不是這個意思"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sp-dialog-0042",
+      "kind": "translate",
+      "prompt": "德翻中",
+      "q": "jdn. auf dem Laufenden halten",
+      "opts": [
+        "讓某人隨時知情",
+        "讓某人跑步",
+        "讓某人等待"
+      ],
+      "ans": 0,
+      "why": "auf dem Laufenden halten = 隨時通知進展。",
+      "gloss": [
+        {
+          "zh": "讓某人隨時知情"
+        },
+        {
+          "zh": "干擾項：不是這個意思"
+        },
+        {
+          "zh": "干擾項：不是這個意思"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sp-dialog-0043",
+      "kind": "translate",
+      "prompt": "中翻德",
+      "q": "把任務分配給大家",
+      "opts": [
+        "die Aufgaben aufteilen",
+        "die Aufgaben aufgeben",
+        "die Aufgaben aufstellen"
+      ],
+      "ans": 0,
+      "why": "aufteilen = 分配、分成幾份；aufgeben = 放棄。",
+      "gloss": [
+        {
+          "zh": "die Aufgaben aufteilen"
+        },
+        {
+          "zh": "干擾項：不是這個意思"
+        },
+        {
+          "zh": "干擾項：不是這個意思"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sp-dialog-0044",
+      "kind": "translate",
+      "prompt": "中翻德",
+      "q": "我負責這件事",
+      "opts": [
+        "Ich übernehme das.",
+        "Ich übernachte das.",
+        "Ich überlege das."
+      ],
+      "ans": 0,
+      "why": "übernehmen = 接手、負責。",
+      "gloss": [
+        {
+          "zh": "Ich übernehme das."
+        },
+        {
+          "zh": "干擾項：不是這個意思"
+        },
+        {
+          "zh": "干擾項：不是這個意思"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sp-dialog-0045",
+      "kind": "translate",
+      "prompt": "中翻德",
+      "q": "我很遺憾聽到這件事。",
+      "opts": [
+        "Das ist wirklich bedauerlich.",
+        "Das ist wirklich bedenklich.",
+        "Das ist wirklich erfreulich."
+      ],
+      "ans": 0,
+      "why": "bedauerlich = 令人遺憾；bedenklich 是「令人擔憂」。",
+      "gloss": [
+        {
+          "zh": "Das ist wirklich bedauerlich."
+        },
+        {
+          "zh": "干擾項：不是這個意思"
+        },
+        {
+          "zh": "干擾項：不是這個意思"
+        }
+      ],
+      "added": "2026-11-14"
+    }
+  ]
+}

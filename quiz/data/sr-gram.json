@@ -1,0 +1,2419 @@
+{
+  "topic": "sr-gram",
+  "schema": 1,
+  "questions": [
+    {
+      "id": "sr-gram-0001",
+      "kind": "grammar",
+      "q": "Wenn ich früher davon gewusst ___, ___ ich mich früher beworben.",
+      "opts": [
+        "hätte … hätte",
+        "hatte … hätte",
+        "wäre … hätte"
+      ],
+      "ans": 0,
+      "why": "Konjunktiv II 過去式：hätte／wäre + Partizip II，表示過去未發生的假設，兩個子句都要用 hätte。wissen 搭配 hätte gewusst。職場例句：Wenn ich das gewusst hätte, hätte ich angerufen.",
+      "gloss": [
+        {
+          "zh": "wenn 子句與主句都用 hätte + Partizip II",
+          "ex": "Wenn ich es gewusst hätte, hätte ich mich früher beworben.",
+          "en": "would have … would have",
+          "exZh": "如果我早點知道，我就會早點應徵。",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "第一個 hatte 是直說法過去式，不能與 Konjunktiv II 的 hätte 混用",
+          "ex": "Ich hatte keine Zeit.",
+          "en": "(mixed forms, incorrect)"
+        },
+        {
+          "zh": "wissen 的完成式用 haben，不能用 wäre",
+          "ex": "Wenn er gekommen wäre, hätten wir gesprochen.",
+          "en": "(wrong auxiliary)"
+        }
+      ],
+      "legacy": "C9"
+    },
+    {
+      "id": "sr-gram-0002",
+      "kind": "grammar",
+      "q": "Der Antrag ___ bis Freitag einzureichen.",
+      "opts": [
+        "ist",
+        "lässt",
+        "wird"
+      ],
+      "ans": 0,
+      "why": "ist zu + Infinitiv = 必須被…（Passiv 替代，帶義務意味）。lässt sich + Inf. 是「可以被…」。職場例句：Die Unterlagen sind bis Montag abzugeben.",
+      "gloss": [
+        {
+          "zh": "ist zu + Inf. 必須／可以被…",
+          "ex": "Der Antrag ist bis Freitag einzureichen.",
+          "en": "is",
+          "exZh": "申請必須在週五前提出。",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "sich lassen + Inf. 可以被…（Passiv 替代）",
+          "ex": "Das Problem lässt sich schnell lösen.",
+          "en": "lets, allows",
+          "exZh": "這個問題可以很快解決。",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "werden 用於 Passiv 或 Futur，不接 zu + Inf. 的這種用法",
+          "ex": "Der Antrag wird bis Freitag eingereicht.",
+          "en": "will, becomes",
+          "exZh": "申請會在週五前被提出。",
+          "exSrc": "extra"
+        }
+      ],
+      "legacy": "C10"
+    },
+    {
+      "id": "sr-gram-0003",
+      "kind": "grammar",
+      "q": "Der Termin kam sehr kurzfristig, ___ ich nicht teilnehmen konnte.",
+      "opts": [
+        "sodass",
+        "damit",
+        "obwohl"
+      ],
+      "ans": 0,
+      "why": "sodass = 以致於（結果從句）。damit 是目的，obwohl 是讓步，語意不符。職場例句：Der Zug fiel aus, sodass ich zu spät kam.",
+      "gloss": [
+        {
+          "zh": "以致於（結果從句）",
+          "ex": "Der Termin kam kurzfristig, sodass ich nicht teilnehmen konnte.",
+          "en": "so that (result)",
+          "exZh": "這個預約很臨時，所以我無法參加。",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "為了（目的，主詞不同時用 damit）",
+          "ex": "Bei Reklamationen muss man freundlich bleiben, damit unzufriedene Kunden das Unternehmen nicht verlassen.",
+          "en": "so that",
+          "exZh": "客訴時必須保持友善，才不會讓不滿的客戶離開公司。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "儘管（從句，動詞在句尾）",
+          "ex": "Obwohl ich das Unternehmen verlasse, behalte ich die Zusammenarbeit in guter Erinnerung.",
+          "en": "although",
+          "exZh": "儘管我要離開公司，我仍會記得這段美好的合作。",
+          "exSrc": "notes"
+        }
+      ],
+      "legacy": "C11"
+    },
+    {
+      "id": "sr-gram-0004",
+      "kind": "grammar",
+      "q": "Ich rufe an, ___ einen Termin ___ vereinbaren.",
+      "opts": [
+        "um … zu",
+        "damit … zu",
+        "ohne … zu"
+      ],
+      "ans": 0,
+      "why": "主詞相同、表示目的時用 um … zu + Infinitiv。damit 後面是完整從句，不與 zu 連用。職場例句：Ich schreibe Ihnen, um mich zu bewerben.",
+      "gloss": [
+        {
+          "zh": "為了…（主詞相同的目的）",
+          "ex": "Er ruft an, um einen Termin zu vereinbaren.",
+          "en": "in order to",
+          "exZh": "他打電話是為了約時間。",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "damit 後面是完整從句，不與 zu 連用",
+          "ex": "Er ruft an, damit wir einen Termin vereinbaren.",
+          "en": "so that (cannot take zu)",
+          "exZh": "他打電話，好讓我們約時間。",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "沒有…就…",
+          "ex": "Sie unterschrieb den Vertrag, ohne ihn zu lesen.",
+          "en": "without … -ing",
+          "exZh": "她沒讀合約就簽了名。",
+          "exSrc": "extra"
+        }
+      ],
+      "legacy": "C12"
+    },
+    {
+      "id": "sr-gram-0005",
+      "kind": "translate",
+      "prompt": "中翻德",
+      "q": "我想通知您，我已經成功通過 B2 語言考試。",
+      "opts": [
+        "Ich möchte Sie darüber informieren, dass ich die Sprachprüfung B2 erfolgreich abgelegt habe.",
+        "Ich möchte Sie darüber informieren, dass ich die Sprachprüfung B2 erfolgreich ablegen habe.",
+        "Ich möchte Sie darüber informieren, dass ich habe die Sprachprüfung B2 erfolgreich abgelegt."
+      ],
+      "ans": 0,
+      "why": "informieren über + A. 搭配 dass 子句時用 darüber；dass 子句是從句，動詞（habe）放句尾；完成式要用 Partizip II abgelegt。常見錯誤：dass 子句詞序、把 ablegen 用成不定式。職場例句：Ich möchte Sie darüber informieren, dass sich der Termin verschoben hat.",
+      "gloss": [
+        {
+          "zh": "informieren über → darüber + dass 子句，動詞放句尾；完成式 abgelegt habe",
+          "ex": "Ich möchte Sie darüber informieren, dass sich der Termin verschoben hat.",
+          "en": "I would like to inform you that I have passed the B2 language exam.",
+          "exZh": "我想通知您，約定的時間已經改期。",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "完成式要用 Partizip II abgelegt，不是不定式 ablegen",
+          "note": "正確：… erfolgreich abgelegt habe",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "dass 子句是從句，助動詞 habe 要放句尾",
+          "note": "正確：dass ich … abgelegt habe",
+          "en": "(incorrect word order)"
+        }
+      ],
+      "legacy": "C14"
+    },
+    {
+      "id": "sr-gram-0006",
+      "kind": "grammar",
+      "q": "Je früher wir anfangen, ___ besser können wir den Termin einhalten.",
+      "opts": [
+        "desto",
+        "denn",
+        "sondern"
+      ],
+      "ans": 0,
+      "why": "je … desto + Komparativ = 越…就越…，是雙重連詞，desto 後面動詞緊接第二位。職場例句：Je mehr Erfahrung man hat, desto leichter fällt die Arbeit.",
+      "gloss": [
+        {
+          "zh": "je … desto 越…就越…（desto 後接比較級）",
+          "ex": "Je mehr Erfahrung man hat, desto leichter fällt die Arbeit.",
+          "en": "the … the (comparative)",
+          "exZh": "經驗越多，工作越輕鬆。",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "denn 因為（對等連接詞），不與 je 搭配",
+          "ex": "Eine rasche Antwort wäre wichtig, denn das Pflegezentrum schließt Ende des Jahres.",
+          "en": "because, for",
+          "exZh": "盡快回覆很重要，因為照護中心年底關閉。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "sondern 而是（nicht … sondern），不與 je 搭配",
+          "ex": "Ich interessiere mich nicht nur für EDV, sondern auch für Elektronik.",
+          "en": "but rather",
+          "exZh": "我不只對電腦資料處理有興趣，也對電子學有興趣。",
+          "exSrc": "notes"
+        }
+      ],
+      "legacy": "C21"
+    },
+    {
+      "id": "sr-gram-0007",
+      "kind": "grammar",
+      "q": "Es handelt ___ um einen Fehler in der Rechnung.",
+      "opts": [
+        "sich",
+        "mich",
+        "uns"
+      ],
+      "ans": 0,
+      "why": "es handelt sich um + A. = 涉及、是關於…，固定用法，反身代名詞永遠是 sich。職場例句：Es handelt sich um ein technisches Problem.",
+      "gloss": [
+        {
+          "zh": "es handelt sich um + A. 固定用法（涉及…）",
+          "ex": "Es handelt sich um einen Fehler in der Rechnung.",
+          "en": "itself (es handelt sich um = it is about)",
+          "exZh": "這涉及發票上的一個錯誤。",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "反身代名詞不對；es 是第三人稱，要用 sich",
+          "note": "正確：Es handelt sich um …",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "反身代名詞不對；es 是第三人稱，要用 sich",
+          "note": "正確：Es handelt sich um …",
+          "en": "(incorrect form)"
+        }
+      ],
+      "legacy": "C22"
+    },
+    {
+      "id": "sr-gram-0008",
+      "kind": "grammar",
+      "q": "___ lange zu telefonieren, schreibe ich lieber eine kurze E-Mail.",
+      "opts": [
+        "Anstatt",
+        "Ohne",
+        "Um"
+      ],
+      "ans": 0,
+      "why": "anstatt … zu + Infinitiv = 不…而是…（取代）。ohne … zu 是「沒有…就」，um … zu 是「為了」。職場例句：Anstatt zu warten, rufe ich direkt an.",
+      "gloss": [
+        {
+          "zh": "anstatt … zu + Inf. 不…而是…",
+          "ex": "Anstatt lange zu telefonieren, schreibe ich lieber eine kurze E-Mail.",
+          "en": "instead of",
+          "exZh": "我寧可寫封短信，而不是講很久的電話。",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "ohne … zu + Inf. 沒有…就…，語意不符",
+          "ex": "Sie unterschrieb den Vertrag, ohne ihn zu lesen.",
+          "en": "without",
+          "exZh": "她沒讀合約就簽了名。",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "um … zu + Inf. 為了…，語意不符",
+          "ex": "Er ruft an, um einen Termin zu vereinbaren.",
+          "en": "in order to",
+          "exZh": "他打電話是為了約時間。",
+          "exSrc": "extra"
+        }
+      ],
+      "legacy": "C23"
+    },
+    {
+      "id": "sr-gram-0009",
+      "kind": "grammar",
+      "q": "___ ich im Ausland gearbeitet habe, habe ich viel über andere Kulturen gelernt.",
+      "opts": [
+        "Während",
+        "Obwohl",
+        "Denn"
+      ],
+      "ans": 0,
+      "why": "während = 在…期間（時間從句），動詞放句尾。obwohl 是讓步，denn 是主句連接詞（因為），語意與詞序都不符。職場例句：Während der Besprechung bleibt das Handy aus.",
+      "gloss": [
+        {
+          "zh": "während 在…期間（時間從句）",
+          "ex": "Während ich im Ausland gearbeitet habe, habe ich viel gelernt.",
+          "en": "while, during",
+          "exZh": "在國外工作期間，我學到很多。",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "obwohl 儘管（讓步），語意不符",
+          "ex": "Obwohl wir viel Arbeit haben, bleiben wir ruhig.",
+          "en": "although",
+          "exZh": "儘管工作很多，我們依然保持冷靜。",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "denn 因為（對等連接詞，動詞在第二位），不能放句首當從句",
+          "ex": "Bitte antworten Sie schnell, denn die Frist läuft ab.",
+          "en": "because",
+          "exZh": "請盡快回覆，因為期限快到了。",
+          "exSrc": "extra"
+        }
+      ],
+      "legacy": "C24"
+    },
+    {
+      "id": "sr-gram-0010",
+      "kind": "grammar",
+      "q": "Die ___ Maßnahmen wurden bisher nicht umgesetzt.",
+      "opts": [
+        "angekündigten",
+        "angekündigt",
+        "ankündigenden"
+      ],
+      "ans": 0,
+      "why": "Partizip II 當形容詞放在名詞前要加詞尾：die angekündigten Maßnahmen（已宣布的措施，複數主格加 -en）。angekündigt 沒有詞尾是錯的；ankündigend 是 Partizip I，意思變成「正在宣布的」。職場例句：Die geplanten Änderungen treten im Januar in Kraft.",
+      "gloss": [
+        {
+          "zh": "angekündigt 當形容詞，複數主格加 -en",
+          "ex": "Die angekündigten Maßnahmen wurden bisher nicht umgesetzt.",
+          "en": "announced",
+          "exZh": "已宣布的措施迄今尚未落實。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "沒有加形容詞詞尾；名詞前的 Partizip II 要變格",
+          "note": "正確：die angekündigten Maßnahmen",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "Partizip I（正在宣布的），語意不符",
+          "note": "正確：die angekündigten Maßnahmen",
+          "en": "(incorrect form)"
+        }
+      ],
+      "legacy": "C33"
+    },
+    {
+      "id": "sr-gram-0011",
+      "kind": "grammar",
+      "q": "Wir ___ es sehr bedauerlich, wenn diese Erfahrung Ihr Vertrauen in unseren Service dauerhaft beschädigt hätte.",
+      "opts": [
+        "fänden",
+        "fanden",
+        "finden"
+      ],
+      "ans": 0,
+      "why": "wenn 子句用 Konjunktiv II（hätte beschädigt），主句也用 KII：finden → fänden，表示禮貌、假設的語氣。",
+      "gloss": [
+        {
+          "zh": "Konjunktiv II von finden",
+          "ex": "Wir fänden es sehr bedauerlich, wenn diese Erfahrung Ihr Vertrauen in unseren Service dauerhaft beschädigt hätte.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "Präteritum，不是委婉的虛擬語氣"
+        },
+        {
+          "zh": "Präsens，與 wenn 子句的 hätte 時態／語氣不一致"
+        }
+      ],
+      "hint": "Konjunktiv II",
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0012",
+      "kind": "grammar",
+      "q": "Wir ___ gerne, ob sich das Problem durch eine sofortige Ersatzlieferung lösen ließe, oder ob Sie eine Erstattung bevorzugen würden.",
+      "opts": [
+        "wüssten",
+        "wussten",
+        "wissen"
+      ],
+      "ans": 0,
+      "why": "wissen → wüssten：Wir wüssten gerne, ob … 是客氣詢問對方想法的句型（Konjunktiv II）。",
+      "gloss": [
+        {
+          "zh": "Konjunktiv II von wissen",
+          "ex": "Wir wüssten gerne, ob sich das Problem durch eine sofortige Ersatzlieferung lösen ließe, oder ob Sie eine Erstattung bevorzugen würden.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "Präteritum，不是虛擬語氣"
+        },
+        {
+          "zh": "Präsens，不是 Konjunktiv II"
+        }
+      ],
+      "hint": "Konjunktiv II（客氣詢問）",
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0013",
+      "kind": "grammar",
+      "q": "Wir wüssten gerne, ob sich das Problem durch eine sofortige Ersatzlieferung lösen ___, oder ob Sie eine Erstattung bevorzugen würden.",
+      "opts": [
+        "ließe",
+        "ließen",
+        "lässt"
+      ],
+      "ans": 0,
+      "why": "sich lassen + Infinitiv 的 Konjunktiv II 是 ließe：ob sich das Problem lösen ließe = 問題是否有可能被解決。",
+      "gloss": [
+        {
+          "zh": "Konjunktiv II von lassen",
+          "ex": "Wir wüssten gerne, ob sich das Problem durch eine sofortige Ersatzlieferung lösen ließe, oder ob Sie eine Erstattung bevorzugen würden.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "複數形，與主詞 das Problem 不符"
+        },
+        {
+          "zh": "Präsens，不是 Konjunktiv II"
+        }
+      ],
+      "hint": "Konjunktiv II",
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0014",
+      "kind": "grammar",
+      "q": "Als kurzfristige Maßnahme ___ uns nur, Ihnen ein gleichwertiges Ersatzprodukt umgehend zuzusenden, bis die defekte Einheit repariert ist.",
+      "opts": [
+        "bliebe",
+        "bleibe",
+        "blieb"
+      ],
+      "ans": 0,
+      "why": "bleiben → bliebe：Als Maßnahme bliebe uns nur, … zu + Infinitiv = 我們只能…（假設語氣的委婉說法）。",
+      "gloss": [
+        {
+          "zh": "Konjunktiv II von bleiben",
+          "ex": "Als kurzfristige Maßnahme bliebe uns nur, Ihnen ein gleichwertiges Ersatzprodukt umgehend zuzusenden, bis die defekte Einheit repariert ist.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "Konjunktiv I，不是 Konjunktiv II"
+        },
+        {
+          "zh": "Präteritum，不是虛擬語氣"
+        }
+      ],
+      "hint": "Konjunktiv II",
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0015",
+      "kind": "grammar",
+      "q": "Es ___ letztlich darauf an, ob das Unternehmen diese Maßnahme wirklich für alle Mitarbeitenden gerecht gestaltet.",
+      "opts": [
+        "käme",
+        "kommt",
+        "kam"
+      ],
+      "ans": 0,
+      "why": "Es käme darauf an, ob … = 這要看…（較委婉的假設語氣）；kommen → käme；darauf 與 ankommen auf 搭配。",
+      "gloss": [
+        {
+          "zh": "Konjunktiv II von kommen",
+          "ex": "Es käme letztlich darauf an, ob das Unternehmen diese Maßnahme wirklich für alle Mitarbeitenden gerecht gestaltet.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "Präsens，不是 Konjunktiv II"
+        },
+        {
+          "zh": "Präteritum，不是虛擬語氣"
+        }
+      ],
+      "hint": "Konjunktiv II",
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0016",
+      "kind": "grammar",
+      "q": "Meiner Meinung nach ___ das nur, wenn auch die Mitarbeitenden aktiv in die Planung einbezogen würden.",
+      "opts": [
+        "ginge",
+        "geht",
+        "ging"
+      ],
+      "ans": 0,
+      "why": "wenn 子句用 würden einbezogen（KII 被動），主句也用 KII：gehen → ginge。",
+      "gloss": [
+        {
+          "zh": "Konjunktiv II von gehen",
+          "ex": "Meiner Meinung nach ginge das nur, wenn auch die Mitarbeitenden aktiv in die Planung einbezogen würden.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "Präsens，不是 Konjunktiv II"
+        },
+        {
+          "zh": "Präteritum，不是虛擬語氣"
+        }
+      ],
+      "hint": "Konjunktiv II",
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0017",
+      "kind": "grammar",
+      "q": "Das ___ für viele Kolleginnen und Kollegen fairer aus, wenn die Fitnessstudio-Mitgliedschaft freiwillig wäre.",
+      "opts": [
+        "sähe",
+        "sieht",
+        "sah"
+      ],
+      "ans": 0,
+      "why": "sehen → sähe：Das sähe fairer aus, wenn … wäre. 前後都用 KII，表示與現況相反的假設。",
+      "gloss": [
+        {
+          "zh": "Konjunktiv II von sehen",
+          "ex": "Das sähe für viele Kolleginnen und Kollegen fairer aus, wenn die Fitnessstudio-Mitgliedschaft freiwillig wäre.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "Präsens，不是 Konjunktiv II"
+        },
+        {
+          "zh": "Präteritum，不是虛擬語氣"
+        }
+      ],
+      "hint": "Konjunktiv II",
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0018",
+      "kind": "grammar",
+      "q": "Man ___ eigentlich keine neuen Regelungen, wenn die Kommunikation zwischen Führung und Belegschaft von vornherein transparenter wäre.",
+      "opts": [
+        "brauchte",
+        "braucht",
+        "brauchen"
+      ],
+      "ans": 0,
+      "why": "brauchen 的 Konjunktiv II 形式與 Präteritum 相同（brauchte），這裡搭配 wenn … wäre 表示假設。",
+      "gloss": [
+        {
+          "zh": "Konjunktiv II von brauchen",
+          "ex": "Man brauchte eigentlich keine neuen Regelungen, wenn die Kommunikation zwischen Führung und Belegschaft von vornherein transparenter wäre.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "Präsens，與 wenn … wäre 的 KII 不一致"
+        },
+        {
+          "zh": "複數／不定詞，與主詞 man 不符"
+        }
+      ],
+      "hint": "Konjunktiv II",
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0019",
+      "kind": "grammar",
+      "q": "Zu den Problemen bei der Lieferung kam es dadurch, dass in unserem System ein Fehler aufgetreten ist, der wirkte, als ob die Bestellung nie eingegangen ___.",
+      "opts": [
+        "wäre",
+        "war",
+        "ist"
+      ],
+      "ans": 0,
+      "why": "als ob 後面的比較是非真實的，要用 Konjunktiv II（wäre）；動詞放句尾：als ob die Bestellung nie eingegangen wäre。",
+      "gloss": [
+        {
+          "zh": "als ob + Konjunktiv II",
+          "ex": "Zu den Problemen bei der Lieferung kam es dadurch, dass in unserem System ein Fehler aufgetreten ist, der wirkte, als ob die Bestellung nie eingegangen wäre.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "直說法過去式，als ob 後要用虛擬式"
+        },
+        {
+          "zh": "直說法現在式，als ob 後要用虛擬式"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0020",
+      "kind": "grammar",
+      "q": "Wir verstehen, dass die Situation für Sie so wirkte, als ___ Ihre Beschwerde gar nicht angekommen.",
+      "opts": [
+        "wäre",
+        "ob wäre",
+        "war"
+      ],
+      "ans": 0,
+      "why": "als ob + KII（動詞在句尾）可以改寫成 als + KII（動詞緊接 als）：als wäre Ihre Beschwerde … angekommen。",
+      "gloss": [
+        {
+          "zh": "als + Konjunktiv II（倒裝，省略 ob）",
+          "ex": "Wir verstehen, dass die Situation für Sie so wirkte, als wäre Ihre Beschwerde gar nicht angekommen.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "省略 ob 時動詞要緊接 als，不能再放 ob"
+        },
+        {
+          "zh": "直說法過去式，非真實比較要用 Konjunktiv II"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0021",
+      "kind": "grammar",
+      "q": "Manchmal hat man als Mitarbeitender das Gefühl, als ob solche Entscheidungen über unsere Köpfe hinweg getroffen ___.",
+      "opts": [
+        "würden",
+        "wurden",
+        "worden"
+      ],
+      "ans": 0,
+      "why": "als ob 子句用 Konjunktiv II，被動的 KII = würde + Partizip II + werden 省略 → …getroffen würden（動詞在句尾）。",
+      "gloss": [
+        {
+          "zh": "als ob + Konjunktiv II（被動）",
+          "ex": "Manchmal hat man als Mitarbeitender das Gefühl, als ob solche Entscheidungen über unsere Köpfe hinweg getroffen würden.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "直說法過去式，als ob 後要用虛擬式"
+        },
+        {
+          "zh": "Partizip II，不能當變位動詞"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0022",
+      "kind": "grammar",
+      "q": "Es sieht manchmal aus, ___ die Firma mit solchen Regelungen nur Kosten sparen wollte, ohne wirklich an das Wohlbefinden der Mitarbeitenden zu denken.",
+      "opts": [
+        "als wenn",
+        "als weil",
+        "weil als"
+      ],
+      "ans": 0,
+      "why": "als wenn 與 als ob 同義，都引導非真實比較，後面用 Konjunktiv II，動詞放句尾：als wenn die Firma … sparen wollte。",
+      "gloss": [
+        {
+          "zh": "als wenn = als ob（好像）",
+          "ex": "Es sieht manchmal aus, als wenn die Firma mit solchen Regelungen nur Kosten sparen wollte, ohne wirklich an das Wohlbefinden der Mitarbeitenden zu denken.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "als weil 不是固定連接詞"
+        },
+        {
+          "zh": "weil als 不是固定連接詞"
+        }
+      ],
+      "hint": "「好像是…一樣」",
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0023",
+      "kind": "grammar",
+      "q": "Zu den Mängeln an dem Produkt kam es dadurch, dass die Qualitätskontrolle bei der letzten Produktionscharge nicht ausreichend durchgeführt wurde – was bei regelmäßigen Überprüfungen ___.",
+      "opts": [
+        "hätte verhindert werden können",
+        "hatte verhindert werden können",
+        "wäre verhindert werden können"
+      ],
+      "ans": 0,
+      "why": "KII 過去式 + 情態動詞被動：hätte + Partizip II + werden + Modalverb（Infinitiv）→ hätte verhindert werden können = 本來可以被避免。",
+      "gloss": [
+        {
+          "zh": "Konjunktiv II der Vergangenheit（被動＋情態動詞）",
+          "ex": "Zu den Mängeln an dem Produkt kam es dadurch, dass die Qualitätskontrolle bei der letzten Produktionscharge nicht ausreichend durchgeführt wurde – was bei regelmäßigen Überprüfungen hätte verhindert werden können.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "hatte 是直說法過去完成式，不是虛擬式"
+        },
+        {
+          "zh": "被動式的完成要用 hätte，不是 wäre"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0024",
+      "kind": "grammar",
+      "q": "Wir räumen ein, dass Sie über die Lieferverzögerung frühzeitig ___ – das war ein klares Versäumnis unsererseits.",
+      "opts": [
+        "hätten informiert werden sollen",
+        "hätten informiert sollen werden",
+        "wären informiert werden sollen"
+      ],
+      "ans": 0,
+      "why": "「本來應該被通知」= hätten … informiert werden sollen；情態動詞在 hätten 之後放最後（werden sollen）。",
+      "gloss": [
+        {
+          "zh": "Konjunktiv II der Vergangenheit（被動＋sollen）",
+          "ex": "Wir räumen ein, dass Sie über die Lieferverzögerung frühzeitig hätten informiert werden sollen – das war ein klares Versäumnis unsererseits.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "從屬子句裡 werden 與情態動詞的順序應為 … werden sollen"
+        },
+        {
+          "zh": "情態動詞的完成式助動詞用 haben，不是 sein"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0025",
+      "kind": "grammar",
+      "q": "___ die Bestellung korrekt erfasst worden, wäre es gar nicht erst zu dieser Verzögerung gekommen.",
+      "opts": [
+        "Wäre",
+        "Hätte",
+        "Wurde"
+      ],
+      "ans": 0,
+      "why": "省略 wenn 的條件句，把變位動詞放句首：Wäre die Bestellung korrekt erfasst worden, … = 如果訂單被正確登記的話…；被動完成式（worden）用 sein。",
+      "gloss": [
+        {
+          "zh": "Konjunktiv II der Vergangenheit（省略 wenn 的倒裝）",
+          "ex": "Wäre die Bestellung korrekt erfasst worden, wäre es gar nicht erst zu dieser Verzögerung gekommen.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "被動的完成式 erfasst worden 搭配 sein → wäre，不是 hätte"
+        },
+        {
+          "zh": "直說法過去式，不是假設語氣"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0026",
+      "kind": "grammar",
+      "q": "Eine solche Regelung ___ vorab mit dem Betriebsrat abgestimmt werden müssen.",
+      "opts": [
+        "hätte",
+        "wäre",
+        "wurde"
+      ],
+      "ans": 0,
+      "why": "表示「本應該被…」：hätte + Partizip II + werden müssen；hätte vorab abgestimmt werden müssen。",
+      "gloss": [
+        {
+          "zh": "Konjunktiv II der Vergangenheit（被動＋müssen）",
+          "ex": "Eine solche Regelung hätte vorab mit dem Betriebsrat abgestimmt werden müssen.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "情態動詞的完成式助動詞用 haben，不是 sein"
+        },
+        {
+          "zh": "直說法過去式，缺乏「本應」的語氣"
+        }
+      ],
+      "hint": "「本來應該…」",
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0027",
+      "kind": "grammar",
+      "q": "___ das Jobticket von Anfang an kostenlos eingeführt worden, ohne gleichzeitig Parkgebühren zu erheben, wäre der Widerstand wohl deutlich geringer ausgefallen.",
+      "opts": [
+        "Wäre",
+        "Hätte",
+        "Würde"
+      ],
+      "ans": 0,
+      "why": "被動完成式 eingeführt worden 的助動詞是 sein，KII 為 wäre：Wäre das Jobticket … eingeführt worden, wäre … = 如果當初…",
+      "gloss": [
+        {
+          "zh": "Konjunktiv II der Vergangenheit（省略 wenn 的倒裝）",
+          "ex": "Wäre das Jobticket von Anfang an kostenlos eingeführt worden, ohne gleichzeitig Parkgebühren zu erheben, wäre der Widerstand wohl deutlich geringer ausgefallen.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "被動的完成式 eingeführt worden 搭配 sein → wäre"
+        },
+        {
+          "zh": "würde 後面不能接 eingeführt worden"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0028",
+      "kind": "grammar",
+      "q": "Um das Problem zu beheben, ___ sich die fehlerhafte Ware umgehend durch ein einwandfreies Ersatzprodukt ersetzen.",
+      "opts": [
+        "lässt",
+        "ist",
+        "wird"
+      ],
+      "ans": 0,
+      "why": "Passiv 的替代說法：sich lassen + Infinitiv，意思是「可以被…」：lässt sich … ersetzen = 可以被更換。",
+      "gloss": [
+        {
+          "zh": "sich lassen + Infinitiv = 可以被…",
+          "ex": "Um das Problem zu beheben, lässt sich die fehlerhafte Ware umgehend durch ein einwandfreies Ersatzprodukt ersetzen.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "ist 不能接 sich + 不定詞"
+        },
+        {
+          "zh": "wird 與 sich … ersetzen 搭配不合"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0029",
+      "kind": "grammar",
+      "q": "Um das Problem zu beheben, ___ die ursprüngliche Rechnung zu ignorieren und ausschließlich die korrigierte Version im Anhang zu verwenden.",
+      "opts": [
+        "ist",
+        "wird",
+        "hat"
+      ],
+      "ans": 0,
+      "why": "sein + zu + Infinitiv 表示「必須／可以被…」：Die Rechnung ist zu ignorieren = 這張發票應予忽略。",
+      "gloss": [
+        {
+          "zh": "ist + zu + Infinitiv = 必須被…",
+          "ex": "Um das Problem zu beheben, ist die ursprüngliche Rechnung zu ignorieren und ausschließlich die korrigierte Version im Anhang zu verwenden.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "wird 後面不接 zu + Infinitiv"
+        },
+        {
+          "zh": "hat 在這裡不能表示被動義務"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0030",
+      "kind": "grammar",
+      "q": "Zu den Problemen mit der Lieferzeit kam es dadurch, dass ein Streik beim Logistikdienstleister zu unvorhergesehenen Verzögerungen geführt hat – dies war leider nicht ___.",
+      "opts": [
+        "vermeidbar",
+        "vermeidlich",
+        "vermeidend"
+      ],
+      "ans": 0,
+      "why": "動詞詞幹 + -bar = 可以被…的：vermeiden → vermeidbar；nicht vermeidbar = 無法避免的。",
+      "gloss": [
+        {
+          "zh": "-bar 形容詞 = 可以被…的",
+          "ex": "Zu den Problemen mit der Lieferzeit kam es dadurch, dass ein Streik beim Logistikdienstleister zu unvorhergesehenen Verzögerungen geführt hat – dies war leider nicht vermeidbar.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "不是標準形容詞"
+        },
+        {
+          "zh": "vermeidend 是 Partizip I，語意不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0031",
+      "kind": "grammar",
+      "q": "Viele dieser Konflikte ___ sich durch eine offene Kommunikation von vornherein vermeiden.",
+      "opts": [
+        "ließen",
+        "ließe",
+        "lässt"
+      ],
+      "ans": 0,
+      "why": "主詞 Konflikte 是複數，Konjunktiv II 用 ließen：Viele Konflikte ließen sich vermeiden = 許多衝突是可以避免的。",
+      "gloss": [
+        {
+          "zh": "sich lassen 的 Konjunktiv II（複數）",
+          "ex": "Viele dieser Konflikte ließen sich durch eine offene Kommunikation von vornherein vermeiden.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "單數形，與複數主詞 Konflikte 不符"
+        },
+        {
+          "zh": "Präsens 單數，與主詞 Konflikte 不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0032",
+      "kind": "grammar",
+      "q": "Es ist klar zu sagen: Eine dauerhafte Raumtemperatur von 19 Grad ist ohne medizinische Begründung nicht ___.",
+      "opts": [
+        "durchzusetzen",
+        "durchsetzen",
+        "zu durchsetzen"
+      ],
+      "ans": 0,
+      "why": "可分動詞 + zu：durch|zu|setzen → durchzusetzen；nicht durchzusetzen = 無法被貫徹。",
+      "gloss": [
+        {
+          "zh": "ist nicht + zu + Infinitiv（可分動詞）",
+          "ex": "Es ist klar zu sagen: Eine dauerhafte Raumtemperatur von 19 Grad ist ohne medizinische Begründung nicht durchzusetzen.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "缺少 zu"
+        },
+        {
+          "zh": "可分動詞的 zu 要插在字首和動詞之間"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0033",
+      "kind": "grammar",
+      "q": "Eine tägliche Mehrarbeit von 15 Minuten für die Nutzung des Raucherraums ist für viele schlicht nicht ___ – das ist rechtlich fragwürdig.",
+      "opts": [
+        "zumutbar",
+        "zumutend",
+        "zumutlich"
+      ],
+      "ans": 0,
+      "why": "zumuten → zumutbar = 可被要求的、可接受的；nicht zumutbar = 不合理、無法接受。",
+      "gloss": [
+        {
+          "zh": "-bar 形容詞 = 可被接受的",
+          "ex": "Eine tägliche Mehrarbeit von 15 Minuten für die Nutzung des Raucherraums ist für viele schlicht nicht zumutbar – das ist rechtlich fragwürdig.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "zumutend 不是這個意思的形容詞"
+        },
+        {
+          "zh": "不是標準形容詞"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0034",
+      "kind": "grammar",
+      "q": "Zu den ___ Problemen mit unserem Service kam es dadurch, dass unsere zuständige Mitarbeiterin sich derzeit in Elternzeit befindet und die entsprechenden Vertretungsregelungen noch nicht vollständig greifen.",
+      "opts": [
+        "anhaltenden",
+        "angehaltenen",
+        "anhalten"
+      ],
+      "ans": 0,
+      "why": "Partizip I = 不定詞 + d，表示「正在進行／持續中」：anhalten → anhaltend；在 Dativ 複數名詞前加 -en。",
+      "gloss": [
+        {
+          "zh": "Partizip I 當形容詞 = 持續的",
+          "ex": "Zu den anhaltenden Problemen mit unserem Service kam es dadurch, dass unsere zuständige Mitarbeiterin sich derzeit in Elternzeit befindet und die entsprechenden Vertretungsregelungen noch nicht vollständig greifen.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "Partizip II，意思是「被停止的」"
+        },
+        {
+          "zh": "不定詞，不能直接當形容詞"
+        }
+      ],
+      "hint": "「持續的」問題",
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0035",
+      "kind": "grammar",
+      "q": "Die ___ Unzufriedenheit unter den Mitarbeitenden zeigt deutlich, dass die bestehenden Regelungen dringend überarbeitet werden müssen.",
+      "opts": [
+        "wachsende",
+        "gewachsene",
+        "wachsen"
+      ],
+      "ans": 0,
+      "why": "wachsen → wachsend（進行中、不斷增加）；die wachsende Unzufriedenheit = 日益增長的不滿。",
+      "gloss": [
+        {
+          "zh": "Partizip I 當形容詞 = 日益增長的",
+          "ex": "Die wachsende Unzufriedenheit unter den Mitarbeitenden zeigt deutlich, dass die bestehenden Regelungen dringend überarbeitet werden müssen.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "Partizip II，意思是「已經長成的」"
+        },
+        {
+          "zh": "不定詞，不能直接當形容詞"
+        }
+      ],
+      "hint": "「日益增長的」",
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0036",
+      "kind": "grammar",
+      "q": "Wenn ___ Verbesserungen ausbleiben, schwindet das Vertrauen in die Glaubwürdigkeit der Geschäftsleitung.",
+      "opts": [
+        "versprochene",
+        "versprechende",
+        "versprechen"
+      ],
+      "ans": 0,
+      "why": "Partizip II 表示被動、已完成：versprochene Verbesserungen = 被承諾的改善；Plural Nominativ 無冠詞 → -e。",
+      "gloss": [
+        {
+          "zh": "Partizip II 當形容詞 = 被…的",
+          "ex": "Wenn versprochene Verbesserungen ausbleiben, schwindet das Vertrauen in die Glaubwürdigkeit der Geschäftsleitung.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "Partizip I，語意是「在承諾的」，主動"
+        },
+        {
+          "zh": "不定詞，不能直接當形容詞"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0037",
+      "kind": "grammar",
+      "q": "Wir werden Sie über den genauen Liefertermin informieren, ___ dieser feststeht.",
+      "opts": [
+        "sobald",
+        "während",
+        "obwohl"
+      ],
+      "ans": 0,
+      "why": "sobald 引導時間從句，表示條件一成立就發生；動詞放句尾：sobald dieser feststeht。",
+      "gloss": [
+        {
+          "zh": "sobald = 一…就…",
+          "ex": "Wir werden Sie über den genauen Liefertermin informieren, sobald dieser feststeht.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "während 表示同時／對比，不表示「一旦」"
+        },
+        {
+          "zh": "obwohl 是「儘管」，語意不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0038",
+      "kind": "grammar",
+      "q": "___ andere Anbieter bei einem solchen Fehler sofort reagiert hätten, haben wir Sie leider zu lange warten lassen – das bedauern wir sehr.",
+      "opts": [
+        "Während",
+        "Damit",
+        "Nachdem"
+      ],
+      "ans": 0,
+      "why": "während 除了「在…期間」，也可表示對比：Während andere sofort reagiert hätten, haben wir … = 其他業者會立刻反應，我們卻…",
+      "gloss": [
+        {
+          "zh": "während = 反觀、相對於（對比）",
+          "ex": "Während andere Anbieter bei einem solchen Fehler sofort reagiert hätten, haben wir Sie leider zu lange warten lassen – das bedauern wir sehr.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "damit 表示目的，語意不符"
+        },
+        {
+          "zh": "nachdem 表示先後順序，不表示對比"
+        }
+      ],
+      "hint": "Kontrast（對比）",
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0039",
+      "kind": "grammar",
+      "q": "___ wir Ihre Reklamation geprüft hatten, haben wir sofort Maßnahmen eingeleitet und einen alternativen Versanddienstleister beauftragt.",
+      "opts": [
+        "Nachdem",
+        "Bevor",
+        "Obwohl"
+      ],
+      "ans": 0,
+      "why": "nachdem 子句的動作發生在主句之前，所以用 Plusquamperfekt（geprüft hatten），主句用 Perfekt／Präteritum。",
+      "gloss": [
+        {
+          "zh": "nachdem = 在…之後",
+          "ex": "Nachdem wir Ihre Reklamation geprüft hatten, haben wir sofort Maßnahmen eingeleitet und einen alternativen Versanddienstleister beauftragt.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "bevor 是「在…之前」，與 Plusquamperfekt 不合"
+        },
+        {
+          "zh": "obwohl 是「儘管」，語意不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0040",
+      "kind": "grammar",
+      "q": "___ eine offizielle Stellungnahme der Geschäftsleitung vorliegt, sollten alle betroffenen Mitarbeitenden informiert werden.",
+      "opts": [
+        "Sobald",
+        "Obwohl",
+        "Damit"
+      ],
+      "ans": 0,
+      "why": "Sobald … vorliegt, sollten … informiert werden：時間從句放句首，動詞放句尾（vorliegt），主句隨後倒裝（sollten）。",
+      "gloss": [
+        {
+          "zh": "sobald = 一…就…",
+          "ex": "Sobald eine offizielle Stellungnahme der Geschäftsleitung vorliegt, sollten alle betroffenen Mitarbeitenden informiert werden.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "obwohl 是「儘管」，語意不符"
+        },
+        {
+          "zh": "damit 表示目的，語意不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0041",
+      "kind": "grammar",
+      "q": "___ manche Kolleginnen und Kollegen das Fitnessstudio-Angebot begrüßen, sehen andere im Gehaltsabzug eine ungerechtfertigte Einschränkung.",
+      "opts": [
+        "Während",
+        "Nachdem",
+        "Weil"
+      ],
+      "ans": 0,
+      "why": "Während manche … begrüßen, sehen andere … = 有些人…，而其他人…；während 在此表示對比。",
+      "gloss": [
+        {
+          "zh": "während = 反觀（對比）",
+          "ex": "Während manche Kolleginnen und Kollegen das Fitnessstudio-Angebot begrüßen, sehen andere im Gehaltsabzug eine ungerechtfertigte Einschränkung.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "nachdem 表示先後順序，語意不符"
+        },
+        {
+          "zh": "weil 表示原因，語意不符"
+        }
+      ],
+      "hint": "Kontrast（對比）",
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0042",
+      "kind": "grammar",
+      "q": "Nachdem die Firma das Jobticket eingeführt ___, stiegen auch die Parkgebühren – das hatte kaum jemand erwartet.",
+      "opts": [
+        "hatte",
+        "hat",
+        "ist"
+      ],
+      "ans": 0,
+      "why": "Nachdem + Plusquamperfekt（hatte + Partizip II），主句用 Präteritum（stiegen）：先發生的動作用過去完成式。",
+      "gloss": [
+        {
+          "zh": "Plusquamperfekt（nachdem 子句）",
+          "ex": "Nachdem die Firma das Jobticket eingeführt hatte, stiegen auch die Parkgebühren – das hatte kaum jemand erwartet.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "現在完成式，與主句 Präteritum 的時態不一致"
+        },
+        {
+          "zh": "ist 不能搭配 eingeführt hatte 的形式"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0043",
+      "kind": "grammar",
+      "q": "Zu den Problemen bei der Lieferung kam es dadurch, dass beim Verpackungsprozess ein interner Fehler aufgetreten ist, ___ ein Teil der bestellten Waren versehentlich nicht eingepackt wurde.",
+      "opts": [
+        "sodass",
+        "damit",
+        "obwohl"
+      ],
+      "ans": 0,
+      "why": "sodass 表示結果：…出了錯，結果一部分貨物沒有裝；動詞放句尾（eingepackt wurde）。",
+      "gloss": [
+        {
+          "zh": "sodass = 以致於（結果）",
+          "ex": "Zu den Problemen bei der Lieferung kam es dadurch, dass beim Verpackungsprozess ein interner Fehler aufgetreten ist, sodass ein Teil der bestellten Waren versehentlich nicht eingepackt wurde.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "damit 表示目的，不是結果"
+        },
+        {
+          "zh": "obwohl 是「儘管」，語意不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0044",
+      "kind": "grammar",
+      "q": "Zu den Problemen mit dem Catering bei der Konferenz kam es dadurch, dass die Temperaturen an diesem Tag so ungewöhnlich niedrig waren, ___ die Speisen schneller als erwartet abgekühlt sind.",
+      "opts": [
+        "dass",
+        "weil",
+        "ob"
+      ],
+      "ans": 0,
+      "why": "so + 形容詞 + dass 表示結果：so ungewöhnlich niedrig waren, dass … = 低到使得…；dass 子句動詞放句尾。",
+      "gloss": [
+        {
+          "zh": "so … dass = 如此…以致於",
+          "ex": "Zu den Problemen mit dem Catering bei der Konferenz kam es dadurch, dass die Temperaturen an diesem Tag so ungewöhnlich niedrig waren, dass die Speisen schneller als erwartet abgekühlt sind.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "weil 表示原因，語意不符"
+        },
+        {
+          "zh": "ob 是「是否」，語意不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0045",
+      "kind": "grammar",
+      "q": "Die Raumtemperatur wurde auf 19 Grad gesenkt, ___ viele Kolleginnen und Kollegen nicht mehr ausreichend konzentriert arbeiten können.",
+      "opts": [
+        "sodass",
+        "sondern",
+        "bevor"
+      ],
+      "ans": 0,
+      "why": "sodass + 從句，描述前一個動作的結果；動詞放句尾（können）。",
+      "gloss": [
+        {
+          "zh": "sodass = 以致於（結果）",
+          "ex": "Die Raumtemperatur wurde auf 19 Grad gesenkt, sodass viele Kolleginnen und Kollegen nicht mehr ausreichend konzentriert arbeiten können.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "sondern 是並列連接詞，要搭配否定"
+        },
+        {
+          "zh": "bevor 是「在…之前」，語意不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0046",
+      "kind": "grammar",
+      "q": "Der Druck durch die ständige Erreichbarkeit über das Firmenhandy ist so hoch, ___ einige Mitarbeitende bereits über einen Wechsel nachdenken.",
+      "opts": [
+        "dass",
+        "ob",
+        "als"
+      ],
+      "ans": 0,
+      "why": "so hoch, dass … = 高到…；so + 形容詞 + dass 子句，動詞放句尾（nachdenken）。",
+      "gloss": [
+        {
+          "zh": "so … dass = 如此…以致於",
+          "ex": "Der Druck durch die ständige Erreichbarkeit über das Firmenhandy ist so hoch, dass einige Mitarbeitende bereits über einen Wechsel nachdenken.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "ob 是「是否」，語意不符"
+        },
+        {
+          "zh": "als 用於比較，so … als 不表示結果"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0047",
+      "kind": "grammar",
+      "q": "Um das Problem zu beheben, haben wir eine interne Besprechung abgehalten, ___ erfahrene Mitarbeitende der Vertretung die Abläufe detailliert erläutert haben.",
+      "opts": [
+        "indem",
+        "obwohl",
+        "bevor"
+      ],
+      "ans": 0,
+      "why": "indem 引導方式從句：用什麼方法達成 → 開會，由有經驗的同事講解流程；動詞放句尾。",
+      "gloss": [
+        {
+          "zh": "indem = 藉由…（方式）",
+          "ex": "Um das Problem zu beheben, haben wir eine interne Besprechung abgehalten, indem erfahrene Mitarbeitende der Vertretung die Abläufe detailliert erläutert haben.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "obwohl 是「儘管」，語意不符"
+        },
+        {
+          "zh": "bevor 是「在…之前」，語意不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0048",
+      "kind": "grammar",
+      "q": "Zu den Problemen mit der Rechnung kam es ___, dass wir kürzlich ein internes Systemupdate zum Schutz vor Cyberangriffen durchgeführt haben.",
+      "opts": [
+        "dadurch",
+        "dafür",
+        "dazu"
+      ],
+      "ans": 0,
+      "why": "Zu den Problemen kam es dadurch, dass … = 問題是因為…而發生；dadurch, dass 引導造成後果的原因。",
+      "gloss": [
+        {
+          "zh": "dadurch, dass = 因為…（方式／原因）",
+          "ex": "Zu den Problemen mit der Rechnung kam es dadurch, dass wir kürzlich ein internes Systemupdate zum Schutz vor Cyberangriffen durchgeführt haben.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "dafür 不與 kam es 搭配"
+        },
+        {
+          "zh": "kam es dazu, dass 是另一個句型（導致…），不與 Zu den Problemen … kam es 連用"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0049",
+      "kind": "grammar",
+      "q": "___ man die Mitarbeitenden aktiv in Entscheidungsprozesse einbindet, lässt sich die Motivation deutlich steigern.",
+      "opts": [
+        "Indem",
+        "Obwohl",
+        "Damit"
+      ],
+      "ans": 0,
+      "why": "Indem man … einbindet, lässt sich … steigern = 透過讓員工參與，可以提升動力；indem 表達方法或手段。",
+      "gloss": [
+        {
+          "zh": "indem = 藉由…",
+          "ex": "Indem man die Mitarbeitenden aktiv in Entscheidungsprozesse einbindet, lässt sich die Motivation deutlich steigern.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "obwohl 是「儘管」，語意不符"
+        },
+        {
+          "zh": "damit 表示目的，語意不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0050",
+      "kind": "grammar",
+      "q": "___ die Firma das Firmenhandy auch für private Nutzung freigibt, entsteht eine schwer kontrollierbare Grauzone zwischen Arbeit und Freizeit.",
+      "opts": [
+        "Dadurch, dass",
+        "Darum, dass",
+        "Dazu, dass"
+      ],
+      "ans": 0,
+      "why": "Dadurch, dass … entsteht … = 由於…而產生…；dadurch, dass 引導方式／原因，動詞放句尾（freigibt）。",
+      "gloss": [
+        {
+          "zh": "dadurch, dass = 因為…",
+          "ex": "Dadurch, dass die Firma das Firmenhandy auch für private Nutzung freigibt, entsteht eine schwer kontrollierbare Grauzone zwischen Arbeit und Freizeit.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "darum, dass 不是固定連接詞"
+        },
+        {
+          "zh": "dazu, dass 不是固定連接詞"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0051",
+      "kind": "grammar",
+      "q": "Zu den Mängeln an dem Produkt kam es dadurch, dass wir kürzlich auf einen neuen Hersteller umgestiegen sind, ___ unser bisheriger Lieferant die Produktion eingestellt hatte.",
+      "opts": [
+        "weil",
+        "obwohl",
+        "damit"
+      ],
+      "ans": 0,
+      "why": "weil 引導原因從句：換新廠商是因為舊供應商停產；動詞放句尾（eingestellt hatte）。",
+      "gloss": [
+        {
+          "zh": "weil = 因為",
+          "ex": "Zu den Mängeln an dem Produkt kam es dadurch, dass wir kürzlich auf einen neuen Hersteller umgestiegen sind, weil unser bisheriger Lieferant die Produktion eingestellt hatte.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "obwohl 是「儘管」，語意不符"
+        },
+        {
+          "zh": "damit 表示目的，語意不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0052",
+      "kind": "grammar",
+      "q": "___ unsere zuständige Mitarbeiterin sich derzeit in Elternzeit befindet und ihre Vertretung die spezifischen Anforderungen zunächst nicht vollständig erfasst hatte, kam es zu den beschriebenen Problemen.",
+      "opts": [
+        "Da",
+        "Obwohl",
+        "Damit"
+      ],
+      "ans": 0,
+      "why": "Da 放句首，引導已知的原因：Da … zunächst nicht vollständig erfasst hatte, kam es zu … = 因為…，所以才發生…",
+      "gloss": [
+        {
+          "zh": "da = 既然、由於（原因）",
+          "ex": "Da unsere zuständige Mitarbeiterin sich derzeit in Elternzeit befindet und ihre Vertretung die spezifischen Anforderungen zunächst nicht vollständig erfasst hatte, kam es zu den beschriebenen Problemen.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "obwohl 是「儘管」，語意不符"
+        },
+        {
+          "zh": "damit 表示目的，語意不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0053",
+      "kind": "grammar",
+      "q": "Wir entschuldigen uns aufrichtig für die entstandenen Unannehmlichkeiten, ___ dieser Fehler bei sorgfältigerer Kontrolle hätte vermieden werden können.",
+      "opts": [
+        "zumal",
+        "obwohl",
+        "sodass"
+      ],
+      "ans": 0,
+      "why": "zumal 引導補充的理由：道歉，尤其因為這個錯誤本可避免；動詞放句尾（hätte vermieden werden können）。",
+      "gloss": [
+        {
+          "zh": "zumal = 何況、尤其是因為",
+          "ex": "Wir entschuldigen uns aufrichtig für die entstandenen Unannehmlichkeiten, zumal dieser Fehler bei sorgfältigerer Kontrolle hätte vermieden werden können.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "obwohl 是「儘管」，語意不符"
+        },
+        {
+          "zh": "sodass 表示結果，語意不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0054",
+      "kind": "grammar",
+      "q": "Viele Mitarbeitende sind gegen die Regelung, ___ sie keine Möglichkeit hatten, bei der Entscheidung mitzuwirken.",
+      "opts": [
+        "weil",
+        "obwohl",
+        "damit"
+      ],
+      "ans": 0,
+      "why": "Viele sind gegen die Regelung, weil sie keine Möglichkeit hatten … 引導原因；動詞放句尾（hatten）。",
+      "gloss": [
+        {
+          "zh": "weil = 因為",
+          "ex": "Viele Mitarbeitende sind gegen die Regelung, weil sie keine Möglichkeit hatten, bei der Entscheidung mitzuwirken.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "obwohl 是「儘管」，語意不符"
+        },
+        {
+          "zh": "damit 表示目的，語意不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0055",
+      "kind": "grammar",
+      "q": "___ die Maßnahme alle Mitarbeitenden direkt betrifft, wäre eine transparente Kommunikation vorab selbstverständlich gewesen.",
+      "opts": [
+        "Da",
+        "Dass",
+        "Ob"
+      ],
+      "ans": 0,
+      "why": "Da 引導顯而易見的原因，放句首時主句要倒裝：wäre eine … Kommunikation … selbstverständlich gewesen。",
+      "gloss": [
+        {
+          "zh": "da = 既然（原因）",
+          "ex": "Da die Maßnahme alle Mitarbeitenden direkt betrifft, wäre eine transparente Kommunikation vorab selbstverständlich gewesen.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "dass 引導內容，不表示原因"
+        },
+        {
+          "zh": "ob 是「是否」，語意不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0056",
+      "kind": "grammar",
+      "q": "Die Gehaltsabzüge sind besonders schwer zu akzeptieren, ___ das Unternehmen im letzten Quartal Gewinne verzeichnet hat.",
+      "opts": [
+        "zumal",
+        "obwohl",
+        "damit"
+      ],
+      "ans": 0,
+      "why": "zumal 強調「更何況」：薪資扣減很難接受，尤其因為公司上季還有獲利；動詞放句尾（verzeichnet hat）。",
+      "gloss": [
+        {
+          "zh": "zumal = 何況",
+          "ex": "Die Gehaltsabzüge sind besonders schwer zu akzeptieren, zumal das Unternehmen im letzten Quartal Gewinne verzeichnet hat.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "obwohl 是「儘管」，語意不符"
+        },
+        {
+          "zh": "damit 表示目的，語意不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0057",
+      "kind": "grammar",
+      "q": "___ wir unser System kürzlich aktualisiert haben, um solche Fehler zu verhindern, kam es in diesem Fall leider noch einmal zu einem Eingabeproblem.",
+      "opts": [
+        "Obwohl",
+        "Weil",
+        "Damit"
+      ],
+      "ans": 0,
+      "why": "Obwohl … aktualisiert haben, kam es leider noch einmal zu … = 儘管已更新系統，還是又出了問題；obwohl 子句動詞放句尾。",
+      "gloss": [
+        {
+          "zh": "obwohl = 儘管",
+          "ex": "Obwohl wir unser System kürzlich aktualisiert haben, um solche Fehler zu verhindern, kam es in diesem Fall leider noch einmal zu einem Eingabeproblem.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "weil 表示原因，語意不符"
+        },
+        {
+          "zh": "damit 表示目的，語意不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0058",
+      "kind": "grammar",
+      "q": "Wir haben sofort Maßnahmen eingeleitet und eine korrigierte Rechnung erstellt. ___ bitten wir Sie, uns die Gelegenheit zu geben, den Schaden vollständig zu beheben – Ihre Zufriedenheit hat für uns oberste Priorität.",
+      "opts": [
+        "Trotzdem",
+        "Obwohl",
+        "Weil"
+      ],
+      "ans": 0,
+      "why": "Trotzdem 是副詞，佔第一位，後面動詞緊接第二位：Trotzdem bitten wir Sie … = 儘管如此，我們還是請您…",
+      "gloss": [
+        {
+          "zh": "trotzdem = 儘管如此（副詞，動詞第二位）",
+          "ex": "Wir haben sofort Maßnahmen eingeleitet und eine korrigierte Rechnung erstellt. Trotzdem bitten wir Sie, uns die Gelegenheit zu geben, den Schaden vollständig zu beheben – Ihre Zufriedenheit hat für uns oberste Priorität.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "obwohl 是從屬連接詞，動詞要放句尾"
+        },
+        {
+          "zh": "weil 表示原因，語意不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0059",
+      "kind": "grammar",
+      "q": "___ das Ziel der Maßnahme – die Gesundheit der Mitarbeitenden zu fördern – grundsätzlich zu begrüßen ist, halte ich den Gehaltsabzug als Finanzierungsmodell für nicht durchdacht.",
+      "opts": [
+        "Obwohl",
+        "Trotzdem",
+        "Deshalb"
+      ],
+      "ans": 0,
+      "why": "obwohl 是從屬連接詞，動詞放句尾（zu begrüßen ist），主句倒裝（halte ich）。",
+      "gloss": [
+        {
+          "zh": "obwohl = 儘管",
+          "ex": "Obwohl das Ziel der Maßnahme – die Gesundheit der Mitarbeitenden zu fördern – grundsätzlich zu begrüßen ist, halte ich den Gehaltsabzug als Finanzierungsmodell für nicht durchdacht.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "trotzdem 之後動詞要在第二位，這句動詞放句尾"
+        },
+        {
+          "zh": "deshalb 表示因果，語意不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0060",
+      "kind": "grammar",
+      "q": "Das Unternehmen hat uns über die Regelung informiert. ___ fehlte jede Möglichkeit zur Mitsprache oder Rückmeldung – das verstärkt das Gefühl, dass unsere Meinungen keine Rolle spielen.",
+      "opts": [
+        "Trotzdem",
+        "Obwohl",
+        "Weil"
+      ],
+      "ans": 0,
+      "why": "Das Unternehmen hat uns informiert. Trotzdem fehlte … = 儘管如此，仍缺少…；trotzdem 後動詞第二位（fehlte）。",
+      "gloss": [
+        {
+          "zh": "trotzdem = 儘管如此",
+          "ex": "Das Unternehmen hat uns über die Regelung informiert. Trotzdem fehlte jede Möglichkeit zur Mitsprache oder Rückmeldung – das verstärkt das Gefühl, dass unsere Meinungen keine Rolle spielen.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "obwohl 引導從句，動詞要放句尾"
+        },
+        {
+          "zh": "weil 表示原因，語意不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0061",
+      "kind": "grammar",
+      "q": "Um das Problem zu beheben, werden wir umgehend einen Techniker schicken, ___ das mangelhafte Produkt zu ersetzen und sicherzustellen, dass die Arbeiten fachgerecht ausgeführt werden.",
+      "opts": [
+        "um",
+        "damit",
+        "ohne"
+      ],
+      "ans": 0,
+      "why": "主詞相同時，可用 um + … + zu + Infinitiv 表示目的：um das mangelhafte Produkt zu ersetzen。",
+      "gloss": [
+        {
+          "zh": "um … zu = 為了",
+          "ex": "Um das Problem zu beheben, werden wir umgehend einen Techniker schicken, um das mangelhafte Produkt zu ersetzen und sicherzustellen, dass die Arbeiten fachgerecht ausgeführt werden.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "damit 後面不接 zu + Infinitiv"
+        },
+        {
+          "zh": "ohne … zu 表示「沒有…」，語意不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0062",
+      "kind": "grammar",
+      "q": "Wir haben die Rechnung erneut erstellt und senden Ihnen diese mit dieser E-Mail als Anhang zu, ___ Ihnen alle relevanten Unterlagen vorliegen.",
+      "opts": [
+        "damit",
+        "um",
+        "ohne"
+      ],
+      "ans": 0,
+      "why": "目的子句主詞不同時，用 damit + 完整子句（動詞放句尾）：damit Ihnen alle relevanten Unterlagen vorliegen。",
+      "gloss": [
+        {
+          "zh": "damit = 為了（主詞不同）",
+          "ex": "Wir haben die Rechnung erneut erstellt und senden Ihnen diese mit dieser E-Mail als Anhang zu, damit Ihnen alle relevanten Unterlagen vorliegen.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "um … zu 要有 zu + 不定詞，這句有獨立主詞（Ihnen … vorliegen）"
+        },
+        {
+          "zh": "ohne 表示「沒有」，語意不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0063",
+      "kind": "grammar",
+      "q": "___ sofort auf Ihre Anfrage zu reagieren, haben wir Ihnen leider unnötig lange Wartezeiten zugemutet – das bedauern wir sehr.",
+      "opts": [
+        "Anstatt",
+        "Um",
+        "Damit"
+      ],
+      "ans": 0,
+      "why": "Anstatt … zu + Infinitiv = 沒有做…，反而…；主詞與主句相同時使用。",
+      "gloss": [
+        {
+          "zh": "anstatt … zu = 而不是…",
+          "ex": "Anstatt sofort auf Ihre Anfrage zu reagieren, haben wir Ihnen leider unnötig lange Wartezeiten zugemutet – das bedauern wir sehr.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "um … zu 表示目的，語意不符"
+        },
+        {
+          "zh": "damit 表示目的，且後面要有完整子句"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0064",
+      "kind": "grammar",
+      "q": "___ unsere zuständige Mitarbeiterin Sie proaktiv über die Verzögerung informiert hat, mussten Sie selbst mehrfach nachfragen.",
+      "opts": [
+        "Anstatt dass",
+        "Anstatt zu",
+        "Damit"
+      ],
+      "ans": 0,
+      "why": "兩句主詞不同時，用 anstatt dass + 完整子句（動詞放句尾）：Anstatt dass unsere Mitarbeiterin … informiert hat, …",
+      "gloss": [
+        {
+          "zh": "anstatt dass = 而不是（主詞不同）",
+          "ex": "Anstatt dass unsere zuständige Mitarbeiterin Sie proaktiv über die Verzögerung informiert hat, mussten Sie selbst mehrfach nachfragen.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "anstatt … zu 的主詞必須與主句相同，這句的主詞不同"
+        },
+        {
+          "zh": "damit 表示目的，語意不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0065",
+      "kind": "grammar",
+      "q": "Zu den Mängeln an dem Produkt kam es dadurch, dass es offensichtlich versendet wurde, ___ es vorher ausreichend auf Funktionsfähigkeit zu prüfen.",
+      "opts": [
+        "ohne",
+        "um",
+        "damit"
+      ],
+      "ans": 0,
+      "why": "ohne + … + zu + Infinitiv = 沒有先做…（主詞相同時）：ohne es vorher … zu prüfen。",
+      "gloss": [
+        {
+          "zh": "ohne … zu = 沒有…就…",
+          "ex": "Zu den Mängeln an dem Produkt kam es dadurch, dass es offensichtlich versendet wurde, ohne es vorher ausreichend auf Funktionsfähigkeit zu prüfen.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "um … zu 表示目的，語意不符"
+        },
+        {
+          "zh": "damit 表示目的，且後面不接 zu + Infinitiv"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0066",
+      "kind": "grammar",
+      "q": "Die Reparatur wurde abgeschlossen, ___ Sie darüber informiert wurden – das war ein Versäumnis.",
+      "opts": [
+        "ohne dass",
+        "ohne zu",
+        "um dass"
+      ],
+      "ans": 0,
+      "why": "兩句主詞不同時，用 ohne dass + 完整子句（動詞放句尾）：ohne dass Sie darüber informiert wurden。",
+      "gloss": [
+        {
+          "zh": "ohne dass = 沒有…（主詞不同）",
+          "ex": "Die Reparatur wurde abgeschlossen, ohne dass Sie darüber informiert wurden – das war ein Versäumnis.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "ohne … zu 的主詞必須與主句相同，這句的主詞不同"
+        },
+        {
+          "zh": "um dass 不是正確的連接詞"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0067",
+      "kind": "grammar",
+      "q": "Eine solche Maßnahme sollte transparent kommuniziert werden, ___ das Vertrauen der Belegschaft nicht zu beschädigen.",
+      "opts": [
+        "um",
+        "damit",
+        "anstatt"
+      ],
+      "ans": 0,
+      "why": "Eine Maßnahme sollte transparent kommuniziert werden, um das Vertrauen … nicht zu beschädigen = 為了不損害信任。",
+      "gloss": [
+        {
+          "zh": "um … zu = 為了",
+          "ex": "Eine solche Maßnahme sollte transparent kommuniziert werden, um das Vertrauen der Belegschaft nicht zu beschädigen.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "damit 後面不接 zu + Infinitiv"
+        },
+        {
+          "zh": "anstatt … zu 表示「而不是」，語意不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0068",
+      "kind": "grammar",
+      "q": "Es wäre sinnvoll, alle Beteiligten frühzeitig einzubinden, ___ die Regelung auf mehr Akzeptanz stößt.",
+      "opts": [
+        "damit",
+        "um",
+        "ohne"
+      ],
+      "ans": 0,
+      "why": "目的子句主詞不同時用 damit + 完整子句：damit die Regelung auf mehr Akzeptanz stößt（動詞放句尾）。",
+      "gloss": [
+        {
+          "zh": "damit = 為了（主詞不同）",
+          "ex": "Es wäre sinnvoll, alle Beteiligten frühzeitig einzubinden, damit die Regelung auf mehr Akzeptanz stößt.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "um … zu 的主詞需相同，這句有獨立主詞（die Regelung）"
+        },
+        {
+          "zh": "ohne 表示「沒有」，語意不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0069",
+      "kind": "grammar",
+      "q": "___ pauschal Gehalt zu kürzen, hätte man auch andere, weniger einschneidende Wege finden können.",
+      "opts": [
+        "Anstatt",
+        "Um",
+        "Damit"
+      ],
+      "ans": 0,
+      "why": "Anstatt pauschal Gehalt zu kürzen, hätte man … = 與其一刀切地減薪，本可以…",
+      "gloss": [
+        {
+          "zh": "anstatt … zu = 而不是…",
+          "ex": "Anstatt pauschal Gehalt zu kürzen, hätte man auch andere, weniger einschneidende Wege finden können.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "um … zu 表示目的，語意不符"
+        },
+        {
+          "zh": "damit 後面要有完整子句，不接 zu + Infinitiv"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0070",
+      "kind": "grammar",
+      "q": "Die neue Regelung wurde eingeführt, ___ die langfristigen Folgen für die Gesundheit der Mitarbeitenden zu bedenken.",
+      "opts": [
+        "ohne",
+        "um",
+        "damit"
+      ],
+      "ans": 0,
+      "why": "wurde eingeführt, ohne die Folgen zu bedenken = 沒有考慮後果就實施；主詞相同，用 ohne … zu。",
+      "gloss": [
+        {
+          "zh": "ohne … zu = 沒有…就…",
+          "ex": "Die neue Regelung wurde eingeführt, ohne die langfristigen Folgen für die Gesundheit der Mitarbeitenden zu bedenken.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "um … zu 表示目的，語意不符"
+        },
+        {
+          "zh": "damit 表示目的，且後面不接 zu + Infinitiv"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0071",
+      "kind": "grammar",
+      "q": "Um das Problem zu beheben, werden wir die korrekte Ware umgehend versenden und einen Kurier beauftragen, ___ die fehlerhafte Lieferung bei Ihnen abholt.",
+      "opts": [
+        "der",
+        "den",
+        "dem"
+      ],
+      "ans": 0,
+      "why": "關係子句裡 Kurier 做主詞（abholt 的動作者），所以用陽性主格 der；動詞放句尾（abholt）。",
+      "gloss": [
+        {
+          "zh": "關係代名詞 der（陽性主格）",
+          "ex": "Um das Problem zu beheben, werden wir die korrekte Ware umgehend versenden und einen Kurier beauftragen, der die fehlerhafte Lieferung bei Ihnen abholt.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "Akkusativ，這裡 Kurier 是子句主詞"
+        },
+        {
+          "zh": "Dativ，這裡 Kurier 是子句主詞"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0072",
+      "kind": "grammar",
+      "q": "Alles, ___ wir bisher unternommen haben, diente dazu, diesen Fehler so schnell wie möglich zu beheben.",
+      "opts": [
+        "was",
+        "das",
+        "dass"
+      ],
+      "ans": 0,
+      "why": "先行詞是 alles／etwas／nichts／das Beste 時，關係代名詞用 was：Alles, was wir unternommen haben …",
+      "gloss": [
+        {
+          "zh": "Alles, was … = 所有…的事",
+          "ex": "Alles, was wir bisher unternommen haben, diente dazu, diesen Fehler so schnell wie möglich zu beheben.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "das 指具體中性名詞，不能接在 Alles 後面"
+        },
+        {
+          "zh": "dass 是連接詞，不是關係代名詞"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0073",
+      "kind": "grammar",
+      "q": "Wir haben Ihre Beschwerde sofort intern weitergeleitet und Maßnahmen eingeleitet, ___ wir Ihnen hiermit schriftlich bestätigen.",
+      "opts": [
+        "was",
+        "das",
+        "dass"
+      ],
+      "ans": 0,
+      "why": "was 可以指前面整個句子的內容：…Maßnahmen eingeleitet, was wir Ihnen bestätigen = 我們已採取措施，這點我們在此書面確認。",
+      "gloss": [
+        {
+          "zh": "satzwertiges was（指整個主句）",
+          "ex": "Wir haben Ihre Beschwerde sofort intern weitergeleitet und Maßnahmen eingeleitet, was wir Ihnen hiermit schriftlich bestätigen.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "das 只能指單一的中性名詞，這裡指的是整個句子"
+        },
+        {
+          "zh": "dass 是連接詞，不是關係代名詞"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0074",
+      "kind": "grammar",
+      "q": "Es gibt Situationen im Arbeitsalltag, ___ eine klare Regelung Orientierung gibt und Konflikte verhindert.",
+      "opts": [
+        "wo",
+        "was",
+        "wer"
+      ],
+      "ans": 0,
+      "why": "先行詞是地點或情境（Situationen, Fälle）時，可用 wo 引導關係子句：Situationen, wo … = 在…的情況下。",
+      "gloss": [
+        {
+          "zh": "關係副詞 wo（指情境）",
+          "ex": "Es gibt Situationen im Arbeitsalltag, wo eine klare Regelung Orientierung gibt und Konflikte verhindert.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "was 不能指代名詞 Situationen"
+        },
+        {
+          "zh": "wer 是疑問詞，不是關係詞"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0075",
+      "kind": "grammar",
+      "q": "Die Entscheidung wurde ohne Beteiligung der Belegschaft getroffen, ___ viele Kolleginnen und Kollegen verständlicherweise verärgert.",
+      "opts": [
+        "was",
+        "das",
+        "dass"
+      ],
+      "ans": 0,
+      "why": "was 可以指整句的內容：Die Entscheidung wurde ohne Beteiligung getroffen, was viele verärgert = 這讓許多人不高興。",
+      "gloss": [
+        {
+          "zh": "satzwertiges was（指整個主句）",
+          "ex": "Die Entscheidung wurde ohne Beteiligung der Belegschaft getroffen, was viele Kolleginnen und Kollegen verständlicherweise verärgert.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "das 只能指單一的中性名詞，這句 Entscheidung 是陰性"
+        },
+        {
+          "zh": "dass 是連接詞，不是關係代名詞"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0076",
+      "kind": "grammar",
+      "q": "Zu den Problemen mit der Lieferung kam es dadurch, dass ___ die Produktionskette als auch der Versandprozess durch das Systemupdate beeinträchtigt wurden.",
+      "opts": [
+        "sowohl",
+        "entweder",
+        "weder"
+      ],
+      "ans": 0,
+      "why": "sowohl A als auch B = A 和 B 都；兩者都受影響。",
+      "gloss": [
+        {
+          "zh": "sowohl … als auch = 既…又…",
+          "ex": "Zu den Problemen mit der Lieferung kam es dadurch, dass sowohl die Produktionskette als auch der Versandprozess durch das Systemupdate beeinträchtigt wurden.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "entweder 要搭配 oder"
+        },
+        {
+          "zh": "weder 要搭配 noch"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0077",
+      "kind": "grammar",
+      "q": "Um das Problem zu beheben, können wir Ihnen ___ eine vollständige Rückerstattung anbieten oder umgehend ein einwandfreies Ersatzprodukt zusenden.",
+      "opts": [
+        "entweder",
+        "sowohl",
+        "weder"
+      ],
+      "ans": 0,
+      "why": "entweder A oder B = 二選一：退款或補寄。",
+      "gloss": [
+        {
+          "zh": "entweder … oder = 要嘛…要嘛…",
+          "ex": "Um das Problem zu beheben, können wir Ihnen entweder eine vollständige Rückerstattung anbieten oder umgehend ein einwandfreies Ersatzprodukt zusenden.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "sowohl 要搭配 als auch"
+        },
+        {
+          "zh": "weder 要搭配 noch"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0078",
+      "kind": "grammar",
+      "q": "Wir möchten sicherstellen, dass Ihnen ___ zusätzliche Kosten noch weitere Unannehmlichkeiten entstehen.",
+      "opts": [
+        "weder",
+        "entweder",
+        "sowohl"
+      ],
+      "ans": 0,
+      "why": "weder A noch B = A 和 B 都沒有；weder … noch 本身是否定，所以句子不再加 nicht。",
+      "gloss": [
+        {
+          "zh": "weder … noch = 既不…也不…",
+          "ex": "Wir möchten sicherstellen, dass Ihnen weder zusätzliche Kosten noch weitere Unannehmlichkeiten entstehen.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "entweder 要搭配 oder"
+        },
+        {
+          "zh": "sowohl 要搭配 als auch"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0079",
+      "kind": "grammar",
+      "q": "___ können wir die entstandene Verzögerung nicht mehr rückgängig machen, aber wir werden alles daransetzen, den Schaden so gut wie möglich zu beheben.",
+      "opts": [
+        "Zwar",
+        "Weder",
+        "Sowohl"
+      ],
+      "ans": 0,
+      "why": "Zwar … , aber … 表示讓步轉折；Zwar 放句首，動詞緊接第二位（können）。",
+      "gloss": [
+        {
+          "zh": "zwar … aber = 雖然…但是…",
+          "ex": "Zwar können wir die entstandene Verzögerung nicht mehr rückgängig machen, aber wir werden alles daransetzen, den Schaden so gut wie möglich zu beheben.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "weder 要搭配 noch"
+        },
+        {
+          "zh": "sowohl 要搭配 als auch"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0080",
+      "kind": "grammar",
+      "q": "Das Firmenhandy bedeutet nicht nur ständige Erreichbarkeit außerhalb der Arbeitszeit, ___ auch eine erhebliche psychische Belastung.",
+      "opts": [
+        "sondern",
+        "aber",
+        "als"
+      ],
+      "ans": 0,
+      "why": "nicht nur A, sondern auch B = 不但 A，而且 B。",
+      "gloss": [
+        {
+          "zh": "nicht nur … sondern auch",
+          "ex": "Das Firmenhandy bedeutet nicht nur ständige Erreichbarkeit außerhalb der Arbeitszeit, sondern auch eine erhebliche psychische Belastung.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "nicht nur 後面的搭配是 sondern auch，不是 aber"
+        },
+        {
+          "zh": "als 不能搭配 nicht nur"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0081",
+      "kind": "grammar",
+      "q": "Einerseits schätze ich die Intention hinter dem kostenlosen Jobticket, ___ halte ich die gleichzeitige Einführung von Parkgebühren für keine faire Lösung.",
+      "opts": [
+        "andererseits",
+        "einerseits",
+        "sowohl"
+      ],
+      "ans": 0,
+      "why": "einerseits …, andererseits … = 一方面…，另一方面…；常用於比較正反兩面。",
+      "gloss": [
+        {
+          "zh": "einerseits … andererseits",
+          "ex": "Einerseits schätze ich die Intention hinter dem kostenlosen Jobticket, andererseits halte ich die gleichzeitige Einführung von Parkgebühren für keine faire Lösung.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "einerseits 已經出現在前半，後半要用 andererseits"
+        },
+        {
+          "zh": "sowohl 要搭配 als auch"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0082",
+      "kind": "grammar",
+      "q": "Je weniger die Mitarbeitenden in solche Entscheidungen einbezogen werden, ___ größer wird der Widerstand.",
+      "opts": [
+        "desto",
+        "denn",
+        "sondern"
+      ],
+      "ans": 0,
+      "why": "je + 比較級 …, desto + 比較級 … = 越…就越…；je 子句動詞放句尾，desto 後面主句倒裝。",
+      "gloss": [
+        {
+          "zh": "je … desto … = 越…越…",
+          "ex": "Je weniger die Mitarbeitenden in solche Entscheidungen einbezogen werden, desto größer wird der Widerstand.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "denn 是「因為」，語意不符"
+        },
+        {
+          "zh": "sondern 前面必須有否定"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0083",
+      "kind": "grammar",
+      "q": "Bei dem beschriebenen Problem handelt ___ sich um einen technischen Fehler in unserem Abrechnungssystem.",
+      "opts": [
+        "es",
+        "man",
+        "das"
+      ],
+      "ans": 0,
+      "why": "固定句型 es handelt sich um + Akkusativ = 這是關於…；倒裝時 es 仍須保留：handelt es sich um。",
+      "gloss": [
+        {
+          "zh": "es handelt sich um + Akk.",
+          "ex": "Bei dem beschriebenen Problem handelt es sich um einen technischen Fehler in unserem Abrechnungssystem.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "man 不是這個句型的主詞"
+        },
+        {
+          "zh": "das 不是這個句型的主詞"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0084",
+      "kind": "grammar",
+      "q": "Es liegt nun ___ uns, diesen Fehler schnellstmöglich zu korrigieren.",
+      "opts": [
+        "an",
+        "auf",
+        "für"
+      ],
+      "ans": 0,
+      "why": "es liegt an jdm./etw. = 原因在於…／要由…來負責；es liegt an uns, … zu + Infinitiv = 由我們來…",
+      "gloss": [
+        {
+          "zh": "es liegt an + Dat.",
+          "ex": "Es liegt nun an uns, diesen Fehler schnellstmöglich zu korrigieren.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "liegen 不搭配 auf"
+        },
+        {
+          "zh": "liegen 不搭配 für"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0085",
+      "kind": "grammar",
+      "q": "Es ist ___ beachten, dass die ursprüngliche Rechnung ungültig ist.",
+      "opts": [
+        "zu",
+        "zum",
+        "um"
+      ],
+      "ans": 0,
+      "why": "es ist zu beachten, dass … = 必須注意…；sein + zu + Infinitiv 表示被動義務。",
+      "gloss": [
+        {
+          "zh": "es ist zu beachten = 必須注意",
+          "ex": "Es ist zu beachten, dass die ursprüngliche Rechnung ungültig ist.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "zum 是 zu + dem，後面不是名詞"
+        },
+        {
+          "zh": "um 要搭配 zu + Infinitiv 才能表示目的"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0086",
+      "kind": "grammar",
+      "q": "Es ___ fest, dass eine bessere Kommunikation im Vorfeld viele dieser Konflikte hätte verhindern können.",
+      "opts": [
+        "steht",
+        "liegt",
+        "hängt"
+      ],
+      "ans": 0,
+      "why": "feststehen 是可分動詞，這裡 fest 放句尾前：Es steht fest, dass … = 可以肯定的是…",
+      "gloss": [
+        {
+          "zh": "es steht fest, dass … = 可以確定…",
+          "ex": "Es steht fest, dass eine bessere Kommunikation im Vorfeld viele dieser Konflikte hätte verhindern können.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "es liegt 搭配 an，不搭配 fest"
+        },
+        {
+          "zh": "hängen 要搭配 ab"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0087",
+      "kind": "grammar",
+      "q": "Es kommt letztlich ___ an, ob das Unternehmen bereit ist, auf die konkreten Bedürfnisse seiner Mitarbeitenden einzugehen.",
+      "opts": [
+        "darauf",
+        "daran",
+        "dafür"
+      ],
+      "ans": 0,
+      "why": "ankommen auf + Akk. → darauf；Es kommt darauf an, ob … = 這取決於是否…",
+      "gloss": [
+        {
+          "zh": "es kommt darauf an, ob … = 這要看是否…",
+          "ex": "Es kommt letztlich darauf an, ob das Unternehmen bereit ist, auf die konkreten Bedürfnisse seiner Mitarbeitenden einzugehen.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "ankommen 搭配 auf，不是 an"
+        },
+        {
+          "zh": "ankommen 搭配 auf，不是 für"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0088",
+      "kind": "grammar",
+      "q": "Es bleibt ___, ob die angekündigten Maßnahmen tatsächlich umgesetzt werden.",
+      "opts": [
+        "abzuwarten",
+        "abwarten",
+        "zu abwarten"
+      ],
+      "ans": 0,
+      "why": "bleiben + zu + Infinitiv 表示「還有待…」；可分動詞 ab|zu|warten → abzuwarten。",
+      "gloss": [
+        {
+          "zh": "es bleibt abzuwarten, ob … = 還有待觀察",
+          "ex": "Es bleibt abzuwarten, ob die angekündigten Maßnahmen tatsächlich umgesetzt werden.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "缺少 zu"
+        },
+        {
+          "zh": "可分動詞的 zu 要插在中間"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-gram-0089",
+      "kind": "grammar",
+      "q": "Ob ich das Jobticket wirklich nutzen kann, hängt ___ ab, wie gut mein Wohnort an den öffentlichen Nahverkehr angebunden ist.",
+      "opts": [
+        "davon",
+        "dafür",
+        "darauf"
+      ],
+      "ans": 0,
+      "why": "abhängen von + Dat. → davon；Ob ich … nutzen kann, hängt davon ab, wie … = 能不能使用，要看…",
+      "gloss": [
+        {
+          "zh": "hängt davon ab, ob/wie … = 取決於…",
+          "ex": "Ob ich das Jobticket wirklich nutzen kann, hängt davon ab, wie gut mein Wohnort an den öffentlichen Nahverkehr angebunden ist.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "abhängen 搭配 von，不是 für"
+        },
+        {
+          "zh": "abhängen 搭配 von，不是 auf"
+        }
+      ],
+      "added": "2026-11-14"
+    }
+  ]
+}

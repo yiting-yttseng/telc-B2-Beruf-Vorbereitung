@@ -1,0 +1,2120 @@
+{
+  "topic": "ws-verw",
+  "schema": 1,
+  "questions": [
+    {
+      "id": "ws-verw-0001",
+      "kind": "confusable",
+      "q": "Die Firma ___ die Preise.",
+      "opts": [
+        "senkt",
+        "sinkt",
+        "sank"
+      ],
+      "ans": 0,
+      "why": "senken 是及物（有人降低某物）；sinken 是不及物（自己下降）。此句有受詞 die Preise，用 senken。職場例句：Wir senken die Kosten um 10 Prozent.",
+      "gloss": [
+        {
+          "zh": "senken 降低（及物，需受詞）",
+          "ex": "Die Firma senkt die Preise.",
+          "en": "lowers, reduces",
+          "exZh": "公司降低價格。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "sinken 下降（不及物）",
+          "ex": "Der Preis sinkt.",
+          "en": "falls, drops",
+          "exZh": "價格下降。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "sinken 的 Präteritum",
+          "ex": "Im letzten Quartal sank der Umsatz.",
+          "en": "fell (past)",
+          "exZh": "上一季營業額下降。",
+          "exSrc": "extra"
+        }
+      ],
+      "legacy": "D1"
+    },
+    {
+      "id": "ws-verw-0002",
+      "kind": "confusable",
+      "q": "Der Preis ___.",
+      "opts": [
+        "sinkt",
+        "senkt",
+        "senkt sich"
+      ],
+      "ans": 0,
+      "why": "sinken 不接受詞：Der Preis sinkt. 有主動降低的人時才用 senken。職場例句：Die Nachfrage sinkt.",
+      "gloss": [
+        {
+          "zh": "sinken 下降（不及物）",
+          "ex": "Der Preis sinkt.",
+          "en": "falls, drops",
+          "exZh": "價格下降。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "senken 降低（及物，需受詞）",
+          "ex": "Die Firma senkt die Preise.",
+          "en": "lowers, reduces",
+          "exZh": "公司降低價格。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "senken 作反身動詞，語意不同（如：地面下陷）",
+          "ex": "Der Boden senkt sich langsam.",
+          "en": "sinks, goes down (reflexive)",
+          "exZh": "地面慢慢下陷。",
+          "exSrc": "extra"
+        }
+      ],
+      "legacy": "D2"
+    },
+    {
+      "id": "ws-verw-0003",
+      "kind": "confusable",
+      "q": "Ich gehe heute Nachmittag ___.",
+      "opts": [
+        "einkaufen",
+        "kaufen",
+        "verkaufen"
+      ],
+      "ans": 0,
+      "why": "einkaufen gehen = 去買東西（採買）；kaufen 需要具體受詞（etwas kaufen）。職場例句：Ich gehe nach der Arbeit einkaufen.",
+      "gloss": [
+        {
+          "zh": "購物、採買（einkaufen gehen）",
+          "ex": "Ich gehe heute Nachmittag einkaufen.",
+          "en": "to shop",
+          "exZh": "我今天下午去買東西。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "買某樣具體東西，需有受詞",
+          "ex": "Ich kaufe einen neuen Laptop.",
+          "en": "to buy",
+          "exZh": "我買了一台新筆電。",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "賣",
+          "ex": "Wir verkaufen unsere Produkte weltweit.",
+          "en": "to sell",
+          "exZh": "我們把產品賣到全世界。",
+          "exSrc": "extra"
+        }
+      ],
+      "legacy": "D3"
+    },
+    {
+      "id": "ws-verw-0004",
+      "kind": "confusable",
+      "q": "Man kann Vertrauen nicht ___.",
+      "opts": [
+        "erzwingen",
+        "zwingen",
+        "bezwingen"
+      ],
+      "ans": 0,
+      "why": "erzwingen = 強行取得某結果（受詞是事物）；zwingen 的受詞是人（jdn. zwingen, etwas zu tun）。職場例句：Man kann Respekt nicht erzwingen.",
+      "gloss": [
+        {
+          "zh": "強行取得某結果",
+          "ex": "Man kann Vertrauen nicht erzwingen.",
+          "en": "to force (a result)",
+          "exZh": "信任是無法強求的。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "強迫某人做某事（受詞是人）",
+          "ex": "Niemand kann dich zwingen, die Stelle anzunehmen.",
+          "en": "to force (a person)",
+          "exZh": "沒有人能強迫你接受這份工作。",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "制伏、戰勝",
+          "ex": "Er bezwang den Gegner im Finale.",
+          "en": "to defeat, to overcome",
+          "exZh": "他在決賽中擊敗了對手。",
+          "exSrc": "extra"
+        }
+      ],
+      "legacy": "D4"
+    },
+    {
+      "id": "ws-verw-0005",
+      "kind": "confusable",
+      "q": "Für Urlaubsanträge ist die Personalabteilung ___.",
+      "opts": [
+        "zuständig",
+        "zuverlässig",
+        "zufrieden"
+      ],
+      "ans": 0,
+      "why": "zuständig sein für = 職權範圍內負責；zuverlässig 描述人的可靠性；verantwortlich 則帶有承擔後果的意味。職場例句：Wer ist für die IT zuständig?",
+      "gloss": [
+        {
+          "zh": "有權責處理的（職掌範圍）",
+          "ex": "Für Urlaubsanträge ist die Personalabteilung zuständig.",
+          "en": "responsible, in charge",
+          "exZh": "休假申請由人事部負責。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "可靠的（個人特質）",
+          "ex": "Sie ist eine zuverlässige Kollegin.",
+          "en": "reliable",
+          "exZh": "她是一位可靠的同事。",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "滿意的",
+          "ex": "Der Kunde ist mit dem Service zufrieden.",
+          "en": "satisfied",
+          "exZh": "客戶對服務感到滿意。",
+          "exSrc": "extra"
+        }
+      ],
+      "legacy": "D5"
+    },
+    {
+      "id": "ws-verw-0006",
+      "kind": "confusable",
+      "q": "Bitte prüfen Sie die ___ Rechnung.",
+      "opts": [
+        "beigefügte",
+        "beigefügtes",
+        "beigefügter"
+      ],
+      "ans": 0,
+      "why": "beigefügt 當形容詞放在名詞前要加詞尾；die Rechnung 為陰性，所以用 beigefügte。職場例句：Bitte beachten Sie den beigefügten Vertrag.",
+      "gloss": [
+        {
+          "zh": "beigefügt 附上的（作形容詞，加詞尾）",
+          "ex": "Bitte prüfen Sie die beigefügte Rechnung.",
+          "en": "attached (feminine)",
+          "exZh": "請檢查附上的發票。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "中性詞尾（das Dokument）",
+          "ex": "Bitte beachten Sie das beigefügte Dokument.",
+          "en": "attached (neuter)",
+          "exZh": "請留意附上的文件。",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "陽性主格詞尾（der Vertrag），與 die Rechnung 不符",
+          "ex": "Der beigefügte Vertrag ist unterschrieben.",
+          "en": "attached (masculine)",
+          "exZh": "附上的合約已簽署。",
+          "exSrc": "extra"
+        }
+      ],
+      "legacy": "D6"
+    },
+    {
+      "id": "ws-verw-0007",
+      "kind": "confusable",
+      "q": "Die hohe Arbeitsbelastung ___ viele Mitarbeiter.",
+      "opts": [
+        "belastet",
+        "entlastet",
+        "belastbar"
+      ],
+      "ans": 0,
+      "why": "belasten = 使負擔；entlasten = 減輕負擔，意思相反；belastbar 是形容詞（抗壓）。職場例句：Überstunden belasten das Privatleben.",
+      "gloss": [
+        {
+          "zh": "belasten 使負擔、使壓力大",
+          "ex": "Die hohe Arbeitsbelastung belastet viele Mitarbeiter.",
+          "en": "burdens, strains",
+          "exZh": "高工作負荷讓許多員工吃不消。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "entlasten 減輕負擔",
+          "ex": "Die neue Software entlastet das Team.",
+          "en": "relieves",
+          "exZh": "新軟體減輕了團隊的負擔。",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "抗壓的",
+          "ex": "Im Schichtdienst muss man belastbar sein, da auch in Notsituationen ruhiges Handeln gefragt ist.",
+          "en": "resilient, able to cope with stress",
+          "exZh": "輪班工作必須抗壓，因為緊急情況下也需要冷靜行動。",
+          "exSrc": "notes"
+        }
+      ],
+      "legacy": "D7"
+    },
+    {
+      "id": "ws-verw-0008",
+      "kind": "confusable",
+      "q": "Ich muss mich an das deutsche Wetter ___.",
+      "opts": [
+        "gewöhnen",
+        "gewöhnlich",
+        "Gewohnheit"
+      ],
+      "ans": 0,
+      "why": "sich gewöhnen an + A. = 習慣於。gewöhnlich（形容詞）與 Gewohnheit（名詞）屬同一詞族，詞性不同。職場例句：Ich gewöhne mich an den neuen Rhythmus.",
+      "gloss": [
+        {
+          "zh": "sich gewöhnen an + A. 習慣",
+          "ex": "Ich muss mich an das deutsche Wetter gewöhnen.",
+          "en": "to get used to",
+          "exZh": "我得習慣德國的天氣。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "通常的、一般的",
+          "ex": "Gewöhnlich beginnt die Arbeit um acht Uhr.",
+          "en": "usual, ordinary",
+          "exZh": "通常工作八點開始。",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "習慣（名詞）",
+          "ex": "Früh aufzustehen ist für mich eine Gewohnheit.",
+          "en": "habit",
+          "exZh": "早起對我來說是一種習慣。",
+          "exSrc": "extra"
+        }
+      ],
+      "legacy": "D8"
+    },
+    {
+      "id": "ws-verw-0009",
+      "kind": "confusable",
+      "q": "Der Fahrer ist für den Unfall ___, denn er hat die Vorfahrt missachtet.",
+      "opts": [
+        "verantwortlich",
+        "zuständig",
+        "zuverlässig"
+      ],
+      "ans": 0,
+      "why": "verantwortlich sein für = 對後果負責（常帶責任或過錯的意味）；zuständig = 職權範圍內負責，不帶評價；zuverlässig = 可靠。常見錯誤：全部都翻成「負責」而混用。職場例句：Wer ist für den Fehler im Bericht verantwortlich?",
+      "gloss": [
+        {
+          "zh": "對結果負責、有責任（帶承擔後果或過錯的意味）",
+          "ex": "Der Fahrer ist für den Unfall verantwortlich.",
+          "en": "responsible, accountable",
+          "exZh": "駕駛要為這起事故負責。",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "有權責處理的（職掌範圍）",
+          "ex": "Für Urlaubsanträge ist die Personalabteilung zuständig.",
+          "en": "responsible, in charge",
+          "exZh": "休假申請由人事部負責。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "可靠的（個人特質）",
+          "ex": "Sie ist eine zuverlässige Kollegin.",
+          "en": "reliable",
+          "exZh": "她是一位可靠的同事。",
+          "exSrc": "extra"
+        }
+      ],
+      "legacy": "D13"
+    },
+    {
+      "id": "ws-verw-0010",
+      "kind": "confusable",
+      "q": "Die Firma ___ die Preise, deshalb ___ der Umsatz nicht weiter.",
+      "opts": [
+        "senkt … sinkt",
+        "sinkt … senkt",
+        "senkt … senkt"
+      ],
+      "ans": 0,
+      "why": "senken 是及物（有人降低某物，後面要有受詞 die Preise）；sinken 是不及物（自己下降，Umsatz 沒有受詞）。deshalb 後面動詞緊接第二位。職場例句：Die Firma senkt die Preise. / Der Preis sinkt.",
+      "gloss": [
+        {
+          "zh": "senken（及物）＋ sinken（不及物），兩個動詞各自正確",
+          "ex": "Die Firma senkt die Preise, deshalb sinkt der Umsatz nicht weiter.",
+          "en": "lowers … falls",
+          "exZh": "公司降價，所以營業額不會再下滑。",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "第一格 sinkt 不能接受詞 die Preise",
+          "note": "Die Firma senkt die Preise.",
+          "en": "(swapped verbs)"
+        },
+        {
+          "zh": "第二格 senkt 缺少受詞；Umsatz 是自己下降，要用 sinkt",
+          "note": "Der Umsatz sinkt.",
+          "en": "(second verb incorrect)"
+        }
+      ],
+      "legacy": "D14",
+      "added": "2026-10-13"
+    },
+    {
+      "id": "ws-verw-0011",
+      "kind": "confusable",
+      "q": "___ finden Sie die Rechnung für Ihre Bestellung.",
+      "opts": [
+        "Beiliegend",
+        "Beiliegende",
+        "Beiliegendes"
+      ],
+      "ans": 0,
+      "why": "beiliegend 放在句首當副詞用，不加詞尾，後面接倒裝的主要子句（Beiliegend finden Sie …）。beigefügt 則常放在名詞前當形容詞（die beigefügten Unterlagen）。職場例句：Beiliegend erhalten Sie die gewünschten Unterlagen.",
+      "gloss": [
+        {
+          "zh": "隨函附上（句首副詞用法，不加詞尾）",
+          "ex": "Beiliegend finden Sie die gewünschten Unterlagen.",
+          "en": "enclosed, attached",
+          "exZh": "隨函附上您需要的文件。",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "加了詞尾的形式；句首副詞用法不加詞尾",
+          "note": "正確：Beiliegend finden Sie …",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "加了詞尾的形式；句首副詞用法不加詞尾",
+          "note": "正確：Beiliegend finden Sie …",
+          "en": "(incorrect form)"
+        }
+      ],
+      "legacy": "D15"
+    },
+    {
+      "id": "ws-verw-0012",
+      "kind": "confusable",
+      "q": "Sind Sie zurzeit ___?",
+      "hint": "常見於自動回覆信",
+      "opts": [
+        "verreist",
+        "gereist",
+        "reist"
+      ],
+      "ans": 0,
+      "why": "verreist sein = 目前人在外地（出遠門，強調離開平常居住地）。reisen 泛指旅行、移動這件事本身；gereist 是 reisen 的 Partizip II，不用於「人在外地」的狀態。職場例句：Ich bin bis Montag verreist.",
+      "gloss": [
+        {
+          "zh": "verreisen → verreist → ist verreist 出遠門（有始有終的旅程）",
+          "ex": "Sind Sie zurzeit verreist?",
+          "en": "away, travelling (state)",
+          "exZh": "您目前是不是人在外地？（常見於自動回覆信）",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "reisen 的 Partizip II（ist gereist），表示旅行這個動作，不是「人在外地」的狀態",
+          "ex": "Wir sind letztes Jahr durch Asien gereist.",
+          "en": "travelled",
+          "exZh": "我們去年在亞洲各地旅行。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "reisen 的現在式第三人稱，泛指旅行",
+          "ex": "Er reist beruflich sehr viel.",
+          "en": "travels",
+          "exZh": "他因為工作常常到處旅行。",
+          "exSrc": "notes"
+        }
+      ],
+      "legacy": "D25"
+    },
+    {
+      "id": "ws-verw-0013",
+      "kind": "confusable",
+      "q": "Jetzt bin ich daran ___.",
+      "opts": [
+        "gewöhnt",
+        "gewöhnlich",
+        "gewöhnen"
+      ],
+      "ans": 0,
+      "why": "gewöhnen 家族：動詞 gewöhnen、形容詞 gewöhnt／gewöhnlich、名詞 die Gewohnheit，同一字根、詞性不同。 此句應選 gewöhnt：gewöhnt 習慣於……的（an + A. gewöhnt sein）；也是 gewöhnen 的 Partizip II。 其他選項：gewöhnlich：gewöhnlich 平常的、通常；gewöhnen：gewöhnen 使習慣、習慣於（sich an + A. gewöhnen）。",
+      "gloss": [
+        {
+          "zh": "gewöhnt 習慣於……的（an + A. gewöhnt sein）；也是 gewöhnen 的 Partizip II",
+          "en": "used to",
+          "ex": "Jetzt bin ich daran gewöhnt.",
+          "exZh": "現在我已經習慣了。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "gewöhnlich 平常的、通常",
+          "en": "usual, normally",
+          "ex": "Das Wetter ist hier gewöhnlich ziemlich kühl.",
+          "exZh": "這裡的天氣通常比較涼。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "gewöhnen 使習慣、習慣於（sich an + A. gewöhnen）",
+          "en": "to get used to",
+          "ex": "Ich muss mich an das deutsche Wetter gewöhnen.",
+          "exZh": "我必須習慣德國的天氣。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-verw-0014",
+      "kind": "confusable",
+      "q": "Das Wetter ist hier ___ ziemlich kühl.",
+      "opts": [
+        "gewöhnlich",
+        "gewöhnt",
+        "Gewohnheit"
+      ],
+      "ans": 0,
+      "why": "gewöhnen 家族：動詞 gewöhnen、形容詞 gewöhnt／gewöhnlich、名詞 die Gewohnheit，同一字根、詞性不同。 此句應選 gewöhnlich：gewöhnlich 平常的、通常。 其他選項：gewöhnt：gewöhnt 習慣於……的（an + A. gewöhnt sein）；也是 gewöhnen 的 Partizip II；Gewohnheit：die Gewohnheit 習慣（名詞）。",
+      "gloss": [
+        {
+          "zh": "gewöhnlich 平常的、通常",
+          "en": "usual, normally",
+          "ex": "Das Wetter ist hier gewöhnlich ziemlich kühl.",
+          "exZh": "這裡的天氣通常比較涼。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "gewöhnt 習慣於……的（an + A. gewöhnt sein）；也是 gewöhnen 的 Partizip II",
+          "en": "used to",
+          "ex": "Jetzt bin ich daran gewöhnt.",
+          "exZh": "現在我已經習慣了。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "die Gewohnheit 習慣（名詞）",
+          "en": "habit",
+          "ex": "Jeden Morgen Kaffee zu trinken ist meine Gewohnheit.",
+          "exZh": "每天早上喝咖啡是我的習慣。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-verw-0015",
+      "kind": "confusable",
+      "q": "Jeden Morgen Kaffee zu trinken ist meine ___.",
+      "opts": [
+        "Gewohnheit",
+        "gewöhnlich",
+        "gewöhnt"
+      ],
+      "ans": 0,
+      "why": "gewöhnen 家族：動詞 gewöhnen、形容詞 gewöhnt／gewöhnlich、名詞 die Gewohnheit，同一字根、詞性不同。 此句應選 Gewohnheit：die Gewohnheit 習慣（名詞）。 其他選項：gewöhnlich：gewöhnlich 平常的、通常；gewöhnt：gewöhnt 習慣於……的（an + A. gewöhnt sein）；也是 gewöhnen 的 Partizip II。",
+      "gloss": [
+        {
+          "zh": "die Gewohnheit 習慣（名詞）",
+          "en": "habit",
+          "ex": "Jeden Morgen Kaffee zu trinken ist meine Gewohnheit.",
+          "exZh": "每天早上喝咖啡是我的習慣。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "gewöhnlich 平常的、通常",
+          "en": "usual, normally",
+          "ex": "Das Wetter ist hier gewöhnlich ziemlich kühl.",
+          "exZh": "這裡的天氣通常比較涼。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "gewöhnt 習慣於……的（an + A. gewöhnt sein）；也是 gewöhnen 的 Partizip II",
+          "en": "used to",
+          "ex": "Jetzt bin ich daran gewöhnt.",
+          "exZh": "現在我已經習慣了。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-verw-0016",
+      "kind": "confusable",
+      "q": "Diese Situation ist für alle Beteiligten sehr ___.",
+      "opts": [
+        "belastend",
+        "belastbar",
+        "Belastung"
+      ],
+      "ans": 0,
+      "why": "belasten 家族：belasten（使有壓力）、belastend（令人有壓力）、belastbar（抗壓）、Belastung／Belastbarkeit、überlasten（超負荷）、entlasten（減輕負擔）——前綴改變語意。 此句應選 belastend：belastend 令人有壓力的（形容詞，描述事物）。 其他選項：belastbar：belastbar 抗壓的、能承受負荷的（形容詞，描述人）；Belastung：die Belastung 壓力、負擔、負荷（名詞）。",
+      "gloss": [
+        {
+          "zh": "belastend 令人有壓力的（形容詞，描述事物）",
+          "en": "stressful",
+          "ex": "Diese Situation ist für alle Beteiligten sehr belastend.",
+          "exZh": "這個情況對所有相關人員都很有壓力。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "belastbar 抗壓的、能承受負荷的（形容詞，描述人）",
+          "en": "resilient",
+          "ex": "In diesem Beruf sollte man psychisch belastbar sein.",
+          "exZh": "從事這個職業應該具備良好的心理抗壓能力。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "die Belastung 壓力、負擔、負荷（名詞）",
+          "en": "burden, strain",
+          "ex": "Die Belastung im Außendienst ist wegen der vielen Reisen hoch.",
+          "exZh": "外勤工作因為經常出差，負荷很高。",
+          "exSrc": "extra"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-verw-0017",
+      "kind": "confusable",
+      "q": "In diesem Beruf sollte man psychisch ___ sein.",
+      "opts": [
+        "belastbar",
+        "belastend",
+        "überlastet"
+      ],
+      "ans": 0,
+      "why": "belasten 家族：belasten（使有壓力）、belastend（令人有壓力）、belastbar（抗壓）、Belastung／Belastbarkeit、überlasten（超負荷）、entlasten（減輕負擔）——前綴改變語意。 此句應選 belastbar：belastbar 抗壓的、能承受負荷的（形容詞，描述人）。 其他選項：belastend：belastend 令人有壓力的（形容詞，描述事物）；überlastet：überlastet 超負荷的（形容詞）。",
+      "gloss": [
+        {
+          "zh": "belastbar 抗壓的、能承受負荷的（形容詞，描述人）",
+          "en": "resilient",
+          "ex": "In diesem Beruf sollte man psychisch belastbar sein.",
+          "exZh": "從事這個職業應該具備良好的心理抗壓能力。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "belastend 令人有壓力的（形容詞，描述事物）",
+          "en": "stressful",
+          "ex": "Diese Situation ist für alle Beteiligten sehr belastend.",
+          "exZh": "這個情況對所有相關人員都很有壓力。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "überlastet 超負荷的（形容詞）",
+          "en": "overloaded",
+          "ex": "Das Support-Team ist seit Wochen überlastet.",
+          "exZh": "客服團隊已經超負荷好幾個星期了。",
+          "exSrc": "extra"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-verw-0018",
+      "kind": "confusable",
+      "q": "Wir suchen nach Maßnahmen, um das Team zu ___.",
+      "opts": [
+        "entlasten",
+        "überlasten",
+        "Entlastung"
+      ],
+      "ans": 0,
+      "why": "belasten 家族：belasten（使有壓力）、belastend（令人有壓力）、belastbar（抗壓）、Belastung／Belastbarkeit、überlasten（超負荷）、entlasten（減輕負擔）——前綴改變語意。 此句應選 entlasten：entlasten 減輕負擔（動詞）。 其他選項：überlasten：überlasten 使超負荷（動詞）；Entlastung：die Entlastung 減輕負擔、紓壓（名詞）。",
+      "gloss": [
+        {
+          "zh": "entlasten 減輕負擔（動詞）",
+          "en": "to relieve",
+          "ex": "Wir suchen nach Maßnahmen, um das Team zu entlasten.",
+          "exZh": "我們正在尋找方法減輕團隊負擔。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "überlasten 使超負荷（動詞）",
+          "en": "to overload",
+          "ex": "Der Chef sollte seine Mitarbeiter nicht überlasten.",
+          "exZh": "老闆不應該讓員工超負荷工作。",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "die Entlastung 減輕負擔、紓壓（名詞）",
+          "en": "relief",
+          "ex": "Die neue Software bringt eine spürbare Entlastung für die Buchhaltung.",
+          "exZh": "新軟體為會計部門帶來明顯的減負。",
+          "exSrc": "extra"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-verw-0019",
+      "kind": "confusable",
+      "q": "Der Preis ist ___.",
+      "opts": [
+        "gesunken",
+        "gesenkt",
+        "gesinkt"
+      ],
+      "ans": 0,
+      "why": "sinken 是不及物（自己下降，完成式用 sein：ist gesunken）；senken 是及物（使……下降，需受詞，完成式用 haben：hat gesenkt）。 此句應選 gesunken：sinken 的 Partizip II（完成式用 sein）：ist gesunken。 其他選項：gesenkt：senken 的 Partizip II（完成式用 haben）：hat gesenkt；gesinkt：錯誤形式；sinken 的 Partizip II 是 gesunken。",
+      "gloss": [
+        {
+          "zh": "sinken 的 Partizip II（完成式用 sein）：ist gesunken",
+          "en": "fallen, dropped",
+          "ex": "Der Preis ist gesunken.",
+          "exZh": "價格已經下降了。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "senken 的 Partizip II（完成式用 haben）：hat gesenkt",
+          "en": "lowered",
+          "ex": "Die Firma hat die Preise gesenkt.",
+          "exZh": "公司已經調降了價格。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤形式；sinken 的 Partizip II 是 gesunken",
+          "en": "(incorrect form)",
+          "note": "錯誤形式；sinken 的 Partizip II 是 gesunken"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-verw-0020",
+      "kind": "confusable",
+      "q": "Die Firma hat die Preise ___.",
+      "opts": [
+        "gesenkt",
+        "gesunken",
+        "gesinkt"
+      ],
+      "ans": 0,
+      "why": "sinken 是不及物（自己下降，完成式用 sein：ist gesunken）；senken 是及物（使……下降，需受詞，完成式用 haben：hat gesenkt）。 此句應選 gesenkt：senken 的 Partizip II（完成式用 haben）：hat gesenkt。 其他選項：gesunken：sinken 的 Partizip II（完成式用 sein）：ist gesunken；gesinkt：錯誤形式；sinken 的 Partizip II 是 gesunken。",
+      "gloss": [
+        {
+          "zh": "senken 的 Partizip II（完成式用 haben）：hat gesenkt",
+          "en": "lowered",
+          "ex": "Die Firma hat die Preise gesenkt.",
+          "exZh": "公司已經調降了價格。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "sinken 的 Partizip II（完成式用 sein）：ist gesunken",
+          "en": "fallen, dropped",
+          "ex": "Der Preis ist gesunken.",
+          "exZh": "價格已經下降了。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤形式；sinken 的 Partizip II 是 gesunken",
+          "en": "(incorrect form)",
+          "note": "錯誤形式；sinken 的 Partizip II 是 gesunken"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-verw-0021",
+      "kind": "confusable",
+      "q": "Der Chef ___ die Mitarbeiter zu Überstunden.",
+      "opts": [
+        "zwingt",
+        "erzwingt",
+        "bezwingt"
+      ],
+      "ans": 0,
+      "why": "zwingen 的受詞是人（常搭配 zu + D.）；erzwingen 的受詞是事物或結果；bezwingen 是征服、戰勝。 此句應選 zwingt：zwingen 強迫（受詞是人，常搭配 zu + D.）：zwingt · hat gezwungen。 其他選項：erzwingt：erzwingen 強行促成（現在式第三人稱）；bezwingt：bezwingen 征服、戰勝（現在式第三人稱）。",
+      "gloss": [
+        {
+          "zh": "zwingen 強迫（受詞是人，常搭配 zu + D.）：zwingt · hat gezwungen",
+          "en": "to force",
+          "ex": "Der Chef zwingt die Mitarbeiter zu Überstunden.",
+          "exZh": "老闆強迫員工加班。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "erzwingen 強行促成（現在式第三人稱）",
+          "en": "forces (an outcome)",
+          "ex": "Der Streik erzwingt neue Verhandlungen.",
+          "exZh": "罷工迫使雙方重新談判。",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "bezwingen 征服、戰勝（現在式第三人稱）",
+          "en": "conquers",
+          "ex": "Das Team bezwingt den Konkurrenten im Finale.",
+          "exZh": "團隊在決賽中擊敗了對手。",
+          "exSrc": "extra"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-verw-0022",
+      "kind": "confusable",
+      "q": "Niemand darf zu unbezahlter Mehrarbeit ___ werden.",
+      "opts": [
+        "gezwungen",
+        "erzwungen",
+        "bezwungen"
+      ],
+      "ans": 0,
+      "why": "zwingen 的受詞是人（常搭配 zu + D.）；erzwingen 的受詞是事物或結果；bezwingen 是征服、戰勝。 此句應選 gezwungen：zwingen 的 Partizip II：gezwungen。 其他選項：erzwungen：erzwingen 的 Partizip II：erzwungen（強迫而來的、被強行促成的）；bezwungen：bezwingen 的 Partizip II：bezwungen（被征服的）。",
+      "gloss": [
+        {
+          "zh": "zwingen 的 Partizip II：gezwungen",
+          "en": "forced",
+          "ex": "Niemand darf zu unbezahlter Mehrarbeit gezwungen werden.",
+          "exZh": "任何人都不應被強迫做無薪的額外工作。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "erzwingen 的 Partizip II：erzwungen（強迫而來的、被強行促成的）",
+          "en": "forced (outcome)",
+          "ex": "Die Einigung wurde durch den Druck erzwungen.",
+          "exZh": "這個協議是在壓力下被迫達成的。",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "bezwingen 的 Partizip II：bezwungen（被征服的）",
+          "en": "conquered",
+          "ex": "Der höchste Berg wurde noch nie bezwungen.",
+          "exZh": "這座最高的山從未被征服過。",
+          "exSrc": "extra"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-verw-0023",
+      "kind": "confusable",
+      "q": "Er versucht, eine schnelle Entscheidung zu ___.",
+      "opts": [
+        "erzwingen",
+        "zwingen",
+        "bezwingen"
+      ],
+      "ans": 0,
+      "why": "zwingen 的受詞是人（常搭配 zu + D.）；erzwingen 的受詞是事物或結果；bezwingen 是征服、戰勝。 此句應選 erzwingen：erzwingen 強行促成（受詞是事物或結果，不是人）。 其他選項：zwingen：zwingen 強迫（受詞是人，搭配 zu + D.）；bezwingen：bezwingen 征服、戰勝（對手、山峰、困難）。",
+      "gloss": [
+        {
+          "zh": "erzwingen 強行促成（受詞是事物或結果，不是人）",
+          "en": "to force (an outcome)",
+          "ex": "Er versucht, eine schnelle Entscheidung zu erzwingen.",
+          "exZh": "他試圖強行促成一個快速的決定。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "zwingen 強迫（受詞是人，搭配 zu + D.）",
+          "en": "to force",
+          "ex": "Niemand kann ihn zwingen, früher in Rente zu gehen.",
+          "exZh": "沒有人能強迫他提早退休。",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "bezwingen 征服、戰勝（對手、山峰、困難）",
+          "en": "to conquer",
+          "ex": "Die Bergsteiger bezwingen den Gipfel in drei Tagen.",
+          "exZh": "登山者用三天征服了山頂。",
+          "exSrc": "extra"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-verw-0024",
+      "kind": "confusable",
+      "q": "Die ___ Unterlagen enthalten weitere Informationen zu meiner Qualifikation.",
+      "opts": [
+        "beigefügten",
+        "beigefügte",
+        "beigefügtes"
+      ],
+      "ans": 0,
+      "why": "beigefügt 是 Partizip II，放在名詞前當形容詞要加詞尾（die beigefügte Rechnung／die beigefügten Unterlagen）；beiliegend 常放句首當副詞。 此句應選 beigefügten：beigefügt 附上的（Partizip II，放在名詞前當形容詞；這裡是複數／陽性受格／第三格的詞尾 -en）。 其他選項：beigefügte：beigefügt 附上的（詞尾 -e：用於陰性主格／受格，或中性主格／受格加定冠詞）；beigefügtes：beigefügtes：詞尾 -es 只用於不帶冠詞的中性主格／受格（例如 ein beigefügtes Dokument）。",
+      "gloss": [
+        {
+          "zh": "beigefügt 附上的（Partizip II，放在名詞前當形容詞；這裡是複數／陽性受格／第三格的詞尾 -en）",
+          "en": "enclosed",
+          "ex": "Die beigefügten Unterlagen enthalten weitere Informationen zu meiner Qualifikation.",
+          "exZh": "附上的文件包含更多關於我資格的資訊。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "beigefügt 附上的（詞尾 -e：用於陰性主格／受格，或中性主格／受格加定冠詞）",
+          "en": "enclosed",
+          "ex": "Bitte prüfen Sie die beigefügte Rechnung.",
+          "exZh": "請查看附上的發票。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "beigefügtes：詞尾 -es 只用於不帶冠詞的中性主格／受格（例如 ein beigefügtes Dokument）",
+          "en": "enclosed",
+          "ex": "Ein beigefügtes Dokument enthält die Preisliste.",
+          "exZh": "附上的文件載有價目表。",
+          "exSrc": "extra"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-verw-0025",
+      "kind": "confusable",
+      "q": "Sie ist eine ___ Kollegin, auf die man sich immer verlassen kann.",
+      "opts": [
+        "zuverlässige",
+        "zuständige",
+        "zufriedene"
+      ],
+      "ans": 0,
+      "why": "zuverlässig 是個人特質（可靠）；verantwortlich 是道義／後果責任（為某事負責，搭配 für + A.）；zuständig 是職務分工（歸誰管，搭配 für + A.）。 此句應選 zuverlässige：zuverlässig 可靠的（個人特質；形容人或事物穩定可信）。 其他選項：zuständige：zuständig 負責受理的（職務分工）；zufriedene：zufrieden 滿意的（加詞尾）。",
+      "gloss": [
+        {
+          "zh": "zuverlässig 可靠的（個人特質；形容人或事物穩定可信）",
+          "en": "reliable",
+          "ex": "Sie ist eine zuverlässige Kollegin, auf die man sich immer verlassen kann.",
+          "exZh": "她是一位可靠的同事，總能讓人信賴。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "zuständig 負責受理的（職務分工）",
+          "en": "in charge",
+          "ex": "Bitte wenden Sie sich an die zuständige Abteilung.",
+          "exZh": "請洽負責的部門。",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "zufrieden 滿意的（加詞尾）",
+          "en": "satisfied",
+          "ex": "Wir haben viele zufriedene Kunden.",
+          "exZh": "我們有許多滿意的客戶。",
+          "exSrc": "extra"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-verw-0026",
+      "kind": "confusable",
+      "q": "Pünktlich um acht anzufangen ist für ihn zur ___ geworden.",
+      "opts": [
+        "Gewohnheit",
+        "gewöhnlich",
+        "gewöhnt"
+      ],
+      "ans": 0,
+      "why": "gewöhnen 家族：動詞 gewöhnen、形容詞 gewöhnt／gewöhnlich、名詞 die Gewohnheit，同一字根、詞性不同。 此句應選 Gewohnheit：die Gewohnheit 習慣（名詞）。 其他選項：gewöhnlich：gewöhnlich 平常的、通常；gewöhnt：gewöhnt 習慣於……的（an + A. gewöhnt sein）；也是 gewöhnen 的 Partizip II。",
+      "gloss": [
+        {
+          "zh": "die Gewohnheit 習慣（名詞）",
+          "en": "habit",
+          "ex": "Jeden Morgen Kaffee zu trinken ist meine Gewohnheit.",
+          "exZh": "每天早上喝咖啡是我的習慣。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "gewöhnlich 平常的、通常",
+          "en": "usual, normally",
+          "ex": "Das Wetter ist hier gewöhnlich ziemlich kühl.",
+          "exZh": "這裡的天氣通常比較涼。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "gewöhnt 習慣於……的（an + A. gewöhnt sein）；也是 gewöhnen 的 Partizip II",
+          "en": "used to",
+          "ex": "Jetzt bin ich daran gewöhnt.",
+          "exZh": "現在我已經習慣了。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-verw-0027",
+      "kind": "confusable",
+      "q": "Er ist es nicht ___, so früh aufzustehen.",
+      "opts": [
+        "gewöhnt",
+        "gewöhnlich",
+        "gewöhnen"
+      ],
+      "ans": 0,
+      "why": "gewöhnen 家族：動詞 gewöhnen、形容詞 gewöhnt／gewöhnlich、名詞 die Gewohnheit，同一字根、詞性不同。 此句應選 gewöhnt：gewöhnt 習慣於……的（an + A. gewöhnt sein）；也是 gewöhnen 的 Partizip II。 其他選項：gewöhnlich：gewöhnlich 平常的、通常；gewöhnen：gewöhnen 使習慣、習慣於（sich an + A. gewöhnen）。",
+      "gloss": [
+        {
+          "zh": "gewöhnt 習慣於……的（an + A. gewöhnt sein）；也是 gewöhnen 的 Partizip II",
+          "en": "used to",
+          "ex": "Jetzt bin ich daran gewöhnt.",
+          "exZh": "現在我已經習慣了。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "gewöhnlich 平常的、通常",
+          "en": "usual, normally",
+          "ex": "Das Wetter ist hier gewöhnlich ziemlich kühl.",
+          "exZh": "這裡的天氣通常比較涼。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "gewöhnen 使習慣、習慣於（sich an + A. gewöhnen）",
+          "en": "to get used to",
+          "ex": "Ich muss mich an das deutsche Wetter gewöhnen.",
+          "exZh": "我必須習慣德國的天氣。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-verw-0028",
+      "kind": "confusable",
+      "q": "Die Kunden ___ sich schnell an die neue Bestellseite.",
+      "opts": [
+        "gewöhnen",
+        "gewöhnt",
+        "gewöhnlich"
+      ],
+      "ans": 0,
+      "why": "gewöhnen 家族：動詞 gewöhnen、形容詞 gewöhnt／gewöhnlich、名詞 die Gewohnheit，同一字根、詞性不同。 此句應選 gewöhnen：gewöhnen 使習慣、習慣於（sich an + A. gewöhnen）。 其他選項：gewöhnt：gewöhnt 習慣於……的（an + A. gewöhnt sein）；也是 gewöhnen 的 Partizip II；gewöhnlich：gewöhnlich 平常的、通常。",
+      "gloss": [
+        {
+          "zh": "gewöhnen 使習慣、習慣於（sich an + A. gewöhnen）",
+          "en": "to get used to",
+          "ex": "Ich muss mich an das deutsche Wetter gewöhnen.",
+          "exZh": "我必須習慣德國的天氣。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "gewöhnt 習慣於……的（an + A. gewöhnt sein）；也是 gewöhnen 的 Partizip II",
+          "en": "used to",
+          "ex": "Jetzt bin ich daran gewöhnt.",
+          "exZh": "現在我已經習慣了。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "gewöhnlich 平常的、通常",
+          "en": "usual, normally",
+          "ex": "Das Wetter ist hier gewöhnlich ziemlich kühl.",
+          "exZh": "這裡的天氣通常比較涼。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-verw-0029",
+      "kind": "confusable",
+      "q": "Neue Mitarbeiter brauchen Zeit, um sich an die Abläufe zu ___.",
+      "opts": [
+        "gewöhnen",
+        "gewöhnt",
+        "gewöhnlich"
+      ],
+      "ans": 0,
+      "why": "gewöhnen 家族：動詞 gewöhnen、形容詞 gewöhnt／gewöhnlich、名詞 die Gewohnheit，同一字根、詞性不同。 此句應選 gewöhnen：gewöhnen 使習慣、習慣於（sich an + A. gewöhnen）。 其他選項：gewöhnt：gewöhnt 習慣於……的（an + A. gewöhnt sein）；也是 gewöhnen 的 Partizip II；gewöhnlich：gewöhnlich 平常的、通常。",
+      "gloss": [
+        {
+          "zh": "gewöhnen 使習慣、習慣於（sich an + A. gewöhnen）",
+          "en": "to get used to",
+          "ex": "Ich muss mich an das deutsche Wetter gewöhnen.",
+          "exZh": "我必須習慣德國的天氣。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "gewöhnt 習慣於……的（an + A. gewöhnt sein）；也是 gewöhnen 的 Partizip II",
+          "en": "used to",
+          "ex": "Jetzt bin ich daran gewöhnt.",
+          "exZh": "現在我已經習慣了。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "gewöhnlich 平常的、通常",
+          "en": "usual, normally",
+          "ex": "Das Wetter ist hier gewöhnlich ziemlich kühl.",
+          "exZh": "這裡的天氣通常比較涼。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-verw-0030",
+      "kind": "confusable",
+      "q": "Die ständigen Überstunden ___ das ganze Team.",
+      "opts": [
+        "belasten",
+        "belastend",
+        "belastbar"
+      ],
+      "ans": 0,
+      "why": "belasten 家族：belasten（使有壓力）、belastend（令人有壓力）、belastbar（抗壓）、Belastung／Belastbarkeit、überlasten（超負荷）、entlasten（減輕負擔）——前綴改變語意。 此句應選 belasten：belasten 使有壓力、使負擔（動詞）。 其他選項：belastend：belastend 令人有壓力的（形容詞，描述事物）；belastbar：belastbar 抗壓的、能承受負荷的（形容詞，描述人）。",
+      "gloss": [
+        {
+          "zh": "belasten 使有壓力、使負擔（動詞）",
+          "en": "to burden",
+          "ex": "Die hohe Arbeitsbelastung belastet viele Mitarbeiter.",
+          "exZh": "高工作負荷讓許多員工承受壓力。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "belastend 令人有壓力的（形容詞，描述事物）",
+          "en": "stressful",
+          "ex": "Diese Situation ist für alle Beteiligten sehr belastend.",
+          "exZh": "這個情況對所有相關人員都很有壓力。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "belastbar 抗壓的、能承受負荷的（形容詞，描述人）",
+          "en": "resilient",
+          "ex": "In diesem Beruf sollte man psychisch belastbar sein.",
+          "exZh": "從事這個職業應該具備良好的心理抗壓能力。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-verw-0031",
+      "kind": "confusable",
+      "q": "Im Vorstellungsgespräch wurde nach meiner ___ gefragt.",
+      "opts": [
+        "Belastbarkeit",
+        "belastbar",
+        "überlastet"
+      ],
+      "ans": 0,
+      "why": "belasten 家族：belasten（使有壓力）、belastend（令人有壓力）、belastbar（抗壓）、Belastung／Belastbarkeit、überlasten（超負荷）、entlasten（減輕負擔）——前綴改變語意。 此句應選 Belastbarkeit：die Belastbarkeit 抗壓能力（名詞）。 其他選項：belastbar：belastbar 抗壓的、能承受負荷的（形容詞，描述人）；überlastet：überlastet 超負荷的（形容詞）。",
+      "gloss": [
+        {
+          "zh": "die Belastbarkeit 抗壓能力（名詞）",
+          "en": "resilience",
+          "ex": "Eine hohe Belastbarkeit ist in der Pflege unverzichtbar.",
+          "exZh": "高抗壓能力在護理工作中不可或缺。",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "belastbar 抗壓的、能承受負荷的（形容詞，描述人）",
+          "en": "resilient",
+          "ex": "In diesem Beruf sollte man psychisch belastbar sein.",
+          "exZh": "從事這個職業應該具備良好的心理抗壓能力。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "überlastet 超負荷的（形容詞）",
+          "en": "overloaded",
+          "ex": "Das Support-Team ist seit Wochen überlastet.",
+          "exZh": "客服團隊已經超負荷好幾個星期了。",
+          "exSrc": "extra"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-verw-0032",
+      "kind": "confusable",
+      "q": "Das Support-Team ist seit Wochen ___.",
+      "opts": [
+        "überlastet",
+        "belastbar",
+        "belastend"
+      ],
+      "ans": 0,
+      "why": "belasten 家族：belasten（使有壓力）、belastend（令人有壓力）、belastbar（抗壓）、Belastung／Belastbarkeit、überlasten（超負荷）、entlasten（減輕負擔）——前綴改變語意。 此句應選 überlastet：überlastet 超負荷的（形容詞）。 其他選項：belastbar：belastbar 抗壓的、能承受負荷的（形容詞，描述人）；belastend：belastend 令人有壓力的（形容詞，描述事物）。",
+      "gloss": [
+        {
+          "zh": "überlastet 超負荷的（形容詞）",
+          "en": "overloaded",
+          "ex": "Das Support-Team ist seit Wochen überlastet.",
+          "exZh": "客服團隊已經超負荷好幾個星期了。",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "belastbar 抗壓的、能承受負荷的（形容詞，描述人）",
+          "en": "resilient",
+          "ex": "In diesem Beruf sollte man psychisch belastbar sein.",
+          "exZh": "從事這個職業應該具備良好的心理抗壓能力。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "belastend 令人有壓力的（形容詞，描述事物）",
+          "en": "stressful",
+          "ex": "Diese Situation ist für alle Beteiligten sehr belastend.",
+          "exZh": "這個情況對所有相關人員都很有壓力。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-verw-0033",
+      "kind": "confusable",
+      "q": "Der Chef darf seine Mitarbeiter nicht ___.",
+      "opts": [
+        "überlasten",
+        "überlastet",
+        "Überlastung"
+      ],
+      "ans": 0,
+      "why": "belasten 家族：belasten（使有壓力）、belastend（令人有壓力）、belastbar（抗壓）、Belastung／Belastbarkeit、überlasten（超負荷）、entlasten（減輕負擔）——前綴改變語意。 此句應選 überlasten：überlasten 使超負荷（動詞）。 其他選項：überlastet：überlastet 超負荷的（形容詞）；Überlastung：die Überlastung 超負荷（名詞）。",
+      "gloss": [
+        {
+          "zh": "überlasten 使超負荷（動詞）",
+          "en": "to overload",
+          "ex": "Der Chef sollte seine Mitarbeiter nicht überlasten.",
+          "exZh": "老闆不應該讓員工超負荷工作。",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "überlastet 超負荷的（形容詞）",
+          "en": "overloaded",
+          "ex": "Das Support-Team ist seit Wochen überlastet.",
+          "exZh": "客服團隊已經超負荷好幾個星期了。",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "die Überlastung 超負荷（名詞）",
+          "en": "overload",
+          "ex": "Dauerhafte Überlastung führt oft zu Krankheit.",
+          "exZh": "長期超負荷經常導致生病。",
+          "exSrc": "extra"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-verw-0034",
+      "kind": "confusable",
+      "q": "Die neue Software spart viel Zeit und bringt eine spürbare ___ für die Buchhaltung.",
+      "opts": [
+        "Entlastung",
+        "Belastung",
+        "Belastbarkeit"
+      ],
+      "ans": 0,
+      "why": "belasten 家族：belasten（使有壓力）、belastend（令人有壓力）、belastbar（抗壓）、Belastung／Belastbarkeit、überlasten（超負荷）、entlasten（減輕負擔）——前綴改變語意。 此句應選 Entlastung：die Entlastung 減輕負擔、紓壓（名詞）。 其他選項：Belastung：die Belastung 壓力、負擔、負荷（名詞）；Belastbarkeit：die Belastbarkeit 抗壓能力（名詞）。",
+      "gloss": [
+        {
+          "zh": "die Entlastung 減輕負擔、紓壓（名詞）",
+          "en": "relief",
+          "ex": "Die neue Software bringt eine spürbare Entlastung für die Buchhaltung.",
+          "exZh": "新軟體為會計部門帶來明顯的減負。",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "die Belastung 壓力、負擔、負荷（名詞）",
+          "en": "burden, strain",
+          "ex": "Die Belastung im Außendienst ist wegen der vielen Reisen hoch.",
+          "exZh": "外勤工作因為經常出差，負荷很高。",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "die Belastbarkeit 抗壓能力（名詞）",
+          "en": "resilience",
+          "ex": "Eine hohe Belastbarkeit ist in der Pflege unverzichtbar.",
+          "exZh": "高抗壓能力在護理工作中不可或缺。",
+          "exSrc": "extra"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-verw-0035",
+      "kind": "confusable",
+      "q": "Nach der Kündigung mehrerer Kollegen sind die Mitarbeiter stark ___.",
+      "opts": [
+        "belastet",
+        "belastend",
+        "belastbar"
+      ],
+      "ans": 0,
+      "why": "belasten 家族：belasten（使有壓力）、belastend（令人有壓力）、belastbar（抗壓）、Belastung／Belastbarkeit、überlasten（超負荷）、entlasten（減輕負擔）——前綴改變語意。 此句應選 belastet：belastet 承受壓力的；belasten 的 Partizip II。 其他選項：belastend：belastend 令人有壓力的（形容詞，描述事物）；belastbar：belastbar 抗壓的、能承受負荷的（形容詞，描述人）。",
+      "gloss": [
+        {
+          "zh": "belastet 承受壓力的；belasten 的 Partizip II",
+          "en": "burdened",
+          "ex": "Viele Mitarbeiter sind durch die Umstrukturierung stark belastet.",
+          "exZh": "許多員工因為重組而承受很大壓力。",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "belastend 令人有壓力的（形容詞，描述事物）",
+          "en": "stressful",
+          "ex": "Diese Situation ist für alle Beteiligten sehr belastend.",
+          "exZh": "這個情況對所有相關人員都很有壓力。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "belastbar 抗壓的、能承受負荷的（形容詞，描述人）",
+          "en": "resilient",
+          "ex": "In diesem Beruf sollte man psychisch belastbar sein.",
+          "exZh": "從事這個職業應該具備良好的心理抗壓能力。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-verw-0036",
+      "kind": "confusable",
+      "q": "Viele Mitarbeiter empfinden die Schichtarbeit als ___.",
+      "opts": [
+        "belastend",
+        "belastbar",
+        "entlastet"
+      ],
+      "ans": 0,
+      "why": "belasten 家族：belasten（使有壓力）、belastend（令人有壓力）、belastbar（抗壓）、Belastung／Belastbarkeit、überlasten（超負荷）、entlasten（減輕負擔）——前綴改變語意。 此句應選 belastend：belastend 令人有壓力的（形容詞，描述事物）。 其他選項：belastbar：belastbar 抗壓的、能承受負荷的（形容詞，描述人）；entlastet：entlastet 被減輕負擔的；entlasten 的 Partizip II。",
+      "gloss": [
+        {
+          "zh": "belastend 令人有壓力的（形容詞，描述事物）",
+          "en": "stressful",
+          "ex": "Diese Situation ist für alle Beteiligten sehr belastend.",
+          "exZh": "這個情況對所有相關人員都很有壓力。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "belastbar 抗壓的、能承受負荷的（形容詞，描述人）",
+          "en": "resilient",
+          "ex": "In diesem Beruf sollte man psychisch belastbar sein.",
+          "exZh": "從事這個職業應該具備良好的心理抗壓能力。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "entlastet 被減輕負擔的；entlasten 的 Partizip II",
+          "en": "relieved",
+          "ex": "Das Team wurde durch zwei neue Kollegen entlastet.",
+          "exZh": "兩位新同事讓團隊的負擔減輕了。",
+          "exSrc": "extra"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-verw-0037",
+      "kind": "confusable",
+      "q": "Für diesen Job braucht man eine hohe ___.",
+      "opts": [
+        "Belastbarkeit",
+        "Belastung",
+        "Entlastung"
+      ],
+      "ans": 0,
+      "why": "belasten 家族：belasten（使有壓力）、belastend（令人有壓力）、belastbar（抗壓）、Belastung／Belastbarkeit、überlasten（超負荷）、entlasten（減輕負擔）——前綴改變語意。 此句應選 Belastbarkeit：die Belastbarkeit 抗壓能力（名詞）。 其他選項：Belastung：die Belastung 壓力、負擔、負荷（名詞）；Entlastung：die Entlastung 減輕負擔、紓壓（名詞）。",
+      "gloss": [
+        {
+          "zh": "die Belastbarkeit 抗壓能力（名詞）",
+          "en": "resilience",
+          "ex": "Eine hohe Belastbarkeit ist in der Pflege unverzichtbar.",
+          "exZh": "高抗壓能力在護理工作中不可或缺。",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "die Belastung 壓力、負擔、負荷（名詞）",
+          "en": "burden, strain",
+          "ex": "Die Belastung im Außendienst ist wegen der vielen Reisen hoch.",
+          "exZh": "外勤工作因為經常出差，負荷很高。",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "die Entlastung 減輕負擔、紓壓（名詞）",
+          "en": "relief",
+          "ex": "Die neue Software bringt eine spürbare Entlastung für die Buchhaltung.",
+          "exZh": "新軟體為會計部門帶來明顯的減負。",
+          "exSrc": "extra"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-verw-0038",
+      "kind": "confusable",
+      "q": "Die Konflikte im Team ___ die Arbeitsatmosphäre.",
+      "opts": [
+        "belasten",
+        "belastend",
+        "belastbar"
+      ],
+      "ans": 0,
+      "why": "belasten 家族：belasten（使有壓力）、belastend（令人有壓力）、belastbar（抗壓）、Belastung／Belastbarkeit、überlasten（超負荷）、entlasten（減輕負擔）——前綴改變語意。 此句應選 belasten：belasten 使有壓力、使負擔（動詞）。 其他選項：belastend：belastend 令人有壓力的（形容詞，描述事物）；belastbar：belastbar 抗壓的、能承受負荷的（形容詞，描述人）。",
+      "gloss": [
+        {
+          "zh": "belasten 使有壓力、使負擔（動詞）",
+          "en": "to burden",
+          "ex": "Die hohe Arbeitsbelastung belastet viele Mitarbeiter.",
+          "exZh": "高工作負荷讓許多員工承受壓力。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "belastend 令人有壓力的（形容詞，描述事物）",
+          "en": "stressful",
+          "ex": "Diese Situation ist für alle Beteiligten sehr belastend.",
+          "exZh": "這個情況對所有相關人員都很有壓力。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "belastbar 抗壓的、能承受負荷的（形容詞，描述人）",
+          "en": "resilient",
+          "ex": "In diesem Beruf sollte man psychisch belastbar sein.",
+          "exZh": "從事這個職業應該具備良好的心理抗壓能力。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-verw-0039",
+      "kind": "confusable",
+      "q": "Die Zahl der Bewerbungen ___ seit Monaten.",
+      "opts": [
+        "sinkt",
+        "senkt",
+        "senken"
+      ],
+      "ans": 0,
+      "why": "sinken 是不及物（自己下降，完成式用 sein：ist gesunken）；senken 是及物（使……下降，需受詞，完成式用 haben：hat gesenkt）。 此句應選 sinkt：sinken 下降（不及物，自己下降）：sinkt · ist gesunken。 其他選項：senkt：senken 降低（及物，使……下降，需受詞）：senkt · hat gesenkt；senken：senken 降低（及物，需受詞）。",
+      "gloss": [
+        {
+          "zh": "sinken 下降（不及物，自己下降）：sinkt · ist gesunken",
+          "en": "to fall, to drop",
+          "ex": "Der Preis sinkt.",
+          "exZh": "價格正在下降。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "senken 降低（及物，使……下降，需受詞）：senkt · hat gesenkt",
+          "en": "to lower, to reduce",
+          "ex": "Die Firma senkt die Preise.",
+          "exZh": "公司調降價格。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "senken 降低（及物，需受詞）",
+          "en": "to lower, to reduce",
+          "ex": "Wir wollen die Kosten um zehn Prozent senken.",
+          "exZh": "我們想把成本降低百分之十。",
+          "exSrc": "extra"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-verw-0040",
+      "kind": "confusable",
+      "q": "Wir wollen die Betriebskosten um zehn Prozent ___.",
+      "opts": [
+        "senken",
+        "sinken",
+        "gesunken"
+      ],
+      "ans": 0,
+      "why": "sinken 是不及物（自己下降，完成式用 sein：ist gesunken）；senken 是及物（使……下降，需受詞，完成式用 haben：hat gesenkt）。 此句應選 senken：senken 降低（及物，需受詞）。 其他選項：sinken：sinken 下降（不及物）；gesunken：sinken 的 Partizip II（完成式用 sein）：ist gesunken。",
+      "gloss": [
+        {
+          "zh": "senken 降低（及物，需受詞）",
+          "en": "to lower, to reduce",
+          "ex": "Wir wollen die Kosten um zehn Prozent senken.",
+          "exZh": "我們想把成本降低百分之十。",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "sinken 下降（不及物）",
+          "en": "to fall, to drop",
+          "ex": "Die Preise für Rohstoffe werden im nächsten Jahr sinken.",
+          "exZh": "原料價格明年將會下降。",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "sinken 的 Partizip II（完成式用 sein）：ist gesunken",
+          "en": "fallen, dropped",
+          "ex": "Der Preis ist gesunken.",
+          "exZh": "價格已經下降了。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-verw-0041",
+      "kind": "confusable",
+      "q": "Durch die Reform ist der Krankenstand deutlich ___.",
+      "opts": [
+        "gesunken",
+        "sank",
+        "sinken"
+      ],
+      "ans": 0,
+      "why": "sinken 是不及物（自己下降，完成式用 sein：ist gesunken）；senken 是及物（使……下降，需受詞，完成式用 haben：hat gesenkt）。 此句應選 gesunken：sinken 的 Partizip II（完成式用 sein）：ist gesunken。 其他選項：sank：sinken 的 Präteritum：sank（單獨使用，不能放在 ist 後面）；sinken：sinken 下降（不及物）。",
+      "gloss": [
+        {
+          "zh": "sinken 的 Partizip II（完成式用 sein）：ist gesunken",
+          "en": "fallen, dropped",
+          "ex": "Der Preis ist gesunken.",
+          "exZh": "價格已經下降了。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "sinken 的 Präteritum：sank（單獨使用，不能放在 ist 後面）",
+          "en": "fell",
+          "ex": "Im letzten Quartal sank der Umsatz.",
+          "exZh": "上一季營業額下降。",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "sinken 下降（不及物）",
+          "en": "to fall, to drop",
+          "ex": "Die Preise für Rohstoffe werden im nächsten Jahr sinken.",
+          "exZh": "原料價格明年將會下降。",
+          "exSrc": "extra"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-verw-0042",
+      "kind": "confusable",
+      "q": "Die Regierung ___ die Steuern für kleine Unternehmen.",
+      "opts": [
+        "senkt",
+        "sinkt",
+        "sinken"
+      ],
+      "ans": 0,
+      "why": "sinken 是不及物（自己下降，完成式用 sein：ist gesunken）；senken 是及物（使……下降，需受詞，完成式用 haben：hat gesenkt）。 此句應選 senkt：senken 降低（及物，使……下降，需受詞）：senkt · hat gesenkt。 其他選項：sinkt：sinken 下降（不及物，自己下降）：sinkt · ist gesunken；sinken：sinken 下降（不及物）。",
+      "gloss": [
+        {
+          "zh": "senken 降低（及物，使……下降，需受詞）：senkt · hat gesenkt",
+          "en": "to lower, to reduce",
+          "ex": "Die Firma senkt die Preise.",
+          "exZh": "公司調降價格。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "sinken 下降（不及物，自己下降）：sinkt · ist gesunken",
+          "en": "to fall, to drop",
+          "ex": "Der Preis sinkt.",
+          "exZh": "價格正在下降。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "sinken 下降（不及物）",
+          "en": "to fall, to drop",
+          "ex": "Die Preise für Rohstoffe werden im nächsten Jahr sinken.",
+          "exZh": "原料價格明年將會下降。",
+          "exSrc": "extra"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-verw-0043",
+      "kind": "confusable",
+      "q": "Die Temperatur im Serverraum ___ nachts auf 18 Grad.",
+      "opts": [
+        "sinkt",
+        "senkt",
+        "senken"
+      ],
+      "ans": 0,
+      "why": "sinken 是不及物（自己下降，完成式用 sein：ist gesunken）；senken 是及物（使……下降，需受詞，完成式用 haben：hat gesenkt）。 此句應選 sinkt：sinken 下降（不及物，自己下降）：sinkt · ist gesunken。 其他選項：senkt：senken 降低（及物，使……下降，需受詞）：senkt · hat gesenkt；senken：senken 降低（及物，需受詞）。",
+      "gloss": [
+        {
+          "zh": "sinken 下降（不及物，自己下降）：sinkt · ist gesunken",
+          "en": "to fall, to drop",
+          "ex": "Der Preis sinkt.",
+          "exZh": "價格正在下降。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "senken 降低（及物，使……下降，需受詞）：senkt · hat gesenkt",
+          "en": "to lower, to reduce",
+          "ex": "Die Firma senkt die Preise.",
+          "exZh": "公司調降價格。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "senken 降低（及物，需受詞）",
+          "en": "to lower, to reduce",
+          "ex": "Wir wollen die Kosten um zehn Prozent senken.",
+          "exZh": "我們想把成本降低百分之十。",
+          "exSrc": "extra"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-verw-0044",
+      "kind": "confusable",
+      "q": "Die Firma muss die Löhne nicht ___, wenn sie neue Aufträge gewinnt.",
+      "opts": [
+        "senken",
+        "sinken",
+        "gesunken"
+      ],
+      "ans": 0,
+      "why": "sinken 是不及物（自己下降，完成式用 sein：ist gesunken）；senken 是及物（使……下降，需受詞，完成式用 haben：hat gesenkt）。 此句應選 senken：senken 降低（及物，需受詞）。 其他選項：sinken：sinken 下降（不及物）；gesunken：sinken 的 Partizip II（完成式用 sein）：ist gesunken。",
+      "gloss": [
+        {
+          "zh": "senken 降低（及物，需受詞）",
+          "en": "to lower, to reduce",
+          "ex": "Wir wollen die Kosten um zehn Prozent senken.",
+          "exZh": "我們想把成本降低百分之十。",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "sinken 下降（不及物）",
+          "en": "to fall, to drop",
+          "ex": "Die Preise für Rohstoffe werden im nächsten Jahr sinken.",
+          "exZh": "原料價格明年將會下降。",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "sinken 的 Partizip II（完成式用 sein）：ist gesunken",
+          "en": "fallen, dropped",
+          "ex": "Der Preis ist gesunken.",
+          "exZh": "價格已經下降了。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-verw-0045",
+      "kind": "confusable",
+      "q": "Am Samstag gehe ich im Supermarkt ___.",
+      "opts": [
+        "einkaufen",
+        "kaufen",
+        "verkaufen"
+      ],
+      "ans": 0,
+      "why": "kaufen 買具體的東西；einkaufen 強調「去買日常用品」，常搭配 gehen，受詞可省略；verkaufen 是賣。 此句應選 einkaufen：einkaufen 去買東西、採購（受詞常省略，常和 gehen 連用）。 其他選項：kaufen：kaufen 買（及物，買某個具體的東西）；verkaufen：verkaufen 賣、銷售。",
+      "gloss": [
+        {
+          "zh": "einkaufen 去買東西、採購（受詞常省略，常和 gehen 連用）",
+          "en": "to shop",
+          "ex": "Wir müssen noch Lebensmittel einkaufen.",
+          "exZh": "我們還要去採買食物。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "kaufen 買（及物，買某個具體的東西）",
+          "en": "to buy",
+          "ex": "Ich kaufe mir ein neues Handy.",
+          "exZh": "我要幫自己買一支新手機。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "verkaufen 賣、銷售",
+          "en": "to sell",
+          "ex": "Die Firma will ihre alten Maschinen verkaufen.",
+          "exZh": "公司想賣掉舊機器。",
+          "exSrc": "extra"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-verw-0046",
+      "kind": "confusable",
+      "q": "Frau Weber ist bis Freitag ___ und kann Ihre E-Mail nicht beantworten.",
+      "opts": [
+        "verreist",
+        "gereist",
+        "reist"
+      ],
+      "ans": 0,
+      "why": "reisen 泛指旅行；verreisen 強調離開居住地出遠門，verreist sein 描述「人現在不在」，常見於自動回覆信。 此句應選 verreist：verreist 出遠門中、人在外地（verreisen 的 Partizip II，常見於自動回覆信）。 其他選項：gereist：gereist 旅行過（reisen 的 Partizip II）；reist：reist 旅行（reisen 現在式；泛指旅行這件事）。",
+      "gloss": [
+        {
+          "zh": "verreist 出遠門中、人在外地（verreisen 的 Partizip II，常見於自動回覆信）",
+          "en": "away on a trip",
+          "ex": "Sind Sie zurzeit verreist?",
+          "exZh": "您目前是不是人在外地？",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "gereist 旅行過（reisen 的 Partizip II）",
+          "en": "traveled",
+          "ex": "Wir sind letztes Jahr durch Asien gereist.",
+          "exZh": "我們去年在亞洲各地旅行。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "reist 旅行（reisen 現在式；泛指旅行這件事）",
+          "en": "travels",
+          "ex": "Er reist beruflich sehr viel.",
+          "exZh": "他因為工作常常到處旅行。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-verw-0047",
+      "kind": "confusable",
+      "q": "Die schlechte Auftragslage ___ die Firma zum Stellenabbau.",
+      "opts": [
+        "zwingt",
+        "erzwingt",
+        "bezwingt"
+      ],
+      "ans": 0,
+      "why": "zwingen 的受詞是人（常搭配 zu + D.）；erzwingen 的受詞是事物或結果；bezwingen 是征服、戰勝。 此句應選 zwingt：zwingen 強迫（受詞是人，常搭配 zu + D.）：zwingt · hat gezwungen。 其他選項：erzwingt：erzwingen 強行促成（現在式第三人稱）；bezwingt：bezwingen 征服、戰勝（現在式第三人稱）。",
+      "gloss": [
+        {
+          "zh": "zwingen 強迫（受詞是人，常搭配 zu + D.）：zwingt · hat gezwungen",
+          "en": "to force",
+          "ex": "Der Chef zwingt die Mitarbeiter zu Überstunden.",
+          "exZh": "老闆強迫員工加班。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "erzwingen 強行促成（現在式第三人稱）",
+          "en": "forces (an outcome)",
+          "ex": "Der Streik erzwingt neue Verhandlungen.",
+          "exZh": "罷工迫使雙方重新談判。",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "bezwingen 征服、戰勝（現在式第三人稱）",
+          "en": "conquers",
+          "ex": "Das Team bezwingt den Konkurrenten im Finale.",
+          "exZh": "團隊在決賽中擊敗了對手。",
+          "exSrc": "extra"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-verw-0048",
+      "kind": "confusable",
+      "q": "Man kann niemanden ___, an einer Fortbildung teilzunehmen.",
+      "opts": [
+        "zwingen",
+        "erzwingen",
+        "bezwingen"
+      ],
+      "ans": 0,
+      "why": "zwingen 的受詞是人（常搭配 zu + D.）；erzwingen 的受詞是事物或結果；bezwingen 是征服、戰勝。 此句應選 zwingen：zwingen 強迫（受詞是人，搭配 zu + D.）。 其他選項：erzwingen：erzwingen 強行促成（受詞是事物或結果，不是人）；bezwingen：bezwingen 征服、戰勝（對手、山峰、困難）。",
+      "gloss": [
+        {
+          "zh": "zwingen 強迫（受詞是人，搭配 zu + D.）",
+          "en": "to force",
+          "ex": "Niemand kann ihn zwingen, früher in Rente zu gehen.",
+          "exZh": "沒有人能強迫他提早退休。",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "erzwingen 強行促成（受詞是事物或結果，不是人）",
+          "en": "to force (an outcome)",
+          "ex": "Er versucht, eine schnelle Entscheidung zu erzwingen.",
+          "exZh": "他試圖強行促成一個快速的決定。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "bezwingen 征服、戰勝（對手、山峰、困難）",
+          "en": "to conquer",
+          "ex": "Die Bergsteiger bezwingen den Gipfel in drei Tagen.",
+          "exZh": "登山者用三天征服了山頂。",
+          "exSrc": "extra"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-verw-0049",
+      "kind": "confusable",
+      "q": "Mit einem Streik wollen die Arbeitnehmer bessere Bedingungen ___.",
+      "opts": [
+        "erzwingen",
+        "zwingen",
+        "bezwingen"
+      ],
+      "ans": 0,
+      "why": "zwingen 的受詞是人（常搭配 zu + D.）；erzwingen 的受詞是事物或結果；bezwingen 是征服、戰勝。 此句應選 erzwingen：erzwingen 強行促成（受詞是事物或結果，不是人）。 其他選項：zwingen：zwingen 強迫（受詞是人，搭配 zu + D.）；bezwingen：bezwingen 征服、戰勝（對手、山峰、困難）。",
+      "gloss": [
+        {
+          "zh": "erzwingen 強行促成（受詞是事物或結果，不是人）",
+          "en": "to force (an outcome)",
+          "ex": "Er versucht, eine schnelle Entscheidung zu erzwingen.",
+          "exZh": "他試圖強行促成一個快速的決定。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "zwingen 強迫（受詞是人，搭配 zu + D.）",
+          "en": "to force",
+          "ex": "Niemand kann ihn zwingen, früher in Rente zu gehen.",
+          "exZh": "沒有人能強迫他提早退休。",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "bezwingen 征服、戰勝（對手、山峰、困難）",
+          "en": "to conquer",
+          "ex": "Die Bergsteiger bezwingen den Gipfel in drei Tagen.",
+          "exZh": "登山者用三天征服了山頂。",
+          "exSrc": "extra"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-verw-0050",
+      "kind": "confusable",
+      "q": "Sie fühlte sich ___, den Vertrag zu unterschreiben.",
+      "opts": [
+        "gezwungen",
+        "erzwungen",
+        "bezwungen"
+      ],
+      "ans": 0,
+      "why": "zwingen 的受詞是人（常搭配 zu + D.）；erzwingen 的受詞是事物或結果；bezwingen 是征服、戰勝。 此句應選 gezwungen：zwingen 的 Partizip II：gezwungen。 其他選項：erzwungen：erzwingen 的 Partizip II：erzwungen（強迫而來的、被強行促成的）；bezwungen：bezwingen 的 Partizip II：bezwungen（被征服的）。",
+      "gloss": [
+        {
+          "zh": "zwingen 的 Partizip II：gezwungen",
+          "en": "forced",
+          "ex": "Niemand darf zu unbezahlter Mehrarbeit gezwungen werden.",
+          "exZh": "任何人都不應被強迫做無薪的額外工作。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "erzwingen 的 Partizip II：erzwungen（強迫而來的、被強行促成的）",
+          "en": "forced (outcome)",
+          "ex": "Die Einigung wurde durch den Druck erzwungen.",
+          "exZh": "這個協議是在壓力下被迫達成的。",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "bezwingen 的 Partizip II：bezwungen（被征服的）",
+          "en": "conquered",
+          "ex": "Der höchste Berg wurde noch nie bezwungen.",
+          "exZh": "這座最高的山從未被征服過。",
+          "exSrc": "extra"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-verw-0051",
+      "kind": "confusable",
+      "q": "Der Vorgesetzte ___ niemanden, am Wochenende zu arbeiten.",
+      "opts": [
+        "zwingt",
+        "erzwingt",
+        "bezwingt"
+      ],
+      "ans": 0,
+      "why": "zwingen 的受詞是人（常搭配 zu + D.）；erzwingen 的受詞是事物或結果；bezwingen 是征服、戰勝。 此句應選 zwingt：zwingen 強迫（受詞是人，常搭配 zu + D.）：zwingt · hat gezwungen。 其他選項：erzwingt：erzwingen 強行促成（現在式第三人稱）；bezwingt：bezwingen 征服、戰勝（現在式第三人稱）。",
+      "gloss": [
+        {
+          "zh": "zwingen 強迫（受詞是人，常搭配 zu + D.）：zwingt · hat gezwungen",
+          "en": "to force",
+          "ex": "Der Chef zwingt die Mitarbeiter zu Überstunden.",
+          "exZh": "老闆強迫員工加班。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "erzwingen 強行促成（現在式第三人稱）",
+          "en": "forces (an outcome)",
+          "ex": "Der Streik erzwingt neue Verhandlungen.",
+          "exZh": "罷工迫使雙方重新談判。",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "bezwingen 征服、戰勝（現在式第三人稱）",
+          "en": "conquers",
+          "ex": "Das Team bezwingt den Konkurrenten im Finale.",
+          "exZh": "團隊在決賽中擊敗了對手。",
+          "exSrc": "extra"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-verw-0052",
+      "kind": "confusable",
+      "q": "Ich bin leider nicht ___, bitte wenden Sie sich an die Personalabteilung.",
+      "opts": [
+        "zuständig",
+        "zuverlässig",
+        "zufrieden"
+      ],
+      "ans": 0,
+      "why": "zuverlässig 是個人特質（可靠）；verantwortlich 是道義／後果責任（為某事負責，搭配 für + A.）；zuständig 是職務分工（歸誰管，搭配 für + A.）。 此句應選 zuständig：zuständig 負責受理的（職務分工，搭配 für + A.）。 其他選項：zuverlässig：zuverlässig 可靠的（個人特質；形容人或事物穩定可信）；zufrieden：zufrieden 滿意的。",
+      "gloss": [
+        {
+          "zh": "zuständig 負責受理的（職務分工，搭配 für + A.）",
+          "en": "in charge, responsible",
+          "ex": "Für Urlaubsanträge ist die Personalabteilung zuständig.",
+          "exZh": "休假申請由人資部門負責受理。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "zuverlässig 可靠的（個人特質；形容人或事物穩定可信）",
+          "en": "reliable",
+          "ex": "Unser Lieferant ist sehr zuverlässig: Die Ware kommt immer pünktlich.",
+          "exZh": "我們的供應商非常可靠：貨物總是準時到達。",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "zufrieden 滿意的",
+          "en": "satisfied",
+          "ex": "Der Kunde ist mit dem Service sehr zufrieden.",
+          "exZh": "客戶對服務非常滿意。",
+          "exSrc": "extra"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-verw-0053",
+      "kind": "confusable",
+      "q": "Die Geschäftsführerin ist für wirtschaftliche Fehlentscheidungen persönlich ___.",
+      "opts": [
+        "verantwortlich",
+        "zuständig",
+        "zuverlässig"
+      ],
+      "ans": 0,
+      "why": "zuverlässig 是個人特質（可靠）；verantwortlich 是道義／後果責任（為某事負責，搭配 für + A.）；zuständig 是職務分工（歸誰管，搭配 für + A.）。 此句應選 verantwortlich：verantwortlich 負責的（道義／後果責任，搭配 für + A.）。 其他選項：zuständig：zuständig 負責受理的（職務分工，搭配 für + A.）；zuverlässig：zuverlässig 可靠的（個人特質；形容人或事物穩定可信）。",
+      "gloss": [
+        {
+          "zh": "verantwortlich 負責的（道義／後果責任，搭配 für + A.）",
+          "en": "responsible",
+          "ex": "Wer ist für diesen Fehler verantwortlich?",
+          "exZh": "誰要為這個錯誤負責？",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "zuständig 負責受理的（職務分工，搭配 für + A.）",
+          "en": "in charge, responsible",
+          "ex": "Für Urlaubsanträge ist die Personalabteilung zuständig.",
+          "exZh": "休假申請由人資部門負責受理。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "zuverlässig 可靠的（個人特質；形容人或事物穩定可信）",
+          "en": "reliable",
+          "ex": "Unser Lieferant ist sehr zuverlässig: Die Ware kommt immer pünktlich.",
+          "exZh": "我們的供應商非常可靠：貨物總是準時到達。",
+          "exSrc": "extra"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-verw-0054",
+      "kind": "confusable",
+      "q": "Unser Lieferant ist sehr ___: Die Ware kommt immer pünktlich.",
+      "opts": [
+        "zuverlässig",
+        "verantwortlich",
+        "zuständig"
+      ],
+      "ans": 0,
+      "why": "zuverlässig 是個人特質（可靠）；verantwortlich 是道義／後果責任（為某事負責，搭配 für + A.）；zuständig 是職務分工（歸誰管，搭配 für + A.）。 此句應選 zuverlässig：zuverlässig 可靠的（個人特質；形容人或事物穩定可信）。 其他選項：verantwortlich：verantwortlich 負責的（道義／後果責任，搭配 für + A.）；zuständig：zuständig 負責受理的（職務分工，搭配 für + A.）。",
+      "gloss": [
+        {
+          "zh": "zuverlässig 可靠的（個人特質；形容人或事物穩定可信）",
+          "en": "reliable",
+          "ex": "Unser Lieferant ist sehr zuverlässig: Die Ware kommt immer pünktlich.",
+          "exZh": "我們的供應商非常可靠：貨物總是準時到達。",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "verantwortlich 負責的（道義／後果責任，搭配 für + A.）",
+          "en": "responsible",
+          "ex": "Wer ist für diesen Fehler verantwortlich?",
+          "exZh": "誰要為這個錯誤負責？",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "zuständig 負責受理的（職務分工，搭配 für + A.）",
+          "en": "in charge, responsible",
+          "ex": "Für Urlaubsanträge ist die Personalabteilung zuständig.",
+          "exZh": "休假申請由人資部門負責受理。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-verw-0055",
+      "kind": "confusable",
+      "q": "Wer ist in Ihrem Team für die Einarbeitung neuer Kollegen ___?",
+      "opts": [
+        "zuständig",
+        "zuverlässig",
+        "zufrieden"
+      ],
+      "ans": 0,
+      "why": "zuverlässig 是個人特質（可靠）；verantwortlich 是道義／後果責任（為某事負責，搭配 für + A.）；zuständig 是職務分工（歸誰管，搭配 für + A.）。 此句應選 zuständig：zuständig 負責受理的（職務分工，搭配 für + A.）。 其他選項：zuverlässig：zuverlässig 可靠的（個人特質；形容人或事物穩定可信）；zufrieden：zufrieden 滿意的。",
+      "gloss": [
+        {
+          "zh": "zuständig 負責受理的（職務分工，搭配 für + A.）",
+          "en": "in charge, responsible",
+          "ex": "Für Urlaubsanträge ist die Personalabteilung zuständig.",
+          "exZh": "休假申請由人資部門負責受理。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "zuverlässig 可靠的（個人特質；形容人或事物穩定可信）",
+          "en": "reliable",
+          "ex": "Unser Lieferant ist sehr zuverlässig: Die Ware kommt immer pünktlich.",
+          "exZh": "我們的供應商非常可靠：貨物總是準時到達。",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "zufrieden 滿意的",
+          "en": "satisfied",
+          "ex": "Der Kunde ist mit dem Service sehr zufrieden.",
+          "exZh": "客戶對服務非常滿意。",
+          "exSrc": "extra"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-verw-0056",
+      "kind": "confusable",
+      "q": "Der Hausmeister ist für die Reparatur der Heizung ___.",
+      "opts": [
+        "zuständig",
+        "zuverlässig",
+        "zufrieden"
+      ],
+      "ans": 0,
+      "why": "zuverlässig 是個人特質（可靠）；verantwortlich 是道義／後果責任（為某事負責，搭配 für + A.）；zuständig 是職務分工（歸誰管，搭配 für + A.）。 此句應選 zuständig：zuständig 負責受理的（職務分工，搭配 für + A.）。 其他選項：zuverlässig：zuverlässig 可靠的（個人特質；形容人或事物穩定可信）；zufrieden：zufrieden 滿意的。",
+      "gloss": [
+        {
+          "zh": "zuständig 負責受理的（職務分工，搭配 für + A.）",
+          "en": "in charge, responsible",
+          "ex": "Für Urlaubsanträge ist die Personalabteilung zuständig.",
+          "exZh": "休假申請由人資部門負責受理。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "zuverlässig 可靠的（個人特質；形容人或事物穩定可信）",
+          "en": "reliable",
+          "ex": "Unser Lieferant ist sehr zuverlässig: Die Ware kommt immer pünktlich.",
+          "exZh": "我們的供應商非常可靠：貨物總是準時到達。",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "zufrieden 滿意的",
+          "en": "satisfied",
+          "ex": "Der Kunde ist mit dem Service sehr zufrieden.",
+          "exZh": "客戶對服務非常滿意。",
+          "exSrc": "extra"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-verw-0057",
+      "kind": "confusable",
+      "q": "Die Projektleiterin trägt die Verantwortung und ist für das Ergebnis ___.",
+      "opts": [
+        "verantwortlich",
+        "zuverlässig",
+        "zufrieden"
+      ],
+      "ans": 0,
+      "why": "zuverlässig 是個人特質（可靠）；verantwortlich 是道義／後果責任（為某事負責，搭配 für + A.）；zuständig 是職務分工（歸誰管，搭配 für + A.）。 此句應選 verantwortlich：verantwortlich 負責的（道義／後果責任，搭配 für + A.）。 其他選項：zuverlässig：zuverlässig 可靠的（個人特質；形容人或事物穩定可信）；zufrieden：zufrieden 滿意的。",
+      "gloss": [
+        {
+          "zh": "verantwortlich 負責的（道義／後果責任，搭配 für + A.）",
+          "en": "responsible",
+          "ex": "Wer ist für diesen Fehler verantwortlich?",
+          "exZh": "誰要為這個錯誤負責？",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "zuverlässig 可靠的（個人特質；形容人或事物穩定可信）",
+          "en": "reliable",
+          "ex": "Unser Lieferant ist sehr zuverlässig: Die Ware kommt immer pünktlich.",
+          "exZh": "我們的供應商非常可靠：貨物總是準時到達。",
+          "exSrc": "extra"
+        },
+        {
+          "zh": "zufrieden 滿意的",
+          "en": "satisfied",
+          "ex": "Der Kunde ist mit dem Service sehr zufrieden.",
+          "exZh": "客戶對服務非常滿意。",
+          "exSrc": "extra"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-verw-0058",
+      "kind": "confusable",
+      "q": "Bitte unterschreiben Sie das ___ Formular und senden Sie es zurück.",
+      "opts": [
+        "beigefügte",
+        "beigefügten",
+        "beigefügtes"
+      ],
+      "ans": 0,
+      "why": "beigefügt 是 Partizip II，放在名詞前當形容詞要加詞尾（die beigefügte Rechnung／die beigefügten Unterlagen）；beiliegend 常放句首當副詞。 此句應選 beigefügte：beigefügt 附上的（詞尾 -e：用於陰性主格／受格，或中性主格／受格加定冠詞）。 其他選項：beigefügten：beigefügt 附上的（Partizip II，放在名詞前當形容詞；這裡是複數／陽性受格／第三格的詞尾 -en）；beigefügtes：beigefügtes：詞尾 -es 只用於不帶冠詞的中性主格／受格（例如 ein beigefügtes Dokument）。",
+      "gloss": [
+        {
+          "zh": "beigefügt 附上的（詞尾 -e：用於陰性主格／受格，或中性主格／受格加定冠詞）",
+          "en": "enclosed",
+          "ex": "Bitte prüfen Sie die beigefügte Rechnung.",
+          "exZh": "請查看附上的發票。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "beigefügt 附上的（Partizip II，放在名詞前當形容詞；這裡是複數／陽性受格／第三格的詞尾 -en）",
+          "en": "enclosed",
+          "ex": "Die beigefügten Unterlagen enthalten weitere Informationen zu meiner Qualifikation.",
+          "exZh": "附上的文件包含更多關於我資格的資訊。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "beigefügtes：詞尾 -es 只用於不帶冠詞的中性主格／受格（例如 ein beigefügtes Dokument）",
+          "en": "enclosed",
+          "ex": "Ein beigefügtes Dokument enthält die Preisliste.",
+          "exZh": "附上的文件載有價目表。",
+          "exSrc": "extra"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-verw-0059",
+      "kind": "confusable",
+      "q": "Im ___ Dokument finden Sie alle Preise.",
+      "opts": [
+        "beigefügten",
+        "beigefügte",
+        "beigefügt"
+      ],
+      "ans": 0,
+      "why": "beigefügt 是 Partizip II，放在名詞前當形容詞要加詞尾（die beigefügte Rechnung／die beigefügten Unterlagen）；beiliegend 常放句首當副詞。 此句應選 beigefügten：beigefügt 附上的（Partizip II，放在名詞前當形容詞；這裡是複數／陽性受格／第三格的詞尾 -en）。 其他選項：beigefügte：beigefügt 附上的（詞尾 -e：用於陰性主格／受格，或中性主格／受格加定冠詞）；beigefügt：beigefügt 附上的（Partizip II，已經被附加的狀態）。",
+      "gloss": [
+        {
+          "zh": "beigefügt 附上的（Partizip II，放在名詞前當形容詞；這裡是複數／陽性受格／第三格的詞尾 -en）",
+          "en": "enclosed",
+          "ex": "Die beigefügten Unterlagen enthalten weitere Informationen zu meiner Qualifikation.",
+          "exZh": "附上的文件包含更多關於我資格的資訊。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "beigefügt 附上的（詞尾 -e：用於陰性主格／受格，或中性主格／受格加定冠詞）",
+          "en": "enclosed",
+          "ex": "Bitte prüfen Sie die beigefügte Rechnung.",
+          "exZh": "請查看附上的發票。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "beigefügt 附上的（Partizip II，已經被附加的狀態）",
+          "en": "enclosed",
+          "ex": "Die Preisliste ist beigefügt.",
+          "exZh": "價目表已附上。",
+          "exSrc": "extra"
+        }
+      ],
+      "added": "2026-11-14"
+    }
+  ]
+}

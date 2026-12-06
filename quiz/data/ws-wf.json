@@ -1,0 +1,2707 @@
+{
+  "topic": "ws-wf",
+  "schema": 1,
+  "questions": [
+    {
+      "id": "ws-wf-0001",
+      "kind": "word-family",
+      "q": "Der Techniker führt die neue Maschine ___.",
+      "hint": "填入可分離前綴；中文意思：示範",
+      "opts": [
+        "vor",
+        "aus",
+        "ein"
+      ],
+      "ans": 0,
+      "why": "vorführen = 示範、展示、放映。構詞：vor-（在前方）+ führen（帶領） → 「把東西帶到人前面展示」= 示範、展示。其他選項：aus：可分離動詞 ausführen（執行；說明、闡述）的前綴；ein：可分離動詞 einführen（引進、介紹；進口）的前綴，意思不同。",
+      "gloss": [
+        {
+          "zh": "vor：可分離動詞 vorführen（示範、展示、放映）的前綴",
+          "en": "to demonstrate, to show, to present",
+          "ex": "Der Techniker führt die neue Maschine vor.",
+          "exZh": "技術人員示範這台新機器。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "aus：可分離動詞 ausführen（執行；說明、闡述）的前綴",
+          "en": "to execute, to carry out; to elaborate",
+          "ex": "Könnten Sie diesen Punkt bitte näher ausführen?",
+          "exZh": "您能進一步說明這一點嗎？",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "ein：可分離動詞 einführen（引進、介紹；進口）的前綴",
+          "en": "to introduce, to implement; to import",
+          "ex": "Das Unternehmen führt ein neues Qualitätssystem ein.",
+          "exZh": "公司引進了新的品質系統。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0002",
+      "kind": "word-family",
+      "q": "Das Unternehmen stellt Bauteile für die Automobilindustrie ___.",
+      "hint": "填入可分離前綴；中文意思：製造",
+      "opts": [
+        "her",
+        "aus",
+        "auf"
+      ],
+      "ans": 0,
+      "why": "herstellen = 製造、生產。構詞：her-（把成品帶過來）+ stellen（放置） → 「把東西做出來放在這裡」= 製造。其他選項：aus：可分離動詞 ausstellen（開具（文件）；展示（展品））的前綴；auf：可分離動詞 aufstellen（制定、建立；豎立；組建）的前綴，意思不同。",
+      "gloss": [
+        {
+          "zh": "her：可分離動詞 herstellen（製造、生產）的前綴",
+          "en": "to produce, to manufacture",
+          "ex": "Das Unternehmen stellt Bauteile für die Automobilindustrie her.",
+          "exZh": "該公司為汽車業製造零組件。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "aus：可分離動詞 ausstellen（開具（文件）；展示（展品））的前綴",
+          "en": "to issue (documents); to exhibit",
+          "ex": "Das Arbeitsamt stellt nach Antragstellung einen Bescheid aus.",
+          "exZh": "就業服務中心在申請後開具一份通知書。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "auf：可分離動詞 aufstellen（制定、建立；豎立；組建）的前綴",
+          "en": "to draw up, to establish; to erect; to form (a team)",
+          "ex": "Das Team hat klare Regeln für die Zusammenarbeit aufgestellt.",
+          "exZh": "團隊為合作制定了明確的規則。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0003",
+      "kind": "word-family",
+      "q": "Die Ergebnisse werden im nächsten Meeting ___.",
+      "hint": "句意：結果將在下次會議中呈報。",
+      "opts": [
+        "vorgetragen",
+        "beigetragen",
+        "eingetragen"
+      ],
+      "ans": 0,
+      "why": "vortragen = 呈報、提出（意見/要求）；演講。構詞：vor-（在前面）+ tragen（攜帶） → 「把東西帶到眾人前面」= 提出、呈報、演講。其他選項：beigetragen：beitragen（貢獻、有助於）的 Partizip II；eingetragen：eintragen（填入、登記、記入）的 Partizip II，意思不同。",
+      "gloss": [
+        {
+          "zh": "vorgetragen：vortragen（呈報、提出（意見/要求）；演講）的 Partizip II",
+          "en": "to present, to submit (a request); to give a presentation",
+          "ex": "Die Ergebnisse werden im nächsten Meeting vorgetragen.",
+          "exZh": "結果將在下次會議中呈報。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "beigetragen：beitragen（貢獻、有助於）的 Partizip II",
+          "en": "to contribute to, to help",
+          "ex": "Jeder kann zum Erfolg des Teams beitragen.",
+          "exZh": "每個人都可以為團隊的成功做出貢獻。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "eingetragen：eintragen（填入、登記、記入）的 Partizip II",
+          "en": "to enter, to register, to fill in",
+          "ex": "Bitte tragen Sie Ihre persönlichen Angaben in das Formular ein.",
+          "exZh": "請將您的個人資料填入表格中。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0004",
+      "kind": "word-family",
+      "q": "Aller ___ nach wird das Projekt im Juni abgeschlossen.",
+      "hint": "中文意思：按照預期（固定短語）",
+      "opts": [
+        "Voraussicht",
+        "Rücksicht",
+        "Absicht"
+      ],
+      "ans": 0,
+      "why": "Voraussicht = 預見、遠見。構詞：voraus-（提前、in advance）+ Sicht（視線） → 提前往前看 → 「預見、遠見」 注意：Voraussicht（預見）vs. Vorsicht（小心）— 意思不同！。其他選項：Rücksicht（體諒、顧慮）；Absicht（意圖、目的），意思不同。",
+      "gloss": [
+        {
+          "zh": "Voraussicht（預見、遠見）",
+          "en": "foresight, forethought",
+          "ex": "Aller Voraussicht nach wird das Projekt im Juni abgeschlossen.",
+          "exZh": "按照預期，該項目將在六月完成。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "Rücksicht（體諒、顧慮）",
+          "en": "consideration, regard",
+          "ex": "Bitte nehmen Sie Rücksicht auf Ihre Kollegen.",
+          "exZh": "請顧及您的同事。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "Absicht（意圖、目的）",
+          "en": "intention, purpose",
+          "ex": "Er hat die Datei mit Absicht gelöscht.",
+          "exZh": "他故意刪除了那個檔案。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0005",
+      "kind": "word-family",
+      "q": "Ich möchte mich noch nicht ___.",
+      "hint": "中文意思：表態、承諾",
+      "opts": [
+        "festlegen",
+        "vorlegen",
+        "hinterlegen"
+      ],
+      "ans": 0,
+      "why": "festlegen = 確定、制定、規定。構詞：fest（牢固）+ legen（放置） → 「牢固地放定、釘死」= 確定不變 → sich festlegen = 讓自己表態、承諾。其他選項：vorlegen（提交、出示（文件））；hinterlegen（存放、寄存；留存（資料）），意思不同。",
+      "gloss": [
+        {
+          "zh": "festlegen（確定、制定、規定）",
+          "en": "to determine, to set, to establish",
+          "ex": "Ich möchte mich noch nicht festlegen.",
+          "exZh": "我還不想表態。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "vorlegen（提交、出示（文件））",
+          "en": "to submit, to present, to produce (documents)",
+          "ex": "Bitte legen Sie alle erforderlichen Unterlagen vor.",
+          "exZh": "請提交所有必要的文件。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "hinterlegen（存放、寄存；留存（資料））",
+          "en": "to deposit, to store, to leave (for safekeeping)",
+          "ex": "Bitte hinterlegen Sie Ihre Kontaktdaten im System.",
+          "exZh": "請在系統中存入您的聯繫資料。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0006",
+      "kind": "word-family",
+      "q": "Jeder kann zum Erfolg des Teams ___.",
+      "hint": "句意：每個人都可以為團隊的成功做出貢獻。",
+      "opts": [
+        "beitragen",
+        "betragen",
+        "vortragen"
+      ],
+      "ans": 0,
+      "why": "beitragen = 貢獻、有助於。構詞：bei-（一起、附加）+ tragen（承擔） → 「把自己的一份帶進來」= 貢獻 → 固定搭配：zu etw. beitragen。其他選項：betragen（總計、達到（金額/數量））；vortragen（呈報、提出（意見/要求）；演講），意思不同。",
+      "gloss": [
+        {
+          "zh": "beitragen（貢獻、有助於）",
+          "en": "to contribute to, to help",
+          "ex": "Jeder kann zum Erfolg des Teams beitragen.",
+          "exZh": "每個人都可以為團隊的成功做出貢獻。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "betragen（總計、達到（金額/數量））",
+          "en": "to amount to, to total, to come to",
+          "ex": "Der Gesamtbetrag beträgt 1.200 Euro.",
+          "exZh": "總金額為1,200歐元。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "vortragen（呈報、提出（意見/要求）；演講）",
+          "en": "to present, to submit (a request); to give a presentation",
+          "ex": "Sie trug ihr Anliegen direkt dem Vorgesetzten vor.",
+          "exZh": "她直接向上司提出了她的訴求。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0007",
+      "kind": "word-family",
+      "q": "Die Schutzausrüstung wird am Eingang ___.",
+      "hint": "句意：防護裝備在入口處發放。",
+      "opts": [
+        "ausgegeben",
+        "zugegeben",
+        "vorgegeben"
+      ],
+      "ans": 0,
+      "why": "ausgeben = 花費（金錢）；發放；充當。構詞：aus-（向外）+ geben（給予） → 「把錢向外給出去」= 花費 → 引申：發放物品（Materialien ausgeben）。其他選項：zugegeben：zugeben（承認、坦承）的 Partizip II；vorgegeben：vorgeben（規定、預先給定；假裝）的 Partizip II，意思不同。",
+      "gloss": [
+        {
+          "zh": "ausgegeben：ausgeben（花費（金錢）；發放；充當）的 Partizip II",
+          "en": "to spend (money); to distribute; to pass oneself off as",
+          "ex": "Die Schutzausrüstung wird am Eingang ausgegeben.",
+          "exZh": "防護裝備在入口處發放。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "zugegeben：zugeben（承認、坦承）的 Partizip II",
+          "en": "to admit, to confess, to acknowledge",
+          "ex": "Er musste zugeben, dass er einen Fehler gemacht hatte.",
+          "exZh": "他不得不承認自己犯了一個錯誤。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "vorgegeben：vorgeben（規定、預先給定；假裝）的 Partizip II",
+          "en": "to prescribe, to set (a standard); to pretend, to claim",
+          "ex": "Die Geschäftsleitung gibt klare Richtlinien vor.",
+          "exZh": "管理層制定了明確的方針。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0008",
+      "kind": "word-family",
+      "q": "Das Labor darf nur mit Schutzausrüstung ___ werden.",
+      "hint": "中文意思：進入",
+      "opts": [
+        "betreten",
+        "zurücktreten",
+        "antreten"
+      ],
+      "ans": 0,
+      "why": "betreten = 踏入、進入（某空間）。構詞：be-（施加動作）+ treten（踩踏） → 「踏進去」= 進入某空間 → Betreten verboten! = 禁止進入！（常見告示）。其他選項：zurücktreten（辭職、退位；退後一步）；antreten（就職、開始（職務）；應考），意思不同。",
+      "gloss": [
+        {
+          "zh": "betreten（踏入、進入（某空間））",
+          "en": "to enter, to step into",
+          "ex": "Das Labor darf nur mit Schutzausrüstung betreten werden.",
+          "exZh": "進入實驗室必須穿戴防護裝備。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "zurücktreten（辭職、退位；退後一步）",
+          "en": "to resign, to step down; to step back",
+          "ex": "Der Vorsitzende ist überraschend von seinem Amt zurückgetreten.",
+          "exZh": "主席意外地辭去了職務。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "antreten（就職、開始（職務）；應考）",
+          "en": "to take up (a position); to sit (an exam)",
+          "ex": "Sie tritt am ersten Mai ihre neue Stelle an.",
+          "exZh": "她在五月一日就任新職位。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0009",
+      "kind": "word-family",
+      "q": "Die Unsicherheit im Team hält weiter ___.",
+      "hint": "句意：團隊中的不確定性持續存在。",
+      "opts": [
+        "an",
+        "ein",
+        "aus"
+      ],
+      "ans": 0,
+      "why": "anhalten = 停止；持續；催促（某人做某事）。構詞：an-（靠近、施加）+ halten（保持） → 「把動作保持在某處」= 停止 → 引申：「持續」（der Zustand hält an = andauern） → 「施加壓力讓某人做」= 催促。其他選項：ein：可分離動詞 einhalten（遵守、遵循（規定、期限））的前綴；aus：可分離動詞 aushalten（忍受、承受）的前綴，意思不同。",
+      "gloss": [
+        {
+          "zh": "an：可分離動詞 anhalten（停止；持續；催促（某人做某事））的前綴",
+          "en": "to stop; to continue; to urge",
+          "ex": "Das schlechte Wetter hält bereits seit einer Woche an.",
+          "exZh": "壞天氣已經持續一週了。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "ein：可分離動詞 einhalten（遵守、遵循（規定、期限））的前綴",
+          "en": "to comply with, to observe, to keep (a deadline)",
+          "ex": "Alle Mitarbeiter müssen die Sicherheitsvorschriften einhalten.",
+          "exZh": "所有員工必須遵守安全規定。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "aus：可分離動詞 aushalten（忍受、承受）的前綴",
+          "en": "to endure, to bear, to stand",
+          "ex": "Den Termindruck konnte sie kaum noch aushalten.",
+          "exZh": "她幾乎無法承受時間壓力了。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0010",
+      "kind": "word-family",
+      "q": "Wir haben ___, dass die Simulation einen systematischen Fehler enthält.",
+      "hint": "Partizip II；中文意思：發現、確認",
+      "opts": [
+        "festgestellt",
+        "ausgestellt",
+        "eingestellt"
+      ],
+      "ans": 0,
+      "why": "feststellen = 確認、發現、查明。構詞：fest（牢固地）+ stellen（放置） → 「牢固地確立某事」= 確認事實。其他選項：ausgestellt：ausstellen（開具（文件）；展示（展品））的 Partizip II；eingestellt：einstellen（僱用；調整；停止）的 Partizip II，意思不同。",
+      "gloss": [
+        {
+          "zh": "festgestellt：feststellen（確認、發現、查明）的 Partizip II",
+          "en": "to determine, to find out, to establish",
+          "ex": "Wir haben festgestellt, dass die Simulation einen systematischen Fehler enthält.",
+          "exZh": "我們發現模擬中存在系統性錯誤。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "ausgestellt：ausstellen（開具（文件）；展示（展品））的 Partizip II",
+          "en": "to issue (documents); to exhibit",
+          "ex": "Das Arbeitsamt stellt nach Antragstellung einen Bescheid aus.",
+          "exZh": "就業服務中心在申請後開具一份通知書。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "eingestellt：einstellen（僱用；調整；停止）的 Partizip II",
+          "en": "to hire; to adjust; to cease",
+          "ex": "Das Unternehmen stellt dieses Jahr zehn neue Ingenieure ein.",
+          "exZh": "公司今年招聘十名新工程師。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0011",
+      "kind": "word-family",
+      "q": "Dieses Thema wurde nicht ins Programm ___.",
+      "hint": "Partizip II；中文意思：納入",
+      "opts": [
+        "aufgenommen",
+        "abgenommen",
+        "teilgenommen"
+      ],
+      "ans": 0,
+      "why": "aufnehmen = 錄取、吸收；錄音、錄影。構詞：auf-（向上拿起）+ nehmen（拿取） → 把東西拿起來 → 引申為「錄製」或「納入」。其他選項：abgenommen：abnehmen（取下、減少；驗收；體重減輕）的 Partizip II；teilgenommen：teilnehmen（參加、參與）的 Partizip II，意思不同。",
+      "gloss": [
+        {
+          "zh": "aufgenommen：aufnehmen（錄取、吸收；錄音、錄影）的 Partizip II",
+          "en": "to record; to absorb; to admit",
+          "ex": "Wir nehmen Ihren Antrag gerne in die Bearbeitung auf.",
+          "exZh": "我們很樂意將您的申請納入處理程序。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "abgenommen：abnehmen（取下、減少；驗收；體重減輕）的 Partizip II",
+          "en": "to take off; to decrease; to lose weight; to accept (inspection)",
+          "ex": "Die Nachfrage hat in den letzten Monaten abgenommen.",
+          "exZh": "過去幾個月需求量有所下降。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "teilgenommen：teilnehmen（參加、參與）的 Partizip II",
+          "en": "to participate, to take part",
+          "ex": "Ich nehme an dem Deutschkurs der Bundesagentur für Arbeit teil.",
+          "exZh": "我參加了聯邦就業局的德語課程。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0012",
+      "kind": "word-family",
+      "q": "Er zeigte keine ___ und wiederholte denselben Fehler.",
+      "hint": "中文意思：表現出悔悟",
+      "opts": [
+        "Einsicht",
+        "Rücksicht",
+        "Voraussicht"
+      ],
+      "ans": 0,
+      "why": "Einsicht = 理解、洞察；認識錯誤。構詞：ein-（向內）+ Sicht（視線） → 看進去、看透 → 「洞察、理解」 → 引申：承認自己的錯誤（zur Einsicht kommen）。其他選項：Rücksicht（體諒、顧慮）；Voraussicht（預見、遠見），意思不同。",
+      "gloss": [
+        {
+          "zh": "Einsicht（理解、洞察；認識錯誤）",
+          "en": "insight, understanding; admission of fault",
+          "ex": "Er zeigte keine Einsicht und wiederholte denselben Fehler.",
+          "exZh": "他毫無悔意，重複了同樣的錯誤。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "Rücksicht（體諒、顧慮）",
+          "en": "consideration, regard",
+          "ex": "Bitte nehmen Sie Rücksicht auf Ihre Kollegen.",
+          "exZh": "請顧及您的同事。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "Voraussicht（預見、遠見）",
+          "en": "foresight, forethought",
+          "ex": "Aller Voraussicht nach wird das Projekt im Juni abgeschlossen.",
+          "exZh": "按照預期，該項目將在六月完成。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0013",
+      "kind": "word-family",
+      "q": "Die Zahlung erfolgt ___ dem vereinbarten Zahlungsplan.",
+      "hint": "句意：付款按照商定的付款計畫進行。",
+      "opts": [
+        "gemäß",
+        "ordnungsgemäß",
+        "maßgeblich"
+      ],
+      "ans": 0,
+      "why": "gemäß = 根據、依照（介系詞，接 Dativ）。構詞：ge- + Maß（尺度） → 「按照某個尺度標準」= 根據、依照 → 正式書面德語常用 ⚠️ 接 Dativ：gemäß dem Vertrag / gemäß § 5。其他選項：ordnungsgemäß（按規定的、合乎規定的）；maßgeblich（決定性的、主要的；標準性的），意思不同。",
+      "gloss": [
+        {
+          "zh": "gemäß（根據、依照（介系詞，接 Dativ））",
+          "en": "in accordance with, pursuant to, according to",
+          "ex": "Die Zahlung erfolgt gemäß dem vereinbarten Zahlungsplan.",
+          "exZh": "付款按照商定的付款計畫進行。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "ordnungsgemäß（按規定的、合乎規定的）",
+          "en": "proper, in accordance with regulations, duly",
+          "ex": "Das Formular muss ordnungsgemäß ausgefüllt und unterschrieben werden.",
+          "exZh": "表格必須按規定填寫完整並簽名。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "maßgeblich（決定性的、主要的；標準性的）",
+          "en": "decisive, authoritative, significant",
+          "ex": "Sie hat maßgeblich zum Erfolg des Projekts beigetragen.",
+          "exZh": "她對項目的成功做出了決定性的貢獻。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0014",
+      "kind": "word-family",
+      "q": "Sie hat das Jobangebot ___.",
+      "hint": "Partizip II；中文意思：接受（內心認同）",
+      "opts": [
+        "angenommen",
+        "teilgenommen",
+        "abgenommen"
+      ],
+      "ans": 0,
+      "why": "annehmen = 接受；假設、推測。構詞：an-（靠近）+ nehmen（拿取） → 「把東西拿到自己身邊並認可」= 接受 → 重點是內心接受、同意、認同  ⚠️ vs. entgegennehmen： annehmen = 內心接受（認同） entgegennehmen = 程序上收取（不代表同意） → Ich nehme an, dass … = 我推測……（另一個常見用法）。其他選項：teilgenommen：teilnehmen（參加、參與）的 Partizip II；abgenommen：abnehmen（取下、減少；驗收；體重減輕）的 Partizip II，意思不同。",
+      "gloss": [
+        {
+          "zh": "angenommen：annehmen（接受；假設、推測）的 Partizip II",
+          "en": "to accept; to assume",
+          "ex": "Sie hat das Jobangebot angenommen.",
+          "exZh": "她接受了那份工作邀約。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "teilgenommen：teilnehmen（參加、參與）的 Partizip II",
+          "en": "to participate, to take part",
+          "ex": "Ich nehme an dem Deutschkurs der Bundesagentur für Arbeit teil.",
+          "exZh": "我參加了聯邦就業局的德語課程。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "abgenommen：abnehmen（取下、減少；驗收；體重減輕）的 Partizip II",
+          "en": "to take off; to decrease; to lose weight; to accept (inspection)",
+          "ex": "Die Nachfrage hat in den letzten Monaten abgenommen.",
+          "exZh": "過去幾個月需求量有所下降。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0015",
+      "kind": "word-family",
+      "q": "Er möchte nächsten Monat seine Sprachprüfung ___.",
+      "hint": "句意：他想下個月參加語言考試。",
+      "opts": [
+        "ablegen",
+        "verlegen",
+        "hinterlegen"
+      ],
+      "ans": 0,
+      "why": "ablegen = 放下（衣物）；參加（考試）；存放（文件）。構詞：ab-（離開、放到一邊）+ legen（放置） → 「把東西放到一邊」= 放下 → 引申：參加考試（Prüfung ablegen = 把考試放到一邊完成） → 存放文件（Akten ablegen）。其他選項：verlegen（改期、遷移；出版；放錯地方）；hinterlegen（存放、寄存；留存（資料）），意思不同。",
+      "gloss": [
+        {
+          "zh": "ablegen（放下（衣物）；參加（考試）；存放（文件））",
+          "en": "to take off (clothing); to sit (an exam); to file (documents)",
+          "ex": "Sie hat die Abschlussprüfung erfolgreich abgelegt.",
+          "exZh": "她成功地通過了畢業考試。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "verlegen（改期、遷移；出版；放錯地方）",
+          "en": "to postpone; to relocate; to publish; to misplace",
+          "ex": "Der Termin muss leider verlegt werden.",
+          "exZh": "很遺憾，日期必須改期。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "hinterlegen（存放、寄存；留存（資料））",
+          "en": "to deposit, to store, to leave (for safekeeping)",
+          "ex": "Bitte hinterlegen Sie Ihre Kontaktdaten im System.",
+          "exZh": "請在系統中存入您的聯繫資料。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0016",
+      "kind": "word-family",
+      "q": "Ich nehme an dem Deutschkurs der Bundesagentur für Arbeit ___.",
+      "hint": "填入可分離前綴；中文意思：參加",
+      "opts": [
+        "teil",
+        "an",
+        "auf"
+      ],
+      "ans": 0,
+      "why": "teilnehmen = 參加、參與。構詞：Teil（部分）+ nehmen（拿取） → 「拿走一份份額」= 參與其中。其他選項：an：可分離動詞 annehmen（接受；假設、推測）的前綴；auf：可分離動詞 aufnehmen（錄取、吸收；錄音、錄影）的前綴，意思不同。",
+      "gloss": [
+        {
+          "zh": "teil：可分離動詞 teilnehmen（參加、參與）的前綴",
+          "en": "to participate, to take part",
+          "ex": "Ich nehme an dem Deutschkurs der Bundesagentur für Arbeit teil.",
+          "exZh": "我參加了聯邦就業局的德語課程。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "an：可分離動詞 annehmen（接受；假設、推測）的前綴",
+          "en": "to accept; to assume",
+          "ex": "Ich nehme an, dass die Simulation korrekt ist.",
+          "exZh": "我推測模擬結果是正確的。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "auf：可分離動詞 aufnehmen（錄取、吸收；錄音、錄影）的前綴",
+          "en": "to record; to absorb; to admit",
+          "ex": "Wir nehmen Ihren Antrag gerne in die Bearbeitung auf.",
+          "exZh": "我們很樂意將您的申請納入處理程序。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0017",
+      "kind": "word-family",
+      "q": "Wir ___ die Simulationsergebnisse im nächsten Meeting.",
+      "hint": "中文意思：討論",
+      "opts": [
+        "besprechen",
+        "versprechen",
+        "widersprechen"
+      ],
+      "ans": 0,
+      "why": "besprechen = 討論、商議。構詞：be-（施加動作於對象）+ sprechen（說話） → 「對某事說話、針對某事討論」= 討論。其他選項：versprechen（承諾；說錯話（sich versprechen））；widersprechen（反駁、反對），意思不同。",
+      "gloss": [
+        {
+          "zh": "besprechen（討論、商議）",
+          "en": "to discuss, to talk over",
+          "ex": "Wir besprechen die Simulationsergebnisse im nächsten Meeting.",
+          "exZh": "我們在下次會議中討論模擬結果。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "versprechen（承諾；說錯話（sich versprechen））",
+          "en": "to promise; to make a slip of the tongue",
+          "ex": "Er hat versprochen, pünktlich zu sein.",
+          "exZh": "他承諾準時到。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "widersprechen（反駁、反對）",
+          "en": "to contradict, to object",
+          "ex": "Ich muss Ihrer Einschätzung hier widersprechen.",
+          "exZh": "在這一點上，我必須反駁您的評估。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0018",
+      "kind": "word-family",
+      "q": "Der Bericht weist auf mögliche Fehlerquellen ___.",
+      "hint": "填入可分離前綴；中文意思：指出",
+      "opts": [
+        "hin",
+        "nach",
+        "an"
+      ],
+      "ans": 0,
+      "why": "hinweisen = 提醒、指出、告知。構詞：hin-（朝那個方向）+ weisen（指引） → 「指向那裡讓人注意」= 提醒、指出。其他選項：nach：可分離動詞 nachweisen（證明、提供證明）的前綴；an：可分離動詞 anweisen（指示、指派；匯款（同 überweisen））的前綴，意思不同。",
+      "gloss": [
+        {
+          "zh": "hin：可分離動詞 hinweisen（提醒、指出、告知）的前綴",
+          "en": "to point out, to draw attention to",
+          "ex": "Der Bericht weist auf mögliche Fehlerquellen hin.",
+          "exZh": "報告指出了可能的錯誤來源。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "nach：可分離動詞 nachweisen（證明、提供證明）的前綴",
+          "en": "to prove, to demonstrate, to provide evidence",
+          "ex": "Sie müssen Ihre Sprachkenntnisse durch ein Zertifikat nachweisen.",
+          "exZh": "您必須透過證書證明您的語言能力。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "an：可分離動詞 anweisen（指示、指派；匯款（同 überweisen））的前綴",
+          "en": "to instruct, to direct; to transfer (payment)",
+          "ex": "Der Vorgesetzte wies die Mitarbeiter an, das System zu aktualisieren.",
+          "exZh": "上司指示員工更新系統。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0019",
+      "kind": "word-family",
+      "q": "Die Fabrik hat die Produktion vorübergehend ___.",
+      "hint": "Partizip II；中文意思：停止",
+      "opts": [
+        "eingestellt",
+        "aufgestellt",
+        "ausgestellt"
+      ],
+      "ans": 0,
+      "why": "einstellen = 僱用；調整；停止。構詞：ein-（放進去）+ stellen（放置） → 把人放進公司 = 僱用 → 把設備調整到位 = 調整 → 把活動放進停止狀態 = 停止 ⚠️ 一個字三個意思，靠搭配判斷！。其他選項：aufgestellt：aufstellen（制定、建立；豎立；組建）的 Partizip II；ausgestellt：ausstellen（開具（文件）；展示（展品））的 Partizip II，意思不同。",
+      "gloss": [
+        {
+          "zh": "eingestellt：einstellen（僱用；調整；停止）的 Partizip II",
+          "en": "to hire; to adjust; to cease",
+          "ex": "Die Fabrik hat die Produktion vorübergehend eingestellt.",
+          "exZh": "工廠暫時停止了生產。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "aufgestellt：aufstellen（制定、建立；豎立；組建）的 Partizip II",
+          "en": "to draw up, to establish; to erect; to form (a team)",
+          "ex": "Das Team hat klare Regeln für die Zusammenarbeit aufgestellt.",
+          "exZh": "團隊為合作制定了明確的規則。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "ausgestellt：ausstellen（開具（文件）；展示（展品））的 Partizip II",
+          "en": "to issue (documents); to exhibit",
+          "ex": "Das Arbeitsamt stellt nach Antragstellung einen Bescheid aus.",
+          "exZh": "就業服務中心在申請後開具一份通知書。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0020",
+      "kind": "word-family",
+      "q": "Die Regelung schließt auch Teilzeitkräfte ___.",
+      "hint": "填入可分離前綴；中文意思：包含在內",
+      "opts": [
+        "ein",
+        "ab",
+        "aus"
+      ],
+      "ans": 0,
+      "why": "einschließen = 包含、把……關進去。構詞：ein-（向內、in）+ schließen（關、鎖） → 把東西鎖在裡面 → 「包含在內」。其他選項：ab：可分離動詞 abschließen（鎖上、完成、簽訂（合約））的前綴；aus：可分離動詞 ausschließen（排除、把……關在外面）的前綴，意思不同。",
+      "gloss": [
+        {
+          "zh": "ein：可分離動詞 einschließen（包含、把……關進去）的前綴",
+          "en": "to include, to lock in",
+          "ex": "Die Regelung schließt auch Teilzeitkräfte ein.",
+          "exZh": "這項規定也包含兼職員工。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "ab：可分離動詞 abschließen（鎖上、完成、簽訂（合約））的前綴",
+          "en": "to lock up, to conclude, to sign (a contract)",
+          "ex": "Sie hat ihre Ausbildung erfolgreich abgeschlossen.",
+          "exZh": "她成功完成了職業培訓。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "aus：可分離動詞 ausschließen（排除、把……關在外面）的前綴",
+          "en": "to exclude, to lock out",
+          "ex": "Wir können technische Fehler nicht vollständig ausschließen.",
+          "exZh": "我們無法完全排除技術錯誤。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0021",
+      "kind": "word-family",
+      "q": "An der Konferenz haben über 50 Personen ___.",
+      "hint": "Partizip II；中文意思：參與",
+      "opts": [
+        "teilgenommen",
+        "angenommen",
+        "zugenommen"
+      ],
+      "ans": 0,
+      "why": "teilnehmen = 參加、參與。構詞：Teil（部分）+ nehmen（拿取） → 「拿走一份份額」= 參與其中。其他選項：angenommen：annehmen（接受；假設、推測）的 Partizip II；zugenommen：zunehmen（增加、上升；體重增加）的 Partizip II，意思不同。",
+      "gloss": [
+        {
+          "zh": "teilgenommen：teilnehmen（參加、參與）的 Partizip II",
+          "en": "to participate, to take part",
+          "ex": "An der Konferenz haben über 50 Personen teilgenommen.",
+          "exZh": "超過五十人參加了這場會議。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "angenommen：annehmen（接受；假設、推測）的 Partizip II",
+          "en": "to accept; to assume",
+          "ex": "Ich nehme an, dass die Simulation korrekt ist.",
+          "exZh": "我推測模擬結果是正確的。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "zugenommen：zunehmen（增加、上升；體重增加）的 Partizip II",
+          "en": "to increase, to grow; to gain weight",
+          "ex": "Der Bedarf an Fachkräften nimmt stetig zu.",
+          "exZh": "對專業人才的需求持續增加。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0022",
+      "kind": "word-family",
+      "q": "Bei diesem Experiment ist besondere ___ geboten.",
+      "hint": "中文意思：小心、謹慎",
+      "opts": [
+        "Vorsicht",
+        "Voraussicht",
+        "Übersicht"
+      ],
+      "ans": 0,
+      "why": "Vorsicht = 小心、謹慎。構詞：vor-（前方）+ Sicht（視線） → 往前看清楚再走 → 「小心、謹慎」 常見於警告標語：Vorsicht! = 小心！。其他選項：Voraussicht（預見、遠見）；Übersicht（概覽、總覽），意思不同。",
+      "gloss": [
+        {
+          "zh": "Vorsicht（小心、謹慎）",
+          "en": "caution, care",
+          "ex": "Vorsicht ist besser als Nachsicht.",
+          "exZh": "謹慎勝過事後後悔。（諺語）",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "Voraussicht（預見、遠見）",
+          "en": "foresight, forethought",
+          "ex": "Aller Voraussicht nach wird das Projekt im Juni abgeschlossen.",
+          "exZh": "按照預期，該項目將在六月完成。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "Übersicht（概覽、總覽）",
+          "en": "overview, summary",
+          "ex": "Die folgende Tabelle gibt eine Übersicht über die Ergebnisse.",
+          "exZh": "下表提供了結果的概覽。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0023",
+      "kind": "word-family",
+      "q": "Beim Vorstellungsgespräch sollte man selbstbewusst ___.",
+      "hint": "中文意思：給人……的印象（最常用用法）",
+      "opts": [
+        "wirken",
+        "auswirken",
+        "bewirken"
+      ],
+      "ans": 0,
+      "why": "wirken = 產生效果、起作用；看起來（像）。構詞：基本字根，來自古德語「做、工作」 → 字面：產生作用 → 引申：外表給人某種感覺（wirken + 形容詞）。其他選項：auswirken（產生影響、造成效果）；bewirken（造成、引發（某結果）），意思不同。",
+      "gloss": [
+        {
+          "zh": "wirken（產生效果、起作用；看起來（像））",
+          "en": "to work, to have an effect; to appear, to seem",
+          "ex": "Die Maßnahme wirkt abschreckend auf potenzielle Täter.",
+          "exZh": "這項措施對潛在違規者產生嚇阻效果。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "auswirken（產生影響、造成效果）",
+          "en": "to affect, to have an impact on",
+          "ex": "Der Fehler in der Simulation wirkt sich auf alle Ergebnisse aus.",
+          "exZh": "模擬中的錯誤影響了所有結果。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "bewirken（造成、引發（某結果））",
+          "en": "to cause, to bring about, to achieve",
+          "ex": "Diese Maßnahme hat kaum etwas bewirkt.",
+          "exZh": "這項措施幾乎沒有達成任何效果。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0024",
+      "kind": "word-family",
+      "q": "Der Hausmeister schließt das Gebäude jeden Morgen um 7 Uhr ___.",
+      "hint": "填入可分離前綴；中文意思：開門",
+      "opts": [
+        "auf",
+        "aus",
+        "ein"
+      ],
+      "ans": 0,
+      "why": "aufschließen = 開鎖、打開。構詞：auf-（打開、up）+ schließen（鎖） → 把鎖打開 → 「開鎖」。其他選項：aus：可分離動詞 ausschließen（排除、把……關在外面）的前綴；ein：可分離動詞 einschließen（包含、把……關進去）的前綴，意思不同。",
+      "gloss": [
+        {
+          "zh": "auf：可分離動詞 aufschließen（開鎖、打開）的前綴",
+          "en": "to unlock, to open up",
+          "ex": "Kannst du bitte die Tür aufschließen?",
+          "exZh": "你能幫忙開一下門嗎？",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "aus：可分離動詞 ausschließen（排除、把……關在外面）的前綴",
+          "en": "to exclude, to lock out",
+          "ex": "Wir können technische Fehler nicht vollständig ausschließen.",
+          "exZh": "我們無法完全排除技術錯誤。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "ein：可分離動詞 einschließen（包含、把……關進去）的前綴",
+          "en": "to include, to lock in",
+          "ex": "Der Preis schließt alle Gebühren ein.",
+          "exZh": "價格包含所有費用。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0025",
+      "kind": "word-family",
+      "q": "Sie hält an ihrem Plan ___, obwohl es Schwierigkeiten gibt.",
+      "hint": "句意：儘管有困難，她仍堅持自己的計畫。",
+      "opts": [
+        "fest",
+        "ein",
+        "ab"
+      ],
+      "ans": 0,
+      "why": "festhalten = 記錄、記下；堅持；抓住。構詞：fest-（牢固）+ halten（保持） → 「牢固地保持」= 抓住、記錄下來 → 常見兩義： ① 把想法/結果記下來（schriftlich festhalten） ② 堅持某立場（an etw. festhalten）。其他選項：ein：可分離動詞 einhalten（遵守、遵循（規定、期限））的前綴；ab：可分離動詞 abhalten（舉行（會議）；阻止（某人做某事））的前綴，意思不同。",
+      "gloss": [
+        {
+          "zh": "fest：可分離動詞 festhalten（記錄、記下；堅持；抓住）的前綴",
+          "en": "to record, to note down; to hold on to; to hold fast",
+          "ex": "Sie hält an ihrem Plan fest, obwohl es Schwierigkeiten gibt.",
+          "exZh": "儘管有困難，她仍堅持自己的計畫。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "ein：可分離動詞 einhalten（遵守、遵循（規定、期限））的前綴",
+          "en": "to comply with, to observe, to keep (a deadline)",
+          "ex": "Alle Mitarbeiter müssen die Sicherheitsvorschriften einhalten.",
+          "exZh": "所有員工必須遵守安全規定。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "ab：可分離動詞 abhalten（舉行（會議）；阻止（某人做某事））的前綴",
+          "en": "to hold (a meeting); to prevent, to keep from",
+          "ex": "Wir halten morgen ein wichtiges Meeting ab.",
+          "exZh": "我們明天將舉行一場重要會議。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0026",
+      "kind": "word-family",
+      "q": "Bei diesem Fehler muss die Teamleitung ___.",
+      "hint": "句意：發生這個錯誤時，團隊領導必須介入。",
+      "opts": [
+        "eingreifen",
+        "aufgreifen",
+        "ergreifen"
+      ],
+      "ans": 0,
+      "why": "eingreifen = 介入、干預。構詞：ein-（進入）+ greifen（抓取） → 「插手進去抓住局勢」= 介入、干預。其他選項：aufgreifen（重新提起、採納（想法/議題））；ergreifen（採取（措施）；抓住；選擇（職業）），意思不同。",
+      "gloss": [
+        {
+          "zh": "eingreifen（介入、干預）",
+          "en": "to intervene, to step in, to interfere",
+          "ex": "Bei diesem Fehler muss die Teamleitung eingreifen.",
+          "exZh": "發生這個錯誤時，團隊領導必須介入。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "aufgreifen（重新提起、採納（想法/議題））",
+          "en": "to pick up, to take up (an idea/topic)",
+          "ex": "Ihre Idee wurde im nächsten Meeting wieder aufgegriffen.",
+          "exZh": "您的想法在下次會議中被重新提出。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "ergreifen（採取（措施）；抓住；選擇（職業））",
+          "en": "to take (measures); to seize; to take up (a profession)",
+          "ex": "Das Unternehmen muss sofort Maßnahmen ergreifen.",
+          "exZh": "公司必須立即採取措施。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0027",
+      "kind": "word-family",
+      "q": "Das Unternehmen ist gut ___ für die Zukunft.",
+      "hint": "句意：公司為未來做好了充分準備。",
+      "opts": [
+        "aufgestellt",
+        "eingestellt",
+        "festgestellt"
+      ],
+      "ans": 0,
+      "why": "aufstellen = 制定、建立；豎立；組建。構詞：auf-（向上）+ stellen（放置） → 「把東西豎立起來」= 豎立 → 引申：「把規則/計畫建立起來」= 制定。其他選項：eingestellt：einstellen（僱用；調整；停止）的 Partizip II；festgestellt：feststellen（確認、發現、查明）的 Partizip II，意思不同。",
+      "gloss": [
+        {
+          "zh": "aufgestellt：aufstellen（制定、建立；豎立；組建）的 Partizip II",
+          "en": "to draw up, to establish; to erect; to form (a team)",
+          "ex": "Das Unternehmen ist gut aufgestellt für die Zukunft.",
+          "exZh": "公司為未來做好了充分準備。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "eingestellt：einstellen（僱用；調整；停止）的 Partizip II",
+          "en": "to hire; to adjust; to cease",
+          "ex": "Das Unternehmen stellt dieses Jahr zehn neue Ingenieure ein.",
+          "exZh": "公司今年招聘十名新工程師。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "festgestellt：feststellen（確認、發現、查明）的 Partizip II",
+          "en": "to determine, to find out, to establish",
+          "ex": "Wir haben festgestellt, dass die Simulation einen systematischen Fehler enthält.",
+          "exZh": "我們發現模擬中存在系統性錯誤。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0028",
+      "kind": "word-family",
+      "q": "Sie hat ihre Ausbildung erfolgreich ___.",
+      "hint": "Partizip II；中文意思：完成",
+      "opts": [
+        "abgeschlossen",
+        "eingeschlossen",
+        "ausgeschlossen"
+      ],
+      "ans": 0,
+      "why": "abschließen = 鎖上、完成、簽訂（合約）。構詞：ab-（完全、徹底）+ schließen（關） → 徹底關上 → 引申為「完成、結束、簽訂」。其他選項：eingeschlossen：einschließen（包含、把……關進去）的 Partizip II；ausgeschlossen：ausschließen（排除、把……關在外面）的 Partizip II，意思不同。",
+      "gloss": [
+        {
+          "zh": "abgeschlossen：abschließen（鎖上、完成、簽訂（合約））的 Partizip II",
+          "en": "to lock up, to conclude, to sign (a contract)",
+          "ex": "Sie hat ihre Ausbildung erfolgreich abgeschlossen.",
+          "exZh": "她成功完成了職業培訓。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "eingeschlossen：einschließen（包含、把……關進去）的 Partizip II",
+          "en": "to include, to lock in",
+          "ex": "Der Preis schließt alle Gebühren ein.",
+          "exZh": "價格包含所有費用。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "ausgeschlossen：ausschließen（排除、把……關在外面）的 Partizip II",
+          "en": "to exclude, to lock out",
+          "ex": "Wir können technische Fehler nicht vollständig ausschließen.",
+          "exZh": "我們無法完全排除技術錯誤。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0029",
+      "kind": "word-family",
+      "q": "Bitte ___ Sie den Betrag auf folgendes Konto.",
+      "hint": "中文意思：匯款",
+      "opts": [
+        "überweisen",
+        "unterweisen",
+        "verweisen"
+      ],
+      "ans": 0,
+      "why": "überweisen = 匯款；轉診。構詞：über-（越過、轉移到另一方）+ weisen（指引） → 「把東西指引過去給另一方」= 匯款或轉介。其他選項：unterweisen（指導、教導、講解（正式））；verweisen（指引、轉介、引用），意思不同。",
+      "gloss": [
+        {
+          "zh": "überweisen（匯款；轉診）",
+          "en": "to transfer (money); to refer (to a specialist)",
+          "ex": "Bitte überweisen Sie den Betrag auf folgendes Konto.",
+          "exZh": "請將金額匯至以下帳戶。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "unterweisen（指導、教導、講解（正式））",
+          "en": "to instruct, to brief, to train",
+          "ex": "Neue Mitarbeiter werden in die Sicherheitsvorschriften unterwiesen.",
+          "exZh": "新員工會接受安全規定的指導說明。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "verweisen（指引、轉介、引用）",
+          "en": "to refer to, to direct to",
+          "ex": "In diesem Fall verweisen wir auf unsere allgemeinen Geschäftsbedingungen.",
+          "exZh": "在這種情況下，我們引用我們的一般交易條款。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0030",
+      "kind": "word-family",
+      "q": "Mit einem klaren Konzept kann man viel ___.",
+      "hint": "中文意思：引發某結果",
+      "opts": [
+        "bewirken",
+        "wirken",
+        "auswirken"
+      ],
+      "ans": 0,
+      "why": "bewirken = 造成、引發（某結果）。構詞：be-（施加到某對象）+ wirken（作用） → 「對某事施加作用，造成結果」= 引發、造成。其他選項：wirken（產生效果、起作用；看起來（像））；auswirken（產生影響、造成效果），意思不同。",
+      "gloss": [
+        {
+          "zh": "bewirken（造成、引發（某結果））",
+          "en": "to cause, to bring about, to achieve",
+          "ex": "Mit einem klaren Konzept kann man viel bewirken.",
+          "exZh": "有了清晰的方案，可以達成很多事情。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "wirken（產生效果、起作用；看起來（像））",
+          "en": "to work, to have an effect; to appear, to seem",
+          "ex": "Die Maßnahme wirkt abschreckend auf potenzielle Täter.",
+          "exZh": "這項措施對潛在違規者產生嚇阻效果。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "auswirken（產生影響、造成效果）",
+          "en": "to affect, to have an impact on",
+          "ex": "Der Fehler in der Simulation wirkt sich auf alle Ergebnisse aus.",
+          "exZh": "模擬中的錯誤影響了所有結果。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0031",
+      "kind": "word-family",
+      "q": "Die Benachrichtigung ___ schriftlich.",
+      "hint": "句意：通知將以書面方式進行。",
+      "opts": [
+        "erfolgt",
+        "verfolgt",
+        "befolgt"
+      ],
+      "ans": 0,
+      "why": "erfolgen = 進行、發生、完成（正式）。構詞：er-（達成某結果）+ folgen（跟隨） → 「跟著發生、結果產生」= 進行、發生 → 超正式書面德語，常見於通知、合約 → 常用句型：Die Zahlung erfolgt am …。其他選項：verfolgt：verfolgen（追蹤、追求（目標）；跟蹤）的變化形；befolgt：befolgen（遵守、執行（指示/規定））的變化形，意思不同。",
+      "gloss": [
+        {
+          "zh": "erfolgt：erfolgen（進行、發生、完成（正式））的變化形",
+          "en": "to take place, to occur, to be carried out (formal)",
+          "ex": "Die Zahlung erfolgt innerhalb von 30 Tagen nach Rechnungsstellung.",
+          "exZh": "付款將在開具發票後30天內完成。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "verfolgt：verfolgen（追蹤、追求（目標）；跟蹤）的變化形",
+          "en": "to track, to pursue (a goal); to follow",
+          "ex": "Das Unternehmen verfolgt eine klare Wachstumsstrategie.",
+          "exZh": "公司採取了明確的增長策略。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "befolgt：befolgen（遵守、執行（指示/規定））的變化形",
+          "en": "to follow, to comply with, to obey",
+          "ex": "Bitte befolgen Sie die Sicherheitsanweisungen.",
+          "exZh": "請遵守安全指示。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0032",
+      "kind": "word-family",
+      "q": "Neue Mitarbeiter werden in ihre Aufgaben ___.",
+      "hint": "Partizip II；中文意思：帶入、介紹",
+      "opts": [
+        "eingeführt",
+        "ausgeführt",
+        "vorgeführt"
+      ],
+      "ans": 0,
+      "why": "einführen = 引進、介紹；進口。構詞：ein-（帶進來）+ führen（帶領） → 「把東西帶進來」= 引進、介紹。其他選項：ausgeführt：ausführen（執行；說明、闡述）的 Partizip II；vorgeführt：vorführen（示範、展示、放映）的 Partizip II，意思不同。",
+      "gloss": [
+        {
+          "zh": "eingeführt：einführen（引進、介紹；進口）的 Partizip II",
+          "en": "to introduce, to implement; to import",
+          "ex": "Neue Mitarbeiter werden in ihre Aufgaben eingeführt.",
+          "exZh": "新員工被帶入熟悉各自的任務。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "ausgeführt：ausführen（執行；說明、闡述）的 Partizip II",
+          "en": "to execute, to carry out; to elaborate",
+          "ex": "Könnten Sie diesen Punkt bitte näher ausführen?",
+          "exZh": "您能進一步說明這一點嗎？",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "vorgeführt：vorführen（示範、展示、放映）的 Partizip II",
+          "en": "to demonstrate, to show, to present",
+          "ex": "Der Techniker führt die neue Maschine vor.",
+          "exZh": "技術人員示範這台新機器。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0033",
+      "kind": "word-family",
+      "q": "Er hat die Datei mit ___ gelöscht.",
+      "hint": "中文意思：故意地",
+      "opts": [
+        "Absicht",
+        "Vorsicht",
+        "Aussicht"
+      ],
+      "ans": 0,
+      "why": "Absicht = 意圖、目的。構詞：ab-（鎖定、針對）+ Sicht（視線） → 視線鎖定某目標 → 「意圖、目的」。其他選項：Vorsicht（小心、謹慎）；Aussicht（前景、展望；景色），意思不同。",
+      "gloss": [
+        {
+          "zh": "Absicht（意圖、目的）",
+          "en": "intention, purpose",
+          "ex": "Er hat die Datei mit Absicht gelöscht.",
+          "exZh": "他故意刪除了那個檔案。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "Vorsicht（小心、謹慎）",
+          "en": "caution, care",
+          "ex": "Vorsicht ist besser als Nachsicht.",
+          "exZh": "謹慎勝過事後後悔。（諺語）",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "Aussicht（前景、展望；景色）",
+          "en": "prospect, outlook; view",
+          "ex": "Die Aussichten auf dem Arbeitsmarkt sind derzeit gut.",
+          "exZh": "目前就業市場的前景良好。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0034",
+      "kind": "word-family",
+      "q": "Das Unternehmen führt ein neues Qualitätssystem ___.",
+      "hint": "填入可分離前綴；中文意思：引進",
+      "opts": [
+        "ein",
+        "aus",
+        "vor"
+      ],
+      "ans": 0,
+      "why": "einführen = 引進、介紹；進口。構詞：ein-（帶進來）+ führen（帶領） → 「把東西帶進來」= 引進、介紹。其他選項：aus：可分離動詞 ausführen（執行；說明、闡述）的前綴；vor：可分離動詞 vorführen（示範、展示、放映）的前綴，意思不同。",
+      "gloss": [
+        {
+          "zh": "ein：可分離動詞 einführen（引進、介紹；進口）的前綴",
+          "en": "to introduce, to implement; to import",
+          "ex": "Das Unternehmen führt ein neues Qualitätssystem ein.",
+          "exZh": "公司引進了新的品質系統。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "aus：可分離動詞 ausführen（執行；說明、闡述）的前綴",
+          "en": "to execute, to carry out; to elaborate",
+          "ex": "Könnten Sie diesen Punkt bitte näher ausführen?",
+          "exZh": "您能進一步說明這一點嗎？",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "vor：可分離動詞 vorführen（示範、展示、放映）的前綴",
+          "en": "to demonstrate, to show, to present",
+          "ex": "Der Techniker führt die neue Maschine vor.",
+          "exZh": "技術人員示範這台新機器。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0035",
+      "kind": "word-family",
+      "q": "Aus den Ergebnissen kann man ___, dass die Hypothese korrekt ist.",
+      "hint": "中文意思：推斷、得出結論",
+      "opts": [
+        "schließen",
+        "abschließen",
+        "einschließen"
+      ],
+      "ans": 0,
+      "why": "schließen = 關閉、鎖上；推斷。構詞：基本字根。 → 字面：關閉、鎖上 → 引申：從某事推斷出結論（daraus schließen）。其他選項：abschließen（鎖上、完成、簽訂（合約））；einschließen（包含、把……關進去），意思不同。",
+      "gloss": [
+        {
+          "zh": "schließen（關閉、鎖上；推斷）",
+          "en": "to close, to lock; to conclude (logically)",
+          "ex": "Das Geschäft schließt um 20 Uhr.",
+          "exZh": "店鋪在晚上八點關門。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "abschließen（鎖上、完成、簽訂（合約））",
+          "en": "to lock up, to conclude, to sign (a contract)",
+          "ex": "Sie hat ihre Ausbildung erfolgreich abgeschlossen.",
+          "exZh": "她成功完成了職業培訓。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "einschließen（包含、把……關進去）",
+          "en": "to include, to lock in",
+          "ex": "Der Preis schließt alle Gebühren ein.",
+          "exZh": "價格包含所有費用。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0036",
+      "kind": "word-family",
+      "q": "Ich muss Ihrer Einschätzung hier ___.",
+      "hint": "中文意思：反駁某人",
+      "opts": [
+        "widersprechen",
+        "ansprechen",
+        "absprechen"
+      ],
+      "ans": 0,
+      "why": "widersprechen = 反駁、反對。構詞：wider-（反對、相反方向）+ sprechen（說話） → 「說相反的話」= 反駁。其他選項：ansprechen（跟某人說話、提及（問題）；吸引）；absprechen（事先協商、說好），意思不同。",
+      "gloss": [
+        {
+          "zh": "widersprechen（反駁、反對）",
+          "en": "to contradict, to object",
+          "ex": "Ich muss Ihrer Einschätzung hier widersprechen.",
+          "exZh": "在這一點上，我必須反駁您的評估。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "ansprechen（跟某人說話、提及（問題）；吸引）",
+          "en": "to address, to approach; to bring up (an issue); to appeal to",
+          "ex": "Ich möchte ein wichtiges Problem ansprechen.",
+          "exZh": "我想提出一個重要的問題。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "absprechen（事先協商、說好）",
+          "en": "to arrange, to agree in advance",
+          "ex": "In Absprache mit der Teamleiterin habe ich den Termin verschoben.",
+          "exZh": "在與團隊領導協調後，我把會議改期了。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0037",
+      "kind": "word-family",
+      "q": "Können Sie die wichtigsten Punkte kurz ___?",
+      "hint": "句意：您能簡短概括一下要點嗎？",
+      "opts": [
+        "zusammenfassen",
+        "umfassen",
+        "befassen"
+      ],
+      "ans": 0,
+      "why": "zusammenfassen = 總結、概括。構詞：zusammen-（一起）+ fassen（抓取） → 「把所有要點抓在一起」= 總結。其他選項：umfassen（包含、涵蓋）；befassen（處理、研究（sich befassen mit）），意思不同。",
+      "gloss": [
+        {
+          "zh": "zusammenfassen（總結、概括）",
+          "en": "to summarize, to sum up",
+          "ex": "Können Sie die wichtigsten Punkte kurz zusammenfassen?",
+          "exZh": "您能簡短概括一下要點嗎？",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "umfassen（包含、涵蓋）",
+          "en": "to include, to cover, to encompass",
+          "ex": "Die Ausbildung umfasst theoretische und praktische Teile.",
+          "exZh": "培訓包含理論和實踐部分。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "befassen（處理、研究（sich befassen mit））",
+          "en": "to deal with, to concern oneself with",
+          "ex": "In meiner Forschung befasse ich mich mit Materialsimulation.",
+          "exZh": "在我的研究中，我研究材料模擬。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0038",
+      "kind": "word-family",
+      "q": "Könnten Sie diesen Punkt bitte näher ___?",
+      "hint": "中文意思：進一步說明",
+      "opts": [
+        "ausführen",
+        "weiterführen",
+        "einführen"
+      ],
+      "ans": 0,
+      "why": "ausführen = 執行；說明、闡述。構詞：aus-（向外帶出去）+ führen（帶領） → 「帶出去完成」= 執行 → 引申：把想法帶出來說清楚 = 闡述。其他選項：weiterführen（繼續進行、延續）；einführen（引進、介紹；進口），意思不同。",
+      "gloss": [
+        {
+          "zh": "ausführen（執行；說明、闡述）",
+          "en": "to execute, to carry out; to elaborate",
+          "ex": "Könnten Sie diesen Punkt bitte näher ausführen?",
+          "exZh": "您能進一步說明這一點嗎？",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "weiterführen（繼續進行、延續）",
+          "en": "to continue, to carry on",
+          "ex": "Das Forschungsprojekt wird im nächsten Jahr weitergeführt.",
+          "exZh": "這個研究項目將在明年繼續進行。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "einführen（引進、介紹；進口）",
+          "en": "to introduce, to implement; to import",
+          "ex": "Das Unternehmen führt ein neues Qualitätssystem ein.",
+          "exZh": "公司引進了新的品質系統。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0039",
+      "kind": "word-family",
+      "q": "Die Qualität der Daten ist ___ für das Simulationsergebnis.",
+      "hint": "句意：資料品質對模擬結果有決定性影響。",
+      "opts": [
+        "maßgeblich",
+        "ordnungsgemäß",
+        "gemäß"
+      ],
+      "ans": 0,
+      "why": "maßgeblich = 決定性的、主要的；標準性的。構詞：Maß（尺度）+ geb-（給予）+ -lich（形容詞後綴） → 「設定尺度標準的」= 決定性的、有權威的。其他選項：ordnungsgemäß（按規定的、合乎規定的）；gemäß（根據、依照（介系詞，接 Dativ）），意思不同。",
+      "gloss": [
+        {
+          "zh": "maßgeblich（決定性的、主要的；標準性的）",
+          "en": "decisive, authoritative, significant",
+          "ex": "Die Qualität der Daten ist maßgeblich für das Simulationsergebnis.",
+          "exZh": "資料品質對模擬結果有決定性影響。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "ordnungsgemäß（按規定的、合乎規定的）",
+          "en": "proper, in accordance with regulations, duly",
+          "ex": "Das Formular muss ordnungsgemäß ausgefüllt und unterschrieben werden.",
+          "exZh": "表格必須按規定填寫完整並簽名。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "gemäß（根據、依照（介系詞，接 Dativ））",
+          "en": "in accordance with, pursuant to, according to",
+          "ex": "Gemäß den Vorschriften muss jeder Mitarbeiter eine Einweisung erhalten.",
+          "exZh": "根據規定，每位員工必須接受指導說明。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0040",
+      "kind": "word-family",
+      "q": "Sie tritt am ersten Mai ihre neue Stelle ___.",
+      "hint": "填入可分離前綴；中文意思：就職",
+      "opts": [
+        "an",
+        "auf",
+        "zurück"
+      ],
+      "ans": 0,
+      "why": "antreten = 就職、開始（職務）；應考。構詞：an-（靠近、開始）+ treten（踏） → 「踏進去正式開始」= 就職、應考。其他選項：auf：可分離動詞 auftreten（出現、發生；舉止、表現；上臺）的前綴；zurück：可分離動詞 zurücktreten（辭職、退位；退後一步）的前綴，意思不同。",
+      "gloss": [
+        {
+          "zh": "an：可分離動詞 antreten（就職、開始（職務）；應考）的前綴",
+          "en": "to take up (a position); to sit (an exam)",
+          "ex": "Sie tritt am ersten Mai ihre neue Stelle an.",
+          "exZh": "她在五月一日就任新職位。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "auf：可分離動詞 auftreten（出現、發生；舉止、表現；上臺）的前綴",
+          "en": "to appear, to occur; to behave; to perform",
+          "ex": "In der Simulation traten unerwartete Fehler auf.",
+          "exZh": "模擬中出現了意外的錯誤。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "zurück：可分離動詞 zurücktreten（辭職、退位；退後一步）的前綴",
+          "en": "to resign, to step down; to step back",
+          "ex": "Der Vorsitzende ist überraschend von seinem Amt zurückgetreten.",
+          "exZh": "主席意外地辭去了職務。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0041",
+      "kind": "word-family",
+      "q": "Der Termin wurde in den Kalender ___.",
+      "hint": "句意：約定時間已記入行事曆。",
+      "opts": [
+        "eingetragen",
+        "vorgetragen",
+        "beigetragen"
+      ],
+      "ans": 0,
+      "why": "eintragen = 填入、登記、記入。構詞：ein-（進入）+ tragen（攜帶） → 「把資料帶進去填入」= 填寫、登記。其他選項：vorgetragen：vortragen（呈報、提出（意見/要求）；演講）的 Partizip II；beigetragen：beitragen（貢獻、有助於）的 Partizip II，意思不同。",
+      "gloss": [
+        {
+          "zh": "eingetragen：eintragen（填入、登記、記入）的 Partizip II",
+          "en": "to enter, to register, to fill in",
+          "ex": "Der Termin wurde in den Kalender eingetragen.",
+          "exZh": "約定時間已記入行事曆。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "vorgetragen：vortragen（呈報、提出（意見/要求）；演講）的 Partizip II",
+          "en": "to present, to submit (a request); to give a presentation",
+          "ex": "Sie trug ihr Anliegen direkt dem Vorgesetzten vor.",
+          "exZh": "她直接向上司提出了她的訴求。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "beigetragen：beitragen（貢獻、有助於）的 Partizip II",
+          "en": "to contribute to, to help",
+          "ex": "Jeder kann zum Erfolg des Teams beitragen.",
+          "exZh": "每個人都可以為團隊的成功做出貢獻。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0042",
+      "kind": "word-family",
+      "q": "Das müssen wir noch genau ___.",
+      "hint": "中文意思：事先說好、協商定好",
+      "opts": [
+        "absprechen",
+        "versprechen",
+        "widersprechen"
+      ],
+      "ans": 0,
+      "why": "absprechen = 事先協商、說好。構詞：ab-（完成、結束）+ sprechen（說話） → 「把事情說好定下來」= 事先協商 → die Absprache（名詞）= 事先約定。其他選項：versprechen（承諾；說錯話（sich versprechen））；widersprechen（反駁、反對），意思不同。",
+      "gloss": [
+        {
+          "zh": "absprechen（事先協商、說好）",
+          "en": "to arrange, to agree in advance",
+          "ex": "In Absprache mit der Teamleiterin habe ich den Termin verschoben.",
+          "exZh": "在與團隊領導協調後，我把會議改期了。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "versprechen（承諾；說錯話（sich versprechen））",
+          "en": "to promise; to make a slip of the tongue",
+          "ex": "Er hat versprochen, pünktlich zu sein.",
+          "exZh": "他承諾準時到。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "widersprechen（反駁、反對）",
+          "en": "to contradict, to object",
+          "ex": "Ich muss Ihrer Einschätzung hier widersprechen.",
+          "exZh": "在這一點上，我必須反駁您的評估。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0043",
+      "kind": "word-family",
+      "q": "Der Bericht muss ins Englische ___ werden.",
+      "hint": "句意：報告必須翻譯成英文。",
+      "opts": [
+        "übertragen",
+        "betragen",
+        "vortragen"
+      ],
+      "ans": 0,
+      "why": "übertragen = 傳輸（資料）；授權、轉交（任務）；翻譯。構詞：über-（越過、轉移）+ tragen（攜帶） → 「把東西帶到另一方」= 傳輸、轉交 → 三種意思靠搭配判斷。其他選項：betragen（總計、達到（金額/數量））；vortragen（呈報、提出（意見/要求）；演講），意思不同。",
+      "gloss": [
+        {
+          "zh": "übertragen（傳輸（資料）；授權、轉交（任務）；翻譯）",
+          "en": "to transfer (data); to delegate (a task); to translate",
+          "ex": "Die Aufgabe wurde dem neuen Mitarbeiter übertragen.",
+          "exZh": "這項任務被授權給了新員工。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "betragen（總計、達到（金額/數量））",
+          "en": "to amount to, to total, to come to",
+          "ex": "Der Gesamtbetrag beträgt 1.200 Euro.",
+          "exZh": "總金額為1,200歐元。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "vortragen（呈報、提出（意見/要求）；演講）",
+          "en": "to present, to submit (a request); to give a presentation",
+          "ex": "Sie trug ihr Anliegen direkt dem Vorgesetzten vor.",
+          "exZh": "她直接向上司提出了她的訴求。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0044",
+      "kind": "word-family",
+      "q": "Können Sie bitte Ihren Ausweis ___?",
+      "hint": "中文意思：出示（文件）",
+      "opts": [
+        "vorlegen",
+        "festlegen",
+        "ablegen"
+      ],
+      "ans": 0,
+      "why": "vorlegen = 提交、出示（文件）。構詞：vor-（在前面）+ legen（放置） → 「把東西放到對方面前」= 提交、出示。其他選項：festlegen（確定、制定、規定）；ablegen（放下（衣物）；參加（考試）；存放（文件）），意思不同。",
+      "gloss": [
+        {
+          "zh": "vorlegen（提交、出示（文件））",
+          "en": "to submit, to present, to produce (documents)",
+          "ex": "Bitte legen Sie alle erforderlichen Unterlagen vor.",
+          "exZh": "請提交所有必要的文件。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "festlegen（確定、制定、規定）",
+          "en": "to determine, to set, to establish",
+          "ex": "Wir müssen den Abgabetermin klar festlegen.",
+          "exZh": "我們必須明確確定交件日期。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "ablegen（放下（衣物）；參加（考試）；存放（文件））",
+          "en": "to take off (clothing); to sit (an exam); to file (documents)",
+          "ex": "Sie hat die Abschlussprüfung erfolgreich abgelegt.",
+          "exZh": "她成功地通過了畢業考試。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0045",
+      "kind": "word-family",
+      "q": "Der Chef stellte eine Gehaltserhöhung in ___.",
+      "hint": "中文意思：預示、承諾",
+      "opts": [
+        "Aussicht",
+        "Vorsicht",
+        "Einsicht"
+      ],
+      "ans": 0,
+      "why": "Aussicht = 前景、展望；景色。構詞：aus-（向外）+ Sicht（視線） → 往外看出去 → 「展望未來」或「窗外景色」。其他選項：Vorsicht（小心、謹慎）；Einsicht（理解、洞察；認識錯誤），意思不同。",
+      "gloss": [
+        {
+          "zh": "Aussicht（前景、展望；景色）",
+          "en": "prospect, outlook; view",
+          "ex": "Der Chef stellte eine Gehaltserhöhung in Aussicht.",
+          "exZh": "老闆暗示有可能加薪。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "Vorsicht（小心、謹慎）",
+          "en": "caution, care",
+          "ex": "Vorsicht ist besser als Nachsicht.",
+          "exZh": "謹慎勝過事後後悔。（諺語）",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "Einsicht（理解、洞察；認識錯誤）",
+          "en": "insight, understanding; admission of fault",
+          "ex": "Er zeigte keine Einsicht und wiederholte denselben Fehler.",
+          "exZh": "他毫無悔意，重複了同樣的錯誤。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0046",
+      "kind": "word-family",
+      "q": "Sie hat ihren Job ___, um eine neue Stelle anzutreten.",
+      "hint": "句意：她放棄了工作，去接任新職位。",
+      "opts": [
+        "aufgegeben",
+        "abgegeben",
+        "vorgegeben"
+      ],
+      "ans": 0,
+      "why": "aufgeben = 放棄；提交（任務）；寄出（包裹）。構詞：auf-（向上、結束）+ geben（給予） → 「把東西給出去並放手」= 放棄 → 引申：提交作業、寄出包裹（都是「交出去」） → ⚠️ aufzugeben = 動詞原形的 zu-不定式。其他選項：abgegeben：abgeben（提交、上交；發射；充當）的 Partizip II；vorgegeben：vorgeben（規定、預先給定；假裝）的 Partizip II，意思不同。",
+      "gloss": [
+        {
+          "zh": "aufgegeben：aufgeben（放棄；提交（任務）；寄出（包裹））的 Partizip II",
+          "en": "to give up; to assign (homework); to send (a parcel)",
+          "ex": "Sie hat ihren Job aufgegeben, um eine neue Stelle anzutreten.",
+          "exZh": "她放棄了工作，去接任新職位。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "abgegeben：abgeben（提交、上交；發射；充當）的 Partizip II",
+          "en": "to hand in, to submit; to give off; to act as",
+          "ex": "Bitte geben Sie das Formular bis Freitag ab.",
+          "exZh": "請在週五前提交表格。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "vorgegeben：vorgeben（規定、預先給定；假裝）的 Partizip II",
+          "en": "to prescribe, to set (a standard); to pretend, to claim",
+          "ex": "Die Geschäftsleitung gibt klare Richtlinien vor.",
+          "exZh": "管理層制定了明確的方針。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0047",
+      "kind": "word-family",
+      "q": "Das Unternehmen muss sofort Maßnahmen ___.",
+      "hint": "句意：公司必須立即採取措施。",
+      "opts": [
+        "ergreifen",
+        "zugreifen",
+        "begreifen"
+      ],
+      "ans": 0,
+      "why": "ergreifen = 採取（措施）；抓住；選擇（職業）。構詞：er-（達成某結果）+ greifen（抓取） → 「抓取並完成」= 採取、抓住 → 常見於職場固定搭配。其他選項：zugreifen（存取（資料）；抓住機會；動手（拿食物））；begreifen（理解、領悟），意思不同。",
+      "gloss": [
+        {
+          "zh": "ergreifen（採取（措施）；抓住；選擇（職業））",
+          "en": "to take (measures); to seize; to take up (a profession)",
+          "ex": "Das Unternehmen muss sofort Maßnahmen ergreifen.",
+          "exZh": "公司必須立即採取措施。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "zugreifen（存取（資料）；抓住機會；動手（拿食物））",
+          "en": "to access (data); to grab an opportunity; to help oneself",
+          "ex": "Nur autorisierte Benutzer dürfen auf diese Daten zugreifen.",
+          "exZh": "只有授權用戶才可以存取這些資料。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "begreifen（理解、領悟）",
+          "en": "to comprehend, to grasp, to understand",
+          "ex": "Ich begreife nicht, warum der Fehler immer wieder auftritt.",
+          "exZh": "我不理解為什麼這個錯誤一再出現。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0048",
+      "kind": "word-family",
+      "q": "___ Ihrer Anfrage teilen wir Ihnen mit, dass die Lieferung verzögert wird.",
+      "hint": "中文意思：關於",
+      "opts": [
+        "Bezüglich",
+        "Beziehungsweise",
+        "Bezogen auf"
+      ],
+      "ans": 0,
+      "why": "bezüglich = 關於、就……而言（介系詞，接 Genitiv）。構詞：Bezug（來自 beziehen）+ -lich（形容詞/介系詞後綴） → ziehen → beziehen → der Bezug → bezüglich ⚠️ 接 Genitiv：bezüglich des Vertrags（不是 den！）。其他選項：beziehungsweise（或者；分別是；更確切地說）；bezogen auf（就……而言、針對……的（過去分詞用法）），意思不同。",
+      "gloss": [
+        {
+          "zh": "bezüglich（關於、就……而言（介系詞，接 Genitiv））",
+          "en": "regarding, concerning, with respect to",
+          "ex": "Bezüglich Ihrer Anfrage teilen wir Ihnen mit, dass die Lieferung verzögert wird.",
+          "exZh": "關於您的詢問，我們告知您貨物將延誤。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "beziehungsweise（或者；分別是；更確切地說）",
+          "en": "or; respectively; or rather",
+          "ex": "Die Proben wurden bei 200 bzw. 400 Grad Celsius getestet.",
+          "exZh": "樣品分別在攝氏 200 度和 400 度下進行測試。（respectively：兩個對應值）",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "bezogen auf（就……而言、針對……的（過去分詞用法））",
+          "en": "with regard to, in relation to",
+          "ex": "Bezogen auf die letzte Anfrage möchten wir Folgendes klären.",
+          "exZh": "就上次的詢問，我們想澄清以下幾點。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0049",
+      "kind": "word-family",
+      "q": "Man sollte die Angebote sorgfältig ___.",
+      "hint": "中文意思：比較",
+      "opts": [
+        "vergleichen",
+        "ausgleichen",
+        "begleichen"
+      ],
+      "ans": 0,
+      "why": "vergleichen = 比較。構詞：ver-（把兩者放在一起衡量）+ gleichen（使相等） → 「把兩者放在一起看是否相等」= 比較。其他選項：ausgleichen（補償、平衡、彌補）；begleichen（結清、償還（款項）），意思不同。",
+      "gloss": [
+        {
+          "zh": "vergleichen（比較）",
+          "en": "to compare",
+          "ex": "Man sollte die Angebote sorgfältig vergleichen.",
+          "exZh": "應該仔細比較各個報價。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "ausgleichen（補償、平衡、彌補）",
+          "en": "to compensate, to balance out, to offset",
+          "ex": "Sport kann einen guten Ausgleich zum Büroalltag schaffen.",
+          "exZh": "運動可以為辦公室日常生活提供良好的平衡。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "begleichen（結清、償還（款項））",
+          "en": "to settle, to pay off, to clear",
+          "ex": "Die Firma hat die offene Rechnung innerhalb von 30 Tagen beglichen.",
+          "exZh": "公司在30天內結清了未付的帳單。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0050",
+      "kind": "word-family",
+      "q": "Ich möchte darauf ___, dass die Frist am Freitag endet.",
+      "hint": "中文意思：指出、提醒",
+      "opts": [
+        "hinweisen",
+        "unterweisen",
+        "überweisen"
+      ],
+      "ans": 0,
+      "why": "hinweisen = 提醒、指出、告知。構詞：hin-（朝那個方向）+ weisen（指引） → 「指向那裡讓人注意」= 提醒、指出。其他選項：unterweisen（指導、教導、講解（正式））；überweisen（匯款；轉診），意思不同。",
+      "gloss": [
+        {
+          "zh": "hinweisen（提醒、指出、告知）",
+          "en": "to point out, to draw attention to",
+          "ex": "Ich möchte darauf hinweisen, dass die Frist am Freitag endet.",
+          "exZh": "我想指出，截止日期是週五。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "unterweisen（指導、教導、講解（正式））",
+          "en": "to instruct, to brief, to train",
+          "ex": "Neue Mitarbeiter werden in die Sicherheitsvorschriften unterwiesen.",
+          "exZh": "新員工會接受安全規定的指導說明。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "überweisen（匯款；轉診）",
+          "en": "to transfer (money); to refer (to a specialist)",
+          "ex": "Bitte überweisen Sie den Betrag auf folgendes Konto.",
+          "exZh": "請將金額匯至以下帳戶。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0051",
+      "kind": "word-family",
+      "q": "Die Lieferfrist muss unbedingt ___ werden.",
+      "hint": "句意：交貨期限必須嚴格遵守。",
+      "opts": [
+        "eingehalten",
+        "abgehalten",
+        "ausgehalten"
+      ],
+      "ans": 0,
+      "why": "einhalten = 遵守、遵循（規定、期限）。構詞：ein-（進入、納入）+ halten（保持） → 「把規定保持在自己行為之內」= 遵守 ⚠️ 固定搭配：etw. einhalten（不加 sich）。其他選項：abgehalten：abhalten（舉行（會議）；阻止（某人做某事））的 Partizip II；ausgehalten：aushalten（忍受、承受）的 Partizip II，意思不同。",
+      "gloss": [
+        {
+          "zh": "eingehalten：einhalten（遵守、遵循（規定、期限））的 Partizip II",
+          "en": "to comply with, to observe, to keep (a deadline)",
+          "ex": "Alle Mitarbeiter müssen die Sicherheitsvorschriften einhalten.",
+          "exZh": "所有員工必須遵守安全規定。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "abgehalten：abhalten（舉行（會議）；阻止（某人做某事））的 Partizip II",
+          "en": "to hold (a meeting); to prevent, to keep from",
+          "ex": "Wir halten morgen ein wichtiges Meeting ab.",
+          "exZh": "我們明天將舉行一場重要會議。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "ausgehalten：aushalten（忍受、承受）的 Partizip II",
+          "en": "to endure, to bear, to stand",
+          "ex": "Den Termindruck konnte sie kaum noch aushalten.",
+          "exZh": "她幾乎無法承受時間壓力了。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0052",
+      "kind": "word-family",
+      "q": "Wir möchten Ihnen ___, dass die Lieferung verzögert wird.",
+      "hint": "中文意思：告知（書信常用）",
+      "opts": [
+        "mitteilen",
+        "erteilen",
+        "verteilen"
+      ],
+      "ans": 0,
+      "why": "mitteilen = 告知、通知。構詞：mit-（一起）+ teilen（分享） → 「把資訊一起分給對方」= 告知。其他選項：erteilen（給予、授予（正式））；verteilen（分發、分配、散布），意思不同。",
+      "gloss": [
+        {
+          "zh": "mitteilen（告知、通知）",
+          "en": "to inform, to notify, to communicate",
+          "ex": "Hiermit teilen wir Ihnen mit, dass Ihre Bewerbung eingegangen ist.",
+          "exZh": "茲通知您，您的申請已收到。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "erteilen（給予、授予（正式））",
+          "en": "to grant, to give formally, to issue",
+          "ex": "Der Vorgesetzte erteilte dem Team einen neuen Auftrag.",
+          "exZh": "上司向團隊下達了一項新任務。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "verteilen（分發、分配、散布）",
+          "en": "to distribute, to hand out, to spread",
+          "ex": "Die Aufgaben wurden gleichmäßig im Team verteilt.",
+          "exZh": "任務在團隊中被均勻分配。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0053",
+      "kind": "word-family",
+      "q": "Es ist ___, dass das Projekt abgebrochen wurde.",
+      "hint": "中文意思：令人遺憾的",
+      "opts": [
+        "bedauerlich",
+        "ausdauernd",
+        "dauerhaft"
+      ],
+      "ans": 0,
+      "why": "bedauerlich = 令人遺憾的、可惜的。構詞：be- + dauern（使人感到遺憾）+ -lich（形容詞字尾） → dauern 在此是另一個意思：「讓人覺得可惜」 → Es dauert mich = 我感到遺憾（古語，現代保留在 bedauern）。其他選項：ausdauernd（有毅力的、持之以恆的）；dauerhaft（持久的、長久的），意思不同。",
+      "gloss": [
+        {
+          "zh": "bedauerlich（令人遺憾的、可惜的）",
+          "en": "regrettable, unfortunate",
+          "ex": "Es ist bedauerlich, dass das Projekt abgebrochen wurde.",
+          "exZh": "很遺憾這個項目被中止了。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "ausdauernd（有毅力的、持之以恆的）",
+          "en": "persevering, persistent, enduring",
+          "ex": "Für eine Promotion braucht man eine ausdauernde Arbeitsweise.",
+          "exZh": "攻讀博士需要持之以恆的工作方式。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "dauerhaft（持久的、長久的）",
+          "en": "lasting, permanent, durable",
+          "ex": "Wir suchen nach einer dauerhaften Lösung für dieses Problem.",
+          "exZh": "我們正在尋找這個問題的持久解決方案。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0054",
+      "kind": "word-family",
+      "q": "Ich möchte näher auf diesen Punkt ___.",
+      "hint": "句意：我想詳細討論這一點。",
+      "opts": [
+        "eingehen",
+        "umgehen",
+        "vorübergehen"
+      ],
+      "ans": 0,
+      "why": "eingehen = 回應、深入討論；簽訂；縮水。構詞：ein-（進入）+ gehen（走） → 「走進某事」= 深入討論、回應 → 引申：簽訂協議（eine Vereinbarung eingehen）。其他選項：umgehen（應對、處理（mit）；繞過、規避（mit Akk.））；vorübergehen（暫時的、過去的（vorübergehend）；經過），意思不同。",
+      "gloss": [
+        {
+          "zh": "eingehen（回應、深入討論；簽訂；縮水）",
+          "en": "to respond to, to address (a point); to enter into (an agreement); to shrink",
+          "ex": "Ich möchte näher auf diesen Punkt eingehen.",
+          "exZh": "我想詳細討論這一點。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "umgehen（應對、處理（mit）；繞過、規避（mit Akk.））",
+          "en": "to deal with, to handle; to bypass, to circumvent",
+          "ex": "Wie gehen Sie mit Konflikten im Team um?",
+          "exZh": "您如何應對團隊中的衝突？",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "vorübergehen（暫時的、過去的（vorübergehend）；經過）",
+          "en": "to pass by; temporary (vorübergehend)",
+          "ex": "Die Produktion wurde vorübergehend eingestellt.",
+          "exZh": "生產被暫時停止了。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0055",
+      "kind": "word-family",
+      "q": "Die Firma plant, in München eine neue Niederlassung zu ___.",
+      "hint": "中文意思：設立（機構）",
+      "opts": [
+        "errichten",
+        "ausrichten",
+        "berichten"
+      ],
+      "ans": 0,
+      "why": "errichten = 建立、建造、設立。構詞：er-（達成某結果）+ richten（對準豎立） → 「豎立起來完成」= 建造、設立 → 比 aufbauen 更正式，常用於機構、建築。其他選項：ausrichten（傳達（訊息）；舉辦；對準方向）；berichten（報告、報導、彙報），意思不同。",
+      "gloss": [
+        {
+          "zh": "errichten（建立、建造、設立）",
+          "en": "to erect, to establish, to set up",
+          "ex": "In der Innenstadt wurde ein neues Forschungszentrum errichtet.",
+          "exZh": "市中心建立了一個新的研究中心。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "ausrichten（傳達（訊息）；舉辦；對準方向）",
+          "en": "to convey (a message); to organise; to align",
+          "ex": "Unser Angebot ist auf internationale Kunden ausgerichtet.",
+          "exZh": "我們的服務是針對國際客戶的。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "berichten（報告、報導、彙報）",
+          "en": "to report, to inform",
+          "ex": "Sie berichtet regelmäßig über den Fortschritt des Projekts.",
+          "exZh": "她定期彙報項目進度。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0056",
+      "kind": "word-family",
+      "q": "Die Regeln wurden gemeinsam im Team ___.",
+      "hint": "Partizip II；中文意思：制定規則（最常用用法）",
+      "opts": [
+        "festgelegt",
+        "vorgelegt",
+        "abgelegt"
+      ],
+      "ans": 0,
+      "why": "festlegen = 確定、制定、規定。構詞：fest（牢固）+ legen（放置） → 「牢固地放定、釘死」= 確定不變 → sich festlegen = 讓自己表態、承諾。其他選項：vorgelegt：vorlegen（提交、出示（文件））的 Partizip II；abgelegt：ablegen（放下（衣物）；參加（考試）；存放（文件））的 Partizip II，意思不同。",
+      "gloss": [
+        {
+          "zh": "festgelegt：festlegen（確定、制定、規定）的 Partizip II",
+          "en": "to determine, to set, to establish",
+          "ex": "Wir müssen den Abgabetermin klar festlegen.",
+          "exZh": "我們必須明確確定交件日期。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "vorgelegt：vorlegen（提交、出示（文件））的 Partizip II",
+          "en": "to submit, to present, to produce (documents)",
+          "ex": "Bitte legen Sie alle erforderlichen Unterlagen vor.",
+          "exZh": "請提交所有必要的文件。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "abgelegt：ablegen（放下（衣物）；參加（考試）；存放（文件））的 Partizip II",
+          "en": "to take off (clothing); to sit (an exam); to file (documents)",
+          "ex": "Sie hat die Abschlussprüfung erfolgreich abgelegt.",
+          "exZh": "她成功地通過了畢業考試。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0057",
+      "kind": "word-family",
+      "q": "Im Vorstellungsgespräch sollte man sich professionell ___.",
+      "hint": "句意：面試時應該表現得專業。",
+      "opts": [
+        "verhalten",
+        "einhalten",
+        "aushalten"
+      ],
+      "ans": 0,
+      "why": "verhalten = 行為、舉止（sich verhalten）；抑制的。構詞：ver-（朝某方向完成）+ halten（保持） → 「保持住自己的狀態」= 行為、舉止 → sich verhalten = 表現、行動（反身） → verhalten（形容詞）= 克制的、低調的。其他選項：einhalten（遵守、遵循（規定、期限））；aushalten（忍受、承受），意思不同。",
+      "gloss": [
+        {
+          "zh": "verhalten（行為、舉止（sich verhalten）；抑制的）",
+          "en": "to behave; restrained (adj.)",
+          "ex": "Im Vorstellungsgespräch sollte man sich professionell verhalten.",
+          "exZh": "面試時應該表現得專業。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "einhalten（遵守、遵循（規定、期限））",
+          "en": "to comply with, to observe, to keep (a deadline)",
+          "ex": "Alle Mitarbeiter müssen die Sicherheitsvorschriften einhalten.",
+          "exZh": "所有員工必須遵守安全規定。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "aushalten（忍受、承受）",
+          "en": "to endure, to bear, to stand",
+          "ex": "Den Termindruck konnte sie kaum noch aushalten.",
+          "exZh": "她幾乎無法承受時間壓力了。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0058",
+      "kind": "word-family",
+      "q": "Sie müssen Ihre Sprachkenntnisse durch ein Zertifikat ___.",
+      "hint": "中文意思：證明（文件佐證）",
+      "opts": [
+        "nachweisen",
+        "unterweisen",
+        "verweisen"
+      ],
+      "ans": 0,
+      "why": "nachweisen = 證明、提供證明。構詞：nach-（跟在後面、追蹤）+ weisen（指引） → 「追蹤指出以證明」= 用證據證明 → der Nachweis = 證明文件。其他選項：unterweisen（指導、教導、講解（正式））；verweisen（指引、轉介、引用），意思不同。",
+      "gloss": [
+        {
+          "zh": "nachweisen（證明、提供證明）",
+          "en": "to prove, to demonstrate, to provide evidence",
+          "ex": "Sie müssen Ihre Sprachkenntnisse durch ein Zertifikat nachweisen.",
+          "exZh": "您必須透過證書證明您的語言能力。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "unterweisen（指導、教導、講解（正式））",
+          "en": "to instruct, to brief, to train",
+          "ex": "Neue Mitarbeiter werden in die Sicherheitsvorschriften unterwiesen.",
+          "exZh": "新員工會接受安全規定的指導說明。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "verweisen（指引、轉介、引用）",
+          "en": "to refer to, to direct to",
+          "ex": "In diesem Fall verweisen wir auf unsere allgemeinen Geschäftsbedingungen.",
+          "exZh": "在這種情況下，我們引用我們的一般交易條款。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0059",
+      "kind": "word-family",
+      "q": "Seine ___ hat uns alle motiviert.",
+      "hint": "中文意思：信心、樂觀",
+      "opts": [
+        "Zuversicht",
+        "Rücksicht",
+        "Vorsicht"
+      ],
+      "ans": 0,
+      "why": "Zuversicht = 信心、樂觀。構詞：zu-（朝向、趨向）+ Versicht（確信的視野） → 往前看並有把握 → 「信心、樂觀」 → zuversichtlich（形容詞）= 充滿信心的。其他選項：Rücksicht（體諒、顧慮）；Vorsicht（小心、謹慎），意思不同。",
+      "gloss": [
+        {
+          "zh": "Zuversicht（信心、樂觀）",
+          "en": "confidence, optimism",
+          "ex": "Seine Zuversicht hat uns alle motiviert.",
+          "exZh": "他的信心激勵了我們所有人。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "Rücksicht（體諒、顧慮）",
+          "en": "consideration, regard",
+          "ex": "Bitte nehmen Sie Rücksicht auf Ihre Kollegen.",
+          "exZh": "請顧及您的同事。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "Vorsicht（小心、謹慎）",
+          "en": "caution, care",
+          "ex": "Vorsicht ist besser als Nachsicht.",
+          "exZh": "謹慎勝過事後後悔。（諺語）",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0060",
+      "kind": "word-family",
+      "q": "Bitte ___ Sie mir, wie das Gespräch verlaufen ist.",
+      "hint": "中文意思：告訴、彙報",
+      "opts": [
+        "berichten",
+        "errichten",
+        "einrichten"
+      ],
+      "ans": 0,
+      "why": "berichten = 報告、報導、彙報。構詞：be-（施加動作於對象）+ richten（對準） → 「把資訊對準某人傳遞」= 報告、彙報 → der Bericht = 報告、報導（名詞）。其他選項：errichten（建立、建造、設立）；einrichten（佈置（房間）；設立；安排），意思不同。",
+      "gloss": [
+        {
+          "zh": "berichten（報告、報導、彙報）",
+          "en": "to report, to inform",
+          "ex": "Sie berichtet regelmäßig über den Fortschritt des Projekts.",
+          "exZh": "她定期彙報項目進度。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "errichten（建立、建造、設立）",
+          "en": "to erect, to establish, to set up",
+          "ex": "In der Innenstadt wurde ein neues Forschungszentrum errichtet.",
+          "exZh": "市中心建立了一個新的研究中心。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "einrichten（佈置（房間）；設立；安排）",
+          "en": "to furnish; to set up; to arrange",
+          "ex": "Sie haben ihre neue Wohnung modern eingerichtet.",
+          "exZh": "她們把新公寓佈置得很現代。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0061",
+      "kind": "word-family",
+      "q": "Die Ergebnisse werden stichpunktartig ___.",
+      "hint": "句意：結果以要點形式概括。",
+      "opts": [
+        "zusammengefasst",
+        "umgefasst",
+        "aufgefasst"
+      ],
+      "ans": 0,
+      "why": "zusammenfassen = 總結、概括。構詞：zusammen-（一起）+ fassen（抓取） → 「把所有要點抓在一起」= 總結。其他選項：umgefasst：umfassen（包含、涵蓋）的 Partizip II；aufgefasst：auffassen（理解、詮釋（某事為……））的 Partizip II，意思不同。",
+      "gloss": [
+        {
+          "zh": "zusammengefasst：zusammenfassen（總結、概括）的 Partizip II",
+          "en": "to summarize, to sum up",
+          "ex": "Die Ergebnisse werden stichpunktartig zusammengefasst.",
+          "exZh": "結果以要點形式概括。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "umgefasst：umfassen（包含、涵蓋）的 Partizip II",
+          "en": "to include, to cover, to encompass",
+          "ex": "Die Ausbildung umfasst theoretische und praktische Teile.",
+          "exZh": "培訓包含理論和實踐部分。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "aufgefasst：auffassen（理解、詮釋（某事為……））的 Partizip II",
+          "en": "to interpret, to understand, to perceive",
+          "ex": "Diese Bemerkung wurde als Kritik aufgefasst.",
+          "exZh": "這句話被理解為批評。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0062",
+      "kind": "word-family",
+      "q": "Diese Zusammenhänge sind schwer zu ___.",
+      "hint": "句意：這些關聯難以理解。",
+      "opts": [
+        "begreifen",
+        "ergreifen",
+        "eingreifen"
+      ],
+      "ans": 0,
+      "why": "begreifen = 理解、領悟。構詞：be-（施加到對象）+ greifen（抓取） → 「把概念抓進腦子裡」= 理解、領悟 → 比 verstehen 更強調「終於抓到了」的感覺。其他選項：ergreifen（採取（措施）；抓住；選擇（職業））；eingreifen（介入、干預），意思不同。",
+      "gloss": [
+        {
+          "zh": "begreifen（理解、領悟）",
+          "en": "to comprehend, to grasp, to understand",
+          "ex": "Ich begreife nicht, warum der Fehler immer wieder auftritt.",
+          "exZh": "我不理解為什麼這個錯誤一再出現。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "ergreifen（採取（措施）；抓住；選擇（職業））",
+          "en": "to take (measures); to seize; to take up (a profession)",
+          "ex": "Das Unternehmen muss sofort Maßnahmen ergreifen.",
+          "exZh": "公司必須立即採取措施。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "eingreifen（介入、干預）",
+          "en": "to intervene, to step in, to interfere",
+          "ex": "Bei diesem Fehler muss die Teamleitung eingreifen.",
+          "exZh": "發生這個錯誤時，團隊領導必須介入。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0063",
+      "kind": "word-family",
+      "q": "Wir müssen methodisch ___, um das Problem zu lösen.",
+      "hint": "句意：我們必須有條理地進行，以解決問題。",
+      "opts": [
+        "vorgehen",
+        "umgehen",
+        "eingehen"
+      ],
+      "ans": 0,
+      "why": "vorgehen = 進行、採取行動；優先。構詞：vor-（在前面）+ gehen（走） → 「往前走、率先行動」= 採取步驟 → 引申：優先（Sicherheit geht vor = 安全優先） → das Vorgehen = 做法、程序（名詞）。其他選項：umgehen（應對、處理（mit）；繞過、規避（mit Akk.））；eingehen（回應、深入討論；簽訂；縮水），意思不同。",
+      "gloss": [
+        {
+          "zh": "vorgehen（進行、採取行動；優先）",
+          "en": "to proceed, to take action; to have priority",
+          "ex": "Wir müssen methodisch vorgehen, um das Problem zu lösen.",
+          "exZh": "我們必須有條理地進行，以解決問題。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "umgehen（應對、處理（mit）；繞過、規避（mit Akk.））",
+          "en": "to deal with, to handle; to bypass, to circumvent",
+          "ex": "Wie gehen Sie mit Konflikten im Team um?",
+          "exZh": "您如何應對團隊中的衝突？",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "eingehen（回應、深入討論；簽訂；縮水）",
+          "en": "to respond to, to address (a point); to enter into (an agreement); to shrink",
+          "ex": "Ich möchte näher auf diesen Punkt eingehen.",
+          "exZh": "我想詳細討論這一點。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0064",
+      "kind": "word-family",
+      "q": "Bitte nehmen Sie ___ auf Ihre Kollegen.",
+      "hint": "中文意思：顧及",
+      "opts": [
+        "Rücksicht",
+        "Hinsicht",
+        "Vorsicht"
+      ],
+      "ans": 0,
+      "why": "Rücksicht = 體諒、顧慮。構詞：Rück-（向後）+ Sicht（視線） → 往後看、顧及他人 → 「體諒、顧慮」。其他選項：Hinsicht（方面、角度）；Vorsicht（小心、謹慎），意思不同。",
+      "gloss": [
+        {
+          "zh": "Rücksicht（體諒、顧慮）",
+          "en": "consideration, regard",
+          "ex": "Bitte nehmen Sie Rücksicht auf Ihre Kollegen.",
+          "exZh": "請顧及您的同事。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "Hinsicht（方面、角度）",
+          "en": "respect, regard, aspect",
+          "ex": "In dieser Hinsicht unterscheidet sich unser Modell von den anderen.",
+          "exZh": "在這方面，我們的模型與其他模型有所不同。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "Vorsicht（小心、謹慎）",
+          "en": "caution, care",
+          "ex": "Vorsicht ist besser als Nachsicht.",
+          "exZh": "謹慎勝過事後後悔。（諺語）",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0065",
+      "kind": "word-family",
+      "q": "Ich möchte ein neues Konto bei Ihrer Bank ___.",
+      "hint": "中文意思：開設（帳戶）",
+      "opts": [
+        "einrichten",
+        "ausrichten",
+        "berichten"
+      ],
+      "ans": 0,
+      "why": "einrichten = 佈置（房間）；設立；安排。構詞：ein-（向內）+ richten（整理對準） → 「把東西放進去並整理好」= 佈置、設立 → sich einrichten = 安頓下來、適應。其他選項：ausrichten（傳達（訊息）；舉辦；對準方向）；berichten（報告、報導、彙報），意思不同。",
+      "gloss": [
+        {
+          "zh": "einrichten（佈置（房間）；設立；安排）",
+          "en": "to furnish; to set up; to arrange",
+          "ex": "Sie haben ihre neue Wohnung modern eingerichtet.",
+          "exZh": "她們把新公寓佈置得很現代。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "ausrichten（傳達（訊息）；舉辦；對準方向）",
+          "en": "to convey (a message); to organise; to align",
+          "ex": "Unser Angebot ist auf internationale Kunden ausgerichtet.",
+          "exZh": "我們的服務是針對國際客戶的。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "berichten（報告、報導、彙報）",
+          "en": "to report, to inform",
+          "ex": "Sie berichtet regelmäßig über den Fortschritt des Projekts.",
+          "exZh": "她定期彙報項目進度。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0066",
+      "kind": "word-family",
+      "q": "Ich möchte ein wichtiges Problem ___.",
+      "hint": "句意：我想提出一個重要的問題。",
+      "opts": [
+        "ansprechen",
+        "versprechen",
+        "widersprechen"
+      ],
+      "ans": 0,
+      "why": "ansprechen = 跟某人說話、提及（問題）；吸引。構詞：an-（指向某人）+ sprechen（說話） → 「對著某人說話」= 主動開口 → 引申：把問題提出來討論（ein Problem ansprechen） → 引申②：某物吸引某人（Das spricht mich an.）。其他選項：versprechen（承諾；說錯話（sich versprechen））；widersprechen（反駁、反對），意思不同。",
+      "gloss": [
+        {
+          "zh": "ansprechen（跟某人說話、提及（問題）；吸引）",
+          "en": "to address, to approach; to bring up (an issue); to appeal to",
+          "ex": "Ich möchte ein wichtiges Problem ansprechen.",
+          "exZh": "我想提出一個重要的問題。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "versprechen（承諾；說錯話（sich versprechen））",
+          "en": "to promise; to make a slip of the tongue",
+          "ex": "Er hat versprochen, pünktlich zu sein.",
+          "exZh": "他承諾準時到。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "widersprechen（反駁、反對）",
+          "en": "to contradict, to object",
+          "ex": "Ich muss Ihrer Einschätzung hier widersprechen.",
+          "exZh": "在這一點上，我必須反駁您的評估。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0067",
+      "kind": "word-family",
+      "q": "In dieser ___ unterscheidet sich unser Modell von den anderen.",
+      "hint": "中文意思：在這方面",
+      "opts": [
+        "Hinsicht",
+        "Aussicht",
+        "Einsicht"
+      ],
+      "ans": 0,
+      "why": "Hinsicht = 方面、角度。構詞：hin-（往某方向）+ Sicht（視線） → 往某個方向看 → 「從某方面來看」 幾乎只用於固定短語 in … Hinsicht。其他選項：Aussicht（前景、展望；景色）；Einsicht（理解、洞察；認識錯誤），意思不同。",
+      "gloss": [
+        {
+          "zh": "Hinsicht（方面、角度）",
+          "en": "respect, regard, aspect",
+          "ex": "In dieser Hinsicht unterscheidet sich unser Modell von den anderen.",
+          "exZh": "在這方面，我們的模型與其他模型有所不同。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "Aussicht（前景、展望；景色）",
+          "en": "prospect, outlook; view",
+          "ex": "Die Aussichten auf dem Arbeitsmarkt sind derzeit gut.",
+          "exZh": "目前就業市場的前景良好。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "Einsicht（理解、洞察；認識錯誤）",
+          "en": "insight, understanding; admission of fault",
+          "ex": "Er zeigte keine Einsicht und wiederholte denselben Fehler.",
+          "exZh": "他毫無悔意，重複了同樣的錯誤。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0068",
+      "kind": "word-family",
+      "q": "Bitte ___ Sie die Unterlagen an alle Teilnehmer.",
+      "hint": "中文意思：分發（給多人）",
+      "opts": [
+        "verteilen",
+        "mitteilen",
+        "erteilen"
+      ],
+      "ans": 0,
+      "why": "verteilen = 分發、分配、散布。構詞：ver-（向四面八方擴散）+ teilen（分） → 「向四方分散出去」= 分發給多人。其他選項：mitteilen（告知、通知）；erteilen（給予、授予（正式）），意思不同。",
+      "gloss": [
+        {
+          "zh": "verteilen（分發、分配、散布）",
+          "en": "to distribute, to hand out, to spread",
+          "ex": "Die Aufgaben wurden gleichmäßig im Team verteilt.",
+          "exZh": "任務在團隊中被均勻分配。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "mitteilen（告知、通知）",
+          "en": "to inform, to notify, to communicate",
+          "ex": "Hiermit teilen wir Ihnen mit, dass Ihre Bewerbung eingegangen ist.",
+          "exZh": "茲通知您，您的申請已收到。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "erteilen（給予、授予（正式））",
+          "en": "to grant, to give formally, to issue",
+          "ex": "Der Vorgesetzte erteilte dem Team einen neuen Auftrag.",
+          "exZh": "上司向團隊下達了一項新任務。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0069",
+      "kind": "word-family",
+      "q": "Die folgende Tabelle gibt eine ___ über die Ergebnisse.",
+      "hint": "中文意思：提供概覽",
+      "opts": [
+        "Übersicht",
+        "Rücksicht",
+        "Vorsicht"
+      ],
+      "ans": 0,
+      "why": "Übersicht = 概覽、總覽。構詞：über-（從上方）+ Sicht（視線） → 從上往下俯視 → 「概覽、全局掌握」。其他選項：Rücksicht（體諒、顧慮）；Vorsicht（小心、謹慎），意思不同。",
+      "gloss": [
+        {
+          "zh": "Übersicht（概覽、總覽）",
+          "en": "overview, summary",
+          "ex": "Die folgende Tabelle gibt eine Übersicht über die Ergebnisse.",
+          "exZh": "下表提供了結果的概覽。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "Rücksicht（體諒、顧慮）",
+          "en": "consideration, regard",
+          "ex": "Bitte nehmen Sie Rücksicht auf Ihre Kollegen.",
+          "exZh": "請顧及您的同事。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "Vorsicht（小心、謹慎）",
+          "en": "caution, care",
+          "ex": "Vorsicht ist besser als Nachsicht.",
+          "exZh": "謹慎勝過事後後悔。（諺語）",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0070",
+      "kind": "word-family",
+      "q": "Können Sie ihm ___, dass die Besprechung verschoben wird?",
+      "hint": "中文意思：轉告（訊息）",
+      "opts": [
+        "ausrichten",
+        "errichten",
+        "einrichten"
+      ],
+      "ans": 0,
+      "why": "ausrichten = 傳達（訊息）；舉辦；對準方向。構詞：aus-（向外）+ richten（對準） → 「向外對準某目標傳遞」= 傳達訊息 → 「向外把東西整理好」= 舉辦活動 → ausgerichtet auf = 針對……、以……為導向（形容詞用法）。其他選項：errichten（建立、建造、設立）；einrichten（佈置（房間）；設立；安排），意思不同。",
+      "gloss": [
+        {
+          "zh": "ausrichten（傳達（訊息）；舉辦；對準方向）",
+          "en": "to convey (a message); to organise; to align",
+          "ex": "Können Sie ihm ausrichten, dass die Besprechung verschoben wird?",
+          "exZh": "您能轉告他會議改期了嗎？",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "errichten（建立、建造、設立）",
+          "en": "to erect, to establish, to set up",
+          "ex": "In der Innenstadt wurde ein neues Forschungszentrum errichtet.",
+          "exZh": "市中心建立了一個新的研究中心。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "einrichten（佈置（房間）；設立；安排）",
+          "en": "to furnish; to set up; to arrange",
+          "ex": "Sie haben ihre neue Wohnung modern eingerichtet.",
+          "exZh": "她們把新公寓佈置得很現代。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0071",
+      "kind": "word-family",
+      "q": "Auf die Datei kann ich von zu Hause aus ___.",
+      "hint": "句意：我可以從家裡存取這個檔案。",
+      "opts": [
+        "zugreifen",
+        "begreifen",
+        "ergreifen"
+      ],
+      "ans": 0,
+      "why": "zugreifen = 存取（資料）；抓住機會；動手（拿食物）。構詞：zu-（朝向）+ greifen（抓取） → 「朝某物抓取」= 存取、取用 → IT 用語：auf eine Datei zugreifen = 存取檔案。其他選項：begreifen（理解、領悟）；ergreifen（採取（措施）；抓住；選擇（職業）），意思不同。",
+      "gloss": [
+        {
+          "zh": "zugreifen（存取（資料）；抓住機會；動手（拿食物））",
+          "en": "to access (data); to grab an opportunity; to help oneself",
+          "ex": "Auf die Datei kann ich von zu Hause aus zugreifen.",
+          "exZh": "我可以從家裡存取這個檔案。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "begreifen（理解、領悟）",
+          "en": "to comprehend, to grasp, to understand",
+          "ex": "Ich begreife nicht, warum der Fehler immer wieder auftritt.",
+          "exZh": "我不理解為什麼這個錯誤一再出現。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "ergreifen（採取（措施）；抓住；選擇（職業））",
+          "en": "to take (measures); to seize; to take up (a profession)",
+          "ex": "Das Unternehmen muss sofort Maßnahmen ergreifen.",
+          "exZh": "公司必須立即採取措施。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0072",
+      "kind": "word-family",
+      "q": "Sie ist letztes Jahr in den Betriebsrat ___.",
+      "hint": "Partizip II；中文意思：加入",
+      "opts": [
+        "eingetreten",
+        "angetreten",
+        "zurückgetreten"
+      ],
+      "ans": 0,
+      "why": "eintreten = 進入；加入；發生。構詞：ein-（向內）+ treten（踏） → 「踏進去」= 進入、加入 → 引申：某情況發生（der Fall tritt ein）。其他選項：angetreten：antreten（就職、開始（職務）；應考）的 Partizip II；zurückgetreten：zurücktreten（辭職、退位；退後一步）的 Partizip II，意思不同。",
+      "gloss": [
+        {
+          "zh": "eingetreten：eintreten（進入；加入；發生）的 Partizip II",
+          "en": "to enter; to join; to occur",
+          "ex": "Sie ist letztes Jahr in den Betriebsrat eingetreten.",
+          "exZh": "她去年加入了職工委員會。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "angetreten：antreten（就職、開始（職務）；應考）的 Partizip II",
+          "en": "to take up (a position); to sit (an exam)",
+          "ex": "Sie tritt am ersten Mai ihre neue Stelle an.",
+          "exZh": "她在五月一日就任新職位。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "zurückgetreten：zurücktreten（辭職、退位；退後一步）的 Partizip II",
+          "en": "to resign, to step down; to step back",
+          "ex": "Der Vorsitzende ist überraschend von seinem Amt zurückgetreten.",
+          "exZh": "主席意外地辭去了職務。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-wf-0073",
+      "kind": "word-family",
+      "q": "Der Preis wird auf der Rechnung ___.",
+      "hint": "句意：價格標示在發票上。",
+      "opts": [
+        "angegeben",
+        "vorgegeben",
+        "zugegeben"
+      ],
+      "ans": 0,
+      "why": "angeben = 填寫、提供（資料）；標示；誇口。構詞：an-（指向、靠近）+ geben（給予） → 「把資料給出去」= 填寫、提供 → 引申：標示（Preis angeben） → 口語：誇口（Er gibt an. = 他愛吹牛。）。其他選項：vorgegeben：vorgeben（規定、預先給定；假裝）的 Partizip II；zugegeben：zugeben（承認、坦承）的 Partizip II，意思不同。",
+      "gloss": [
+        {
+          "zh": "angegeben：angeben（填寫、提供（資料）；標示；誇口）的 Partizip II",
+          "en": "to state, to provide (information); to indicate; to show off",
+          "ex": "Der Preis wird auf der Rechnung angegeben.",
+          "exZh": "價格標示在發票上。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "vorgegeben：vorgeben（規定、預先給定；假裝）的 Partizip II",
+          "en": "to prescribe, to set (a standard); to pretend, to claim",
+          "ex": "Die Geschäftsleitung gibt klare Richtlinien vor.",
+          "exZh": "管理層制定了明確的方針。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "zugegeben：zugeben（承認、坦承）的 Partizip II",
+          "en": "to admit, to confess, to acknowledge",
+          "ex": "Er musste zugeben, dass er einen Fehler gemacht hatte.",
+          "exZh": "他不得不承認自己犯了一個錯誤。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    }
+  ]
+}

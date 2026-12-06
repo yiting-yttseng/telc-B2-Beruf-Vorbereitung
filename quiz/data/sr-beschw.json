@@ -1,0 +1,1888 @@
+{
+  "topic": "sr-beschw",
+  "schema": 1,
+  "questions": [
+    {
+      "id": "sr-beschw-0001",
+      "kind": "grammar",
+      "q": "Der Grund dafür war ein Fehler in unserer Logistik, ___ die falsche Ware kommissioniert wurde.",
+      "opts": [
+        "bei dem",
+        "bei der",
+        "bei denen"
+      ],
+      "ans": 0,
+      "why": "介係詞 + 關係代名詞：Fehler 是陽性單數，介係詞 bei 要接 Dativ，所以用 bei dem；後面是關係子句，動詞（wurde）放句尾。bei der 是陰性，bei denen 是複數。職場例句：Es gab einen Fehler, bei dem Daten verloren gingen.",
+      "gloss": [
+        {
+          "zh": "bei dem：陽性 Dativ 關係代名詞（der Fehler）",
+          "ex": "Der Grund dafür war ein Fehler in unserer Logistik, bei dem die falsche Ware kommissioniert wurde.",
+          "en": "in which",
+          "exZh": "原因是我們物流部門的失誤，導致錯誤的商品被揀貨。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "bei der 是陰性 Dativ，與陽性的 Fehler 不符",
+          "note": "正確：ein Fehler, bei dem …",
+          "en": "(incorrect form)"
+        },
+        {
+          "zh": "bei denen 是複數 Dativ，與單數的 Fehler 不符",
+          "note": "正確：ein Fehler, bei dem …",
+          "en": "(incorrect form)"
+        }
+      ],
+      "legacy": "C34"
+    },
+    {
+      "id": "sr-beschw-0002",
+      "kind": "grammar",
+      "q": "Ich schreibe Ihnen in Bezug ___ Ihre Beschwerde über die fehlerhafte Lieferung vom 22. April.",
+      "opts": [
+        "auf",
+        "an",
+        "zu"
+      ],
+      "ans": 0,
+      "why": "in Bezug auf + Akkusativ 是書信開頭常用的引言句型，意思是「就…寫信給您」。",
+      "gloss": [
+        {
+          "zh": "in Bezug auf + Akk. = 就…，關於…",
+          "ex": "Ich schreibe Ihnen in Bezug auf Ihre Beschwerde über die fehlerhafte Lieferung vom 22. April.",
+          "exSrc": "notes",
+          "exZh": "我就您4月22日關於送錯貨品的投訴寫信給您。"
+        },
+        {
+          "zh": "Bezug 搭配 auf，不是 an"
+        },
+        {
+          "zh": "Bezug 搭配 auf，不是 zu"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0003",
+      "kind": "grammar",
+      "q": "Ich schreibe Ihnen bezüglich ___ Beschwerde über die verspätete Lieferung der Lastenfahrräder.",
+      "opts": [
+        "Ihrer",
+        "Ihre",
+        "Ihrem"
+      ],
+      "ans": 0,
+      "why": "bezüglich 是第二格（Genitiv）介系詞；Beschwerde 是陰性名詞，所以用 Ihrer。",
+      "gloss": [
+        {
+          "zh": "bezüglich + Genitiv；Beschwerde 是陰性，Genitiv 為 Ihrer",
+          "ex": "Ich schreibe Ihnen bezüglich Ihrer Beschwerde über die verspätete Lieferung der Lastenfahrräder.",
+          "exSrc": "notes",
+          "exZh": "我就您關於貨運腳踏車延遲交貨的投訴寫信給您。"
+        },
+        {
+          "zh": "Akkusativ 陰性，bezüglich 後面不接 Akkusativ"
+        },
+        {
+          "zh": "Dativ 陽性／中性，與陰性名詞 Beschwerde 不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0004",
+      "kind": "grammar",
+      "q": "Bezugnehmend ___ Ihre Beschwerde vom heutigen Tag bedanken wir uns für Ihre Mitteilung.",
+      "opts": [
+        "auf",
+        "an",
+        "über"
+      ],
+      "ans": 0,
+      "why": "bezugnehmend auf + Akkusativ，是書信開頭回應對方來信的固定寫法。",
+      "gloss": [
+        {
+          "zh": "bezugnehmend auf + Akk.",
+          "ex": "Bezugnehmend auf Ihre Beschwerde vom heutigen Tag bedanken wir uns für Ihre Mitteilung.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "bezugnehmend 搭配 auf"
+        },
+        {
+          "zh": "bezugnehmend 搭配 auf"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0005",
+      "kind": "grammar",
+      "q": "Wir bedanken uns ___ die offene Darstellung in Ihrem Schreiben.",
+      "opts": [
+        "für",
+        "über",
+        "an"
+      ],
+      "ans": 0,
+      "why": "sich bedanken für + Akkusativ。對信中的內容致謝時用 für。",
+      "gloss": [
+        {
+          "zh": "sich bedanken für + Akk.",
+          "ex": "Wir bedanken uns für die offene Darstellung in Ihrem Schreiben.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "sich bedanken 搭配 für，不是 über"
+        },
+        {
+          "zh": "sich bedanken 搭配 für，不是 an"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0006",
+      "kind": "grammar",
+      "q": "Wir entschuldigen uns ___ den mangelhaften Service.",
+      "opts": [
+        "für",
+        "auf",
+        "um"
+      ],
+      "ans": 0,
+      "why": "sich entschuldigen für + Akkusativ，後面接道歉的原因（den mangelhaften Service）。",
+      "gloss": [
+        {
+          "zh": "sich entschuldigen für + Akk.",
+          "ex": "Wir entschuldigen uns für den mangelhaften Service.",
+          "exSrc": "notes",
+          "exZh": "我們為服務不周道歉。"
+        },
+        {
+          "zh": "sich entschuldigen 搭配 für"
+        },
+        {
+          "zh": "sich entschuldigen 搭配 für"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0007",
+      "kind": "grammar",
+      "q": "Es tut uns leid, ___ Sie Unannehmlichkeiten hatten.",
+      "opts": [
+        "dass",
+        "ob",
+        "weil"
+      ],
+      "ans": 0,
+      "why": "Es tut uns leid, dass … = 很抱歉…，dass 子句說明抱歉的內容，動詞放句尾（hatten）。",
+      "gloss": [
+        {
+          "zh": "dass 引導內容子句（對…感到抱歉）",
+          "ex": "Es tut uns leid, dass Sie Unannehmlichkeiten hatten.",
+          "exSrc": "notes",
+          "exZh": "很抱歉給您帶來了不便。"
+        },
+        {
+          "zh": "ob 是「是否」，不能接在 leid tun 後面"
+        },
+        {
+          "zh": "weil 是「因為」，語意不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0008",
+      "kind": "grammar",
+      "q": "Wir bedauern sehr, dass es zu Problemen ___ Ihrer Lieferung gekommen ist.",
+      "opts": [
+        "mit",
+        "für",
+        "zu"
+      ],
+      "ans": 0,
+      "why": "zu Problemen mit + Dativ gekommen ist = 與…發生了問題。mit 後面接 Dativ（Ihrer Lieferung）。",
+      "gloss": [
+        {
+          "zh": "Probleme mit + Dativ",
+          "ex": "Wir bedauern sehr, dass es zu Problemen mit Ihrer Lieferung gekommen ist.",
+          "exSrc": "notes",
+          "exZh": "我們對您的交貨發生問題深感遺憾。"
+        },
+        {
+          "zh": "Probleme 不搭配 für"
+        },
+        {
+          "zh": "zu 已用在 es zu … gekommen，這裡要用 mit"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0009",
+      "kind": "grammar",
+      "q": "Wir können gut nachvollziehen, ___ Sie verärgert sind.",
+      "opts": [
+        "dass",
+        "ob",
+        "wann"
+      ],
+      "ans": 0,
+      "why": "nachvollziehen, dass … = 理解…；dass 子句動詞在句尾（verärgert sind）。",
+      "gloss": [
+        {
+          "zh": "dass 子句，說明可以理解的內容",
+          "ex": "Wir können gut nachvollziehen, dass Sie verärgert sind.",
+          "exSrc": "notes",
+          "exZh": "我們完全能夠感同身受地理解您的不滿。"
+        },
+        {
+          "zh": "ob 是「是否」，語意不符"
+        },
+        {
+          "zh": "wann 是「何時」，語意不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0010",
+      "kind": "grammar",
+      "q": "Grund ___ die Beanstandung waren zahlreiche Krankheitsfälle unserer Mitarbeiter.",
+      "opts": [
+        "für",
+        "von",
+        "auf"
+      ],
+      "ans": 0,
+      "why": "Grund für + Akkusativ = …的原因。注意動詞 waren 與複數主詞 Krankheitsfälle 一致。",
+      "gloss": [
+        {
+          "zh": "Grund für + Akk.",
+          "ex": "Grund für die Beanstandung waren zahlreiche Krankheitsfälle unserer Mitarbeiter.",
+          "exSrc": "notes",
+          "exZh": "客訴的原因是我們員工大量請病假。"
+        },
+        {
+          "zh": "Grund 搭配 für"
+        },
+        {
+          "zh": "Grund 搭配 für"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0011",
+      "kind": "grammar",
+      "q": "Der Grund dafür war ein interner Fehler in unserer Rechnungsabteilung, ___ der Skontoabzug nicht korrekt verbucht wurde.",
+      "opts": [
+        "bei dem",
+        "bei der",
+        "bei denen"
+      ],
+      "ans": 0,
+      "why": "關係子句描述「Fehler（陽性）」，所以關係代名詞用 bei dem；動詞 wurde 放句尾。",
+      "gloss": [
+        {
+          "zh": "bei + Dativ 陽性 → bei dem（指 Fehler）",
+          "ex": "Der Grund dafür war ein interner Fehler in unserer Rechnungsabteilung, bei dem der Skontoabzug nicht korrekt verbucht wurde.",
+          "exSrc": "notes",
+          "exZh": "原因是我們帳務部門的內部失誤，現金折扣未被正確入帳。"
+        },
+        {
+          "zh": "bei der 是陰性（指 Rechnungsabteilung），但這裡指的是 Fehler"
+        },
+        {
+          "zh": "bei denen 是複數，與 Fehler 不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0012",
+      "kind": "grammar",
+      "q": "___ eines technischen Defekts in unserer Produktionsanlage kam es zu Verzögerungen.",
+      "opts": [
+        "Aufgrund",
+        "Trotz",
+        "Während"
+      ],
+      "ans": 0,
+      "why": "aufgrund + Genitiv 表示原因（由於）；eines technischen Defekts 是陽性單數 Genitiv。",
+      "gloss": [
+        {
+          "zh": "aufgrund + Genitiv = 由於…",
+          "ex": "Aufgrund eines technischen Defekts in unserer Produktionsanlage kam es zu Verzögerungen.",
+          "exSrc": "notes",
+          "exZh": "由於我們生產設備的技術故障，導致了延誤。"
+        },
+        {
+          "zh": "trotz 是「儘管」，語意相反"
+        },
+        {
+          "zh": "während 是「在…期間」，不表原因"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0013",
+      "kind": "grammar",
+      "q": "Aufgrund ___ hohen Krankheitsrate unserer Mitarbeiter konnten wir Ihre Bestellung nicht rechtzeitig bearbeiten.",
+      "opts": [
+        "der",
+        "die",
+        "dem"
+      ],
+      "ans": 0,
+      "why": "aufgrund 後面接 Genitiv；Krankheitsrate 是陰性，Genitiv 冠詞是 der。",
+      "gloss": [
+        {
+          "zh": "Genitiv 陰性單數 der",
+          "ex": "Aufgrund der hohen Krankheitsrate unserer Mitarbeiter konnten wir Ihre Bestellung nicht rechtzeitig bearbeiten.",
+          "exSrc": "notes",
+          "exZh": "由於員工高病假率，我們未能及時處理您的訂單。"
+        },
+        {
+          "zh": "Nominativ／Akkusativ，aufgrund 後面要接 Genitiv"
+        },
+        {
+          "zh": "Dativ，aufgrund 後面要接 Genitiv"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0014",
+      "kind": "grammar",
+      "q": "Ich habe mich natürlich sofort nach den Gründen ___ die Verzögerung erkundigt.",
+      "opts": [
+        "für",
+        "über",
+        "von"
+      ],
+      "ans": 0,
+      "why": "sich erkundigen nach + Dativ（nach den Gründen），Grund 後面再接 für + Akkusativ。",
+      "gloss": [
+        {
+          "zh": "Gründe für + Akk.",
+          "ex": "Ich habe mich natürlich sofort nach den Gründen für die Verzögerung erkundigt.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "Grund 搭配 für，不是 über"
+        },
+        {
+          "zh": "Grund 搭配 für，不是 von"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0015",
+      "kind": "grammar",
+      "q": "Zu den Verzögerungen kam es ___, dass mehrere Bauteile nicht rechtzeitig geliefert wurden.",
+      "opts": [
+        "dadurch",
+        "trotzdem",
+        "außerdem"
+      ],
+      "ans": 0,
+      "why": "Zu … kam es dadurch, dass … 是說明原因的固定句型；dass 子句動詞放句尾。",
+      "gloss": [
+        {
+          "zh": "dadurch, dass … = 因為…（說明原因）",
+          "ex": "Zu den Verzögerungen kam es dadurch, dass mehrere Bauteile nicht rechtzeitig geliefert wurden.",
+          "exSrc": "notes",
+          "exZh": "延遲是由於幾個零件未能及時交貨而發生的。"
+        },
+        {
+          "zh": "trotzdem 是「儘管如此」，語意不符"
+        },
+        {
+          "zh": "außerdem 是「此外」，語意不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0016",
+      "kind": "grammar",
+      "q": "Wir werden den Vorgang intern ___.",
+      "opts": [
+        "überprüfen",
+        "überprüft",
+        "zu überprüfen"
+      ],
+      "ans": 0,
+      "why": "werden + Infinitiv 表示未來；überprüfen 是不帶 zu 的不定詞，放句尾。",
+      "gloss": [
+        {
+          "zh": "werden + Infinitiv（未來式）",
+          "ex": "Wir werden den Vorgang intern überprüfen.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "Partizip II 要搭配 haben／sein，不搭配 werden 表示未來"
+        },
+        {
+          "zh": "werden 後面接不帶 zu 的不定詞"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0017",
+      "kind": "grammar",
+      "q": "Um das Problem ___ beheben, haben wir unsere Qualitätskontrolle verschärft.",
+      "opts": [
+        "zu",
+        "damit",
+        "dass"
+      ],
+      "ans": 0,
+      "why": "um … zu + Infinitiv = 為了…；兩個子句主詞相同時用 um … zu。",
+      "gloss": [
+        {
+          "zh": "um … zu + Infinitiv 表示目的",
+          "ex": "Um das Problem zu beheben, haben wir unsere Qualitätskontrolle verschärft.",
+          "exSrc": "notes",
+          "exZh": "為了解決這個問題，我們已加強了品質管控。"
+        },
+        {
+          "zh": "damit 是連接詞，後面要接完整子句，不能接單獨的動詞"
+        },
+        {
+          "zh": "dass 是連接詞，後面要接完整子句"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0018",
+      "kind": "grammar",
+      "q": "Wir können Ihnen ___, dass solche Fehler in Zukunft nicht mehr passieren werden.",
+      "opts": [
+        "versichern",
+        "verraten",
+        "versuchen"
+      ],
+      "ans": 0,
+      "why": "versichern 是「保證事實為真」，後面接 dass 子句；與 zusichern 近義。",
+      "gloss": [
+        {
+          "zh": "jmdm. versichern, dass … = 向某人保證…",
+          "ex": "Wir können Ihnen versichern, dass solche Fehler in Zukunft nicht mehr passieren werden.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "verraten 是「洩漏」，語意不符"
+        },
+        {
+          "zh": "versuchen 是「嘗試」，語意不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0019",
+      "kind": "grammar",
+      "q": "Wir werden den entsprechenden Betrag umgehend auf Ihr Konto ___.",
+      "opts": [
+        "zurückerstatten",
+        "ersetzen",
+        "abholen"
+      ],
+      "ans": 0,
+      "why": "Betrag auf das Konto zurückerstatten = 把金額退回帳戶。",
+      "gloss": [
+        {
+          "zh": "zurückerstatten = 退款",
+          "ex": "Wir werden den entsprechenden Betrag umgehend auf Ihr Konto zurückerstatten.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "ersetzen 是「替換」，不是退款"
+        },
+        {
+          "zh": "abholen 是「取回」，不是退款"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0020",
+      "kind": "redemittel",
+      "q": "Als ___ für die Unannehmlichkeiten bieten wir Ihnen bei einer Folgebestellung 10% Rabatt an.",
+      "opts": [
+        "Entgegenkommen",
+        "Erwartung",
+        "Verzögerung"
+      ],
+      "ans": 0,
+      "why": "Als Entgegenkommen／Entschädigung／Ausgleich／Wiedergutmachung für die Unannehmlichkeiten … = 作為對不便的補償。",
+      "gloss": [
+        {
+          "zh": "Entgegenkommen = 善意的補償、通融",
+          "ex": "Als Entgegenkommen für die Unannehmlichkeiten bieten wir Ihnen bei einer Folgebestellung 10% Rabatt an.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "Erwartung 是「期待」，不是補償"
+        },
+        {
+          "zh": "Verzögerung 是「延遲」，不是補償"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0021",
+      "kind": "grammar",
+      "q": "Wir werden Ihnen sofort einen erfahrenen Kollegen schicken, ___ die Mängel an den Fenstern beheben wird.",
+      "opts": [
+        "der",
+        "den",
+        "dem"
+      ],
+      "ans": 0,
+      "why": "關係子句裡，Kollege 是做事的人（主詞），所以用 Nominativ 陽性 der。",
+      "gloss": [
+        {
+          "zh": "關係代名詞，Nominativ 陽性（Kollege 是 beheben 的主詞）",
+          "ex": "Wir werden Ihnen sofort einen erfahrenen Kollegen schicken, der die Mängel an den Fenstern beheben wird.",
+          "exSrc": "notes",
+          "exZh": "我們將立即派一位有經驗的同事前往處理窗戶瑕疵。"
+        },
+        {
+          "zh": "Akkusativ，但 Kollege 在關係子句中是主詞"
+        },
+        {
+          "zh": "Dativ，但 Kollege 在關係子句中是主詞"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0022",
+      "kind": "grammar",
+      "q": "Die fehlerhafte Lieferung werden wir schnellstmöglich bei Ihnen abholen und durch die richtige Ware ___.",
+      "opts": [
+        "ersetzen",
+        "zurückerstatten",
+        "beheben"
+      ],
+      "ans": 0,
+      "why": "etw. durch etw. ersetzen = 用…替換…；werden 的不定詞動詞放句尾。",
+      "gloss": [
+        {
+          "zh": "ersetzen durch + Akk. = 以…替換",
+          "ex": "Die fehlerhafte Lieferung werden wir schnellstmöglich bei Ihnen abholen und durch die richtige Ware ersetzen.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "zurückerstatten 是退款，不是替換"
+        },
+        {
+          "zh": "beheben 用於修復問題，不是替換商品"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0023",
+      "kind": "grammar",
+      "q": "Wir hoffen, Sie sind mit dieser Lösung ___.",
+      "opts": [
+        "einverstanden",
+        "einverstehen",
+        "einverständlich"
+      ],
+      "ans": 0,
+      "why": "einverstanden sein mit + Dativ = 同意…；固定用法，einverstanden 是形容詞。",
+      "gloss": [
+        {
+          "zh": "mit etw. einverstanden sein = 同意、接受",
+          "ex": "Wir hoffen, Sie sind mit dieser Lösung einverstanden.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "einverstehen 不是德文動詞"
+        },
+        {
+          "zh": "einverständlich 不是這個意思的常用形容詞"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0024",
+      "kind": "grammar",
+      "q": "Bei Rückfragen ___ wir Ihnen selbstverständlich zur Verfügung.",
+      "opts": [
+        "stehen",
+        "haben",
+        "geben"
+      ],
+      "ans": 0,
+      "why": "zur Verfügung stehen 是書信結尾常用的固定搭配，主詞 wir 配 stehen。",
+      "gloss": [
+        {
+          "zh": "zur Verfügung stehen = 隨時可供使用",
+          "ex": "Bei Rückfragen stehen wir Ihnen selbstverständlich zur Verfügung.",
+          "exSrc": "notes",
+          "exZh": "【結尾①】如有疑問，我們當然隨時為您服務。"
+        },
+        {
+          "zh": "haben 不能搭配 zur Verfügung 表示「待命」"
+        },
+        {
+          "zh": "geben 不能搭配 zur Verfügung 表示「待命」"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0025",
+      "kind": "grammar",
+      "q": "Wir danken Ihnen ___ Ihr Verständnis in dieser Angelegenheit.",
+      "opts": [
+        "für",
+        "über",
+        "auf"
+      ],
+      "ans": 0,
+      "why": "jmdm. für etw. danken = 為…感謝某人；書信結尾致謝常用。",
+      "gloss": [
+        {
+          "zh": "danken für + Akk.",
+          "ex": "Wir danken Ihnen für Ihr Verständnis in dieser Angelegenheit.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "danken 搭配 für"
+        },
+        {
+          "zh": "danken 搭配 für"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0026",
+      "kind": "grammar",
+      "q": "Wir bedauern zutiefst, dass es zu einer solchen Situation gekommen ___.",
+      "opts": [
+        "ist",
+        "hat",
+        "wurde"
+      ],
+      "ans": 0,
+      "why": "kommen 的完成式用 sein：es ist zu … gekommen。",
+      "gloss": [
+        {
+          "zh": "zu etw. kommen 的完成式用 sein",
+          "ex": "Wir bedauern zutiefst, dass es zu einer solchen Situation gekommen ist.",
+          "exSrc": "notes",
+          "exZh": "我們對發生這樣的情況深感遺憾。"
+        },
+        {
+          "zh": "kommen 的完成式用 sein，不是 haben"
+        },
+        {
+          "zh": "wurde 是被動，不能搭配 gekommen"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0027",
+      "kind": "grammar",
+      "q": "Wir entschuldigen uns für die Unannehmlichkeiten, die Ihnen durch unseren Fehler ___ sind.",
+      "opts": [
+        "entstanden",
+        "entstehen",
+        "entstanden worden"
+      ],
+      "ans": 0,
+      "why": "entstehen 是不及物動詞，完成式用 sein：sind entstanden。",
+      "gloss": [
+        {
+          "zh": "entstehen → entstand → ist entstanden",
+          "ex": "Wir entschuldigen uns für die Unannehmlichkeiten, die Ihnen durch unseren Fehler entstanden sind.",
+          "exSrc": "notes",
+          "exZh": "我們為因我方失誤而給您帶來的不便道歉。"
+        },
+        {
+          "zh": "不定詞，不能搭配助動詞 sind"
+        },
+        {
+          "zh": "entstehen 沒有被動式"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0028",
+      "kind": "grammar",
+      "q": "Wir haben inzwischen die Herstellerfirma ___, um in Zukunft eine einwandfreie Qualität zu gewährleisten.",
+      "opts": [
+        "gewechselt",
+        "gewählt",
+        "gewachsen"
+      ],
+      "ans": 0,
+      "why": "die Herstellerfirma wechseln = 更換製造商；完成式用 haben + gewechselt。",
+      "gloss": [
+        {
+          "zh": "wechseln → hat gewechselt（更換）",
+          "ex": "Wir haben inzwischen die Herstellerfirma gewechselt, um in Zukunft eine einwandfreie Qualität zu gewährleisten.",
+          "exSrc": "notes",
+          "exZh": "我們已更換了製造商，以確保今後品質無虞。"
+        },
+        {
+          "zh": "wählen 是「選擇、選舉」，語意不符"
+        },
+        {
+          "zh": "wachsen 是「成長」，語意不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0029",
+      "kind": "grammar",
+      "q": "Als Entgegenkommen für die Unannehmlichkeiten bieten wir Ihnen bei einer Folgebestellung 10% Rabatt auf alle unsere Produkte ___.",
+      "opts": [
+        "an",
+        "ab",
+        "auf"
+      ],
+      "ans": 0,
+      "why": "anbieten 是可分動詞：Wir bieten Ihnen … an；字首 an 放在句尾。",
+      "gloss": [
+        {
+          "zh": "anbieten 是可分動詞，字首 an 放句尾",
+          "ex": "Als Entgegenkommen für die Unannehmlichkeiten bieten wir Ihnen bei einer Folgebestellung 10% Rabatt auf alle unsere Produkte an.",
+          "exSrc": "notes",
+          "exZh": "作為對不便的補償，我們為您下次訂購提供九折優惠。"
+        },
+        {
+          "zh": "ab 不是 anbieten 的字首"
+        },
+        {
+          "zh": "auf 不是 anbieten 的字首"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0030",
+      "kind": "grammar",
+      "q": "Um solche Fehler zu vermeiden, haben wir unsere internen Prozesse ___.",
+      "opts": [
+        "überarbeitet",
+        "überarbeiten",
+        "überarbeite"
+      ],
+      "ans": 0,
+      "why": "haben + Partizip II 構成完成式；überarbeiten 是不可分動詞，Partizip II 是 überarbeitet。",
+      "gloss": [
+        {
+          "zh": "überarbeiten → hat überarbeitet（不可分動詞，Partizip II 無 ge-）",
+          "ex": "Um solche Fehler zu vermeiden, haben wir unsere internen Prozesse überarbeitet.",
+          "exSrc": "notes",
+          "exZh": "【改善①】為避免此類失誤，我們已重新審查了內部流程。"
+        },
+        {
+          "zh": "不定詞，不能搭配 haben 構成完成式"
+        },
+        {
+          "zh": "第一人稱現在式，不能搭配 haben"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0031",
+      "kind": "grammar",
+      "q": "Durch regelmäßige Schulungen stellen wir sicher, dass solche Fehler nicht mehr ___.",
+      "opts": [
+        "vorkommen",
+        "vorkommt",
+        "vorgekommen"
+      ],
+      "ans": 0,
+      "why": "dass 子句動詞放句尾；solche Fehler 是複數，動詞用 vorkommen。",
+      "gloss": [
+        {
+          "zh": "主詞 Fehler 是複數 → vorkommen",
+          "ex": "Durch regelmäßige Schulungen stellen wir sicher, dass solche Fehler nicht mehr vorkommen.",
+          "exSrc": "notes",
+          "exZh": "透過定期培訓，我們確保此類失誤不再發生。"
+        },
+        {
+          "zh": "vorkommt 是單數形，與複數 Fehler 不符"
+        },
+        {
+          "zh": "完成式需要 sein，這裡沒有助動詞"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0032",
+      "kind": "translate",
+      "prompt": "中翻德",
+      "q": "員工請病假",
+      "opts": [
+        "Krankheitsfälle",
+        "Engpässe in der Produktion / zu wenig Mitarbeiter",
+        "unser System wurde mit einem Virus (Trojaner, Spam, Malware, …) infiziert"
+      ],
+      "ans": 0,
+      "why": "Personalprobleme（員工相關的原因）：員工請病假 → Krankheitsfälle。",
+      "gloss": [
+        {
+          "zh": "員工請病假"
+        },
+        {
+          "zh": "生產瓶頸/人手不足"
+        },
+        {
+          "zh": "我們的系統被病毒（木馬、垃圾郵件、惡意軟體……）感染"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0033",
+      "kind": "translate",
+      "prompt": "中翻德",
+      "q": "流感潮",
+      "opts": [
+        "die Grippewelle",
+        "der Stau",
+        "ein Fehler in unserer Rechnungsabteilung, bei dem der Skontoabzug nicht korrekt verbucht wurde"
+      ],
+      "ans": 0,
+      "why": "Personalprobleme（員工相關的原因）：流感潮 → die Grippewelle。",
+      "gloss": [
+        {
+          "zh": "流感潮"
+        },
+        {
+          "zh": "塞車"
+        },
+        {
+          "zh": "帳務部門失誤，現金折扣未被正確入帳"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0034",
+      "kind": "translate",
+      "prompt": "中翻德",
+      "q": "意外事故",
+      "opts": [
+        "der Unfall",
+        "ein Fehler in unserer Rechnungsabteilung, bei dem der Skontoabzug nicht korrekt verbucht wurde",
+        "unser System wurde mit einem Virus (Trojaner, Spam, Malware, …) infiziert"
+      ],
+      "ans": 0,
+      "why": "Personalprobleme（員工相關的原因）：意外事故 → der Unfall。",
+      "gloss": [
+        {
+          "zh": "意外事故"
+        },
+        {
+          "zh": "帳務部門失誤，現金折扣未被正確入帳"
+        },
+        {
+          "zh": "我們的系統被病毒（木馬、垃圾郵件、惡意軟體……）感染"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0035",
+      "kind": "translate",
+      "prompt": "中翻德",
+      "q": "病毒感染／身體部位受傷",
+      "opts": [
+        "ein Virus / [Körperteil] verletzt",
+        "ein unvorhergesehener Wasserschaden",
+        "Bauarbeiten / die Baustelle"
+      ],
+      "ans": 0,
+      "why": "Personalprobleme（員工相關的原因）：病毒感染／身體部位受傷 → ein Virus / [Körperteil] verletzt。",
+      "gloss": [
+        {
+          "zh": "病毒感染／身體部位受傷"
+        },
+        {
+          "zh": "無法預見的水損/漏水損害"
+        },
+        {
+          "zh": "施工/工地"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0036",
+      "kind": "translate",
+      "prompt": "中翻德",
+      "q": "主廚/組長/員工生病",
+      "opts": [
+        "der Chefkoch / der Teamleiter / der Mitarbeiter war krank",
+        "größere Lieferengpässe bei unseren Zulieferern aus dem Ausland",
+        "die Demonstration"
+      ],
+      "ans": 0,
+      "why": "Personalprobleme（員工相關的原因）：主廚/組長/員工生病 → der Chefkoch / der Teamleiter / der Mitarbeiter war krank。",
+      "gloss": [
+        {
+          "zh": "主廚/組長/員工生病"
+        },
+        {
+          "zh": "國外供應商出現較大的交貨短缺"
+        },
+        {
+          "zh": "示威遊行"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0037",
+      "kind": "translate",
+      "prompt": "中翻德",
+      "q": "人手不足",
+      "opts": [
+        "zu wenig Mitarbeiter",
+        "die Demonstration",
+        "der Systemausfall des Netzwerks"
+      ],
+      "ans": 0,
+      "why": "Personalprobleme（員工相關的原因）：人手不足 → zu wenig Mitarbeiter。",
+      "gloss": [
+        {
+          "zh": "人手不足"
+        },
+        {
+          "zh": "示威遊行"
+        },
+        {
+          "zh": "網路系統當機"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0038",
+      "kind": "translate",
+      "prompt": "中翻德",
+      "q": "人員頻繁更替",
+      "opts": [
+        "häufiger Personalwechsel",
+        "Engpässe in der Produktion / zu wenig Mitarbeiter",
+        "Bauarbeiten / die Baustelle"
+      ],
+      "ans": 0,
+      "why": "Personalprobleme（員工相關的原因）：人員頻繁更替 → häufiger Personalwechsel。",
+      "gloss": [
+        {
+          "zh": "人員頻繁更替"
+        },
+        {
+          "zh": "生產瓶頸/人手不足"
+        },
+        {
+          "zh": "施工/工地"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0039",
+      "kind": "translate",
+      "prompt": "中翻德",
+      "q": "塞車",
+      "opts": [
+        "der Stau",
+        "ein Fehler in unserer Rechnungsabteilung, bei dem der Skontoabzug nicht korrekt verbucht wurde",
+        "unser System wurde mit einem Virus (Trojaner, Spam, Malware, …) infiziert"
+      ],
+      "ans": 0,
+      "why": "Verzögerungsgründe（交貨/服務延遲的原因）：塞車 → der Stau。",
+      "gloss": [
+        {
+          "zh": "塞車"
+        },
+        {
+          "zh": "帳務部門失誤，現金折扣未被正確入帳"
+        },
+        {
+          "zh": "我們的系統被病毒（木馬、垃圾郵件、惡意軟體……）感染"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0040",
+      "kind": "translate",
+      "prompt": "中翻德",
+      "q": "施工/工地",
+      "opts": [
+        "Bauarbeiten / die Baustelle",
+        "häufiger Personalwechsel",
+        "der Unfall"
+      ],
+      "ans": 0,
+      "why": "Verzögerungsgründe（交貨/服務延遲的原因）：施工/工地 → Bauarbeiten / die Baustelle。",
+      "gloss": [
+        {
+          "zh": "施工/工地"
+        },
+        {
+          "zh": "人員頻繁更替"
+        },
+        {
+          "zh": "意外事故"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0041",
+      "kind": "translate",
+      "prompt": "中翻德",
+      "q": "罷工",
+      "opts": [
+        "der Streik",
+        "der Unfall",
+        "der Systemausfall des Netzwerks"
+      ],
+      "ans": 0,
+      "why": "Verzögerungsgründe（交貨/服務延遲的原因）：罷工 → der Streik。",
+      "gloss": [
+        {
+          "zh": "罷工"
+        },
+        {
+          "zh": "意外事故"
+        },
+        {
+          "zh": "網路系統當機"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0042",
+      "kind": "translate",
+      "prompt": "中翻德",
+      "q": "示威遊行",
+      "opts": [
+        "die Demonstration",
+        "ein Fehler in unserer Rechnungsabteilung, bei dem der Skontoabzug nicht korrekt verbucht wurde",
+        "ein plötzlicher Stromausfall"
+      ],
+      "ans": 0,
+      "why": "Verzögerungsgründe（交貨/服務延遲的原因）：示威遊行 → die Demonstration。",
+      "gloss": [
+        {
+          "zh": "示威遊行"
+        },
+        {
+          "zh": "帳務部門失誤，現金折扣未被正確入帳"
+        },
+        {
+          "zh": "突然的停電"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0043",
+      "kind": "translate",
+      "prompt": "中翻德",
+      "q": "前往您處途中發生意外",
+      "opts": [
+        "ein Unfall auf dem Weg zu Ihnen",
+        "der Chefkoch / der Teamleiter / der Mitarbeiter war krank",
+        "die Grippewelle"
+      ],
+      "ans": 0,
+      "why": "Verzögerungsgründe（交貨/服務延遲的原因）：前往您處途中發生意外 → ein Unfall auf dem Weg zu Ihnen。",
+      "gloss": [
+        {
+          "zh": "前往您處途中發生意外"
+        },
+        {
+          "zh": "主廚/組長/員工生病"
+        },
+        {
+          "zh": "流感潮"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0044",
+      "kind": "translate",
+      "prompt": "中翻德",
+      "q": "與製造商/供應商的交貨困難",
+      "opts": [
+        "Lieferschwierigkeiten mit dem Hersteller / Anbieter",
+        "die Grippewelle",
+        "der Chefkoch / der Teamleiter / der Mitarbeiter war krank"
+      ],
+      "ans": 0,
+      "why": "Verzögerungsgründe（交貨/服務延遲的原因）：與製造商/供應商的交貨困難 → Lieferschwierigkeiten mit dem Hersteller / Anbieter。",
+      "gloss": [
+        {
+          "zh": "與製造商/供應商的交貨困難"
+        },
+        {
+          "zh": "流感潮"
+        },
+        {
+          "zh": "主廚/組長/員工生病"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0045",
+      "kind": "translate",
+      "prompt": "中翻德",
+      "q": "生產瓶頸/人手不足",
+      "opts": [
+        "Engpässe in der Produktion / zu wenig Mitarbeiter",
+        "ein unvorhergesehener Wasserschaden",
+        "ein Virus / [Körperteil] verletzt"
+      ],
+      "ans": 0,
+      "why": "Verzögerungsgründe（交貨/服務延遲的原因）：生產瓶頸/人手不足 → Engpässe in der Produktion / zu wenig Mitarbeiter。",
+      "gloss": [
+        {
+          "zh": "生產瓶頸/人手不足"
+        },
+        {
+          "zh": "無法預見的水損/漏水損害"
+        },
+        {
+          "zh": "病毒感染／身體部位受傷"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0046",
+      "kind": "translate",
+      "prompt": "中翻德",
+      "q": "國外供應商出現較大的交貨短缺",
+      "opts": [
+        "größere Lieferengpässe bei unseren Zulieferern aus dem Ausland",
+        "ein unvorhergesehener Wasserschaden",
+        "ein Versehen in unserem Lager, bei dem die Modelle vertauscht wurden"
+      ],
+      "ans": 0,
+      "why": "Verzögerungsgründe（交貨/服務延遲的原因）：國外供應商出現較大的交貨短缺 → größere Lieferengpässe bei unseren Zulieferern aus dem Ausland。",
+      "gloss": [
+        {
+          "zh": "國外供應商出現較大的交貨短缺"
+        },
+        {
+          "zh": "無法預見的水損/漏水損害"
+        },
+        {
+          "zh": "我們倉庫的疏失，型號被調換了"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0047",
+      "kind": "translate",
+      "prompt": "中翻德",
+      "q": "技術問題/技術故障",
+      "opts": [
+        "ein technisches Problem / ein technischer Defekt",
+        "größere Lieferengpässe bei unseren Zulieferern aus dem Ausland",
+        "der Unfall"
+      ],
+      "ans": 0,
+      "why": "Technische Probleme（系統或技術相關的原因）：技術問題/技術故障 → ein technisches Problem / ein technischer Defekt。",
+      "gloss": [
+        {
+          "zh": "技術問題/技術故障"
+        },
+        {
+          "zh": "國外供應商出現較大的交貨短缺"
+        },
+        {
+          "zh": "意外事故"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0048",
+      "kind": "translate",
+      "prompt": "中翻德",
+      "q": "網路系統當機",
+      "opts": [
+        "der Systemausfall des Netzwerks",
+        "der Streik",
+        "größere Lieferengpässe bei unseren Zulieferern aus dem Ausland"
+      ],
+      "ans": 0,
+      "why": "Technische Probleme（系統或技術相關的原因）：網路系統當機 → der Systemausfall des Netzwerks。",
+      "gloss": [
+        {
+          "zh": "網路系統當機"
+        },
+        {
+          "zh": "罷工"
+        },
+        {
+          "zh": "國外供應商出現較大的交貨短缺"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0049",
+      "kind": "translate",
+      "prompt": "中翻德",
+      "q": "突然的停電",
+      "opts": [
+        "ein plötzlicher Stromausfall",
+        "Krankheitsfälle",
+        "Lieferschwierigkeiten mit dem Hersteller / Anbieter"
+      ],
+      "ans": 0,
+      "why": "Technische Probleme（系統或技術相關的原因）：突然的停電 → ein plötzlicher Stromausfall。",
+      "gloss": [
+        {
+          "zh": "突然的停電"
+        },
+        {
+          "zh": "員工請病假"
+        },
+        {
+          "zh": "與製造商/供應商的交貨困難"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0050",
+      "kind": "translate",
+      "prompt": "中翻德",
+      "q": "無法預見的水損/漏水損害",
+      "opts": [
+        "ein unvorhergesehener Wasserschaden",
+        "häufiger Personalwechsel",
+        "Bauarbeiten / die Baustelle"
+      ],
+      "ans": 0,
+      "why": "Technische Probleme（系統或技術相關的原因）：無法預見的水損/漏水損害 → ein unvorhergesehener Wasserschaden。",
+      "gloss": [
+        {
+          "zh": "無法預見的水損/漏水損害"
+        },
+        {
+          "zh": "人員頻繁更替"
+        },
+        {
+          "zh": "施工/工地"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0051",
+      "kind": "translate",
+      "prompt": "中翻德",
+      "q": "系統維護",
+      "opts": [
+        "eine geplante Systemwartung",
+        "zu wenig Mitarbeiter",
+        "Lieferschwierigkeiten mit dem Hersteller / Anbieter"
+      ],
+      "ans": 0,
+      "why": "Technische Probleme（系統或技術相關的原因）：系統維護 → eine geplante Systemwartung。",
+      "gloss": [
+        {
+          "zh": "系統維護（計畫性的）"
+        },
+        {
+          "zh": "人手不足"
+        },
+        {
+          "zh": "與製造商/供應商的交貨困難"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0052",
+      "kind": "translate",
+      "prompt": "中翻德",
+      "q": "由於技術問題，顯示了錯誤的地址。",
+      "opts": [
+        "Aufgrund eines technischen Problems wurde eine falsche Adresse angezeigt.",
+        "Offenbar haben wir bei Ihrer Bestellung einen Fehler gemacht.",
+        "Der Mitarbeiter hat die Auftragsnummer / Bestellung / Information verwechselt."
+      ],
+      "ans": 0,
+      "why": "Technische Probleme（系統或技術相關的原因）：由於技術問題，顯示了錯誤的地址。 → Aufgrund eines technischen Problems wurde eine falsche Adresse angezeigt.。",
+      "gloss": [
+        {
+          "zh": "由於技術問題，顯示了錯誤的地址。"
+        },
+        {
+          "zh": "顯然我們在處理您的訂單時犯了錯誤。（offenbar = 顯然）"
+        },
+        {
+          "zh": "員工搞混了訂單編號/訂單/資訊。"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0053",
+      "kind": "translate",
+      "prompt": "中翻德",
+      "q": "病毒入侵了我們的系統",
+      "opts": [
+        "ein Virus hat sich in unser System eingeschlichen",
+        "ein Fehler in unserer Rechnungsabteilung, bei dem der Skontoabzug nicht korrekt verbucht wurde",
+        "Krankheitsfälle"
+      ],
+      "ans": 0,
+      "why": "Technische Probleme（系統或技術相關的原因）：病毒入侵了我們的系統 → ein Virus hat sich in unser System eingeschlichen。",
+      "gloss": [
+        {
+          "zh": "病毒入侵了我們的系統"
+        },
+        {
+          "zh": "帳務部門失誤，現金折扣未被正確入帳"
+        },
+        {
+          "zh": "員工請病假"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0054",
+      "kind": "translate",
+      "prompt": "中翻德",
+      "q": "我們的系統被病毒（木馬、垃圾郵件、惡意軟體……）感染",
+      "opts": [
+        "unser System wurde mit einem Virus (Trojaner, Spam, Malware, …) infiziert",
+        "häufiger Personalwechsel",
+        "Lieferschwierigkeiten mit dem Hersteller / Anbieter"
+      ],
+      "ans": 0,
+      "why": "Technische Probleme（系統或技術相關的原因）：我們的系統被病毒（木馬、垃圾郵件、惡意軟體……）感染 → unser System wurde mit einem Virus (Trojaner, Spam, Malware, …) infiziert。",
+      "gloss": [
+        {
+          "zh": "我們的系統被病毒（木馬、垃圾郵件、惡意軟體……）感染"
+        },
+        {
+          "zh": "人員頻繁更替"
+        },
+        {
+          "zh": "與製造商/供應商的交貨困難"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0055",
+      "kind": "translate",
+      "prompt": "中翻德",
+      "q": "我們已導入新系統/安裝新軟體/更新/現代化訂購系統。",
+      "opts": [
+        "Wir haben ein neues System eingeführt / eine neue Software installiert / unser Bestellsystem verändert/modernisiert.",
+        "Offenbar haben wir bei Ihrer Bestellung einen Fehler gemacht.",
+        "Der Mitarbeiter hat die Auftragsnummer / Bestellung / Information verwechselt."
+      ],
+      "ans": 0,
+      "why": "Technische Probleme（系統或技術相關的原因）：我們已導入新系統/安裝新軟體/更新/現代化訂購系統。 → Wir haben ein neues System eingeführt / eine neue Software installiert / unser Bestellsystem verändert/modernisiert.。",
+      "gloss": [
+        {
+          "zh": "我們已導入新系統/安裝新軟體/更新/現代化訂購系統。（改善措施）"
+        },
+        {
+          "zh": "顯然我們在處理您的訂單時犯了錯誤。（offenbar = 顯然）"
+        },
+        {
+          "zh": "員工搞混了訂單編號/訂單/資訊。"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0056",
+      "kind": "translate",
+      "prompt": "中翻德",
+      "q": "員工搞混了訂單編號/訂單/資訊。",
+      "opts": [
+        "Der Mitarbeiter hat die Auftragsnummer / Bestellung / Information verwechselt.",
+        "Aufgrund eines technischen Problems wurde eine falsche Adresse angezeigt.",
+        "Wir haben ein neues System eingeführt / eine neue Software installiert / unser Bestellsystem verändert/modernisiert."
+      ],
+      "ans": 0,
+      "why": "Menschliche Fehler（員工操作失誤相關的原因）：員工搞混了訂單編號/訂單/資訊。 → Der Mitarbeiter hat die Auftragsnummer / Bestellung / Information verwechselt.。",
+      "gloss": [
+        {
+          "zh": "員工搞混了訂單編號/訂單/資訊。"
+        },
+        {
+          "zh": "由於技術問題，顯示了錯誤的地址。"
+        },
+        {
+          "zh": "我們已導入新系統/安裝新軟體/更新/現代化訂購系統。（改善措施）"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0057",
+      "kind": "translate",
+      "prompt": "中翻德",
+      "q": "我們倉庫的疏失，型號被調換了",
+      "opts": [
+        "ein Versehen in unserem Lager, bei dem die Modelle vertauscht wurden",
+        "zu wenig Mitarbeiter",
+        "der Unfall"
+      ],
+      "ans": 0,
+      "why": "Menschliche Fehler（員工操作失誤相關的原因）：我們倉庫的疏失，型號被調換了 → ein Versehen in unserem Lager, bei dem die Modelle vertauscht wurden。",
+      "gloss": [
+        {
+          "zh": "我們倉庫的疏失，型號被調換了"
+        },
+        {
+          "zh": "人手不足"
+        },
+        {
+          "zh": "意外事故"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0058",
+      "kind": "translate",
+      "prompt": "中翻德",
+      "q": "帳務部門失誤，現金折扣未被正確入帳",
+      "opts": [
+        "ein Fehler in unserer Rechnungsabteilung, bei dem der Skontoabzug nicht korrekt verbucht wurde",
+        "der Stau",
+        "ein Virus hat sich in unser System eingeschlichen"
+      ],
+      "ans": 0,
+      "why": "Menschliche Fehler（員工操作失誤相關的原因）：帳務部門失誤，現金折扣未被正確入帳 → ein Fehler in unserer Rechnungsabteilung, bei dem der Skontoabzug nicht korrekt verbucht wurde。",
+      "gloss": [
+        {
+          "zh": "帳務部門失誤，現金折扣未被正確入帳"
+        },
+        {
+          "zh": "塞車"
+        },
+        {
+          "zh": "病毒入侵了我們的系統"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0059",
+      "kind": "translate",
+      "prompt": "中翻德",
+      "q": "顯然我們在處理您的訂單時犯了錯誤。",
+      "opts": [
+        "Offenbar haben wir bei Ihrer Bestellung einen Fehler gemacht.",
+        "Wir haben ein neues System eingeführt / eine neue Software installiert / unser Bestellsystem verändert/modernisiert.",
+        "Aufgrund eines technischen Problems wurde eine falsche Adresse angezeigt."
+      ],
+      "ans": 0,
+      "why": "Menschliche Fehler（員工操作失誤相關的原因）：顯然我們在處理您的訂單時犯了錯誤。 → Offenbar haben wir bei Ihrer Bestellung einen Fehler gemacht.。",
+      "gloss": [
+        {
+          "zh": "顯然我們在處理您的訂單時犯了錯誤。（offenbar = 顯然）"
+        },
+        {
+          "zh": "我們已導入新系統/安裝新軟體/更新/現代化訂購系統。（改善措施）"
+        },
+        {
+          "zh": "由於技術問題，顯示了錯誤的地址。"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0060",
+      "kind": "vocab",
+      "q": "Die Verpackung wurde beim Transport ___.",
+      "opts": [
+        "beschädigt",
+        "defekt",
+        "fehlerhaft"
+      ],
+      "ans": 0,
+      "why": "beschädigt 強調「外力造成」的損壞（運輸、碰撞、操作不當）；defekt 是產品本身內部的故障。",
+      "gloss": [
+        {
+          "zh": "受外力損壞（beschädigen 的 Partizip II）"
+        },
+        {
+          "zh": "defekt 指產品本身功能失效，不是外力造成"
+        },
+        {
+          "zh": "fehlerhaft 是「有錯誤的」，不強調外力損壞"
+        }
+      ],
+      "hint": "運輸中受外力損壞",
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0061",
+      "kind": "vocab",
+      "q": "Das Gerät funktioniert nicht mehr: Es liegt ein technischer ___ vor.",
+      "opts": [
+        "Defekt",
+        "Beschädigung",
+        "Versehen"
+      ],
+      "ans": 0,
+      "why": "Defekt 偏技術、機械語境，指產品內部的功能失效；Ein Defekt liegt vor. = 存在故障。",
+      "gloss": [
+        {
+          "zh": "Defekt = 功能性故障"
+        },
+        {
+          "zh": "Beschädigung 強調外力造成的損壞"
+        },
+        {
+          "zh": "Versehen 是「疏忽、失誤」，指人的過失"
+        }
+      ],
+      "hint": "功能失效、機器故障",
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0062",
+      "kind": "vocab",
+      "q": "Bitte senden Sie uns eine ___anzeige für die Reklamation.",
+      "opts": [
+        "Mängel",
+        "Fehler",
+        "Defekt"
+      ],
+      "ans": 0,
+      "why": "Mängelanzeige 是較正式、常見於法律投訴語境的固定詞，意思是瑕疵通報。",
+      "gloss": [
+        {
+          "zh": "Mängelanzeige = 瑕疵通報"
+        },
+        {
+          "zh": "Fehleranzeige 不是投訴用語"
+        },
+        {
+          "zh": "Defektanzeige 不是投訴用語"
+        }
+      ],
+      "hint": "正式的瑕疵通報",
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0063",
+      "kind": "vocab",
+      "q": "Wir haben die falschen Modelle bekommen. Das war eine ___ Lieferung.",
+      "opts": [
+        "fehlerhafte",
+        "fehlende",
+        "beschädigte"
+      ],
+      "ans": 0,
+      "why": "Fehler 強調「做錯了什麼」：貨寄到了，但是錯的；fehlend 則是該有的東西不存在。",
+      "gloss": [
+        {
+          "zh": "fehlerhaft = 錯誤的（東西寄到了，但是錯的）"
+        },
+        {
+          "zh": "fehlend 是「缺少的」，東西根本沒到或數量不足"
+        },
+        {
+          "zh": "beschädigt 是「受損的」，不是送錯貨"
+        }
+      ],
+      "hint": "送錯貨",
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0064",
+      "kind": "vocab",
+      "q": "Zwei Kartons sind nie angekommen. Das war eine ___ Lieferung.",
+      "opts": [
+        "fehlende",
+        "fehlerhafte",
+        "mangelhafte"
+      ],
+      "ans": 0,
+      "why": "fehlend 強調「該有的東西不存在」；fehlerhaft 則是東西存在但不對。",
+      "gloss": [
+        {
+          "zh": "fehlend = 缺少的（東西根本沒到或數量不足）"
+        },
+        {
+          "zh": "fehlerhaft 是「錯誤的」，貨有寄到但是錯的"
+        },
+        {
+          "zh": "mangelhaft 是「有瑕疵的」，貨有寄到"
+        }
+      ],
+      "hint": "貨根本沒寄到",
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0065",
+      "kind": "vocab",
+      "q": "Der Service im Restaurant war ___.",
+      "opts": [
+        "mangelhaft",
+        "defekt",
+        "beschädigt"
+      ],
+      "ans": 0,
+      "why": "mangelhaft 可以描述商品或服務品質不足（mangelhafter Service）；defekt、beschädigt 只用於物品。",
+      "gloss": [
+        {
+          "zh": "mangelhaft = 有缺失的（品質或服務不足）"
+        },
+        {
+          "zh": "defekt 用於機器、設備的功能故障"
+        },
+        {
+          "zh": "beschädigt 用於物品受外力損壞"
+        }
+      ],
+      "hint": "服務品質不足",
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0066",
+      "kind": "translate",
+      "q": "道歉信：由「送錯貨」造成的不便。填入 Wir entschuldigen uns für die Unannehmlichkeiten, die durch ___ entstanden sind.",
+      "opts": [
+        "die Lieferung der falschen Ware anstelle der bestellten",
+        "die verspätete Lieferung ohne rechtzeitige Benachrichtigung",
+        "den mangelhaften Service während Ihrer Veranstaltung"
+      ],
+      "ans": 0,
+      "why": "道歉要具體，讀者要能從道歉句反推出問題。送錯貨 → die Lieferung der falschen Ware anstelle der bestellten。",
+      "gloss": [
+        {
+          "zh": "送了與訂購不同的商品"
+        },
+        {
+          "zh": "延誤交貨且未及時通知（這是「延誤」的寫法）"
+        },
+        {
+          "zh": "活動期間的服務不佳（這是「服務問題」的寫法）"
+        }
+      ],
+      "prompt": "寫作句型",
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0067",
+      "kind": "translate",
+      "q": "道歉信：由「延誤送貨」造成的不便。填入 Wir entschuldigen uns für die Unannehmlichkeiten, die durch ___ entstanden sind.",
+      "opts": [
+        "die verspätete Lieferung ohne rechtzeitige Benachrichtigung",
+        "die Lieferung der falschen Ware anstelle der bestellten",
+        "den mangelhaften Service während Ihrer Veranstaltung"
+      ],
+      "ans": 0,
+      "why": "延誤送貨 → die verspätete Lieferung ohne rechtzeitige Benachrichtigung，具體說出延誤與沒有通知。",
+      "gloss": [
+        {
+          "zh": "延誤交貨，而且沒有及時通知"
+        },
+        {
+          "zh": "送錯貨（這是「送錯貨」的寫法）"
+        },
+        {
+          "zh": "活動期間的服務不佳（這是「服務問題」的寫法）"
+        }
+      ],
+      "prompt": "寫作句型",
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0068",
+      "kind": "translate",
+      "q": "道歉信：由「服務問題」造成的不便。填入 Wir entschuldigen uns für die Unannehmlichkeiten, die durch ___ entstanden sind.",
+      "opts": [
+        "den mangelhaften Service während Ihrer Veranstaltung",
+        "die Lieferung der falschen Ware anstelle der bestellten",
+        "die verspätete Lieferung ohne rechtzeitige Benachrichtigung"
+      ],
+      "ans": 0,
+      "why": "服務問題 → den mangelhaften Service während Ihrer Veranstaltung；durch + Akkusativ，所以 den（陽性 Akkusativ）。",
+      "gloss": [
+        {
+          "zh": "您活動期間不佳的服務"
+        },
+        {
+          "zh": "送錯貨（這是「送錯貨」的寫法）"
+        },
+        {
+          "zh": "延誤交貨（這是「延誤送貨」的寫法）"
+        }
+      ],
+      "prompt": "寫作句型",
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0069",
+      "kind": "translate",
+      "q": "短期解決方案：最遲在某日前派技術人員去修理。",
+      "opts": [
+        "Wir werden spätestens bis [日期] einen Techniker schicken.",
+        "Die korrekte Ware wird spätestens bis [日期] bei Ihnen eintreffen.",
+        "Wir haben den zuständigen Mitarbeiter bereits ersetzt."
+      ],
+      "ans": 0,
+      "why": "短期解決方案一定要有具體時間（日期或星期幾）。派人去修 → Wir werden spätestens bis … einen Techniker schicken。",
+      "gloss": [
+        {
+          "zh": "最遲在某日前派技術人員"
+        },
+        {
+          "zh": "正確的商品最遲在某日前送達（這是重新送貨）"
+        },
+        {
+          "zh": "已更換負責的員工（這是替換人員）"
+        }
+      ],
+      "prompt": "寫作句型",
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0070",
+      "kind": "translate",
+      "q": "短期解決方案：重新送貨，並寫明最晚到貨時間。",
+      "opts": [
+        "Die korrekte Ware wird spätestens bis [日期] bei Ihnen eintreffen.",
+        "Wir werden spätestens bis [日期] einen Techniker schicken.",
+        "Wir haben den zuständigen Mitarbeiter bereits ersetzt."
+      ],
+      "ans": 0,
+      "why": "重新送貨 → Die korrekte Ware wird spätestens bis … bei Ihnen eintreffen；被動結構的主詞是 Ware，動詞 eintreffen 是「抵達」。",
+      "gloss": [
+        {
+          "zh": "正確的商品最遲在某日前送達"
+        },
+        {
+          "zh": "最遲在某日前派技術人員（這是派人去修）"
+        },
+        {
+          "zh": "已更換負責的員工（這是替換人員）"
+        }
+      ],
+      "prompt": "寫作句型",
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0071",
+      "kind": "translate",
+      "q": "長期預防措施：透過定期培訓，確保類似錯誤不再發生。",
+      "opts": [
+        "Durch regelmäßige Schulungen stellen wir sicher, dass solche Fehler nicht mehr vorkommen.",
+        "Wir werden unsere internen Abläufe überprüfen und optimieren.",
+        "Wir werden mit unserem früheren Hersteller wieder zusammenarbeiten."
+      ],
+      "ans": 0,
+      "why": "員工訓練 → Durch regelmäßige Schulungen stellen wir sicher, dass …；sicherstellen 後面接 dass 子句，動詞放句尾。",
+      "gloss": [
+        {
+          "zh": "透過定期培訓確保錯誤不再發生"
+        },
+        {
+          "zh": "檢視並優化內部作業流程（這是流程改善）"
+        },
+        {
+          "zh": "重新與先前的製造商合作（這是供應商更換）"
+        }
+      ],
+      "prompt": "寫作句型",
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0072",
+      "kind": "translate",
+      "q": "長期預防措施：定期檢查供應鏈，並與國內供應商密切合作。",
+      "opts": [
+        "Wir werden unsere Lieferkette regelmäßig überprüfen und eng mit unserem Inlandslieferanten zusammenarbeiten.",
+        "Durch regelmäßige Schulungen stellen wir sicher, dass solche Fehler nicht mehr vorkommen.",
+        "Wir werden unsere internen Abläufe überprüfen und optimieren."
+      ],
+      "ans": 0,
+      "why": "供應鏈管理 → Lieferkette regelmäßig überprüfen、eng mit dem Lieferanten zusammenarbeiten。",
+      "gloss": [
+        {
+          "zh": "定期檢查供應鏈並與國內供應商密切合作"
+        },
+        {
+          "zh": "定期培訓（這是員工訓練）"
+        },
+        {
+          "zh": "檢視並優化內部作業流程（這是流程改善）"
+        }
+      ],
+      "prompt": "寫作句型",
+      "added": "2026-11-14"
+    },
+    {
+      "id": "sr-beschw-0073",
+      "kind": "translate",
+      "q": "長期預防措施：檢視並優化內部作業流程。",
+      "opts": [
+        "Wir werden unsere internen Abläufe überprüfen und optimieren.",
+        "Wir werden unsere Lieferkette regelmäßig überprüfen und eng mit unserem Inlandslieferanten zusammenarbeiten.",
+        "Wir werden mit unserem früheren Hersteller wieder zusammenarbeiten."
+      ],
+      "ans": 0,
+      "why": "流程改善 → interne Abläufe überprüfen und optimieren；Abläufe = 作業流程。",
+      "gloss": [
+        {
+          "zh": "檢視並優化內部作業流程"
+        },
+        {
+          "zh": "供應鏈管理"
+        },
+        {
+          "zh": "重新與先前製造商合作（這是供應商更換）"
+        }
+      ],
+      "prompt": "寫作句型",
+      "added": "2026-11-14"
+    }
+  ]
+}

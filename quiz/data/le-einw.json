@@ -1,0 +1,5283 @@
+{
+  "topic": "le-einw",
+  "schema": 1,
+  "questions": [
+    {
+      "id": "le-einw-0001",
+      "kind": "reading",
+      "prompt": "閱讀短文，判斷 richtig／falsch｜[Klett] Text 1 – Gesundheit am Arbeitsplatz",
+      "passage": "Die Gesundheit unserer Mitarbeiterinnen und Mitarbeiter ist uns ein großes Anliegen. So sind in allen Büros moderne, ergonomische Arbeitsplätze eingerichtet.\n\nUm die Schreibtischhöhe, den Bürostuhl und den Abstand zum Bildschirm auf Ihre Körpergröße einstellen zu lassen, kontaktieren Sie bitte bereits in der ersten Arbeitswoche unseren Gesundheitsbeauftragten Anton Meisner unter der Durchwahl -039.\n\nDie Temperatur und Luftfeuchtigkeit in den Räumen wird zentral geregelt. Bei Änderungswünschen kontaktieren Sie bitte umgehend Herrn Meisner. Für ein besseres Raumklima sorgen außerdem unsere Pflanzen.\n\nUm allen ein konzentriertes Arbeiten zu ermöglichen, sollte der Lärmpegel in den Büros möglichst niedrig gehalten werden. Sollten Sie Gespräche führen müssen, die länger dauern, suchen Sie eine der Kommunikationsboxen auf, die sich in jedem Stockwerk befinden.",
+      "q": "Die Mitarbeiter/innen richten sich ihren Arbeitsplatz bei Arbeitsbeginn selbst ein.",
+      "opts": [
+        "richtig",
+        "falsch"
+      ],
+      "ans": 1,
+      "why": "錯誤：員工不是自己調整工作位，而是要在第一週聯繫健康專員 Meisner 先生協助調整。",
+      "gloss": [
+        {
+          "zh": "正確（richtig）"
+        },
+        {
+          "zh": "錯誤（falsch）",
+          "ex": "Der Gesundheitsbeauftragte hilft dabei – man soll ihn in der ersten Arbeitswoche kontaktieren.",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0002",
+      "kind": "reading",
+      "prompt": "閱讀短文，選出正確的句子結尾｜[Klett] Text 1 – Gesundheit am Arbeitsplatz",
+      "passage": "Die Gesundheit unserer Mitarbeiterinnen und Mitarbeiter ist uns ein großes Anliegen. So sind in allen Büros moderne, ergonomische Arbeitsplätze eingerichtet.\n\nUm die Schreibtischhöhe, den Bürostuhl und den Abstand zum Bildschirm auf Ihre Körpergröße einstellen zu lassen, kontaktieren Sie bitte bereits in der ersten Arbeitswoche unseren Gesundheitsbeauftragten Anton Meisner unter der Durchwahl -039.\n\nDie Temperatur und Luftfeuchtigkeit in den Räumen wird zentral geregelt. Bei Änderungswünschen kontaktieren Sie bitte umgehend Herrn Meisner. Für ein besseres Raumklima sorgen außerdem unsere Pflanzen.\n\nUm allen ein konzentriertes Arbeiten zu ermöglichen, sollte der Lärmpegel in den Büros möglichst niedrig gehalten werden. Sollten Sie Gespräche führen müssen, die länger dauern, suchen Sie eine der Kommunikationsboxen auf, die sich in jedem Stockwerk befinden.",
+      "q": "Die Firma bittet die Mitarbeiter/innen, ...",
+      "opts": [
+        "die Temperatur in den Büros selbst einzustellen.",
+        "ihre Schreibtische für längere Unterhaltungen zu verlassen.",
+        "sich um die Pflanzen zu kümmern."
+      ],
+      "ans": 1,
+      "why": "較長的談話要到各樓層的溝通隔間（Kommunikationsboxen）進行，也就是要離開自己的座位。",
+      "gloss": [
+        {
+          "zh": "與短文內容不符"
+        },
+        {
+          "zh": "正確答案",
+          "ex": "Für längere Gespräche soll man die Kommunikationsboxen aufsuchen, also den Schreibtisch verlassen.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "與短文內容不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0003",
+      "kind": "reading",
+      "prompt": "閱讀短文，判斷 richtig／falsch｜[Cornelsen] Regelungen am Arbeitsplatz (AKO.KG)",
+      "passage": "Es ist wichtig, dass auf dem Betriebsgelände der AKO.KG alle Maßnahmen eingehalten werden, damit Sie sich selbst und andere nicht gefährden. Bei der Bedienung der Maschinen sind die jeweiligen Sicherheitsbestimmungen zu befolgen, angepasst an die neuen Richtlinien laut Arbeitsschutzgesetz vom Januar dieses Jahres.\n\nDie Sicherheitsbestimmungen finden Sie in der Anlage zu dieser Willkommensmappe und zusammengefasst auch auf Informationsblättern an den Maschinen. Sollten Sie hierzu Fragen haben, setzen Sie sich bitte mit unserer Sicherheitsbeauftragten Frau Scholz, Zimmer 122, Durchwahl -308, in Verbindung.\n\nDies ist auch die Kontaktstelle für alle Störungen, Unfälle, Brand oder bei für Sie unklaren Situationen. In diesen Fällen kontaktieren Sie bitte auch immer den Empfang, Durchwahl -100.\n\nNach Verlassen der Werkstätten sind diese immer ordnungsgemäß abzuschließen, damit sich kein Unbefugter den Anlagen und Maschinen nähern kann. Umherliegender Unrat kann zur Gefahrenquelle werden – achten Sie auf die vorgeschriebene Trennung der Abfälle. Auf dem gesamten Betriebsgelände ist Filmen und Fotografieren sowie der Konsum von Alkohol nicht gestattet.",
+      "q": "Die Regelungen am Arbeitsplatz wurden aktualisiert.",
+      "opts": [
+        "richtig",
+        "falsch"
+      ],
+      "ans": 0,
+      "why": "正確：安全規定已依照一月份勞動保護法的新指導方針調整（angepasst an die neuen Richtlinien）。",
+      "gloss": [
+        {
+          "zh": "正確（richtig）",
+          "ex": "Die Sicherheitsbestimmungen wurden angepasst an die neuen Richtlinien laut Arbeitsschutzgesetz vom Januar.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤（falsch）"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0004",
+      "kind": "reading",
+      "prompt": "閱讀短文，選出正確的句子結尾｜[Cornelsen] Regelungen am Arbeitsplatz (AKO.KG)",
+      "passage": "Es ist wichtig, dass auf dem Betriebsgelände der AKO.KG alle Maßnahmen eingehalten werden, damit Sie sich selbst und andere nicht gefährden. Bei der Bedienung der Maschinen sind die jeweiligen Sicherheitsbestimmungen zu befolgen, angepasst an die neuen Richtlinien laut Arbeitsschutzgesetz vom Januar dieses Jahres.\n\nDie Sicherheitsbestimmungen finden Sie in der Anlage zu dieser Willkommensmappe und zusammengefasst auch auf Informationsblättern an den Maschinen. Sollten Sie hierzu Fragen haben, setzen Sie sich bitte mit unserer Sicherheitsbeauftragten Frau Scholz, Zimmer 122, Durchwahl -308, in Verbindung.\n\nDies ist auch die Kontaktstelle für alle Störungen, Unfälle, Brand oder bei für Sie unklaren Situationen. In diesen Fällen kontaktieren Sie bitte auch immer den Empfang, Durchwahl -100.\n\nNach Verlassen der Werkstätten sind diese immer ordnungsgemäß abzuschließen, damit sich kein Unbefugter den Anlagen und Maschinen nähern kann. Umherliegender Unrat kann zur Gefahrenquelle werden – achten Sie auf die vorgeschriebene Trennung der Abfälle. Auf dem gesamten Betriebsgelände ist Filmen und Fotografieren sowie der Konsum von Alkohol nicht gestattet.",
+      "q": "Auf dem Firmengelände ...",
+      "opts": [
+        "darf kein Abfall entsorgt werden.",
+        "ist bei Gefahr Frau Scholz zu informieren.",
+        "ist es verboten, Nahrungsmittel zu sich zu nehmen."
+      ],
+      "ans": 1,
+      "why": "Scholz 女士是故障、事故、火災及不明狀況的聯絡窗口，所以遇到危險要通知她。",
+      "gloss": [
+        {
+          "zh": "與短文內容不符"
+        },
+        {
+          "zh": "正確答案",
+          "ex": "Frau Scholz ist die Kontaktstelle für Störungen, Unfälle, Brand und unklare Situationen.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "與短文內容不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0005",
+      "kind": "reading",
+      "prompt": "閱讀短文，判斷 richtig／falsch｜[Klett] Text 2 – Hygiene- und Verhaltensrichtlinien in der Produktion",
+      "passage": "Der Eintritt in den Produktionsbereich darf nur mit entsprechender Schutzkleidung erfolgen. Die vom Betrieb zur Verfügung gestellte Schutzkleidung ist korrekt anzuziehen: Der Kittel muss geschlossen und die Haare vom Kopfschutz vollständig bedeckt sein. Die Schuhe sind sauber zu halten. Außerdem ist das Tragen von Schmuck im Produktionsbereich nicht gestattet.\n\nDas Essen und Trinken ist nur in den Pausenräumen erlaubt. Bei Arbeitsbeginn und nach den Pausen sind die Hände gründlich zu reinigen. Wenn Sie Plastikhandschuhe tragen, müssen diese mindestens dreimal täglich bzw. bei jedem Wechsel der Tätigkeit ausgetauscht werden.\n\nWelche Tätigkeiten Plastikhandschuhe erfordern, sehen Sie auf dem Plan auf Seite 10. Der Eintritt in den Produktionsbereich erfolgt immer über die Hygieneschleuse. Dort werden Hände und Schuhe desinfiziert bzw. gereinigt.\n\nDas Betreten des Produktionsbereichs ist nur über diesen Eingang erlaubt. Die gesamte Schutzkleidung muss nach Arbeitsende für eine professionelle Reinigung in den dafür vorgesehenen Container geworfen werden. Die Einhaltung der Hygieneregeln wird durch den Abteilungsleiter kontrolliert. In regelmäßigen Abständen finden Hygieneschulungen statt – die Anwesenheit ist dabei für alle Pflicht.",
+      "q": "Man darf den Produktionsbereich nur durch eine bestimmte Tür betreten.",
+      "opts": [
+        "richtig",
+        "falsch"
+      ],
+      "ans": 0,
+      "why": "正確：進入生產區一律經過衛生閘口（Hygieneschleuse），這是唯一的入口。",
+      "gloss": [
+        {
+          "zh": "正確（richtig）",
+          "ex": "Der Eintritt erfolgt immer über die Hygieneschleuse – das ist der einzige erlaubte Eingang.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤（falsch）"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0006",
+      "kind": "reading",
+      "prompt": "閱讀短文，選出正確的句子結尾｜[Klett] Text 2 – Hygiene- und Verhaltensrichtlinien in der Produktion",
+      "passage": "Der Eintritt in den Produktionsbereich darf nur mit entsprechender Schutzkleidung erfolgen. Die vom Betrieb zur Verfügung gestellte Schutzkleidung ist korrekt anzuziehen: Der Kittel muss geschlossen und die Haare vom Kopfschutz vollständig bedeckt sein. Die Schuhe sind sauber zu halten. Außerdem ist das Tragen von Schmuck im Produktionsbereich nicht gestattet.\n\nDas Essen und Trinken ist nur in den Pausenräumen erlaubt. Bei Arbeitsbeginn und nach den Pausen sind die Hände gründlich zu reinigen. Wenn Sie Plastikhandschuhe tragen, müssen diese mindestens dreimal täglich bzw. bei jedem Wechsel der Tätigkeit ausgetauscht werden.\n\nWelche Tätigkeiten Plastikhandschuhe erfordern, sehen Sie auf dem Plan auf Seite 10. Der Eintritt in den Produktionsbereich erfolgt immer über die Hygieneschleuse. Dort werden Hände und Schuhe desinfiziert bzw. gereinigt.\n\nDas Betreten des Produktionsbereichs ist nur über diesen Eingang erlaubt. Die gesamte Schutzkleidung muss nach Arbeitsende für eine professionelle Reinigung in den dafür vorgesehenen Container geworfen werden. Die Einhaltung der Hygieneregeln wird durch den Abteilungsleiter kontrolliert. In regelmäßigen Abständen finden Hygieneschulungen statt – die Anwesenheit ist dabei für alle Pflicht.",
+      "q": "Mitarbeiter/innen im Produktionsbereich müssen ...",
+      "opts": [
+        "an Hygieneschulungen teilnehmen.",
+        "ihre Schutzkleidung regelmäßig waschen.",
+        "jederzeit Plastikhandschuhe anhaben."
+      ],
+      "ans": 0,
+      "why": "生產區所有員工都必須參加衛生培訓（Anwesenheit … ist Pflicht）。",
+      "gloss": [
+        {
+          "zh": "正確答案",
+          "ex": "Die Anwesenheit bei Hygieneschulungen ist für alle Mitarbeiter/innen im Produktionsbereich Pflicht.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "與短文內容不符"
+        },
+        {
+          "zh": "與短文內容不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0007",
+      "kind": "reading",
+      "prompt": "閱讀短文，判斷 richtig／falsch｜[Telc DTB] Sicherheit im Labor – Laborkleidung",
+      "passage": "Beim Arbeiten im Labor muss eine angemessene Kleidung getragen werden, um einerseits sich selbst, andererseits auch bestimmte Materialien zu schützen. Dazu gehört zunächst ein weißer Schutzkittel aus Baumwolle, der immer geschlossen und sauber sein muss.\n\nDa ein Kittel nicht den ganzen Körper schützt, ist darauf zu achten, dass stets geschlossenes, festes Schuhwerk (keine hohen Absätze oder offene Sandalen) sowie lange Hosen zu tragen sind. Das feste, flache Schuhwerk dient nebenbei auch dem Zweck, in Notsituationen das Labor zügig verlassen zu können.\n\nAus hygienischen Gründen müssen auch die Haare durch eine Haube bedeckt sein. Lange Haare müssen zusätzlich zu einem Zopf zusammengebunden werden. Häufig kommt auch noch eine Schutzbrille zum Einsatz.\n\nBeim Hantieren mit empfindlichen oder gefährlichen Substanzen sind Handschuhe zu tragen, um die Hände vor Kontamination zu schützen. Da die Handschuhe verunreinigt sein könnten, sollten diese nach durchgeführter Arbeit stets abgelegt werden. Auf keinen Fall darf das Labor mit Handschuhen verlassen werden.",
+      "q": "Beim Arbeiten im Labor darf man weder kurze Hosen tragen noch längere Haare offen lassen.",
+      "opts": [
+        "richtig",
+        "falsch"
+      ],
+      "ans": 0,
+      "why": "正確：實驗室裡必須穿長褲，頭髮要用帽子包住或綁成馬尾。",
+      "gloss": [
+        {
+          "zh": "正確（richtig）",
+          "ex": "Es sind lange Hosen zu tragen und die Haare müssen durch eine Haube bedeckt bzw. zu einem Zopf gebunden sein.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤（falsch）"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0008",
+      "kind": "reading",
+      "prompt": "閱讀短文，選出正確的句子結尾｜[Telc DTB] Sicherheit im Labor – Laborkleidung",
+      "passage": "Beim Arbeiten im Labor muss eine angemessene Kleidung getragen werden, um einerseits sich selbst, andererseits auch bestimmte Materialien zu schützen. Dazu gehört zunächst ein weißer Schutzkittel aus Baumwolle, der immer geschlossen und sauber sein muss.\n\nDa ein Kittel nicht den ganzen Körper schützt, ist darauf zu achten, dass stets geschlossenes, festes Schuhwerk (keine hohen Absätze oder offene Sandalen) sowie lange Hosen zu tragen sind. Das feste, flache Schuhwerk dient nebenbei auch dem Zweck, in Notsituationen das Labor zügig verlassen zu können.\n\nAus hygienischen Gründen müssen auch die Haare durch eine Haube bedeckt sein. Lange Haare müssen zusätzlich zu einem Zopf zusammengebunden werden. Häufig kommt auch noch eine Schutzbrille zum Einsatz.\n\nBeim Hantieren mit empfindlichen oder gefährlichen Substanzen sind Handschuhe zu tragen, um die Hände vor Kontamination zu schützen. Da die Handschuhe verunreinigt sein könnten, sollten diese nach durchgeführter Arbeit stets abgelegt werden. Auf keinen Fall darf das Labor mit Handschuhen verlassen werden.",
+      "q": "Im Labor müssen Handschuhe ...",
+      "opts": [
+        "bei allen Arbeiten getragen werden.",
+        "gleich bei Arbeitsantritt angelegt werden.",
+        "nach Arbeiten mit Chemikalien ausgezogen werden."
+      ],
+      "ans": 2,
+      "why": "使用化學物質的工作結束後，手套應該脫下（abgelegt werden）。",
+      "gloss": [
+        {
+          "zh": "與短文內容不符"
+        },
+        {
+          "zh": "與短文內容不符"
+        },
+        {
+          "zh": "正確答案",
+          "ex": "Nach durchgeführter Arbeit mit chemischen Substanzen sollten die Handschuhe stets abgelegt werden.",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0009",
+      "kind": "reading",
+      "prompt": "閱讀短文，判斷 richtig／falsch｜[Telc DTB] Gemeinschaftsveranstaltungen & Betriebssport",
+      "passage": "Neben zahlreichen Sozialleistungen bietet unser Unternehmen alljährlich zwei Gemeinschaftsveranstaltungen an. Immer am dritten Mittwoch im Mai findet unser eintägiger Betriebsausflug statt, der sowohl einen kulturellen als auch einen sportlichen Teil enthält und mit einem Essen abschließt.\n\nDen Organisationsausschuss bilden stets zwei langjährige und zwei neue Mitarbeiterinnen oder Mitarbeiter. Die Geschäftsleitung stellt ein festgelegtes Budget zur Verfügung, die Kosten für alkoholische Getränke trägt jeder Mitarbeiter selbst.\n\nNach einer Umfrage unter unseren Mitarbeiterinnen und Mitarbeitern entschieden wir uns aufgrund der Arbeitsdichte zum Jahresabschluss, der religiösen Vielfalt in unseren Teams und der hohen Termindichte in der Vorweihnachtszeit dazu, ein Sommerfest statt einer Weihnachtsfeier zu veranstalten. Feste Programmpunkte sind dabei ein gutes Essen, das Überreichen eines Preises an den Mitarbeiter mit der Idee des Jahres und Tanz zu Live-Musik.\n\nAnders als beim Betriebsausflug können wichtige Geschäftspartner als geladene Gäste daran teilnehmen. Sportliche Aktivitäten werden bei uns großgeschrieben. Die Laufgruppe hat sogar schon an einem Marathon teilgenommen.",
+      "q": "Zu allen Gemeinschaftsveranstaltungen dürfen Gäste mitgebracht werden.",
+      "opts": [
+        "richtig",
+        "falsch"
+      ],
+      "ans": 1,
+      "why": "錯誤：只有夏季慶典可以邀請合作夥伴作為來賓，公司旅遊不行。",
+      "gloss": [
+        {
+          "zh": "正確（richtig）"
+        },
+        {
+          "zh": "錯誤（falsch）",
+          "ex": "Nur beim Sommerfest können Geschäftspartner als geladene Gäste teilnehmen – beim Betriebsausflug nicht.",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0010",
+      "kind": "reading",
+      "prompt": "閱讀短文，選出正確的句子結尾｜[Telc DTB] Gemeinschaftsveranstaltungen & Betriebssport",
+      "passage": "Neben zahlreichen Sozialleistungen bietet unser Unternehmen alljährlich zwei Gemeinschaftsveranstaltungen an. Immer am dritten Mittwoch im Mai findet unser eintägiger Betriebsausflug statt, der sowohl einen kulturellen als auch einen sportlichen Teil enthält und mit einem Essen abschließt.\n\nDen Organisationsausschuss bilden stets zwei langjährige und zwei neue Mitarbeiterinnen oder Mitarbeiter. Die Geschäftsleitung stellt ein festgelegtes Budget zur Verfügung, die Kosten für alkoholische Getränke trägt jeder Mitarbeiter selbst.\n\nNach einer Umfrage unter unseren Mitarbeiterinnen und Mitarbeitern entschieden wir uns aufgrund der Arbeitsdichte zum Jahresabschluss, der religiösen Vielfalt in unseren Teams und der hohen Termindichte in der Vorweihnachtszeit dazu, ein Sommerfest statt einer Weihnachtsfeier zu veranstalten. Feste Programmpunkte sind dabei ein gutes Essen, das Überreichen eines Preises an den Mitarbeiter mit der Idee des Jahres und Tanz zu Live-Musik.\n\nAnders als beim Betriebsausflug können wichtige Geschäftspartner als geladene Gäste daran teilnehmen. Sportliche Aktivitäten werden bei uns großgeschrieben. Die Laufgruppe hat sogar schon an einem Marathon teilgenommen.",
+      "q": "Der Arbeitgeber veranstaltet ein Sommerfest, ...",
+      "opts": [
+        "da man in den Betriebsferien gut feiern kann.",
+        "das von ausgewählten Mitarbeitern organisiert wird.",
+        "weil die meisten Mitarbeiter im Dezember viele Termine haben."
+      ],
+      "ans": 2,
+      "why": "因為年底聖誕節前行程太多（hohe Termindichte），所以選擇辦夏季慶典。",
+      "gloss": [
+        {
+          "zh": "與短文內容不符"
+        },
+        {
+          "zh": "與短文內容不符"
+        },
+        {
+          "zh": "正確答案",
+          "ex": "Aufgrund der hohen Termindichte in der Vorweihnachtszeit wurde das Sommerfest gewählt.",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0011",
+      "kind": "reading",
+      "prompt": "閱讀短文，判斷 richtig／falsch｜[Cornelsen] Betriebliche Veranstaltungen – Infotag",
+      "passage": "Nicht nur durch unser Sommerfest und unseren Betriebsausflug möchten wir dazu beitragen, dass alle unsere Mitarbeitenden sich in unserem Unternehmen wohlfühlen. Anfang des kommenden Jahres, im Februar oder März, soll nach fünfjähriger Pause wieder einmal ein Infotag stattfinden.\n\nWie der Name schon sagt, wollen wir uns und unsere Produkte und Dienstleistungen der Öffentlichkeit vorstellen. Nach den Erfahrungen unseres letzten Info-Tags möchten wir dieses Mal längerfristig planen und alle Mitarbeitenden in die Planung dieser Veranstaltung mitbeziehen.\n\nDazu haben wir jetzt schon eine Projektgruppe ins Leben gerufen, die sich zum ersten Mal am 10. September um 12.30 Uhr in Raum 010 treffen wird. Neben einem Terminvorschlag sollen hier mögliche Programmschwerpunkte besprochen werden.\n\nDer informative Teil, also die Präsentation unserer Produkte und Erzeugnisse, wird von der Geschäftsleitung erstellt. Vielleicht können wir ein Preisausschreiben veranstalten, andere Gewinnspiele oder einen Wettbewerb für die Kinder. Teilen Sie allen Familienangehörigen mit, dass unsere Firma ein großes Fest plant – alle sind herzlich eingeladen!",
+      "q": "Der Infotag dient der Außenpräsentation und Unterhaltung.",
+      "opts": [
+        "richtig",
+        "falsch"
+      ],
+      "ans": 0,
+      "why": "正確：資訊日是要向大眾介紹公司與產品，同時也有娛樂節目。",
+      "gloss": [
+        {
+          "zh": "正確（richtig）",
+          "ex": "Wir wollen uns und unsere Produkte der Öffentlichkeit vorstellen (Information) und es gibt Unterhaltungsprogramm.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤（falsch）"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0012",
+      "kind": "reading",
+      "prompt": "閱讀短文，選出正確的句子結尾｜[Cornelsen] Betriebliche Veranstaltungen – Infotag",
+      "passage": "Nicht nur durch unser Sommerfest und unseren Betriebsausflug möchten wir dazu beitragen, dass alle unsere Mitarbeitenden sich in unserem Unternehmen wohlfühlen. Anfang des kommenden Jahres, im Februar oder März, soll nach fünfjähriger Pause wieder einmal ein Infotag stattfinden.\n\nWie der Name schon sagt, wollen wir uns und unsere Produkte und Dienstleistungen der Öffentlichkeit vorstellen. Nach den Erfahrungen unseres letzten Info-Tags möchten wir dieses Mal längerfristig planen und alle Mitarbeitenden in die Planung dieser Veranstaltung mitbeziehen.\n\nDazu haben wir jetzt schon eine Projektgruppe ins Leben gerufen, die sich zum ersten Mal am 10. September um 12.30 Uhr in Raum 010 treffen wird. Neben einem Terminvorschlag sollen hier mögliche Programmschwerpunkte besprochen werden.\n\nDer informative Teil, also die Präsentation unserer Produkte und Erzeugnisse, wird von der Geschäftsleitung erstellt. Vielleicht können wir ein Preisausschreiben veranstalten, andere Gewinnspiele oder einen Wettbewerb für die Kinder. Teilen Sie allen Familienangehörigen mit, dass unsere Firma ein großes Fest plant – alle sind herzlich eingeladen!",
+      "q": "Die Mitarbeitenden sollen ...",
+      "opts": [
+        "für die Durchführung der Veranstaltung verantwortlich sein.",
+        "der Geschäftsführung ihre Terminvorschläge bekanntgeben.",
+        "aktiv bei der Vorbereitung mitmachen."
+      ],
+      "ans": 2,
+      "why": "所有員工都要參與規劃，也就是積極參加準備工作。",
+      "gloss": [
+        {
+          "zh": "與短文內容不符"
+        },
+        {
+          "zh": "與短文內容不符"
+        },
+        {
+          "zh": "正確答案",
+          "ex": "Alle Mitarbeitenden sollen in die Planung mitbezogen werden – sie sollen aktiv bei der Vorbereitung mitmachen.",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0013",
+      "kind": "reading",
+      "prompt": "閱讀短文，判斷 richtig／falsch｜[Cornelsen] Arbeitszeiten",
+      "passage": "Die wöchentliche Arbeitszeit beträgt 40 Stunden – bei einem Arbeitstag von acht Stunden, wobei die Pausen nicht mitgerechnet werden. Betriebsbedingt ist es möglich, dass Sie bis zu zehn Stunden pro Tag arbeiten. Diese Mehrarbeit ist aber nur in Ausnahmefällen erlaubt und muss innerhalb von sechs Monaten ausgeglichen werden.\n\nWir haben flexible Arbeitszeiten. Zwischen 10 und 15 Uhr, in der sogenannten Kernzeit, müssen Sie jedoch anwesend sein. Gleitzeitzeiten sind zwischen 8 und 10 Uhr und 15 und 17 Uhr.\n\nUnser elektronisches Zeiterfassungssystem registriert täglich die Zahl der geleisteten Arbeitsstunden auf Ihrem persönlichen Arbeitszeitkonto. Ihre Überstunden sollten vor Monatsende abgebaut werden.\n\nWenn ein Abbau nicht möglich ist, wird mit der Geschäftsführung eine rasche Lösung besprochen. Aus betrieblichen Gründen kann der Arbeitgeber die Gleitzeitregelung vorübergehend aussetzen.",
+      "q": "Die Beschäftigten dürfen mit der Arbeit anfangen, wann sie wollen.",
+      "opts": [
+        "richtig",
+        "falsch"
+      ],
+      "ans": 1,
+      "why": "錯誤：核心時段（10–15 點）所有人都必須在場，所以不能隨意開始上班。",
+      "gloss": [
+        {
+          "zh": "正確（richtig）"
+        },
+        {
+          "zh": "錯誤（falsch）",
+          "ex": "In der Kernzeit (10–15 Uhr) müssen alle anwesend sein – man kann also nicht beliebig anfangen.",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0014",
+      "kind": "reading",
+      "prompt": "閱讀短文，選出正確的句子結尾｜[Cornelsen] Arbeitszeiten",
+      "passage": "Die wöchentliche Arbeitszeit beträgt 40 Stunden – bei einem Arbeitstag von acht Stunden, wobei die Pausen nicht mitgerechnet werden. Betriebsbedingt ist es möglich, dass Sie bis zu zehn Stunden pro Tag arbeiten. Diese Mehrarbeit ist aber nur in Ausnahmefällen erlaubt und muss innerhalb von sechs Monaten ausgeglichen werden.\n\nWir haben flexible Arbeitszeiten. Zwischen 10 und 15 Uhr, in der sogenannten Kernzeit, müssen Sie jedoch anwesend sein. Gleitzeitzeiten sind zwischen 8 und 10 Uhr und 15 und 17 Uhr.\n\nUnser elektronisches Zeiterfassungssystem registriert täglich die Zahl der geleisteten Arbeitsstunden auf Ihrem persönlichen Arbeitszeitkonto. Ihre Überstunden sollten vor Monatsende abgebaut werden.\n\nWenn ein Abbau nicht möglich ist, wird mit der Geschäftsführung eine rasche Lösung besprochen. Aus betrieblichen Gründen kann der Arbeitgeber die Gleitzeitregelung vorübergehend aussetzen.",
+      "q": "Ergibt sich auf einem Arbeitszeitkonto ein Plus, ...",
+      "opts": [
+        "kann der Betrieb den Acht-Stunden-Tag verlängern oder verkürzen.",
+        "ist schnellstmöglich ein Ausgleich zu finden.",
+        "kann der Betrieb die Gleitzeitregelungen ändern."
+      ],
+      "ans": 1,
+      "why": "加班時數應在月底前消化；如果做不到，會盡快討論解決方式。",
+      "gloss": [
+        {
+          "zh": "與短文內容不符"
+        },
+        {
+          "zh": "正確答案",
+          "ex": "Überstunden sollten vor Monatsende abgebaut werden; wenn nicht möglich, wird schnellstmöglich eine Lösung besprochen.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "與短文內容不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0015",
+      "kind": "reading",
+      "prompt": "閱讀短文，判斷 richtig／falsch｜[Klett] Arbeitszeit und Arbeitszeitgestaltung (Sabbatical)",
+      "passage": "Die wöchentliche Arbeitszeit in der Produktion beträgt 36,5 Stunden. Für den Verwaltungsbereich gelten 39 Stunden. Von Ihnen geleistete Mehrarbeit wird auf Ihrem Arbeitszeitkonto gutgeschrieben. Nach Absprache mit Ihrer Teamleitung können Sie einen Freizeitausgleich vornehmen.\n\nAls einer der ersten Arbeitgeber in der Region haben wir als Instrument der flexiblen Arbeitszeitgestaltung das Sabbatical eingeführt. Das Sabbatical ist eine befristete Unterbrechung des Arbeitslebens, die von drei Monaten bis zu einem Jahr reichen kann.\n\nDas Arbeitsentgelt in dieser Zeit kann durch unterschiedliche Möglichkeiten finanziert werden, z.B. durch freiwilligen Lohnverzicht, die Umwandlung in eine Teilzeitbeschäftigung oder das Ansparen von Arbeitszeitguthaben.\n\nStimmt die Geschäftsleitung zu, kann das Sabbatical beliebig oft wiederholt werden. Nach Ihrer Rückkehr tritt Ihr ursprünglicher Arbeitsvertrag wieder in Kraft und Sie werden in der gleichen Position weiterbeschäftigt.",
+      "q": "In diesem Betrieb gibt es unterschiedliche Arbeitszeitmodelle.",
+      "opts": [
+        "richtig",
+        "falsch"
+      ],
+      "ans": 0,
+      "why": "正確：生產部每週 36.5 小時、行政部 39 小時，另外還有 Sabbatical 這種特殊模式。",
+      "gloss": [
+        {
+          "zh": "正確（richtig）",
+          "ex": "Es gibt verschiedene Wochenstunden (36,5 für Produktion, 39 für Verwaltung) und das Sabbatical als Sondermodell.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤（falsch）"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0016",
+      "kind": "reading",
+      "prompt": "閱讀短文，選出正確的句子結尾｜[Klett] Arbeitszeit und Arbeitszeitgestaltung (Sabbatical)",
+      "passage": "Die wöchentliche Arbeitszeit in der Produktion beträgt 36,5 Stunden. Für den Verwaltungsbereich gelten 39 Stunden. Von Ihnen geleistete Mehrarbeit wird auf Ihrem Arbeitszeitkonto gutgeschrieben. Nach Absprache mit Ihrer Teamleitung können Sie einen Freizeitausgleich vornehmen.\n\nAls einer der ersten Arbeitgeber in der Region haben wir als Instrument der flexiblen Arbeitszeitgestaltung das Sabbatical eingeführt. Das Sabbatical ist eine befristete Unterbrechung des Arbeitslebens, die von drei Monaten bis zu einem Jahr reichen kann.\n\nDas Arbeitsentgelt in dieser Zeit kann durch unterschiedliche Möglichkeiten finanziert werden, z.B. durch freiwilligen Lohnverzicht, die Umwandlung in eine Teilzeitbeschäftigung oder das Ansparen von Arbeitszeitguthaben.\n\nStimmt die Geschäftsleitung zu, kann das Sabbatical beliebig oft wiederholt werden. Nach Ihrer Rückkehr tritt Ihr ursprünglicher Arbeitsvertrag wieder in Kraft und Sie werden in der gleichen Position weiterbeschäftigt.",
+      "q": "Wer ein Sabbatical macht, ...",
+      "opts": [
+        "arbeitet zwei Monate weniger im Jahr.",
+        "kehrt danach an den alten Arbeitsplatz zurück.",
+        "verdient in dieser Zeit kein Geld."
+      ],
+      "ans": 1,
+      "why": "Sabbatical 結束回來後，原本的勞動契約重新生效，員工回到原職位繼續工作。",
+      "gloss": [
+        {
+          "zh": "與短文內容不符"
+        },
+        {
+          "zh": "正確答案",
+          "ex": "Nach der Rückkehr tritt der ursprüngliche Arbeitsvertrag wieder in Kraft – man wird in der gleichen Position weiterbeschäftigt.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "與短文內容不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0017",
+      "kind": "reading",
+      "prompt": "閱讀短文，判斷 richtig／falsch｜[Cornelsen] Datenschutz",
+      "passage": "Unser Betrieb legt auf Datenschutz großen Wert. Die Mitarbeitenden sind verpflichtet, alle Firmenereignisse vertraulich zu behandeln. Die private E-Mail-Nutzung ist nicht erlaubt, und im gesamten Betrieb dürfen keine privaten Fotos gemacht werden.\n\nIhre bei der Personalstelle gespeicherten Daten werden an niemand anderen weitergegeben. Sollte der Betrieb Fotos für Werbezwecke machen wollen, geht das nur mit Ihrer persönlichen Zustimmung.\n\nDa der Datenschutz ein sehr komplexer Bereich ist, bieten wir für alle neuen Mitarbeitenden Datenschutzschulungen an – die Teilnahme ist verpflichtend.\n\nIn den Seminaren erfahren Sie, in welchen Abteilungen Sie spezielle Zugangscodes benötigen und wie mit Passwörtern umzugehen ist. Gerade in Zeiten zunehmender Cyberkriminalität ist IT-Sicherheit absolut notwendig. Fragen beantwortet unsere Datenschutzbeauftragte Frau Herz, Durchwahl -111.",
+      "q": "Sowohl betriebliche Daten als auch die Daten der Mitarbeitenden sollen geschützt werden.",
+      "opts": [
+        "richtig",
+        "falsch"
+      ],
+      "ans": 0,
+      "why": "正確：短文同時強調保護公司資料與員工個人資料（sowohl … als auch）。",
+      "gloss": [
+        {
+          "zh": "正確（richtig）",
+          "ex": "Der Text betont sowohl den Schutz von Firmendaten als auch den Schutz persönlicher Daten der Mitarbeitenden.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤（falsch）"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0018",
+      "kind": "reading",
+      "prompt": "閱讀短文，選出正確的句子結尾｜[Cornelsen] Datenschutz",
+      "passage": "Unser Betrieb legt auf Datenschutz großen Wert. Die Mitarbeitenden sind verpflichtet, alle Firmenereignisse vertraulich zu behandeln. Die private E-Mail-Nutzung ist nicht erlaubt, und im gesamten Betrieb dürfen keine privaten Fotos gemacht werden.\n\nIhre bei der Personalstelle gespeicherten Daten werden an niemand anderen weitergegeben. Sollte der Betrieb Fotos für Werbezwecke machen wollen, geht das nur mit Ihrer persönlichen Zustimmung.\n\nDa der Datenschutz ein sehr komplexer Bereich ist, bieten wir für alle neuen Mitarbeitenden Datenschutzschulungen an – die Teilnahme ist verpflichtend.\n\nIn den Seminaren erfahren Sie, in welchen Abteilungen Sie spezielle Zugangscodes benötigen und wie mit Passwörtern umzugehen ist. Gerade in Zeiten zunehmender Cyberkriminalität ist IT-Sicherheit absolut notwendig. Fragen beantwortet unsere Datenschutzbeauftragte Frau Herz, Durchwahl -111.",
+      "q": "Die Mitarbeitenden ...",
+      "opts": [
+        "müssen Schulungen zum Datenschutz besuchen.",
+        "werden auf Schulungen Passwörter für ihre Arbeit bekommen.",
+        "dürfen aus Sicherheitsgründen im Betrieb weder ihre Smartphones benutzen noch persönliche E-Mails schreiben."
+      ],
+      "ans": 0,
+      "why": "員工必須參加資料保護培訓（verpflichtend）。",
+      "gloss": [
+        {
+          "zh": "正確答案",
+          "ex": "Die Teilnahme an den Datenschutzschulungen ist verpflichtend.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "與短文內容不符"
+        },
+        {
+          "zh": "與短文內容不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0019",
+      "kind": "reading",
+      "prompt": "閱讀短文，判斷 richtig／falsch｜[Cornelsen] Fortbildungen, Schulungen, Seminare",
+      "passage": "Wir freuen uns, mitteilen zu können, dass im September im Nebengebäude unser eigenes Schulungs- und Seminarzentrum eröffnet hat. Wir haben ein umfassendes Fortbildungsprogramm entwickelt, mit Kursen, die Sie befähigen, sich für Ihre Arbeit weiterzuqualifizieren.\n\nIhre Teilnahme an diesen Fortbildungen ist erforderlich. Sie finden während der Arbeitszeit statt und wir übernehmen selbstverständlich die Kosten.\n\nAußerdem gibt es im Rahmen der betrieblichen Gesundheitsförderung in Zusammenarbeit mit den Krankenkassen ein reichhaltiges Angebot an Seminaren. Diese Veranstaltungen werden von uns bezuschusst.\n\nIn unserer Broschüre geben wir einen Überblick über die im nächsten Halbjahr stattfindenden Gesundheitskurse.",
+      "q": "Die Kosten für die Kurse und Seminare übernimmt der Arbeitgeber.",
+      "opts": [
+        "richtig",
+        "falsch"
+      ],
+      "ans": 0,
+      "why": "正確：進修在上班時間進行，費用當然由公司負擔。",
+      "gloss": [
+        {
+          "zh": "正確（richtig）",
+          "ex": "Die Fortbildungen finden während der Arbeitszeit statt und der Betrieb übernimmt selbstverständlich die Kosten.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤（falsch）"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0020",
+      "kind": "reading",
+      "prompt": "閱讀短文，選出正確的句子結尾｜[Cornelsen] Fortbildungen, Schulungen, Seminare",
+      "passage": "Wir freuen uns, mitteilen zu können, dass im September im Nebengebäude unser eigenes Schulungs- und Seminarzentrum eröffnet hat. Wir haben ein umfassendes Fortbildungsprogramm entwickelt, mit Kursen, die Sie befähigen, sich für Ihre Arbeit weiterzuqualifizieren.\n\nIhre Teilnahme an diesen Fortbildungen ist erforderlich. Sie finden während der Arbeitszeit statt und wir übernehmen selbstverständlich die Kosten.\n\nAußerdem gibt es im Rahmen der betrieblichen Gesundheitsförderung in Zusammenarbeit mit den Krankenkassen ein reichhaltiges Angebot an Seminaren. Diese Veranstaltungen werden von uns bezuschusst.\n\nIn unserer Broschüre geben wir einen Überblick über die im nächsten Halbjahr stattfindenden Gesundheitskurse.",
+      "q": "Die Mitarbeitenden können selbst entscheiden, ...",
+      "opts": [
+        "welcher Gesundheitskurs für sie der passende ist.",
+        "welche Schulungen eingerichtet werden.",
+        "ob sie an den Fortbildungsveranstaltungen teilnehmen."
+      ],
+      "ans": 0,
+      "why": "員工可以選擇適合自己需求的健康課程；進修本身則是必須參加的。",
+      "gloss": [
+        {
+          "zh": "正確答案",
+          "ex": "Man kann den Gesundheitskurs wählen, der den eigenen Bedürfnissen entspricht. Die Fortbildungen selbst sind verpflichtend.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "與短文內容不符"
+        },
+        {
+          "zh": "與短文內容不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0021",
+      "kind": "reading",
+      "prompt": "閱讀短文，判斷 richtig／falsch｜[Cornelsen] Fuhrpark und Firmenparkplatz",
+      "passage": "Für notwendige Fahrten stehen den Mitarbeitenden des Außendienstszehn Firmenwagen und drei E-Bikes zur Verfügung. Die Fahrzeuge dürfen nur dienstlich genutzt werden. Wenn Sie einen Firmenwagen benötigen, melden Sie sich beim Empfang und tragen Sie sich in eine Liste ein.\n\nAuf dem Firmenparkplatz im Innenhof können Sie ohne Parkgebühr parken – die Plätze 15–20 sind jedoch für Kunden reserviert.\n\nAn beiden Seiten gibt es überdachte Fahrradstellplätze; Ladeoptionen für E-Bike-Akkus befinden sich neben den Duschräumen.\n\nDa immer mehr Mitarbeitende auf das Fahrrad umgestiegen sind, gibt es zurzeit keine größeren Engpässe – die Nutzung bleibt kostenlos. Bitte schauen Sie aber auch nach öffentlichen Parkplätzen rund um den Kaiserplatz.",
+      "q": "Es ist nicht sicher, ob die Nutzung des Firmenparkplatzes kostenlos bleiben kann.",
+      "opts": [
+        "richtig",
+        "falsch"
+      ],
+      "ans": 0,
+      "why": "正確：原文說停車場「目前仍免費」（zurzeit noch kostenlos），暗示之後可能改變。",
+      "gloss": [
+        {
+          "zh": "正確（richtig）",
+          "ex": "Es heißt \"zurzeit noch kostenlos\" – das impliziert, dass es sich ändern könnte.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤（falsch）"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0022",
+      "kind": "reading",
+      "prompt": "閱讀短文，選出正確的句子結尾｜[Cornelsen] Fuhrpark und Firmenparkplatz",
+      "passage": "Für notwendige Fahrten stehen den Mitarbeitenden des Außendienstszehn Firmenwagen und drei E-Bikes zur Verfügung. Die Fahrzeuge dürfen nur dienstlich genutzt werden. Wenn Sie einen Firmenwagen benötigen, melden Sie sich beim Empfang und tragen Sie sich in eine Liste ein.\n\nAuf dem Firmenparkplatz im Innenhof können Sie ohne Parkgebühr parken – die Plätze 15–20 sind jedoch für Kunden reserviert.\n\nAn beiden Seiten gibt es überdachte Fahrradstellplätze; Ladeoptionen für E-Bike-Akkus befinden sich neben den Duschräumen.\n\nDa immer mehr Mitarbeitende auf das Fahrrad umgestiegen sind, gibt es zurzeit keine größeren Engpässe – die Nutzung bleibt kostenlos. Bitte schauen Sie aber auch nach öffentlichen Parkplätzen rund um den Kaiserplatz.",
+      "q": "Auf dem Firmenparkplatz ...",
+      "opts": [
+        "dürfen nur Mitarbeitende der Firma parken.",
+        "darf geparkt werden, wenn es keine öffentlichen Parkplätze mehr gibt.",
+        "können Fahrräder auch bei schlechtem Wetter geschützt abgestellt werden."
+      ],
+      "ans": 2,
+      "why": "停車場兩側都有加蓋的腳踏車停車位。",
+      "gloss": [
+        {
+          "zh": "與短文內容不符"
+        },
+        {
+          "zh": "與短文內容不符"
+        },
+        {
+          "zh": "正確答案",
+          "ex": "Es gibt überdachte Fahrradstellplätze an beiden Seiten des Firmenparkplatzes.",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0023",
+      "kind": "reading",
+      "prompt": "閱讀短文，判斷 richtig／falsch｜[Klett] Mitarbeitersuche",
+      "passage": "Wir sind sehr stolz darauf, dass unsere Firma seit 20 Jahren stetig wächst. Bundesweit haben wir mittlerweile ein Netz aus 32 Filialen mit etwa 400 Mitarbeitenden aufgebaut. In den nächsten Jahren ist unser großes Ziel, uns auf den internationalen Markt zu vergrößern. Daher ist unser Unternehmen ständig auf der Suche nach qualifizierten und motivierten Mitarbeitenden.\n\nAuch im Nachbarland sind bereits Stellen ausgeschrieben und Bewerbungsprozesse laufen. Wenn Sie Interesse haben, sich zu verändern, wenden Sie sich bitte direkt an die Personalabteilung.\n\nDas Vertrauen, das wir in Sie haben, haben wir auch in Ihr Netzwerk. Deshalb möchten wir Sie auf ein neues Angebot hinweisen: Machen Sie Freunde und Bekannte auf unsere Stellenanzeigen aufmerksam und sichern Sie sich eine Prämie!\n\nAls Dank erhalten Sie eine Vermittlungsprämie von bis zu 300 Euro. Die genauen Voraussetzungen können Sie dem Dokument im Intranet entnehmen. Weitere Fragen beantwortet Ihnen gerne Frau Helga Jahn aus der Personalabteilung.",
+      "q": "Die Firma sucht Mitarbeiter/innen im In- und Ausland.",
+      "opts": [
+        "richtig",
+        "falsch"
+      ],
+      "ans": 0,
+      "why": "正確：鄰國也已經刊登職缺，所以公司在國內外都在找人。",
+      "gloss": [
+        {
+          "zh": "正確（richtig）",
+          "ex": "Auch im Nachbarland sind bereits Stellen ausgeschrieben – die Firma sucht also international.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤（falsch）"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0024",
+      "kind": "reading",
+      "prompt": "閱讀短文，選出正確的句子結尾｜[Klett] Mitarbeitersuche",
+      "passage": "Wir sind sehr stolz darauf, dass unsere Firma seit 20 Jahren stetig wächst. Bundesweit haben wir mittlerweile ein Netz aus 32 Filialen mit etwa 400 Mitarbeitenden aufgebaut. In den nächsten Jahren ist unser großes Ziel, uns auf den internationalen Markt zu vergrößern. Daher ist unser Unternehmen ständig auf der Suche nach qualifizierten und motivierten Mitarbeitenden.\n\nAuch im Nachbarland sind bereits Stellen ausgeschrieben und Bewerbungsprozesse laufen. Wenn Sie Interesse haben, sich zu verändern, wenden Sie sich bitte direkt an die Personalabteilung.\n\nDas Vertrauen, das wir in Sie haben, haben wir auch in Ihr Netzwerk. Deshalb möchten wir Sie auf ein neues Angebot hinweisen: Machen Sie Freunde und Bekannte auf unsere Stellenanzeigen aufmerksam und sichern Sie sich eine Prämie!\n\nAls Dank erhalten Sie eine Vermittlungsprämie von bis zu 300 Euro. Die genauen Voraussetzungen können Sie dem Dokument im Intranet entnehmen. Weitere Fragen beantwortet Ihnen gerne Frau Helga Jahn aus der Personalabteilung.",
+      "q": "Wenn man eine Belohnung bekommen will, ...",
+      "opts": [
+        "der Firma einen neuen Mitarbeiter/eine neue Mitarbeiterin vermittelt.",
+        "in einer neuen Filiale der Firma anfängt.",
+        "Stellenangebote der Firma weiterleitet."
+      ],
+      "ans": 0,
+      "why": "成功推薦新員工並簽下勞動契約，才能拿到介紹獎金（Vermittlungsprämie）。",
+      "gloss": [
+        {
+          "zh": "正確答案",
+          "ex": "Man erhält eine Vermittlungsprämie, wenn man erfolgreich neue Mitarbeitende wirbt und ein Arbeitsvertrag abgeschlossen wird.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "與短文內容不符"
+        },
+        {
+          "zh": "與短文內容不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0025",
+      "kind": "reading",
+      "prompt": "閱讀短文，判斷 richtig／falsch｜[Telc online 02] Verpflegung",
+      "passage": "Im ersten Stock des Hauptgebäudes befindet sich unsere Kantine. Dort werden täglich drei warme Hauptgerichte angeboten. Einen Salat kann man sich am reichhaltigen Salatbuffet nach Belieben selbst zusammenstellen. Täglich bietet die Küche eine Suppe und verschiedene Süßspeisen an. In der Personalabteilung können hierfür Essensmarken käuflich erworben werden.\n\nIn jedem Stockwerk befindet sich außerdem ein Pausenraum. Diese Räume sind jeweils mit einer Kaffeemaschine, einer Mikrowelle, einem Kühlschrank und einer Spülmaschine ausgestattet. Geschirr, Gläser und Besteck stehen ebenfalls zur Verfügung und befinden sich in den dafür vorgesehenen Schränken.\n\nBitte achten Sie darauf, benutztes Geschirr in die Spülmaschine zu räumen und den Raum sauber zu halten. Die Spülmaschine ist von den Kolleginnen und Kollegen regelmäßig anzustellen bzw. auszuräumen.\n\nKaffee, Milch und Mineralwasser werden von der Firma kostenfrei zur Verfügung gestellt und vom Hausmeister regelmäßig aufgefüllt. Außerdem stehen in den Pausenräumen Obstkörbe, die einmal wöchentlich mit frischen Früchten der Saison bestückt werden.",
+      "q": "Das Unternehmen organisiert die Verpflegung für die Mitarbeitenden.",
+      "opts": [
+        "richtig",
+        "falsch"
+      ],
+      "ans": 0,
+      "why": "正確：公司經營員工餐廳、提供配備電器的休息室，並免費提供咖啡、牛奶和水。",
+      "gloss": [
+        {
+          "zh": "正確（richtig）",
+          "ex": "Das Unternehmen betreibt die Kantine, stellt Pausenräume mit Geräten bereit und stellt Kaffee, Milch und Wasser kostenfrei zur Verfügung.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤（falsch）"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0026",
+      "kind": "reading",
+      "prompt": "閱讀短文，選出正確的句子結尾｜[Telc online 02] Verpflegung",
+      "passage": "Im ersten Stock des Hauptgebäudes befindet sich unsere Kantine. Dort werden täglich drei warme Hauptgerichte angeboten. Einen Salat kann man sich am reichhaltigen Salatbuffet nach Belieben selbst zusammenstellen. Täglich bietet die Küche eine Suppe und verschiedene Süßspeisen an. In der Personalabteilung können hierfür Essensmarken käuflich erworben werden.\n\nIn jedem Stockwerk befindet sich außerdem ein Pausenraum. Diese Räume sind jeweils mit einer Kaffeemaschine, einer Mikrowelle, einem Kühlschrank und einer Spülmaschine ausgestattet. Geschirr, Gläser und Besteck stehen ebenfalls zur Verfügung und befinden sich in den dafür vorgesehenen Schränken.\n\nBitte achten Sie darauf, benutztes Geschirr in die Spülmaschine zu räumen und den Raum sauber zu halten. Die Spülmaschine ist von den Kolleginnen und Kollegen regelmäßig anzustellen bzw. auszuräumen.\n\nKaffee, Milch und Mineralwasser werden von der Firma kostenfrei zur Verfügung gestellt und vom Hausmeister regelmäßig aufgefüllt. Außerdem stehen in den Pausenräumen Obstkörbe, die einmal wöchentlich mit frischen Früchten der Saison bestückt werden.",
+      "q": "Die Mitarbeitenden ...",
+      "opts": [
+        "kaufen jede Woche frisches Obst.",
+        "müssen ihr eigenes Geschirr mitbringen.",
+        "sollen den Geschirrspüler selbst bedienen."
+      ],
+      "ans": 2,
+      "why": "同事要定期啟動並清空洗碗機。",
+      "gloss": [
+        {
+          "zh": "與短文內容不符"
+        },
+        {
+          "zh": "與短文內容不符"
+        },
+        {
+          "zh": "正確答案",
+          "ex": "Die Spülmaschine ist von den Kolleginnen und Kollegen regelmäßig anzustellen bzw. auszuräumen.",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0027",
+      "kind": "reading",
+      "prompt": "閱讀短文，判斷 richtig／falsch｜[Klett] Essensgutscheine",
+      "passage": "Um in der Mittagspause vergünstigt zu essen, können Sie Gutscheine im Wert von 6,50 Euro erwerben. Diese sind uneingeschränkt in unserer Cafeteria sowie im Restaurant Krönchen in der Sigmundstraße 12 einlösbar, dort allerdings nur für das Tagesmenü.\n\nSie können die Essensgutscheine über unser Internetportal anfordern. Geben Sie bis zum 25. jeden Monats die Anzahl der Gutscheine an, die Sie für den Folgemonat einlösen möchten. Die Abrechnung erfolgt über die Gehaltsabrechnung.\n\nGutscheine, die Sie nicht einlösen, sind auch in den nächsten Monaten noch gültig. Bis jeweils zum Donnerstag der Vorwoche müssen Sie außerdem angeben, welche Mittagsmenüs Sie in der folgenden Woche in der Cafeteria essen möchten.\n\nBitte beachten Sie, dass die Gutscheine nur durch Mitarbeiter eingelöst werden dürfen. Für Geschäftsbesuch sind Gästekarten über die jeweilige Assistenz oder direkt in der Personalabteilung erhältlich.",
+      "q": "Das Mittagessen muss in der Woche vorher gewählt werden.",
+      "opts": [
+        "richtig",
+        "falsch"
+      ],
+      "ans": 0,
+      "why": "正確：最晚要在前一週的星期四選好下週的午餐菜單。",
+      "gloss": [
+        {
+          "zh": "正確（richtig）",
+          "ex": "Bis zum Donnerstag der Vorwoche muss man angeben, welche Mittagsmenüs man in der folgenden Woche essen möchte.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤（falsch）"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0028",
+      "kind": "reading",
+      "prompt": "閱讀短文，選出正確的句子結尾｜[Klett] Essensgutscheine",
+      "passage": "Um in der Mittagspause vergünstigt zu essen, können Sie Gutscheine im Wert von 6,50 Euro erwerben. Diese sind uneingeschränkt in unserer Cafeteria sowie im Restaurant Krönchen in der Sigmundstraße 12 einlösbar, dort allerdings nur für das Tagesmenü.\n\nSie können die Essensgutscheine über unser Internetportal anfordern. Geben Sie bis zum 25. jeden Monats die Anzahl der Gutscheine an, die Sie für den Folgemonat einlösen möchten. Die Abrechnung erfolgt über die Gehaltsabrechnung.\n\nGutscheine, die Sie nicht einlösen, sind auch in den nächsten Monaten noch gültig. Bis jeweils zum Donnerstag der Vorwoche müssen Sie außerdem angeben, welche Mittagsmenüs Sie in der folgenden Woche in der Cafeteria essen möchten.\n\nBitte beachten Sie, dass die Gutscheine nur durch Mitarbeiter eingelöst werden dürfen. Für Geschäftsbesuch sind Gästekarten über die jeweilige Assistenz oder direkt in der Personalabteilung erhältlich.",
+      "q": "Die Gutscheine für das vergünstigte Essen ...",
+      "opts": [
+        "kann man am Monatsende abholen.",
+        "sind nur für Angestellte der Firma erhältlich.",
+        "verfallen nach einem Monat."
+      ],
+      "ans": 1,
+      "why": "優惠餐券只能由員工本人使用；訪客另有訪客卡。",
+      "gloss": [
+        {
+          "zh": "與短文內容不符"
+        },
+        {
+          "zh": "正確答案",
+          "ex": "Die Gutscheine dürfen nur durch Mitarbeiter eingelöst werden. Für Gäste gibt es Gästekarten.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "與短文內容不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0029",
+      "kind": "reading",
+      "prompt": "閱讀短文，判斷 richtig／falsch｜[Klett] Gemeinschaftsküchen",
+      "passage": "In unserem Betrieb haben wir zwei kleine Gemeinschaftsküchen, die alle Mitarbeitenden nutzen können. Für die Benutzung der Küchen gelten folgende Regeln: Die Küchen sind mit Geschirrspülautomaten, Kaffeevollautomaten und Wasserkochern ausgestattet, die Küche im 2. OG verfügt auch über eine Mikrowelle.\n\nDie Geräte werden von einer externen Firma gewartet. Das Be- und Entladen des Geschirrspülers sowie das Nachfüllen von Kaffee, Wasser und Milch sind jeweils zwei Mitarbeitende verantwortlich. Wer Küchendienst hat, wird auf Plänen in den Küchen ausgehängt.\n\nDie Einteilung erfolgt automatisch in alphabetischer Reihenfolge nach den Nachnamen der Mitarbeitenden und berücksichtigt Urlaubszeiten, soweit sie frühzeitig eingereicht wurden. Wenn Änderungen notwendig sind, bitten wir diese schnellstmöglich an Frau Schubert zu melden.\n\nIn beiden Küchen stehen Wasserspender für gekühltes Wasser. Das Wasser ist für alle Mitarbeitenden kostenlos. Die Tanks werden täglich einmal am Abend von Herrn Nguyen vom externen Facilitymanagement ausgetauscht.",
+      "q": "In beiden Küchen ist eine Kochmöglichkeit vorhanden.",
+      "opts": [
+        "richtig",
+        "falsch"
+      ],
+      "ans": 1,
+      "why": "錯誤：只有 2 樓的廚房有微波爐，另一間廚房沒有加熱設備。",
+      "gloss": [
+        {
+          "zh": "正確（richtig）"
+        },
+        {
+          "zh": "錯誤（falsch）",
+          "ex": "Nur die Küche im 2. OG verfügt über eine Mikrowelle – die andere Küche hat keine Kochmöglichkeit.",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0030",
+      "kind": "reading",
+      "prompt": "閱讀短文，選出正確的句子結尾｜[Klett] Gemeinschaftsküchen",
+      "passage": "In unserem Betrieb haben wir zwei kleine Gemeinschaftsküchen, die alle Mitarbeitenden nutzen können. Für die Benutzung der Küchen gelten folgende Regeln: Die Küchen sind mit Geschirrspülautomaten, Kaffeevollautomaten und Wasserkochern ausgestattet, die Küche im 2. OG verfügt auch über eine Mikrowelle.\n\nDie Geräte werden von einer externen Firma gewartet. Das Be- und Entladen des Geschirrspülers sowie das Nachfüllen von Kaffee, Wasser und Milch sind jeweils zwei Mitarbeitende verantwortlich. Wer Küchendienst hat, wird auf Plänen in den Küchen ausgehängt.\n\nDie Einteilung erfolgt automatisch in alphabetischer Reihenfolge nach den Nachnamen der Mitarbeitenden und berücksichtigt Urlaubszeiten, soweit sie frühzeitig eingereicht wurden. Wenn Änderungen notwendig sind, bitten wir diese schnellstmöglich an Frau Schubert zu melden.\n\nIn beiden Küchen stehen Wasserspender für gekühltes Wasser. Das Wasser ist für alle Mitarbeitenden kostenlos. Die Tanks werden täglich einmal am Abend von Herrn Nguyen vom externen Facilitymanagement ausgetauscht.",
+      "q": "Der Küchendienst ...",
+      "opts": [
+        "erfolgt nach einem festen System.",
+        "ist für die Mitarbeitenden freiwillig.",
+        "wird von einer Mitarbeiterin eingeteilt."
+      ],
+      "ans": 0,
+      "why": "廚房值日依照姓氏的字母順序自動排班，是固定的制度。",
+      "gloss": [
+        {
+          "zh": "正確答案",
+          "ex": "Die Einteilung erfolgt automatisch in alphabetischer Reihenfolge nach den Nachnamen – das ist ein festes System.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "與短文內容不符"
+        },
+        {
+          "zh": "與短文內容不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0031",
+      "kind": "reading",
+      "prompt": "閱讀短文，判斷 richtig／falsch｜[Telc online 02] Krankmeldung",
+      "passage": "Wenn Sie aus Krankheitsgründen nicht in der Lage sind, zur Arbeit zu kommen, ist dies dem Arbeitgeber unverzüglich mitzuteilen. Das heißt, dass Sie einem bzw. einer Vorgesetzten am ersten Tag Ihrer Krankheit spätestens zu Beginn Ihrer Arbeitszeit von Ihrer Arbeitsunfähigkeit berichten. Außerdem müssen Sie ihn oder sie über die voraussichtliche Dauer Ihrer Abwesenheit informieren.\n\nDies kann formlos per Telefon oder per E-Mail erfolgen. Bitte beachten Sie, dass eine Mitteilung an die Kollegen nicht ausreicht! Dauert die Arbeitsunfähigkeit länger als drei Tage, ist in unserem Unternehmen eine Arbeitsunfähigkeitsbescheinigung (AU) vom Arzt vorzulegen. Diese muss spätestens am vierten Tag nach Krankheitsbeginn im Unternehmen ankommen.\n\nWichtig ist, dass hierbei die Kalendertage, nicht die Arbeitstage berücksichtigt werden. In Ausnahmefällen kann der Arbeitgeber auch eine Krankmeldung bereits ab dem ersten Tag fordern, ohne dafür Gründe angeben zu müssen.\n\nSollten Sie im Urlaub krank werden, müssen Sie sich ebenfalls unverzüglich bei Ihrer bzw. Ihrem Vorgesetzten melden. Der Urlaub in den Tagen der Krankheit gilt dann als nicht angetreten und Sie bekommen diese Urlaubstage gutgeschrieben. Wenn Sie sich um ein krankes Kind kümmern müssen, ist der Arbeitgeber ebenfalls sofort zu informieren. In diesem Fall ist ein Nachweis vom Kinderarzt notwendig.",
+      "q": "Im Krankheitsfall ist man verpflichtet, umgehend den Arbeitgeber in Kenntnis zu setzen.",
+      "opts": [
+        "richtig",
+        "falsch"
+      ],
+      "ans": 0,
+      "why": "正確：生病時必須立即通知公司，最晚在生病第一天上班時間開始時。",
+      "gloss": [
+        {
+          "zh": "正確（richtig）",
+          "ex": "Die Krankmeldung muss unverzüglich erfolgen – spätestens zu Beginn der Arbeitszeit am ersten Krankheitstag.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤（falsch）"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0032",
+      "kind": "reading",
+      "prompt": "閱讀短文，選出正確的句子結尾｜[Telc online 02] Krankmeldung",
+      "passage": "Wenn Sie aus Krankheitsgründen nicht in der Lage sind, zur Arbeit zu kommen, ist dies dem Arbeitgeber unverzüglich mitzuteilen. Das heißt, dass Sie einem bzw. einer Vorgesetzten am ersten Tag Ihrer Krankheit spätestens zu Beginn Ihrer Arbeitszeit von Ihrer Arbeitsunfähigkeit berichten. Außerdem müssen Sie ihn oder sie über die voraussichtliche Dauer Ihrer Abwesenheit informieren.\n\nDies kann formlos per Telefon oder per E-Mail erfolgen. Bitte beachten Sie, dass eine Mitteilung an die Kollegen nicht ausreicht! Dauert die Arbeitsunfähigkeit länger als drei Tage, ist in unserem Unternehmen eine Arbeitsunfähigkeitsbescheinigung (AU) vom Arzt vorzulegen. Diese muss spätestens am vierten Tag nach Krankheitsbeginn im Unternehmen ankommen.\n\nWichtig ist, dass hierbei die Kalendertage, nicht die Arbeitstage berücksichtigt werden. In Ausnahmefällen kann der Arbeitgeber auch eine Krankmeldung bereits ab dem ersten Tag fordern, ohne dafür Gründe angeben zu müssen.\n\nSollten Sie im Urlaub krank werden, müssen Sie sich ebenfalls unverzüglich bei Ihrer bzw. Ihrem Vorgesetzten melden. Der Urlaub in den Tagen der Krankheit gilt dann als nicht angetreten und Sie bekommen diese Urlaubstage gutgeschrieben. Wenn Sie sich um ein krankes Kind kümmern müssen, ist der Arbeitgeber ebenfalls sofort zu informieren. In diesem Fall ist ein Nachweis vom Kinderarzt notwendig.",
+      "q": "Bei Krankheit ...",
+      "opts": [
+        "bekommt man zusätzliche Urlaubstage.",
+        "kann man bis zu drei Tage ohne ärztliches Attest zu Hause bleiben.",
+        "muss man bereits am ersten Tag einen Arzt aufsuchen."
+      ],
+      "ans": 1,
+      "why": "請病假超過三天才需要繳交醫生的無法工作證明（AU-Bescheinigung）。",
+      "gloss": [
+        {
+          "zh": "與短文內容不符"
+        },
+        {
+          "zh": "正確答案",
+          "ex": "Erst nach mehr als drei Tagen Arbeitsunfähigkeit ist eine Arbeitsunfähigkeitsbescheinigung (AU) vorzulegen.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "與短文內容不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0033",
+      "kind": "reading",
+      "prompt": "閱讀短文，判斷 richtig／falsch｜[Klett] Urlaubsvertretung",
+      "passage": "Um sicherzustellen, dass der Arbeitsalltag auch während Ihrer Abwesenheit störungsfrei funktioniert, wird zusammen mit der Teamleitung eine Vertretung bestimmt. In einem gemeinsamen Gespräch wird geklärt, welche Aufgaben Priorität haben. Falls nötig, werden mehrere Personen mit der Vertretung beauftragt.\n\nEinige Tage vor Ihrem Urlaubsbeginn findet eine Übergabe statt, bei der Sie in einem persönlichen Gespräch mit Ihrer Vertretung die Aufgaben durchgehen und wichtige Informationen austauschen. Denken Sie bitte daran, Ihrer Vertretung alle relevanten Zugangsdaten mitzuteilen, damit sie auf wichtige Informationen und Dokumente zugreifen kann. Wir empfehlen zusätzlich ein Übergabeprotokoll zu erstellen.\n\nDamit Kundenanfragen innerhalb der vorgesehenen 48 Stunden beantwortet werden können, werden E-Mails bei Abwesenheit grundsätzlich weitergeleitet. Verwenden Sie dafür bitte ausschließlich unseren Standardtext (siehe S. 6) und denken Sie daran, die Abwesenheitsnotiz rechtzeitig zu aktivieren.\n\nDamit der Wiedereinstieg nach dem Urlaub gut gelingt, vereinbaren Sie für den ersten Arbeitstag bitte einen Termin mit Ihrer Vertretung. Dort bringt die Kollegin oder der Kollege Sie auf den aktuellen Stand.",
+      "q": "Die Firma erwartet, dass vor und nach dem Urlaub eine persönliche Übergabe gemacht wird.",
+      "opts": [
+        "richtig",
+        "falsch"
+      ],
+      "ans": 0,
+      "why": "正確：休假前要交接；休假回來後要和代理人約時間，了解最新進度。",
+      "gloss": [
+        {
+          "zh": "正確（richtig）",
+          "ex": "Vor dem Urlaub findet eine Übergabe statt; nach dem Urlaub soll man einen Termin mit der Vertretung vereinbaren, um auf den aktuellen Stand gebracht zu werden.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤（falsch）"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0034",
+      "kind": "reading",
+      "prompt": "閱讀短文，選出正確的句子結尾｜[Klett] Urlaubsvertretung",
+      "passage": "Um sicherzustellen, dass der Arbeitsalltag auch während Ihrer Abwesenheit störungsfrei funktioniert, wird zusammen mit der Teamleitung eine Vertretung bestimmt. In einem gemeinsamen Gespräch wird geklärt, welche Aufgaben Priorität haben. Falls nötig, werden mehrere Personen mit der Vertretung beauftragt.\n\nEinige Tage vor Ihrem Urlaubsbeginn findet eine Übergabe statt, bei der Sie in einem persönlichen Gespräch mit Ihrer Vertretung die Aufgaben durchgehen und wichtige Informationen austauschen. Denken Sie bitte daran, Ihrer Vertretung alle relevanten Zugangsdaten mitzuteilen, damit sie auf wichtige Informationen und Dokumente zugreifen kann. Wir empfehlen zusätzlich ein Übergabeprotokoll zu erstellen.\n\nDamit Kundenanfragen innerhalb der vorgesehenen 48 Stunden beantwortet werden können, werden E-Mails bei Abwesenheit grundsätzlich weitergeleitet. Verwenden Sie dafür bitte ausschließlich unseren Standardtext (siehe S. 6) und denken Sie daran, die Abwesenheitsnotiz rechtzeitig zu aktivieren.\n\nDamit der Wiedereinstieg nach dem Urlaub gut gelingt, vereinbaren Sie für den ersten Arbeitstag bitte einen Termin mit Ihrer Vertretung. Dort bringt die Kollegin oder der Kollege Sie auf den aktuellen Stand.",
+      "q": "Die Angestellten entscheiden selbst, ...",
+      "opts": [
+        "ob sie ein Übergabeprotokoll schreiben möchten.",
+        "ob sie ihre E-Mails an die Vertretung weiterleiten.",
+        "wie sie die Abwesenheitsnotiz formulieren."
+      ],
+      "ans": 2,
+      "why": "自動回覆建議使用標準文字，但員工可以自己決定確切的措辭。",
+      "gloss": [
+        {
+          "zh": "與短文內容不符"
+        },
+        {
+          "zh": "與短文內容不符"
+        },
+        {
+          "zh": "正確答案",
+          "ex": "Für die Abwesenheitsnotiz wird ein Standardtext empfohlen – die genaue Formulierung können die Mitarbeitenden aber selbst gestalten.",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0035",
+      "kind": "reading",
+      "prompt": "閱讀短文，判斷 richtig／falsch｜[Klett] Bürostrukturen – Desk-Sharing",
+      "passage": "Wie Sie wissen, haben Sie Anspruch auf drei Tage Homeoffice pro Woche. Für die Zeit, in der Sie im Unternehmen arbeiten (Präsenztage), bieten wir Ihnen im Rahmen des Desk-Sharings flexible Arbeitsplätze.\n\nIn unserem Großraumbüro stehen acht Schreibtische mit gleicher Ausstattung inklusive Steckdosen und USB-Anschlüssen, die von allen Teammitgliedern genutzt werden können. Die Schreibtische sind frei wählbar – nach dem Prinzip Wer zuerst kommt, mahlt zuerst.\n\nDamit das Desk-Sharing funktioniert, bitten wir Sie, einige Richtlinien zu beachten: Belegen Sie einen Schreibtisch bitte nur, wenn Sie wirklich daran arbeiten. Das heißt, dass der Arbeitsplatz auch für längere Pausen wieder geräumt werden muss. Für Ihre Unterlagen und Ihre persönlichen Gegenstände erhalten Sie einen Rollcontainer zur alleinigen Nutzung.\n\nNeben dem Großraumbüro stehen Ihnen im ersten Stock mehrere Besprechungsräume und kleine Büros, in denen Sie Telefonate führen können, zur Verfügung. Auch der Pausenraum kann außerhalb der Mittagszeit für informelle Meetings genutzt werden.",
+      "q": "Die Angestellten werden gebeten, die Schreibtische nicht unnötig zu blockieren.",
+      "opts": [
+        "richtig",
+        "falsch"
+      ],
+      "ans": 0,
+      "why": "正確：只有真正在工作時才能佔用座位，長時間休息時要清空桌面。",
+      "gloss": [
+        {
+          "zh": "正確（richtig）",
+          "ex": "Ein Schreibtisch soll nur belegt werden, wenn man wirklich daran arbeitet – bei längeren Pausen muss er geräumt werden.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤（falsch）"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0036",
+      "kind": "reading",
+      "prompt": "閱讀短文，選出正確的句子結尾｜[Klett] Bürostrukturen – Desk-Sharing",
+      "passage": "Wie Sie wissen, haben Sie Anspruch auf drei Tage Homeoffice pro Woche. Für die Zeit, in der Sie im Unternehmen arbeiten (Präsenztage), bieten wir Ihnen im Rahmen des Desk-Sharings flexible Arbeitsplätze.\n\nIn unserem Großraumbüro stehen acht Schreibtische mit gleicher Ausstattung inklusive Steckdosen und USB-Anschlüssen, die von allen Teammitgliedern genutzt werden können. Die Schreibtische sind frei wählbar – nach dem Prinzip Wer zuerst kommt, mahlt zuerst.\n\nDamit das Desk-Sharing funktioniert, bitten wir Sie, einige Richtlinien zu beachten: Belegen Sie einen Schreibtisch bitte nur, wenn Sie wirklich daran arbeiten. Das heißt, dass der Arbeitsplatz auch für längere Pausen wieder geräumt werden muss. Für Ihre Unterlagen und Ihre persönlichen Gegenstände erhalten Sie einen Rollcontainer zur alleinigen Nutzung.\n\nNeben dem Großraumbüro stehen Ihnen im ersten Stock mehrere Besprechungsräume und kleine Büros, in denen Sie Telefonate führen können, zur Verfügung. Auch der Pausenraum kann außerhalb der Mittagszeit für informelle Meetings genutzt werden.",
+      "q": "Sie dürfen ...",
+      "opts": [
+        "Meetings auch außerhalb der Besprechungsräume abhalten.",
+        "ihre Sachen während der Pausen auf dem Schreibtisch lassen.",
+        "persönliche Dinge nicht mit ins Großraumbüro bringen."
+      ],
+      "ans": 0,
+      "why": "午餐時間以外，可以利用休息室開非正式的會議。",
+      "gloss": [
+        {
+          "zh": "正確答案",
+          "ex": "Der Pausenraum kann außerhalb der Mittagszeit für informelle Meetings genutzt werden.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "與短文內容不符"
+        },
+        {
+          "zh": "與短文內容不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0037",
+      "kind": "reading",
+      "prompt": "閱讀短文，判斷 richtig／falsch｜[Klett] Arbeiten im Großraumbüro",
+      "passage": "In unserem Unternehmen gibt es in der dritten Etage einen großen Raum, in dem mehrere Schreibtische stehen. Jeder Schreibtisch hat ein Telefon und Anschlüsse für mobile digitale Arbeitsgeräte. Der Raum steht Teilzeitkräften ohne eigenes Büro sowie Gästen zur Verfügung.\n\nDie Schreibtische sind nach drei Seiten durch Stellwände abgetrennt, sodass man auch in einem Großraumbüro konzentriert arbeiten kann. Außerdem gibt es einen extra Tisch, auf dem Unterlagen oder größere Pläne abgelegt werden können. Büromaterialien und Kopierer befinden sich in einem Nebenraum am Eingang.\n\nBitte räumen Sie am Ende des Arbeitstages alle Unterlagen auf und hinterlassen Sie den Schreibtisch sauber. Getränke sind am Arbeitsplatz erlaubt. Essen dagegen dürfen Sie nur in den Pausenräumen und in der Kantine.\n\nAchten Sie bitte darauf, beim Telefonieren oder Kommunizieren per Videokonferenz nicht zu laut zu sprechen.",
+      "q": "Im Unternehmen arbeiten die Mitarbeitenden in Großraumbüros.",
+      "opts": [
+        "richtig",
+        "falsch"
+      ],
+      "ans": 0,
+      "why": "正確：短文描述三樓有一個放著多張辦公桌的大空間，也就是開放式辦公室。",
+      "gloss": [
+        {
+          "zh": "正確（richtig）",
+          "ex": "Im Text wird beschrieben, dass es in der dritten Etage einen großen Raum mit mehreren Schreibtischen gibt.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤（falsch）"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0038",
+      "kind": "reading",
+      "prompt": "閱讀短文，選出正確的句子結尾｜[Klett] Arbeiten im Großraumbüro",
+      "passage": "In unserem Unternehmen gibt es in der dritten Etage einen großen Raum, in dem mehrere Schreibtische stehen. Jeder Schreibtisch hat ein Telefon und Anschlüsse für mobile digitale Arbeitsgeräte. Der Raum steht Teilzeitkräften ohne eigenes Büro sowie Gästen zur Verfügung.\n\nDie Schreibtische sind nach drei Seiten durch Stellwände abgetrennt, sodass man auch in einem Großraumbüro konzentriert arbeiten kann. Außerdem gibt es einen extra Tisch, auf dem Unterlagen oder größere Pläne abgelegt werden können. Büromaterialien und Kopierer befinden sich in einem Nebenraum am Eingang.\n\nBitte räumen Sie am Ende des Arbeitstages alle Unterlagen auf und hinterlassen Sie den Schreibtisch sauber. Getränke sind am Arbeitsplatz erlaubt. Essen dagegen dürfen Sie nur in den Pausenräumen und in der Kantine.\n\nAchten Sie bitte darauf, beim Telefonieren oder Kommunizieren per Videokonferenz nicht zu laut zu sprechen.",
+      "q": "Die Unternehmensleitung bittet darum, ...",
+      "opts": [
+        "Essensreste von den Schreibtischen zu räumen.",
+        "keine privaten Arbeitsmittel zu nutzen.",
+        "sich beim Telefonieren leise zu verhalten."
+      ],
+      "ans": 2,
+      "why": "公司請員工講電話或開視訊會議時不要太大聲。",
+      "gloss": [
+        {
+          "zh": "與短文內容不符"
+        },
+        {
+          "zh": "與短文內容不符"
+        },
+        {
+          "zh": "正確答案",
+          "ex": "Man soll beim Telefonieren oder Videokonferenz nicht zu laut sprechen.",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0039",
+      "kind": "reading",
+      "prompt": "閱讀短文，判斷 richtig／falsch｜[Klett] Elektronisches Zugangs- und Zeiterfassungssystem",
+      "passage": "Für den Zugang zu unserem Firmengebäude und die Erfassung der Arbeitszeit wurde Ihnen eine elektronische Karte ausgehändigt, auf der auch Ihre Mitarbeiternummer und Ihr vollständiger Name hinterlegt sind.\n\nBeim Betreten und Verlassen des Firmengebäudes halten Sie Ihre Karte an das elektronische Lesegerät, das neben dem Haupteingang an der Wand befestigt ist. Warten Sie unbedingt das grüne Signal ab, das anzeigt, dass Ihre Karte gelesen und Ihre Zeit automatisch erfasst wurde.\n\nDie Pausenzeiten (siehe Anlage F) sind einzuhalten. Die gesetzlichen Ruhepausen werden vom Erfassungssystem automatisch abgezogen, wenn Sie es versäumen, sich zur Pause ab- und wieder anzumelden. Sind Anpassungen der erfassten Zeit erforderlich (z.B. bei Fehlfunktion des Lesegeräts), wenden Sie sich an Herrn Sangkam (Raum 169, Durchwahl -29).\n\nSollten Sie Probleme bei der Verwendung haben, wenden Sie sich an das Büro des Officemanagements (Raum 132). Sollte das Büro nicht besetzt sein, erreichen Sie die Assistenz der Geschäftsführung, Frau Schneider, unter der Durchwahl -22.",
+      "q": "Die elektronische Karte wird auch als Schlüssel verwendet.",
+      "opts": [
+        "richtig",
+        "falsch"
+      ],
+      "ans": 0,
+      "why": "正確：這張卡既用來進出公司大樓（等於鑰匙），也用來記錄工時。",
+      "gloss": [
+        {
+          "zh": "正確（richtig）",
+          "ex": "Die Karte dient sowohl für den Zugang zum Firmengebäude (= Schlüsselfunktion) als auch für die Zeiterfassung.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤（falsch）"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0040",
+      "kind": "reading",
+      "prompt": "閱讀短文，選出正確的句子結尾｜[Klett] Elektronisches Zugangs- und Zeiterfassungssystem",
+      "passage": "Für den Zugang zu unserem Firmengebäude und die Erfassung der Arbeitszeit wurde Ihnen eine elektronische Karte ausgehändigt, auf der auch Ihre Mitarbeiternummer und Ihr vollständiger Name hinterlegt sind.\n\nBeim Betreten und Verlassen des Firmengebäudes halten Sie Ihre Karte an das elektronische Lesegerät, das neben dem Haupteingang an der Wand befestigt ist. Warten Sie unbedingt das grüne Signal ab, das anzeigt, dass Ihre Karte gelesen und Ihre Zeit automatisch erfasst wurde.\n\nDie Pausenzeiten (siehe Anlage F) sind einzuhalten. Die gesetzlichen Ruhepausen werden vom Erfassungssystem automatisch abgezogen, wenn Sie es versäumen, sich zur Pause ab- und wieder anzumelden. Sind Anpassungen der erfassten Zeit erforderlich (z.B. bei Fehlfunktion des Lesegeräts), wenden Sie sich an Herrn Sangkam (Raum 169, Durchwahl -29).\n\nSollten Sie Probleme bei der Verwendung haben, wenden Sie sich an das Büro des Officemanagements (Raum 132). Sollte das Büro nicht besetzt sein, erreichen Sie die Assistenz der Geschäftsführung, Frau Schneider, unter der Durchwahl -22.",
+      "q": "Die von dem System erfassten Zeiten ...",
+      "opts": [
+        "beinhalten die Ruhepausen.",
+        "kann man nachträglich ändern lassen.",
+        "werden am Ladegerät korrigiert."
+      ],
+      "ans": 1,
+      "why": "系統故障時，可以向 Sangkam 先生申請修正記錄的時間。",
+      "gloss": [
+        {
+          "zh": "與短文內容不符"
+        },
+        {
+          "zh": "正確答案",
+          "ex": "Bei Fehlfunktionen können Anpassungen der erfassten Zeit bei Herrn Sangkam beantragt werden.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "與短文內容不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0041",
+      "kind": "reading",
+      "prompt": "閱讀短文，判斷 richtig／falsch｜[Klett] Freizeitangebote & Sprachen lernen",
+      "passage": "Wir wollen, dass Sie sich auch in einem großen Betrieb wohlfühlen und fördern gemeinsame Unternehmungen. Jeden letzten Freitag im Monat treffen sich interessierte Mitarbeitende um 18 Uhr, um ungezwungen zusammen zu sein und miteinander ins Gespräch zu kommen. Treffpunkt ist im Foyer, der Veranstaltungsort wechselt – achten Sie bitte auf den Aushang am Schwarzen Brett. Besonders beliebt ist im Sommer der Besuch im Biergarten im Stadtpark.\n\nDort trifft sich jeden Donnerstag um 17 Uhr eine betriebsinterne Laufgruppe, der Sie sich anschließen können. Die verschiedenen Laufstrecken sind auch für Anfänger geeignet – besonders neu zugezogene Mitarbeitende finden hier schnell Anschluss und lernen die Umgebung kennen. Wer das attraktive Umland kennenlernen will, kann sich unserer seit fünf Jahren aktiven Wandergruppe anschließen.\n\nDie Unternehmensleitung hat außerdem einen Vertrag mit dem Fitness-Center Gehrlich geschlossen. Alle Mitarbeitenden können dort trainieren. Das Unternehmen beteiligt sich an den Kosten. Kulturell Interessierte sollten auf die Informationen unserer PR-Abteilung achten, über die regelmäßig Eintrittskarten für Oper, Theater, Lesungen, aber auch für Fußballspiele verlost werden.\n\nGeplant sind für das nächste Jahr mehrere Inhouse-Sprachkurse. Neben Englisch soll auch der Besuch von Spanisch- und Chinesischkursen möglich sein.",
+      "q": "Im Unternehmen gibt es regelmäßig Aktivitäten nach der Arbeit.",
+      "opts": [
+        "richtig",
+        "falsch"
+      ],
+      "ans": 0,
+      "why": "正確：有每月聚會、每週跑步團、健行團和健身活動，都是定期的下班活動。",
+      "gloss": [
+        {
+          "zh": "正確（richtig）",
+          "ex": "Es gibt monatliche Treffen, eine wöchentliche Laufgruppe, eine Wandergruppe und Fitnessangebote – alles regelmäßige Aktivitäten.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "錯誤（falsch）"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0042",
+      "kind": "reading",
+      "prompt": "閱讀短文，選出正確的句子結尾｜[Klett] Freizeitangebote & Sprachen lernen",
+      "passage": "Wir wollen, dass Sie sich auch in einem großen Betrieb wohlfühlen und fördern gemeinsame Unternehmungen. Jeden letzten Freitag im Monat treffen sich interessierte Mitarbeitende um 18 Uhr, um ungezwungen zusammen zu sein und miteinander ins Gespräch zu kommen. Treffpunkt ist im Foyer, der Veranstaltungsort wechselt – achten Sie bitte auf den Aushang am Schwarzen Brett. Besonders beliebt ist im Sommer der Besuch im Biergarten im Stadtpark.\n\nDort trifft sich jeden Donnerstag um 17 Uhr eine betriebsinterne Laufgruppe, der Sie sich anschließen können. Die verschiedenen Laufstrecken sind auch für Anfänger geeignet – besonders neu zugezogene Mitarbeitende finden hier schnell Anschluss und lernen die Umgebung kennen. Wer das attraktive Umland kennenlernen will, kann sich unserer seit fünf Jahren aktiven Wandergruppe anschließen.\n\nDie Unternehmensleitung hat außerdem einen Vertrag mit dem Fitness-Center Gehrlich geschlossen. Alle Mitarbeitenden können dort trainieren. Das Unternehmen beteiligt sich an den Kosten. Kulturell Interessierte sollten auf die Informationen unserer PR-Abteilung achten, über die regelmäßig Eintrittskarten für Oper, Theater, Lesungen, aber auch für Fußballspiele verlost werden.\n\nGeplant sind für das nächste Jahr mehrere Inhouse-Sprachkurse. Neben Englisch soll auch der Besuch von Spanisch- und Chinesischkursen möglich sein.",
+      "q": "Die Mitarbeiterinnen und Mitarbeiter ...",
+      "opts": [
+        "bekommen eine Ermäßigung im Fitnesscenter.",
+        "besuchen donnerstags gerne den Biergarten.",
+        "haben Anspruch auf Veranstaltungstickets."
+      ],
+      "ans": 0,
+      "why": "公司分擔健身房的費用，等於員工享有優惠。",
+      "gloss": [
+        {
+          "zh": "正確答案",
+          "ex": "Das Unternehmen beteiligt sich an den Kosten für das Fitnesscenter – das entspricht einer Ermäßigung für die Mitarbeitenden.",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "與短文內容不符"
+        },
+        {
+          "zh": "與短文內容不符"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0043",
+      "kind": "translate",
+      "prompt": "德翻中｜T1a: Allgemeine Regelungen am Arbeitsplatz",
+      "q": "die Regelung（Pl. -en）",
+      "opts": [
+        "規定／規則",
+        "不被允許",
+        "與…聯繫"
+      ],
+      "ans": 0,
+      "why": "die Regelung = 規定／規則。常見搭配：Regelungen einhalten（遵守規定）。",
+      "gloss": [
+        {
+          "zh": "規定／規則",
+          "en": "regulation / rule",
+          "ex": "Es ist wichtig, dass alle Maßnahmen eingehalten werden, damit Sie sich und andere nicht gefährden.",
+          "exZh": "所有措施都必須被遵守，以免傷害自己和他人。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "不被允許 = nicht gestattet",
+          "en": "not permitted / not allowed"
+        },
+        {
+          "zh": "與…聯繫 = sich in Verbindung setzen",
+          "en": "to contact / get in touch"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0044",
+      "kind": "translate",
+      "prompt": "德翻中｜T1a: Allgemeine Regelungen am Arbeitsplatz",
+      "q": "die Maßnahme（Pl. -n）",
+      "opts": [
+        "措施",
+        "分類、分離",
+        "由中央統一調節的"
+      ],
+      "ans": 0,
+      "why": "die Maßnahme = 措施。常見搭配：Maßnahmen einhalten（遵守措施）。",
+      "gloss": [
+        {
+          "zh": "措施",
+          "en": "measure / step",
+          "ex": "Bei der Bedienung der Maschinen sind alle Maßnahmen einzuhalten.",
+          "exZh": "操作機器時必須遵守所有措施。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "分類、分離 = die Trennung",
+          "en": "separation / sorting"
+        },
+        {
+          "zh": "由中央統一調節的 = zentral geregelt",
+          "en": "centrally regulated"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0045",
+      "kind": "translate",
+      "prompt": "德翻中｜T1a: Allgemeine Regelungen am Arbeitsplatz",
+      "q": "die Sicherheitsbestimmung（Pl. -en）",
+      "opts": [
+        "安全規定",
+        "措施",
+        "調整為、依照…更新"
+      ],
+      "ans": 0,
+      "why": "die Sicherheitsbestimmung = 安全規定。常見搭配：Sicherheitsbestimmungen befolgen（遵守安全規定）。",
+      "gloss": [
+        {
+          "zh": "安全規定",
+          "en": "safety regulation",
+          "ex": "Die Sicherheitsbestimmungen wurden angepasst an die neuen Richtlinien laut Arbeitsschutzgesetz.",
+          "exZh": "安全規定已依勞動保護法的新指導方針進行調整。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "措施 = die Maßnahme",
+          "en": "measure / step"
+        },
+        {
+          "zh": "調整為、依照…更新 = angepasst an + Akk.",
+          "en": "adapted to / updated according to"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0046",
+      "kind": "translate",
+      "prompt": "德翻中｜T1a: Allgemeine Regelungen am Arbeitsplatz",
+      "q": "angepasst an + Akk.",
+      "opts": [
+        "調整為、依照…更新",
+        "衛生閘口",
+        "措施"
+      ],
+      "ans": 0,
+      "why": "angepasst an + Akk. = 調整為、依照…更新。常見搭配：angepasst an die neuen Richtlinien（依照新規定調整）。",
+      "gloss": [
+        {
+          "zh": "調整為、依照…更新",
+          "en": "adapted to / updated according to",
+          "ex": "Die Sicherheitsbestimmungen sind angepasst an die neuen Richtlinien laut Arbeitsschutzgesetz.",
+          "exZh": "安全規定已依照勞動保護法的新指導方針進行調整。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "衛生閘口 = die Hygieneschleuse",
+          "en": "hygiene airlock / entry checkpoint"
+        },
+        {
+          "zh": "措施 = die Maßnahme",
+          "en": "measure / step"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0047",
+      "kind": "translate",
+      "prompt": "德翻中｜T1a: Allgemeine Regelungen am Arbeitsplatz",
+      "q": "sich in Verbindung setzen",
+      "opts": [
+        "與…聯繫",
+        "分類、分離",
+        "由中央統一調節的"
+      ],
+      "ans": 0,
+      "why": "sich in Verbindung setzen = 與…聯繫。常見搭配：sich mit jmdm. in Verbindung setzen（與某人取得聯繫）。",
+      "gloss": [
+        {
+          "zh": "與…聯繫",
+          "en": "to contact / get in touch",
+          "ex": "Sollten Sie Fragen haben, setzen Sie sich bitte mit unserer Sicherheitsbeauftragten in Verbindung.",
+          "exZh": "如有疑問，請與我們的安全負責人聯繫。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "分類、分離 = die Trennung",
+          "en": "separation / sorting"
+        },
+        {
+          "zh": "由中央統一調節的 = zentral geregelt",
+          "en": "centrally regulated"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0048",
+      "kind": "translate",
+      "prompt": "德翻中｜T1a: Allgemeine Regelungen am Arbeitsplatz",
+      "q": "ordnungsgemäß",
+      "opts": [
+        "按規定地",
+        "措施",
+        "由中央統一調節的"
+      ],
+      "ans": 0,
+      "why": "ordnungsgemäß = 按規定地。常見搭配：ordnungsgemäß abschließen（按規定關閉）。",
+      "gloss": [
+        {
+          "zh": "按規定地",
+          "en": "properly / as per regulations",
+          "ex": "Nach Verlassen der Werkstätten sind diese immer ordnungsgemäß abzuschließen.",
+          "exZh": "離開車間後必須按規定鎖好。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "措施 = die Maßnahme",
+          "en": "measure / step"
+        },
+        {
+          "zh": "由中央統一調節的 = zentral geregelt",
+          "en": "centrally regulated"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0049",
+      "kind": "translate",
+      "prompt": "德翻中｜T1a: Allgemeine Regelungen am Arbeitsplatz",
+      "q": "die Gefahrenquelle（Pl. -n）",
+      "opts": [
+        "危險源",
+        "調整為、依照…更新",
+        "規定／規則"
+      ],
+      "ans": 0,
+      "why": "die Gefahrenquelle = 危險源。常見搭配：zur Gefahrenquelle werden（成為危險源）。",
+      "gloss": [
+        {
+          "zh": "危險源",
+          "en": "source of danger / hazard",
+          "ex": "Umherliegender Unrat kann zur Gefahrenquelle werden.",
+          "exZh": "散落的垃圾可能成為危險源。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "調整為、依照…更新 = angepasst an + Akk.",
+          "en": "adapted to / updated according to"
+        },
+        {
+          "zh": "規定／規則 = die Regelung",
+          "en": "regulation / rule"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0050",
+      "kind": "translate",
+      "prompt": "德翻中｜T1a: Allgemeine Regelungen am Arbeitsplatz",
+      "q": "die Trennung",
+      "opts": [
+        "分類、分離",
+        "措施",
+        "危險源"
+      ],
+      "ans": 0,
+      "why": "die Trennung = 分類、分離。常見搭配：die Trennung der Abfälle beachten（遵守垃圾分類）。",
+      "gloss": [
+        {
+          "zh": "分類、分離",
+          "en": "separation / sorting",
+          "ex": "Achten Sie auf die vorgeschriebene Trennung der Abfälle in die vorgesehenen Container.",
+          "exZh": "請注意按規定將垃圾分類投入指定容器。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "措施 = die Maßnahme",
+          "en": "measure / step"
+        },
+        {
+          "zh": "危險源 = die Gefahrenquelle",
+          "en": "source of danger / hazard"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0051",
+      "kind": "translate",
+      "prompt": "德翻中｜T1a: Allgemeine Regelungen am Arbeitsplatz",
+      "q": "nicht gestattet",
+      "opts": [
+        "不被允許",
+        "危險源",
+        "措施"
+      ],
+      "ans": 0,
+      "why": "nicht gestattet = 不被允許。常見搭配：ist nicht gestattet（不被允許）。",
+      "gloss": [
+        {
+          "zh": "不被允許",
+          "en": "not permitted / not allowed",
+          "ex": "Auf dem Betriebsgelände ist der Konsum von Alkohol und Zigaretten nicht gestattet.",
+          "exZh": "在廠區內禁止飲酒和吸菸。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "危險源 = die Gefahrenquelle",
+          "en": "source of danger / hazard"
+        },
+        {
+          "zh": "措施 = die Maßnahme",
+          "en": "measure / step"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0052",
+      "kind": "translate",
+      "prompt": "德翻中｜T1a: Allgemeine Regelungen am Arbeitsplatz",
+      "q": "die Einhaltung",
+      "opts": [
+        "遵守、執行",
+        "調整為、依照…更新",
+        "措施"
+      ],
+      "ans": 0,
+      "why": "die Einhaltung = 遵守、執行。常見搭配：die Einhaltung der Hygieneregeln（遵守衛生規定）。",
+      "gloss": [
+        {
+          "zh": "遵守、執行",
+          "en": "compliance / observance",
+          "ex": "Die Einhaltung der Hygieneregeln wird durch den Abteilungsleiter kontrolliert.",
+          "exZh": "衛生規定的遵守情況由部門主管負責監督。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "調整為、依照…更新 = angepasst an + Akk.",
+          "en": "adapted to / updated according to"
+        },
+        {
+          "zh": "措施 = die Maßnahme",
+          "en": "measure / step"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0053",
+      "kind": "translate",
+      "prompt": "德翻中｜T1a: Allgemeine Regelungen am Arbeitsplatz",
+      "q": "die Hygieneschleuse（Pl. -n）",
+      "opts": [
+        "衛生閘口",
+        "不被允許",
+        "危險源"
+      ],
+      "ans": 0,
+      "why": "die Hygieneschleuse = 衛生閘口。常見搭配：Eintritt über die Hygieneschleuse（經由衛生閘口進入）。",
+      "gloss": [
+        {
+          "zh": "衛生閘口",
+          "en": "hygiene airlock / entry checkpoint",
+          "ex": "Der Eintritt in den Produktionsbereich erfolgt immer über die Hygieneschleuse.",
+          "exZh": "進入生產區域必須經由衛生閘口。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "不被允許 = nicht gestattet",
+          "en": "not permitted / not allowed"
+        },
+        {
+          "zh": "危險源 = die Gefahrenquelle",
+          "en": "source of danger / hazard"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0054",
+      "kind": "translate",
+      "prompt": "德翻中｜T1a: Allgemeine Regelungen am Arbeitsplatz",
+      "q": "zentral geregelt",
+      "opts": [
+        "由中央統一調節的",
+        "規定／規則",
+        "衛生閘口"
+      ],
+      "ans": 0,
+      "why": "zentral geregelt = 由中央統一調節的。常見搭配：zentral geregelt sein（由中央統一調節）。",
+      "gloss": [
+        {
+          "zh": "由中央統一調節的",
+          "en": "centrally regulated",
+          "ex": "Die Temperatur und Luftfeuchtigkeit in den Räumen wird zentral geregelt.",
+          "exZh": "房間的溫度和濕度由中央統一調節。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "規定／規則 = die Regelung",
+          "en": "regulation / rule"
+        },
+        {
+          "zh": "衛生閘口 = die Hygieneschleuse",
+          "en": "hygiene airlock / entry checkpoint"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0055",
+      "kind": "translate",
+      "prompt": "德翻中｜T1a: Allgemeine Regelungen am Arbeitsplatz",
+      "q": "ermöglichen",
+      "opts": [
+        "使成為可能",
+        "措施",
+        "與…聯繫"
+      ],
+      "ans": 0,
+      "why": "ermöglichen = 使成為可能。常見搭配：konzentriertes Arbeiten ermöglichen（使專注工作成為可能）。",
+      "gloss": [
+        {
+          "zh": "使成為可能",
+          "en": "to enable / make possible",
+          "ex": "Um allen ein konzentriertes Arbeiten zu ermöglichen, sollte der Lärmpegel möglichst niedrig gehalten werden.",
+          "exZh": "為了讓所有人都能專注工作，噪音應盡量保持在低水平。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "措施 = die Maßnahme",
+          "en": "measure / step"
+        },
+        {
+          "zh": "與…聯繫 = sich in Verbindung setzen",
+          "en": "to contact / get in touch"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0056",
+      "kind": "translate",
+      "prompt": "德翻中｜T1b: Laborkleidung & Sicherheit",
+      "q": "die Laborkleidung",
+      "opts": [
+        "實驗室服裝",
+        "敏感的",
+        "脫下、丟棄"
+      ],
+      "ans": 0,
+      "why": "die Laborkleidung = 實驗室服裝。常見搭配：Laborkleidung tragen（穿戴實驗室服裝）。",
+      "gloss": [
+        {
+          "zh": "實驗室服裝",
+          "en": "lab clothing / protective clothing",
+          "ex": "Beim Arbeiten im Labor muss eine angemessene Kleidung getragen werden.",
+          "exZh": "在實驗室工作時必須穿著合適的服裝。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "敏感的 = empfindlich",
+          "en": "sensitive / delicate"
+        },
+        {
+          "zh": "脫下、丟棄 = ablegen",
+          "en": "to take off / discard"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0057",
+      "kind": "translate",
+      "prompt": "德翻中｜T1b: Laborkleidung & Sicherheit",
+      "q": "angemessen",
+      "opts": [
+        "合適的",
+        "一方面…另一方面",
+        "被使用、被採用"
+      ],
+      "ans": 0,
+      "why": "angemessen = 合適的。常見搭配：angemessene Kleidung tragen（穿著合適的服裝）。",
+      "gloss": [
+        {
+          "zh": "合適的",
+          "en": "appropriate / suitable",
+          "ex": "Beim Arbeiten im Labor muss eine angemessene Kleidung getragen werden, um sich selbst zu schützen.",
+          "exZh": "在實驗室工作時必須穿著合適的服裝來保護自己。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "一方面…另一方面 = einerseits … andererseits",
+          "en": "on one hand … on the other hand"
+        },
+        {
+          "zh": "被使用、被採用 = zum Einsatz kommen",
+          "en": "to be used / deployed"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0058",
+      "kind": "translate",
+      "prompt": "德翻中｜T1b: Laborkleidung & Sicherheit",
+      "q": "einerseits … andererseits",
+      "opts": [
+        "一方面…另一方面",
+        "敏感的",
+        "迅速地"
+      ],
+      "ans": 0,
+      "why": "einerseits … andererseits = 一方面…另一方面。常見搭配：einerseits … andererseits schützen（一方面…另一方面保護）。",
+      "gloss": [
+        {
+          "zh": "一方面…另一方面",
+          "en": "on one hand … on the other hand",
+          "ex": "Die Kleidung dient dazu, einerseits sich selbst, andererseits auch bestimmte Materialien zu schützen.",
+          "exZh": "服裝的作用是一方面保護自己，另一方面保護某些材料。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "敏感的 = empfindlich",
+          "en": "sensitive / delicate"
+        },
+        {
+          "zh": "迅速地 = zügig",
+          "en": "quickly / rapidly"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0059",
+      "kind": "translate",
+      "prompt": "德翻中｜T1b: Laborkleidung & Sicherheit",
+      "q": "der Kittel（Pl. -）",
+      "opts": [
+        "實驗衣、工作服",
+        "合適的",
+        "此外、順帶"
+      ],
+      "ans": 0,
+      "why": "der Kittel = 實驗衣、工作服。常見搭配：Kittel geschlossen tragen（穿著扣好的實驗衣）。",
+      "gloss": [
+        {
+          "zh": "實驗衣、工作服",
+          "en": "lab coat / work coat",
+          "ex": "Da ein Kittel nicht den ganzen Körper schützt, ist darauf zu achten, stets geschlossenes Schuhwerk zu tragen.",
+          "exZh": "由於實驗衣不能保護全身，必須注意始終穿著密閉的鞋類。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "合適的 = angemessen",
+          "en": "appropriate / suitable"
+        },
+        {
+          "zh": "此外、順帶 = nebenbei",
+          "en": "additionally / incidentally"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0060",
+      "kind": "translate",
+      "prompt": "德翻中｜T1b: Laborkleidung & Sicherheit",
+      "q": "festes Schuhwerk",
+      "opts": [
+        "固定鞋類",
+        "合適的",
+        "額外地、另外"
+      ],
+      "ans": 0,
+      "why": "festes Schuhwerk = 固定鞋類。常見搭配：festes Schuhwerk tragen（穿固定鞋類）。",
+      "gloss": [
+        {
+          "zh": "固定鞋類",
+          "en": "sturdy / closed footwear",
+          "ex": "Es sind stets geschlossenes, festes Schuhwerk sowie lange Hosen zu tragen.",
+          "exZh": "必須始終穿著密閉的固定鞋類及長褲。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "合適的 = angemessen",
+          "en": "appropriate / suitable"
+        },
+        {
+          "zh": "額外地、另外 = zusätzlich",
+          "en": "additionally / in addition"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0061",
+      "kind": "translate",
+      "prompt": "德翻中｜T1b: Laborkleidung & Sicherheit",
+      "q": "nebenbei",
+      "opts": [
+        "此外、順帶",
+        "執行完成的",
+        "一方面…另一方面"
+      ],
+      "ans": 0,
+      "why": "nebenbei = 此外、順帶。常見搭配：nebenbei auch dem Zweck dienen（此外也服務於某目的）。",
+      "gloss": [
+        {
+          "zh": "此外、順帶",
+          "en": "additionally / incidentally",
+          "ex": "Das feste Schuhwerk dient nebenbei auch dem Zweck, in Notsituationen das Labor zügig verlassen zu können.",
+          "exZh": "固定鞋類此外也有助於在緊急情況下迅速離開實驗室。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "執行完成的 = durchgeführt",
+          "en": "carried out / completed"
+        },
+        {
+          "zh": "一方面…另一方面 = einerseits … andererseits",
+          "en": "on one hand … on the other hand"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0062",
+      "kind": "translate",
+      "prompt": "德翻中｜T1b: Laborkleidung & Sicherheit",
+      "q": "der Zweck（Pl. -e）",
+      "opts": [
+        "目的",
+        "被使用、被採用",
+        "迅速地"
+      ],
+      "ans": 0,
+      "why": "der Zweck = 目的。常見搭配：dem Zweck dienen（服務於某目的）。",
+      "gloss": [
+        {
+          "zh": "目的",
+          "en": "purpose / aim",
+          "ex": "Das feste Schuhwerk dient dem Zweck, in Notsituationen das Labor zügig verlassen zu können.",
+          "exZh": "固定鞋類的目的是能夠在緊急情況下迅速離開實驗室。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "被使用、被採用 = zum Einsatz kommen",
+          "en": "to be used / deployed"
+        },
+        {
+          "zh": "迅速地 = zügig",
+          "en": "quickly / rapidly"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0063",
+      "kind": "translate",
+      "prompt": "德翻中｜T1b: Laborkleidung & Sicherheit",
+      "q": "zügig",
+      "opts": [
+        "迅速地",
+        "固定鞋類",
+        "額外地、另外"
+      ],
+      "ans": 0,
+      "why": "zügig = 迅速地。常見搭配：das Labor zügig verlassen（迅速離開實驗室）。",
+      "gloss": [
+        {
+          "zh": "迅速地",
+          "en": "quickly / rapidly",
+          "ex": "In Notsituationen muss man das Labor zügig verlassen können.",
+          "exZh": "在緊急情況下必須能夠迅速離開實驗室。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "固定鞋類 = festes Schuhwerk",
+          "en": "sturdy / closed footwear"
+        },
+        {
+          "zh": "額外地、另外 = zusätzlich",
+          "en": "additionally / in addition"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0064",
+      "kind": "translate",
+      "prompt": "德翻中｜T1b: Laborkleidung & Sicherheit",
+      "q": "die Haube（Pl. -n）",
+      "opts": [
+        "帽子、髮網",
+        "實驗衣、工作服",
+        "被使用、被採用"
+      ],
+      "ans": 0,
+      "why": "die Haube = 帽子、髮網。常見搭配：Haare durch eine Haube bedecken（用帽子蓋住頭髮）。",
+      "gloss": [
+        {
+          "zh": "帽子、髮網",
+          "en": "cap / hair net",
+          "ex": "Aus hygienischen Gründen müssen die Haare durch eine Haube bedeckt sein.",
+          "exZh": "出於衛生原因，頭髮必須用帽子蓋住。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "實驗衣、工作服 = der Kittel",
+          "en": "lab coat / work coat"
+        },
+        {
+          "zh": "被使用、被採用 = zum Einsatz kommen",
+          "en": "to be used / deployed"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0065",
+      "kind": "translate",
+      "prompt": "德翻中｜T1b: Laborkleidung & Sicherheit",
+      "q": "zusätzlich",
+      "opts": [
+        "額外地、另外",
+        "目的",
+        "在處理…時"
+      ],
+      "ans": 0,
+      "why": "zusätzlich = 額外地、另外。常見搭配：zusätzlich zu einem Zopf zusammenbinden（另外綁成馬尾）。",
+      "gloss": [
+        {
+          "zh": "額外地、另外",
+          "en": "additionally / in addition",
+          "ex": "Lange Haare müssen zusätzlich zu einem Zopf zusammengebunden werden.",
+          "exZh": "長頭髮必須另外綁成馬尾。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "目的 = der Zweck",
+          "en": "purpose / aim"
+        },
+        {
+          "zh": "在處理…時 = beim Hantieren mit",
+          "en": "when handling / working with"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0066",
+      "kind": "translate",
+      "prompt": "德翻中｜T1b: Laborkleidung & Sicherheit",
+      "q": "zum Einsatz kommen",
+      "opts": [
+        "被使用、被採用",
+        "執行完成的",
+        "在處理…時"
+      ],
+      "ans": 0,
+      "why": "zum Einsatz kommen = 被使用、被採用。常見搭配：häufig zum Einsatz kommen（常被使用）。",
+      "gloss": [
+        {
+          "zh": "被使用、被採用",
+          "en": "to be used / deployed",
+          "ex": "Häufig kommt auch noch eine Schutzbrille zum Einsatz.",
+          "exZh": "通常還會使用護目鏡。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "執行完成的 = durchgeführt",
+          "en": "carried out / completed"
+        },
+        {
+          "zh": "在處理…時 = beim Hantieren mit",
+          "en": "when handling / working with"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0067",
+      "kind": "translate",
+      "prompt": "德翻中｜T1b: Laborkleidung & Sicherheit",
+      "q": "beim Hantieren mit",
+      "opts": [
+        "在處理…時",
+        "實驗衣、工作服",
+        "合適的"
+      ],
+      "ans": 0,
+      "why": "beim Hantieren mit = 在處理…時。常見搭配：beim Hantieren mit gefährlichen Substanzen（在處理危險物質時）。",
+      "gloss": [
+        {
+          "zh": "在處理…時",
+          "en": "when handling / working with",
+          "ex": "Beim Hantieren mit empfindlichen oder gefährlichen Substanzen sind Handschuhe zu tragen.",
+          "exZh": "在處理敏感或危險物質時必須佩戴手套。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "實驗衣、工作服 = der Kittel",
+          "en": "lab coat / work coat"
+        },
+        {
+          "zh": "合適的 = angemessen",
+          "en": "appropriate / suitable"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0068",
+      "kind": "translate",
+      "prompt": "德翻中｜T1b: Laborkleidung & Sicherheit",
+      "q": "empfindlich",
+      "opts": [
+        "敏感的",
+        "目的",
+        "此外、順帶"
+      ],
+      "ans": 0,
+      "why": "empfindlich = 敏感的。常見搭配：empfindliche Substanzen（敏感物質）。",
+      "gloss": [
+        {
+          "zh": "敏感的",
+          "en": "sensitive / delicate",
+          "ex": "Beim Hantieren mit empfindlichen Substanzen sind Handschuhe zu tragen.",
+          "exZh": "處理敏感物質時必須佩戴手套。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "目的 = der Zweck",
+          "en": "purpose / aim"
+        },
+        {
+          "zh": "此外、順帶 = nebenbei",
+          "en": "additionally / incidentally"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0069",
+      "kind": "translate",
+      "prompt": "德翻中｜T1b: Laborkleidung & Sicherheit",
+      "q": "die Kontamination（Pl. -en）",
+      "opts": [
+        "污染",
+        "合適的",
+        "帽子、髮網"
+      ],
+      "ans": 0,
+      "why": "die Kontamination = 污染。常見搭配：vor Kontamination schützen（保護免受污染）。",
+      "gloss": [
+        {
+          "zh": "污染",
+          "en": "contamination",
+          "ex": "Beim Hantieren mit gefährlichen Substanzen sind Handschuhe zu tragen, um die Hände vor Kontamination zu schützen.",
+          "exZh": "處理危險物質時必須佩戴手套，以保護雙手免受污染。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "合適的 = angemessen",
+          "en": "appropriate / suitable"
+        },
+        {
+          "zh": "帽子、髮網 = die Haube",
+          "en": "cap / hair net"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0070",
+      "kind": "translate",
+      "prompt": "德翻中｜T1b: Laborkleidung & Sicherheit",
+      "q": "verunreinigt",
+      "opts": [
+        "被污染的",
+        "敏感的",
+        "合適的"
+      ],
+      "ans": 0,
+      "why": "verunreinigt = 被污染的。常見搭配：durch Substanzen verunreinigt sein（被物質污染）。",
+      "gloss": [
+        {
+          "zh": "被污染的",
+          "en": "contaminated / soiled",
+          "ex": "Da die Handschuhe durch die Arbeit mit chemischen Substanzen verunreinigt sein könnten, sollten sie abgelegt werden.",
+          "exZh": "由於手套可能被化學物質污染，應將其脫下。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "敏感的 = empfindlich",
+          "en": "sensitive / delicate"
+        },
+        {
+          "zh": "合適的 = angemessen",
+          "en": "appropriate / suitable"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0071",
+      "kind": "translate",
+      "prompt": "德翻中｜T1b: Laborkleidung & Sicherheit",
+      "q": "durchgeführt",
+      "opts": [
+        "執行完成的",
+        "合適的",
+        "額外地、另外"
+      ],
+      "ans": 0,
+      "why": "durchgeführt = 執行完成的。常見搭配：nach durchgeführter Arbeit（在完成工作之後）。",
+      "gloss": [
+        {
+          "zh": "執行完成的",
+          "en": "carried out / completed",
+          "ex": "Nach durchgeführter Arbeit sollten die Handschuhe stets abgelegt werden.",
+          "exZh": "完成工作後應立即脫下手套。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "合適的 = angemessen",
+          "en": "appropriate / suitable"
+        },
+        {
+          "zh": "額外地、另外 = zusätzlich",
+          "en": "additionally / in addition"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0072",
+      "kind": "translate",
+      "prompt": "德翻中｜T1b: Laborkleidung & Sicherheit",
+      "q": "ablegen",
+      "opts": [
+        "脫下、丟棄",
+        "目的",
+        "迅速地"
+      ],
+      "ans": 0,
+      "why": "ablegen = 脫下、丟棄。常見搭配：Handschuhe ablegen（脫下手套）。",
+      "gloss": [
+        {
+          "zh": "脫下、丟棄",
+          "en": "to take off / discard",
+          "ex": "Die Handschuhe sollten nach durchgeführter Arbeit stets abgelegt und nicht auch noch während anderer Tätigkeiten getragen werden.",
+          "exZh": "手套應在完成工作後立即脫下，不應在從事其他活動時繼續佩戴。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "目的 = der Zweck",
+          "en": "purpose / aim"
+        },
+        {
+          "zh": "迅速地 = zügig",
+          "en": "quickly / rapidly"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0073",
+      "kind": "translate",
+      "prompt": "德翻中｜T2: Betriebliche Veranstaltungen & Sport",
+      "q": "die Gemeinschaftsveranstaltung（Pl. -en）",
+      "opts": [
+        "公司集體活動",
+        "有獎競賽",
+        "納入、讓…參與"
+      ],
+      "ans": 0,
+      "why": "die Gemeinschaftsveranstaltung = 公司集體活動。常見搭配：eine Gemeinschaftsveranstaltung organisieren（籌辦集體活動）。",
+      "gloss": [
+        {
+          "zh": "公司集體活動",
+          "en": "company / community event",
+          "ex": "Neben zahlreichen Sozialleistungen bietet unser Unternehmen alljährlich zwei Gemeinschaftsveranstaltungen an.",
+          "exZh": "除眾多員工福利外，我們公司每年還提供兩次集體活動。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "有獎競賽 = das Preisausschreiben",
+          "en": "competition / prize draw"
+        },
+        {
+          "zh": "納入、讓…參與 = mitbeziehen",
+          "en": "to include / involve"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0074",
+      "kind": "translate",
+      "prompt": "德翻中｜T2: Betriebliche Veranstaltungen & Sport",
+      "q": "die Sozialleistung（Pl. -en）",
+      "opts": [
+        "員工福利",
+        "提早、長遠地",
+        "專案小組"
+      ],
+      "ans": 0,
+      "why": "die Sozialleistung = 員工福利。常見搭配：Sozialleistungen anbieten（提供員工福利）。",
+      "gloss": [
+        {
+          "zh": "員工福利",
+          "en": "employee benefit / welfare benefit",
+          "ex": "Neben zahlreichen Sozialleistungen bietet unser Unternehmen alljährlich zwei Gemeinschaftsveranstaltungen an.",
+          "exZh": "除了眾多員工福利之外，公司每年還舉辦兩次集體活動。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "提早、長遠地 = längerfristig",
+          "en": "long-term / well in advance"
+        },
+        {
+          "zh": "專案小組 = die Projektgruppe",
+          "en": "project group / task force"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0075",
+      "kind": "translate",
+      "prompt": "德翻中｜T2: Betriebliche Veranstaltungen & Sport",
+      "q": "der Betriebsausflug（Pl. Betriebsausflüge）",
+      "opts": [
+        "公司郊遊",
+        "專案小組",
+        "提早、長遠地"
+      ],
+      "ans": 0,
+      "why": "der Betriebsausflug = 公司郊遊。常見搭配：einen Betriebsausflug veranstalten（舉辦公司郊遊）。",
+      "gloss": [
+        {
+          "zh": "公司郊遊",
+          "en": "company outing / team excursion",
+          "ex": "Immer am dritten Mittwoch im Mai findet unser eintägiger Betriebsausflug statt.",
+          "exZh": "每年五月第三個星期三舉行我們的一日公司郊遊。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "專案小組 = die Projektgruppe",
+          "en": "project group / task force"
+        },
+        {
+          "zh": "提早、長遠地 = längerfristig",
+          "en": "long-term / well in advance"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0076",
+      "kind": "translate",
+      "prompt": "德翻中｜T2: Betriebliche Veranstaltungen & Sport",
+      "q": "festgelegt",
+      "opts": [
+        "固定的、規定的",
+        "舉辦",
+        "工作密度"
+      ],
+      "ans": 0,
+      "why": "festgelegt = 固定的、規定的。常見搭配：vertraglich festgelegt（合約規定的）。",
+      "gloss": [
+        {
+          "zh": "固定的、規定的",
+          "en": "fixed / established / set",
+          "ex": "Die Geschäftsleitung stellt ein festgelegtes Budget zur Verfügung.",
+          "exZh": "管理層提供一筆固定預算。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "舉辦 = veranstalten",
+          "en": "to organize / hold (an event)"
+        },
+        {
+          "zh": "工作密度 = die Arbeitsdichte",
+          "en": "workload density"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0077",
+      "kind": "translate",
+      "prompt": "德翻中｜T2: Betriebliche Veranstaltungen & Sport",
+      "q": "die Arbeitsdichte",
+      "opts": [
+        "工作密度",
+        "固定的、規定的",
+        "舉辦"
+      ],
+      "ans": 0,
+      "why": "die Arbeitsdichte = 工作密度。常見搭配：aufgrund der hohen Arbeitsdichte（由於高工作密度）。",
+      "gloss": [
+        {
+          "zh": "工作密度",
+          "en": "workload density",
+          "ex": "Aufgrund der Arbeitsdichte zum Jahresabschluss haben wir uns entschieden, ein Sommerfest zu veranstalten.",
+          "exZh": "由於年底工作密度高，我們決定舉辦夏日派對。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "固定的、規定的 = festgelegt",
+          "en": "fixed / established / set"
+        },
+        {
+          "zh": "舉辦 = veranstalten",
+          "en": "to organize / hold (an event)"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0078",
+      "kind": "translate",
+      "prompt": "德翻中｜T2: Betriebliche Veranstaltungen & Sport",
+      "q": "veranstalten",
+      "opts": [
+        "舉辦",
+        "員工福利",
+        "工作密度"
+      ],
+      "ans": 0,
+      "why": "veranstalten = 舉辦。常見搭配：ein Fest veranstalten（舉辦慶典）。",
+      "gloss": [
+        {
+          "zh": "舉辦",
+          "en": "to organize / hold (an event)",
+          "ex": "Wir entschieden uns, ein Sommerfest statt einer Weihnachtsfeier zu veranstalten.",
+          "exZh": "我們決定舉辦夏日派對而非聖誕晚會。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "員工福利 = die Sozialleistung",
+          "en": "employee benefit / welfare benefit"
+        },
+        {
+          "zh": "工作密度 = die Arbeitsdichte",
+          "en": "workload density"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0079",
+      "kind": "translate",
+      "prompt": "德翻中｜T2: Betriebliche Veranstaltungen & Sport",
+      "q": "der Infotag（Pl. -e）",
+      "opts": [
+        "資訊日",
+        "專案小組",
+        "納入、讓…參與"
+      ],
+      "ans": 0,
+      "why": "der Infotag = 資訊日。常見搭配：einen Infotag veranstalten（舉辦資訊日）。",
+      "gloss": [
+        {
+          "zh": "資訊日",
+          "en": "information day / open day",
+          "ex": "Der Infotag dient der Außenpräsentation und Unterhaltung.",
+          "exZh": "資訊日的目的是對外展示與娛樂。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "專案小組 = die Projektgruppe",
+          "en": "project group / task force"
+        },
+        {
+          "zh": "納入、讓…參與 = mitbeziehen",
+          "en": "to include / involve"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0080",
+      "kind": "translate",
+      "prompt": "德翻中｜T2: Betriebliche Veranstaltungen & Sport",
+      "q": "längerfristig",
+      "opts": [
+        "提早、長遠地",
+        "舉辦",
+        "納入、讓…參與"
+      ],
+      "ans": 0,
+      "why": "längerfristig = 提早、長遠地。常見搭配：längerfristig planen（提前規劃）。",
+      "gloss": [
+        {
+          "zh": "提早、長遠地",
+          "en": "long-term / well in advance",
+          "ex": "Nach den Erfahrungen des letzten Info-Tags möchten wir dieses Mal längerfristig planen.",
+          "exZh": "根據上次資訊日的經驗，我們這次希望提早做好規劃。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "舉辦 = veranstalten",
+          "en": "to organize / hold (an event)"
+        },
+        {
+          "zh": "納入、讓…參與 = mitbeziehen",
+          "en": "to include / involve"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0081",
+      "kind": "translate",
+      "prompt": "德翻中｜T2: Betriebliche Veranstaltungen & Sport",
+      "q": "mitbeziehen",
+      "opts": [
+        "納入、讓…參與",
+        "工作密度",
+        "員工福利"
+      ],
+      "ans": 0,
+      "why": "mitbeziehen = 納入、讓…參與。常見搭配：alle Mitarbeitenden in die Planung mitbeziehen（讓所有員工參與策劃）。",
+      "gloss": [
+        {
+          "zh": "納入、讓…參與",
+          "en": "to include / involve",
+          "ex": "Wir möchten alle Mitarbeitenden in die Planung dieser Veranstaltung mitbeziehen.",
+          "exZh": "我們希望讓所有員工參與此次活動的策劃。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "工作密度 = die Arbeitsdichte",
+          "en": "workload density"
+        },
+        {
+          "zh": "員工福利 = die Sozialleistung",
+          "en": "employee benefit / welfare benefit"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0082",
+      "kind": "translate",
+      "prompt": "德翻中｜T2: Betriebliche Veranstaltungen & Sport",
+      "q": "die Projektgruppe（Pl. -n）",
+      "opts": [
+        "專案小組",
+        "員工福利",
+        "納入、讓…參與"
+      ],
+      "ans": 0,
+      "why": "die Projektgruppe = 專案小組。常見搭配：eine Projektgruppe ins Leben rufen（成立專案小組）。",
+      "gloss": [
+        {
+          "zh": "專案小組",
+          "en": "project group / task force",
+          "ex": "Dazu haben wir eine Projektgruppe ins Leben gerufen.",
+          "exZh": "為此，我們成立了一個專案小組。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "員工福利 = die Sozialleistung",
+          "en": "employee benefit / welfare benefit"
+        },
+        {
+          "zh": "納入、讓…參與 = mitbeziehen",
+          "en": "to include / involve"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0083",
+      "kind": "translate",
+      "prompt": "德翻中｜T2: Betriebliche Veranstaltungen & Sport",
+      "q": "das Preisausschreiben",
+      "opts": [
+        "有獎競賽",
+        "資訊日",
+        "公司郊遊"
+      ],
+      "ans": 0,
+      "why": "das Preisausschreiben = 有獎競賽。常見搭配：ein Preisausschreiben veranstalten（舉辦有獎競賽）。",
+      "gloss": [
+        {
+          "zh": "有獎競賽",
+          "en": "competition / prize draw",
+          "ex": "Vielleicht können wir ein Preisausschreiben oder Gewinnspiele veranstalten.",
+          "exZh": "也許我們可以舉辦有獎競賽或抽獎活動。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "資訊日 = der Infotag",
+          "en": "information day / open day"
+        },
+        {
+          "zh": "公司郊遊 = der Betriebsausflug",
+          "en": "company outing / team excursion"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0084",
+      "kind": "translate",
+      "prompt": "德翻中｜T3: Arbeitszeiten",
+      "q": "die Arbeitszeit（Pl. -en）",
+      "opts": [
+        "工作時間",
+        "薪資、報酬",
+        "因公司業務需要"
+      ],
+      "ans": 0,
+      "why": "die Arbeitszeit = 工作時間。常見搭配：flexible Arbeitszeiten haben（實行彈性工時）。",
+      "gloss": [
+        {
+          "zh": "工作時間",
+          "en": "working hours",
+          "ex": "Die wöchentliche Arbeitszeit beträgt 40 Stunden, wobei die Pausen nicht mitgerechnet werden.",
+          "exZh": "每週工作時間為40小時，不含休息時間。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "薪資、報酬 = das Arbeitsentgelt",
+          "en": "remuneration / salary"
+        },
+        {
+          "zh": "因公司業務需要 = betriebsbedingt",
+          "en": "due to operational reasons"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0085",
+      "kind": "translate",
+      "prompt": "德翻中｜T3: Arbeitszeiten",
+      "q": "betragen",
+      "opts": [
+        "達到、為（數量）",
+        "職業中斷假",
+        "管理層"
+      ],
+      "ans": 0,
+      "why": "betragen = 達到、為（數量）。常見搭配：40 Stunden betragen（達到40小時）。",
+      "gloss": [
+        {
+          "zh": "達到、為（數量）",
+          "en": "to amount to / to be (quantities)",
+          "ex": "Die wöchentliche Arbeitszeit beträgt 40 Stunden bei einem Arbeitstag von acht Stunden.",
+          "exZh": "每週工作時間為40小時，每工作日8小時。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "職業中斷假 = das Sabbatical",
+          "en": "sabbatical / career break"
+        },
+        {
+          "zh": "管理層 = die Geschäftsführung",
+          "en": "management / executive board"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0086",
+      "kind": "translate",
+      "prompt": "德翻中｜T3: Arbeitszeiten",
+      "q": "betriebsbedingt",
+      "opts": [
+        "因公司業務需要",
+        "工作時間",
+        "薪資、報酬"
+      ],
+      "ans": 0,
+      "why": "betriebsbedingt = 因公司業務需要。常見搭配：betriebsbedingt möglich sein（因業務需要而可行）。",
+      "gloss": [
+        {
+          "zh": "因公司業務需要",
+          "en": "due to operational reasons",
+          "ex": "Betriebsbedingt ist es möglich, dass Sie bis zu zehn Stunden pro Tag arbeiten.",
+          "exZh": "因業務需要，您可能每天工作最多十小時。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "工作時間 = die Arbeitszeit",
+          "en": "working hours"
+        },
+        {
+          "zh": "薪資、報酬 = das Arbeitsentgelt",
+          "en": "remuneration / salary"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0087",
+      "kind": "translate",
+      "prompt": "德翻中｜T3: Arbeitszeiten",
+      "q": "die Mehrarbeit",
+      "opts": [
+        "額外工作、加班",
+        "因公司業務需要",
+        "自願放棄薪資"
+      ],
+      "ans": 0,
+      "why": "die Mehrarbeit = 額外工作、加班。常見搭配：Mehrarbeit ausgleichen（補償加班）。",
+      "gloss": [
+        {
+          "zh": "額外工作、加班",
+          "en": "extra work / overtime",
+          "ex": "Diese Mehrarbeit muss innerhalb von sechs Monaten durch kürzere Arbeitstage ausgeglichen werden.",
+          "exZh": "這些額外工作必須在六個月內以縮短工作日的方式補回。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "因公司業務需要 = betriebsbedingt",
+          "en": "due to operational reasons"
+        },
+        {
+          "zh": "自願放棄薪資 = der Lohnverzicht",
+          "en": "voluntary pay waiver"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0088",
+      "kind": "translate",
+      "prompt": "德翻中｜T3: Arbeitszeiten",
+      "q": "die Gleitzeitregelung（Pl. -en）",
+      "opts": [
+        "彈性工時規定",
+        "薪資、報酬",
+        "管理層"
+      ],
+      "ans": 0,
+      "why": "die Gleitzeitregelung = 彈性工時規定。常見搭配：Gleitzeitregelung aussetzen（暫停彈性工時）。",
+      "gloss": [
+        {
+          "zh": "彈性工時規定",
+          "en": "flexitime policy",
+          "ex": "Aus betrieblichen Gründen kann der Arbeitgeber die Gleitzeitregelung für eine gewisse Zeit aussetzen.",
+          "exZh": "基於業務原因，雇主可暫時暫停彈性工時規定。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "薪資、報酬 = das Arbeitsentgelt",
+          "en": "remuneration / salary"
+        },
+        {
+          "zh": "管理層 = die Geschäftsführung",
+          "en": "management / executive board"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0089",
+      "kind": "translate",
+      "prompt": "德翻中｜T3: Arbeitszeiten",
+      "q": "die Kernzeit（Pl. -en）",
+      "opts": [
+        "核心工作時間",
+        "薪資、報酬",
+        "有期限的"
+      ],
+      "ans": 0,
+      "why": "die Kernzeit = 核心工作時間。常見搭配：in der Kernzeit anwesend sein（在核心時間出勤）。",
+      "gloss": [
+        {
+          "zh": "核心工作時間",
+          "en": "core hours",
+          "ex": "Zwischen 10 und 15 Uhr, in der sogenannten Kernzeit, müssen Sie anwesend sein.",
+          "exZh": "上午10點至下午3點的核心時間內，您必須出勤。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "薪資、報酬 = das Arbeitsentgelt",
+          "en": "remuneration / salary"
+        },
+        {
+          "zh": "有期限的 = befristet",
+          "en": "limited / fixed-term"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0090",
+      "kind": "translate",
+      "prompt": "德翻中｜T3: Arbeitszeiten",
+      "q": "das Zeiterfassungssystem（Pl. -e）",
+      "opts": [
+        "工時記錄系統",
+        "職業中斷假",
+        "有期限的"
+      ],
+      "ans": 0,
+      "why": "das Zeiterfassungssystem = 工時記錄系統。常見搭配：das Zeiterfassungssystem nutzen（使用工時記錄系統）。",
+      "gloss": [
+        {
+          "zh": "工時記錄系統",
+          "en": "time tracking system",
+          "ex": "Unser elektronisches Zeiterfassungssystem registriert täglich die geleisteten Arbeitsstunden.",
+          "exZh": "我們的電子工時記錄系統每天記錄完成的工時。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "職業中斷假 = das Sabbatical",
+          "en": "sabbatical / career break"
+        },
+        {
+          "zh": "有期限的 = befristet",
+          "en": "limited / fixed-term"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0091",
+      "kind": "translate",
+      "prompt": "德翻中｜T3: Arbeitszeiten",
+      "q": "die Überstunde（Pl. -n）",
+      "opts": [
+        "加班時數",
+        "記入帳戶",
+        "有期限的"
+      ],
+      "ans": 0,
+      "why": "die Überstunde = 加班時數。常見搭配：Überstunden abbauen（消化加班時數）。",
+      "gloss": [
+        {
+          "zh": "加班時數",
+          "en": "overtime hour",
+          "ex": "Ihre Überstunden sollten bereits vor Monatsende durch weniger Arbeit abgebaut werden.",
+          "exZh": "您的加班時數應在月底前透過減少工作消化完畢。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "記入帳戶 = gutschreiben",
+          "en": "to credit / add to account"
+        },
+        {
+          "zh": "有期限的 = befristet",
+          "en": "limited / fixed-term"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0092",
+      "kind": "translate",
+      "prompt": "德翻中｜T3: Arbeitszeiten",
+      "q": "die Geschäftsführung",
+      "opts": [
+        "管理層",
+        "達到、為（數量）",
+        "記入帳戶"
+      ],
+      "ans": 0,
+      "why": "die Geschäftsführung = 管理層。常見搭配：mit der Geschäftsführung besprechen（與管理層討論）。",
+      "gloss": [
+        {
+          "zh": "管理層",
+          "en": "management / executive board",
+          "ex": "Wenn ein Abbau nicht möglich ist, wird mit der Geschäftsführung eine rasche Lösung besprochen.",
+          "exZh": "若無法消化，將與管理層討論快速解決方案。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "達到、為（數量） = betragen",
+          "en": "to amount to / to be (quantities)"
+        },
+        {
+          "zh": "記入帳戶 = gutschreiben",
+          "en": "to credit / add to account"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0093",
+      "kind": "translate",
+      "prompt": "德翻中｜T3: Arbeitszeiten",
+      "q": "das Sabbatical（Pl. -s）",
+      "opts": [
+        "職業中斷假",
+        "核心工作時間",
+        "管理層"
+      ],
+      "ans": 0,
+      "why": "das Sabbatical = 職業中斷假。常見搭配：ein Sabbatical einführen（引入職業中斷假）。",
+      "gloss": [
+        {
+          "zh": "職業中斷假",
+          "en": "sabbatical / career break",
+          "ex": "Als einer der ersten Arbeitgeber in der Region haben wir das Sabbatical als Instrument der flexiblen Arbeitszeitgestaltung eingeführt.",
+          "exZh": "作為該地區最早的雇主之一，我們引入了職業中斷假作為彈性工時管理工具。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "核心工作時間 = die Kernzeit",
+          "en": "core hours"
+        },
+        {
+          "zh": "管理層 = die Geschäftsführung",
+          "en": "management / executive board"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0094",
+      "kind": "translate",
+      "prompt": "德翻中｜T3: Arbeitszeiten",
+      "q": "die Arbeitszeitgestaltung",
+      "opts": [
+        "工時管理",
+        "自願放棄薪資",
+        "記入帳戶"
+      ],
+      "ans": 0,
+      "why": "die Arbeitszeitgestaltung = 工時管理。常見搭配：flexible Arbeitszeitgestaltung（彈性工時管理）。",
+      "gloss": [
+        {
+          "zh": "工時管理",
+          "en": "flexible working time management",
+          "ex": "Das Sabbatical ist ein Instrument der flexiblen Arbeitszeitgestaltung.",
+          "exZh": "職業中斷假是彈性工時管理的一種工具。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "自願放棄薪資 = der Lohnverzicht",
+          "en": "voluntary pay waiver"
+        },
+        {
+          "zh": "記入帳戶 = gutschreiben",
+          "en": "to credit / add to account"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0095",
+      "kind": "translate",
+      "prompt": "德翻中｜T3: Arbeitszeiten",
+      "q": "befristet",
+      "opts": [
+        "有期限的",
+        "達到、為（數量）",
+        "工作時間"
+      ],
+      "ans": 0,
+      "why": "befristet = 有期限的。常見搭配：eine befristete Unterbrechung（有期限的中斷）。",
+      "gloss": [
+        {
+          "zh": "有期限的",
+          "en": "limited / fixed-term",
+          "ex": "Das Sabbatical ist eine befristete Unterbrechung des Arbeitslebens, die von drei Monaten bis zu einem Jahr reichen kann.",
+          "exZh": "職業中斷假是一種有期限的職業生涯中斷，可從三個月至一年。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "達到、為（數量） = betragen",
+          "en": "to amount to / to be (quantities)"
+        },
+        {
+          "zh": "工作時間 = die Arbeitszeit",
+          "en": "working hours"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0096",
+      "kind": "translate",
+      "prompt": "德翻中｜T3: Arbeitszeiten",
+      "q": "das Arbeitsentgelt",
+      "opts": [
+        "薪資、報酬",
+        "有期限的",
+        "記入帳戶"
+      ],
+      "ans": 0,
+      "why": "das Arbeitsentgelt = 薪資、報酬。常見搭配：Arbeitsentgelt in dieser Zeit（此期間的薪資）。",
+      "gloss": [
+        {
+          "zh": "薪資、報酬",
+          "en": "remuneration / salary",
+          "ex": "Das Arbeitsentgelt in dieser Zeit kann durch unterschiedliche Möglichkeiten finanziert werden.",
+          "exZh": "此期間的薪資可通過不同方式籌措。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "有期限的 = befristet",
+          "en": "limited / fixed-term"
+        },
+        {
+          "zh": "記入帳戶 = gutschreiben",
+          "en": "to credit / add to account"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0097",
+      "kind": "translate",
+      "prompt": "德翻中｜T3: Arbeitszeiten",
+      "q": "der Lohnverzicht",
+      "opts": [
+        "自願放棄薪資",
+        "彈性工時規定",
+        "工時管理"
+      ],
+      "ans": 0,
+      "why": "der Lohnverzicht = 自願放棄薪資。常見搭配：freiwilliger Lohnverzicht（自願放棄薪資）。",
+      "gloss": [
+        {
+          "zh": "自願放棄薪資",
+          "en": "voluntary pay waiver",
+          "ex": "Das Arbeitsentgelt kann z.B. durch freiwilligen Lohnverzicht oder das Ansparen von Arbeitszeitguthaben finanziert werden.",
+          "exZh": "薪資可以例如通過自願放棄薪資或積攢工時儲蓄來籌措。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "彈性工時規定 = die Gleitzeitregelung",
+          "en": "flexitime policy"
+        },
+        {
+          "zh": "工時管理 = die Arbeitszeitgestaltung",
+          "en": "flexible working time management"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0098",
+      "kind": "translate",
+      "prompt": "德翻中｜T3: Arbeitszeiten",
+      "q": "gutschreiben",
+      "opts": [
+        "記入帳戶",
+        "工時管理",
+        "有期限的"
+      ],
+      "ans": 0,
+      "why": "gutschreiben = 記入帳戶。常見搭配：auf dem Arbeitszeitkonto gutschreiben（記入工時帳戶）。",
+      "gloss": [
+        {
+          "zh": "記入帳戶",
+          "en": "to credit / add to account",
+          "ex": "Von Ihnen geleistete Mehrarbeit wird auf Ihrem Arbeitszeitkonto gutgeschrieben.",
+          "exZh": "您完成的額外工作將記入您的工時帳戶。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "工時管理 = die Arbeitszeitgestaltung",
+          "en": "flexible working time management"
+        },
+        {
+          "zh": "有期限的 = befristet",
+          "en": "limited / fixed-term"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0099",
+      "kind": "translate",
+      "prompt": "德翻中｜T4: Datenschutz",
+      "q": "der Datenschutz",
+      "opts": [
+        "個人資料保護",
+        "網路犯罪",
+        "存取碼"
+      ],
+      "ans": 0,
+      "why": "der Datenschutz = 個人資料保護。常見搭配：auf Datenschutz Wert legen（重視資料保護）。",
+      "gloss": [
+        {
+          "zh": "個人資料保護",
+          "en": "data protection",
+          "ex": "Unser Betrieb legt auf Datenschutz großen Wert.",
+          "exZh": "我們公司非常重視資料保護。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "網路犯罪 = die Cyberkriminalität",
+          "en": "cybercrime"
+        },
+        {
+          "zh": "存取碼 = der Zugangscode",
+          "en": "access code"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0100",
+      "kind": "translate",
+      "prompt": "德翻中｜T4: Datenschutz",
+      "q": "vertraulich behandeln",
+      "opts": [
+        "保密處理",
+        "存取碼",
+        "網路犯罪"
+      ],
+      "ans": 0,
+      "why": "vertraulich behandeln = 保密處理。常見搭配：Firmenereignisse vertraulich behandeln（保密公司事務）。",
+      "gloss": [
+        {
+          "zh": "保密處理",
+          "en": "to treat confidentially",
+          "ex": "Die Mitarbeitenden sind verpflichtet, alle Firmenereignisse vertraulich zu behandeln.",
+          "exZh": "員工有義務將所有公司事務保密處理。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "存取碼 = der Zugangscode",
+          "en": "access code"
+        },
+        {
+          "zh": "網路犯罪 = die Cyberkriminalität",
+          "en": "cybercrime"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0101",
+      "kind": "translate",
+      "prompt": "德翻中｜T4: Datenschutz",
+      "q": "weitergeben",
+      "opts": [
+        "傳遞、共享（資訊）",
+        "網路犯罪",
+        "保密處理"
+      ],
+      "ans": 0,
+      "why": "weitergeben = 傳遞、共享（資訊）。常見搭配：Daten nicht weitergeben（不傳遞資料）。",
+      "gloss": [
+        {
+          "zh": "傳遞、共享（資訊）",
+          "en": "to pass on / share",
+          "ex": "Ihre bei der Personalstelle gespeicherten Daten werden an niemand anderen weitergegeben.",
+          "exZh": "您在人事部門儲存的資料不會被轉交給任何其他人。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "網路犯罪 = die Cyberkriminalität",
+          "en": "cybercrime"
+        },
+        {
+          "zh": "保密處理 = vertraulich behandeln",
+          "en": "to treat confidentially"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0102",
+      "kind": "translate",
+      "prompt": "德翻中｜T4: Datenschutz",
+      "q": "die Zustimmung（Pl. -en）",
+      "opts": [
+        "同意",
+        "網路犯罪",
+        "傳遞、共享（資訊）"
+      ],
+      "ans": 0,
+      "why": "die Zustimmung = 同意。常見搭配：persönliche Zustimmung geben（給予個人同意）。",
+      "gloss": [
+        {
+          "zh": "同意",
+          "en": "consent / approval",
+          "ex": "Sollte der Betrieb Fotos für Werbezwecke machen wollen, geht das nur mit Ihrer persönlichen Zustimmung.",
+          "exZh": "若公司欲拍攝廣告照片，必須取得您的個人同意。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "網路犯罪 = die Cyberkriminalität",
+          "en": "cybercrime"
+        },
+        {
+          "zh": "傳遞、共享（資訊） = weitergeben",
+          "en": "to pass on / share"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0103",
+      "kind": "translate",
+      "prompt": "德翻中｜T4: Datenschutz",
+      "q": "die Cyberkriminalität",
+      "opts": [
+        "網路犯罪",
+        "保密處理",
+        "存取碼"
+      ],
+      "ans": 0,
+      "why": "die Cyberkriminalität = 網路犯罪。常見搭配：zunehmende Cyberkriminalität（日益增加的網路犯罪）。",
+      "gloss": [
+        {
+          "zh": "網路犯罪",
+          "en": "cybercrime",
+          "ex": "Gerade in Zeiten zunehmender Cyberkriminalität ist eine Schulung zur IT-Sicherheit absolut notwendig.",
+          "exZh": "尤其在網路犯罪日益猖獗的時代，IT安全培訓是絕對必要的。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "保密處理 = vertraulich behandeln",
+          "en": "to treat confidentially"
+        },
+        {
+          "zh": "存取碼 = der Zugangscode",
+          "en": "access code"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0104",
+      "kind": "translate",
+      "prompt": "德翻中｜T4: Datenschutz",
+      "q": "der Zugangscode（Pl. -s）",
+      "opts": [
+        "存取碼",
+        "個人資料保護",
+        "同意"
+      ],
+      "ans": 0,
+      "why": "der Zugangscode = 存取碼。常見搭配：spezielle Zugangscodes benötigen（需要特殊存取碼）。",
+      "gloss": [
+        {
+          "zh": "存取碼",
+          "en": "access code",
+          "ex": "In den Seminaren erfahren Sie, in welchen Abteilungen Sie spezielle Zugangscodes benötigen.",
+          "exZh": "在研討會上，您將了解在哪些部門需要特殊存取碼。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "個人資料保護 = der Datenschutz",
+          "en": "data protection"
+        },
+        {
+          "zh": "同意 = die Zustimmung",
+          "en": "consent / approval"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0105",
+      "kind": "translate",
+      "prompt": "德翻中｜T4: Datenschutz",
+      "q": "die Datenschutzbeauftragte（Pl. -n）",
+      "opts": [
+        "資料保護負責人",
+        "同意",
+        "存取碼"
+      ],
+      "ans": 0,
+      "why": "die Datenschutzbeauftragte = 資料保護負責人。常見搭配：die Datenschutzbeauftragte kontaktieren（聯繫資料保護負責人）。",
+      "gloss": [
+        {
+          "zh": "資料保護負責人",
+          "en": "data protection officer",
+          "ex": "Weitere Informationen erhalten Sie von unserer Datenschutzbeauftragten Frau Herz, Durchwahl -111.",
+          "exZh": "更多資訊請向資料保護負責人Herz女士查詢。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "同意 = die Zustimmung",
+          "en": "consent / approval"
+        },
+        {
+          "zh": "存取碼 = der Zugangscode",
+          "en": "access code"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0106",
+      "kind": "translate",
+      "prompt": "德翻中｜T5: Fortbildungen & Schulungen",
+      "q": "die Fortbildung（Pl. -en）",
+      "opts": [
+        "進修、繼續教育",
+        "當然地",
+        "必要的"
+      ],
+      "ans": 0,
+      "why": "die Fortbildung = 進修、繼續教育。常見搭配：ein Fortbildungsprogramm entwickeln（制訂進修計劃）。",
+      "gloss": [
+        {
+          "zh": "進修、繼續教育",
+          "en": "further training / professional development",
+          "ex": "Wir haben ein umfassendes Fortbildungsprogramm entwickelt.",
+          "exZh": "我們制訂了一套全面的進修計劃。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "當然地 = selbstverständlich",
+          "en": "of course / naturally"
+        },
+        {
+          "zh": "必要的 = erforderlich",
+          "en": "required / necessary"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0107",
+      "kind": "translate",
+      "prompt": "德翻中｜T5: Fortbildungen & Schulungen",
+      "q": "befähigen",
+      "opts": [
+        "使有能力、使具備資格",
+        "必要的",
+        "健康促進"
+      ],
+      "ans": 0,
+      "why": "befähigen = 使有能力、使具備資格。常見搭配：sich weiterzuqualifizieren befähigen（使得以持續提升資格）。",
+      "gloss": [
+        {
+          "zh": "使有能力、使具備資格",
+          "en": "to enable / qualify",
+          "ex": "Wir haben Kurse entwickelt, die Sie befähigen, sich für Ihre Arbeit weiterzuqualifizieren.",
+          "exZh": "我們開發了課程，使您能夠持續提升工作所需資格。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "必要的 = erforderlich",
+          "en": "required / necessary"
+        },
+        {
+          "zh": "健康促進 = die Gesundheitsförderung",
+          "en": "health promotion"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0108",
+      "kind": "translate",
+      "prompt": "德翻中｜T5: Fortbildungen & Schulungen",
+      "q": "erforderlich",
+      "opts": [
+        "必要的",
+        "健康促進",
+        "概覽、總覽"
+      ],
+      "ans": 0,
+      "why": "erforderlich = 必要的。常見搭配：Teilnahme ist erforderlich（參加是必要的）。",
+      "gloss": [
+        {
+          "zh": "必要的",
+          "en": "required / necessary",
+          "ex": "Ihre Teilnahme an diesen Fortbildungen ist erforderlich – sie finden während der Arbeitszeit statt.",
+          "exZh": "您參加這些進修活動是必要的——在工作時間內進行。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "健康促進 = die Gesundheitsförderung",
+          "en": "health promotion"
+        },
+        {
+          "zh": "概覽、總覽 = der Überblick",
+          "en": "overview / summary"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0109",
+      "kind": "translate",
+      "prompt": "德翻中｜T5: Fortbildungen & Schulungen",
+      "q": "selbstverständlich",
+      "opts": [
+        "當然地",
+        "進修、繼續教育",
+        "使有能力、使具備資格"
+      ],
+      "ans": 0,
+      "why": "selbstverständlich = 當然地。常見搭配：selbstverständlich die Kosten übernehmen（理所當然地承擔費用）。",
+      "gloss": [
+        {
+          "zh": "當然地",
+          "en": "of course / naturally",
+          "ex": "Wir übernehmen selbstverständlich die Kosten für die Teilnahme.",
+          "exZh": "我們當然會承擔參加費用。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "進修、繼續教育 = die Fortbildung",
+          "en": "further training / professional development"
+        },
+        {
+          "zh": "使有能力、使具備資格 = befähigen",
+          "en": "to enable / qualify"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0110",
+      "kind": "translate",
+      "prompt": "德翻中｜T5: Fortbildungen & Schulungen",
+      "q": "die Gesundheitsförderung",
+      "opts": [
+        "健康促進",
+        "補貼、資助",
+        "概覽、總覽"
+      ],
+      "ans": 0,
+      "why": "die Gesundheitsförderung = 健康促進。常見搭配：betriebliche Gesundheitsförderung（公司健康促進）。",
+      "gloss": [
+        {
+          "zh": "健康促進",
+          "en": "health promotion",
+          "ex": "Im Rahmen der betrieblichen Gesundheitsförderung gibt es ein reichhaltiges Angebot an Seminaren.",
+          "exZh": "在公司健康促進計劃框架內，有豐富的研討會供選擇。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "補貼、資助 = bezuschussen",
+          "en": "to subsidize / co-fund"
+        },
+        {
+          "zh": "概覽、總覽 = der Überblick",
+          "en": "overview / summary"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0111",
+      "kind": "translate",
+      "prompt": "德翻中｜T5: Fortbildungen & Schulungen",
+      "q": "bezuschussen",
+      "opts": [
+        "補貼、資助",
+        "概覽、總覽",
+        "當然地"
+      ],
+      "ans": 0,
+      "why": "bezuschussen = 補貼、資助。常見搭配：Veranstaltungen bezuschussen（資助活動）。",
+      "gloss": [
+        {
+          "zh": "補貼、資助",
+          "en": "to subsidize / co-fund",
+          "ex": "Diese Veranstaltungen werden von uns bezuschusst und finden zum Teil außerhalb der Arbeitszeit statt.",
+          "exZh": "這些活動由我們資助，部分也在工作時間以外舉行。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "概覽、總覽 = der Überblick",
+          "en": "overview / summary"
+        },
+        {
+          "zh": "當然地 = selbstverständlich",
+          "en": "of course / naturally"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0112",
+      "kind": "translate",
+      "prompt": "德翻中｜T5: Fortbildungen & Schulungen",
+      "q": "der Überblick（Pl. -e）",
+      "opts": [
+        "概覽、總覽",
+        "使有能力、使具備資格",
+        "當然地"
+      ],
+      "ans": 0,
+      "why": "der Überblick = 概覽、總覽。常見搭配：einen Überblick geben（提供概覽）。",
+      "gloss": [
+        {
+          "zh": "概覽、總覽",
+          "en": "overview / summary",
+          "ex": "In unserer Broschüre geben wir einen Überblick über die im nächsten Halbjahr stattfindenden Gesundheitskurse.",
+          "exZh": "在我們的小冊子中，提供了下半年健康課程的概覽。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "使有能力、使具備資格 = befähigen",
+          "en": "to enable / qualify"
+        },
+        {
+          "zh": "當然地 = selbstverständlich",
+          "en": "of course / naturally"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0113",
+      "kind": "translate",
+      "prompt": "德翻中｜T6: Fuhrpark & Firmenparkplatz",
+      "q": "der Fuhrpark（Pl. -s）",
+      "opts": [
+        "公務車隊",
+        "轉換為、改乘",
+        "有頂棚的"
+      ],
+      "ans": 0,
+      "why": "der Fuhrpark = 公務車隊。常見搭配：Fahrzeuge aus dem Fuhrpark nutzen（使用公務車隊）。",
+      "gloss": [
+        {
+          "zh": "公務車隊",
+          "en": "company vehicle fleet",
+          "ex": "Für notwendige Fahrten stehen den Mitarbeitenden zehn Firmenwagen und drei E-Bikes zur Verfügung.",
+          "exZh": "公司有十輛公務車和三輛電動自行車供員工用於必要出行。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "轉換為、改乘 = umsteigen auf",
+          "en": "to switch to / change over to"
+        },
+        {
+          "zh": "有頂棚的 = überdacht",
+          "en": "covered / roofed"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0114",
+      "kind": "translate",
+      "prompt": "德翻中｜T6: Fuhrpark & Firmenparkplatz",
+      "q": "dienstlich",
+      "opts": [
+        "公務的、因公的",
+        "轉換為、改乘",
+        "有頂棚的"
+      ],
+      "ans": 0,
+      "why": "dienstlich = 公務的、因公的。常見搭配：dienstlich genutzt werden（供公務使用）。",
+      "gloss": [
+        {
+          "zh": "公務的、因公的",
+          "en": "for official / business purposes",
+          "ex": "Die Fahrzeuge dürfen nur dienstlich genutzt werden.",
+          "exZh": "車輛只能用於公務目的。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "轉換為、改乘 = umsteigen auf",
+          "en": "to switch to / change over to"
+        },
+        {
+          "zh": "有頂棚的 = überdacht",
+          "en": "covered / roofed"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0115",
+      "kind": "translate",
+      "prompt": "德翻中｜T6: Fuhrpark & Firmenparkplatz",
+      "q": "die Parkgebühr（Pl. -en）",
+      "opts": [
+        "停車費",
+        "預留的",
+        "有頂棚的"
+      ],
+      "ans": 0,
+      "why": "die Parkgebühr = 停車費。常見搭配：ohne Parkgebühr abstellen（免費停車）。",
+      "gloss": [
+        {
+          "zh": "停車費",
+          "en": "parking fee",
+          "ex": "Auf dem Firmenparkplatz im Innenhof können Sie Ihr Auto ohne Parkgebühr abstellen.",
+          "exZh": "在內院的公司停車場，您可以免費停放私家車。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "預留的 = reserviert",
+          "en": "reserved"
+        },
+        {
+          "zh": "有頂棚的 = überdacht",
+          "en": "covered / roofed"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0116",
+      "kind": "translate",
+      "prompt": "德翻中｜T6: Fuhrpark & Firmenparkplatz",
+      "q": "begrenzt",
+      "opts": [
+        "有限的",
+        "公務的、因公的",
+        "轉換為、改乘"
+      ],
+      "ans": 0,
+      "why": "begrenzt = 有限的。常見搭配：eine begrenzte Anzahl（有限的數量）。",
+      "gloss": [
+        {
+          "zh": "有限的",
+          "en": "limited",
+          "ex": "Es gibt allerdings nur eine begrenzte Anzahl Parkplätze.",
+          "exZh": "但停車位數量有限。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "公務的、因公的 = dienstlich",
+          "en": "for official / business purposes"
+        },
+        {
+          "zh": "轉換為、改乘 = umsteigen auf",
+          "en": "to switch to / change over to"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0117",
+      "kind": "translate",
+      "prompt": "德翻中｜T6: Fuhrpark & Firmenparkplatz",
+      "q": "reserviert",
+      "opts": [
+        "預留的",
+        "公務車隊",
+        "公務的、因公的"
+      ],
+      "ans": 0,
+      "why": "reserviert = 預留的。常見搭配：für Kunden reserviert（為客戶預留）。",
+      "gloss": [
+        {
+          "zh": "預留的",
+          "en": "reserved",
+          "ex": "Die Parkplätze mit den Nummern 15–20 sind für unsere Kunden reserviert. Bitte lassen Sie diese frei.",
+          "exZh": "15至20號停車位為客戶保留，請勿占用。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "公務車隊 = der Fuhrpark",
+          "en": "company vehicle fleet"
+        },
+        {
+          "zh": "公務的、因公的 = dienstlich",
+          "en": "for official / business purposes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0118",
+      "kind": "translate",
+      "prompt": "德翻中｜T6: Fuhrpark & Firmenparkplatz",
+      "q": "überdacht",
+      "opts": [
+        "有頂棚的",
+        "公務的、因公的",
+        "轉換為、改乘"
+      ],
+      "ans": 0,
+      "why": "überdacht = 有頂棚的。常見搭配：überdachte Fahrradstellplätze（有頂棚的自行車停放點）。",
+      "gloss": [
+        {
+          "zh": "有頂棚的",
+          "en": "covered / roofed",
+          "ex": "An beiden Seiten des Firmenparkplatzes gibt es überdachte Fahrradstellplätze.",
+          "exZh": "公司停車場兩側有帶頂棚的自行車停放點。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "公務的、因公的 = dienstlich",
+          "en": "for official / business purposes"
+        },
+        {
+          "zh": "轉換為、改乘 = umsteigen auf",
+          "en": "to switch to / change over to"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0119",
+      "kind": "translate",
+      "prompt": "德翻中｜T6: Fuhrpark & Firmenparkplatz",
+      "q": "der Engpass（Pl. Engpässe）",
+      "opts": [
+        "瓶頸、緊缺",
+        "有頂棚的",
+        "公務的、因公的"
+      ],
+      "ans": 0,
+      "why": "der Engpass = 瓶頸、緊缺。常見搭配：keine größeren Engpässe geben（沒有嚴重短缺）。",
+      "gloss": [
+        {
+          "zh": "瓶頸、緊缺",
+          "en": "bottleneck / shortage",
+          "ex": "Die Nutzung des Firmenparkplatzes ist kostenlos, da es im Augenblick keine größeren Engpässe gibt.",
+          "exZh": "停車場目前免費使用，因為目前沒有嚴重的停車位不足問題。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "有頂棚的 = überdacht",
+          "en": "covered / roofed"
+        },
+        {
+          "zh": "公務的、因公的 = dienstlich",
+          "en": "for official / business purposes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0120",
+      "kind": "translate",
+      "prompt": "德翻中｜T6: Fuhrpark & Firmenparkplatz",
+      "q": "umsteigen auf",
+      "opts": [
+        "轉換為、改乘",
+        "公務車隊",
+        "有限的"
+      ],
+      "ans": 0,
+      "why": "umsteigen auf = 轉換為、改乘。常見搭配：auf das Fahrrad umsteigen（改騎自行車）。",
+      "gloss": [
+        {
+          "zh": "轉換為、改乘",
+          "en": "to switch to / change over to",
+          "ex": "Immer mehr Mitarbeitende sind auf das Fahrrad umgestiegen.",
+          "exZh": "越來越多員工改騎自行車上班。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "公務車隊 = der Fuhrpark",
+          "en": "company vehicle fleet"
+        },
+        {
+          "zh": "有限的 = begrenzt",
+          "en": "limited"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0121",
+      "kind": "translate",
+      "prompt": "德翻中｜T7: Mitarbeitersuche",
+      "q": "die Filiale（Pl. -n）",
+      "opts": [
+        "分公司、分店",
+        "從…中查閱",
+        "獎金"
+      ],
+      "ans": 0,
+      "why": "die Filiale = 分公司、分店。常見搭配：ein Netz aus Filialen aufbauen（建立分公司網絡）。",
+      "gloss": [
+        {
+          "zh": "分公司、分店",
+          "en": "branch / subsidiary",
+          "ex": "Bundesweit haben wir mittlerweile ein Netz aus 32 Filialen mit etwa 400 Mitarbeitenden aufgebaut.",
+          "exZh": "我們在全國已建立了一個擁有約400名員工的32家分公司網絡。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "從…中查閱 = entnehmen",
+          "en": "to find in / take from a source"
+        },
+        {
+          "zh": "獎金 = die Prämie",
+          "en": "bonus / premium / reward"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0122",
+      "kind": "translate",
+      "prompt": "德翻中｜T7: Mitarbeitersuche",
+      "q": "vergrößern",
+      "opts": [
+        "擴大",
+        "有資格的",
+        "有積極性的"
+      ],
+      "ans": 0,
+      "why": "vergrößern = 擴大。常見搭配：das Unternehmen vergrößern（擴大公司規模）。",
+      "gloss": [
+        {
+          "zh": "擴大",
+          "en": "to expand / enlarge",
+          "ex": "In den nächsten Jahren ist unser großes Ziel, uns auf den internationalen Markt zu vergrößern.",
+          "exZh": "未來幾年，我們的重大目標是向國際市場擴展。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "有資格的 = qualifiziert",
+          "en": "qualified / skilled"
+        },
+        {
+          "zh": "有積極性的 = motiviert",
+          "en": "motivated"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0123",
+      "kind": "translate",
+      "prompt": "德翻中｜T7: Mitarbeitersuche",
+      "q": "qualifiziert",
+      "opts": [
+        "有資格的",
+        "職缺、求才廣告",
+        "分公司、分店"
+      ],
+      "ans": 0,
+      "why": "qualifiziert = 有資格的。常見搭配：qualifizierte Mitarbeiter suchen（尋找有資格的員工）。",
+      "gloss": [
+        {
+          "zh": "有資格的",
+          "en": "qualified / skilled",
+          "ex": "Unser Unternehmen ist ständig auf der Suche nach qualifizierten und motivierten Mitarbeitenden.",
+          "exZh": "我們公司一直在尋找有資格且有積極性的員工。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "職缺、求才廣告 = das Stellenangebot",
+          "en": "job offer / vacancy"
+        },
+        {
+          "zh": "分公司、分店 = die Filiale",
+          "en": "branch / subsidiary"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0124",
+      "kind": "translate",
+      "prompt": "德翻中｜T7: Mitarbeitersuche",
+      "q": "motiviert",
+      "opts": [
+        "有積極性的",
+        "擴大",
+        "獎金"
+      ],
+      "ans": 0,
+      "why": "motiviert = 有積極性的。常見搭配：motivierte Mitarbeitende gewinnen（吸引有積極性的員工）。",
+      "gloss": [
+        {
+          "zh": "有積極性的",
+          "en": "motivated",
+          "ex": "Wir sind auf der Suche nach qualifizierten und motivierten Mitarbeitenden.",
+          "exZh": "我們正在尋找有資格且有積極性的員工。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "擴大 = vergrößern",
+          "en": "to expand / enlarge"
+        },
+        {
+          "zh": "獎金 = die Prämie",
+          "en": "bonus / premium / reward"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0125",
+      "kind": "translate",
+      "prompt": "德翻中｜T7: Mitarbeitersuche",
+      "q": "das Stellenangebot（Pl. -e）",
+      "opts": [
+        "職缺、求才廣告",
+        "獎金",
+        "有資格的"
+      ],
+      "ans": 0,
+      "why": "das Stellenangebot = 職缺、求才廣告。常見搭配：Stellenangebote ausschreiben（發布職缺）。",
+      "gloss": [
+        {
+          "zh": "職缺、求才廣告",
+          "en": "job offer / vacancy",
+          "ex": "Machen Sie Freunde und Bekannte auf unsere Stellenanzeigen aufmerksam!",
+          "exZh": "請讓朋友和熟人注意我們的徵才廣告！",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "獎金 = die Prämie",
+          "en": "bonus / premium / reward"
+        },
+        {
+          "zh": "有資格的 = qualifiziert",
+          "en": "qualified / skilled"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0126",
+      "kind": "translate",
+      "prompt": "德翻中｜T7: Mitarbeitersuche",
+      "q": "die Prämie（Pl. -n）",
+      "opts": [
+        "獎金",
+        "職缺、求才廣告",
+        "從…中查閱"
+      ],
+      "ans": 0,
+      "why": "die Prämie = 獎金。常見搭配：eine Prämie erhalten（獲得獎金）。",
+      "gloss": [
+        {
+          "zh": "獎金",
+          "en": "bonus / premium / reward",
+          "ex": "Als Dank erhalten Sie eine Vermittlungsprämie von bis zu 300 Euro.",
+          "exZh": "作為感謝，您將獲得高達300歐元的介紹獎金。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "職缺、求才廣告 = das Stellenangebot",
+          "en": "job offer / vacancy"
+        },
+        {
+          "zh": "從…中查閱 = entnehmen",
+          "en": "to find in / take from a source"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0127",
+      "kind": "translate",
+      "prompt": "德翻中｜T7: Mitarbeitersuche",
+      "q": "die Voraussetzung（Pl. -en）",
+      "opts": [
+        "前提條件",
+        "有資格的",
+        "擴大"
+      ],
+      "ans": 0,
+      "why": "die Voraussetzung = 前提條件。常見搭配：Voraussetzungen für die Prämie（獎金的前提條件）。",
+      "gloss": [
+        {
+          "zh": "前提條件",
+          "en": "prerequisite / requirement",
+          "ex": "Die genauen Voraussetzungen können Sie dem Dokument im Intranet entnehmen.",
+          "exZh": "獎金領取的詳細前提條件，您可以從內網文件中查閱。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "有資格的 = qualifiziert",
+          "en": "qualified / skilled"
+        },
+        {
+          "zh": "擴大 = vergrößern",
+          "en": "to expand / enlarge"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0128",
+      "kind": "translate",
+      "prompt": "德翻中｜T7: Mitarbeitersuche",
+      "q": "entnehmen",
+      "opts": [
+        "從…中查閱",
+        "獎金",
+        "職缺、求才廣告"
+      ],
+      "ans": 0,
+      "why": "entnehmen = 從…中查閱。常見搭配：dem Dokument entnehmen（從文件中查閱）。",
+      "gloss": [
+        {
+          "zh": "從…中查閱",
+          "en": "to find in / take from a source",
+          "ex": "Die genauen Voraussetzungen können Sie dem Dokument im Intranet entnehmen.",
+          "exZh": "您可以從內網文件中查閱詳細的前提條件。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "獎金 = die Prämie",
+          "en": "bonus / premium / reward"
+        },
+        {
+          "zh": "職缺、求才廣告 = das Stellenangebot",
+          "en": "job offer / vacancy"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0129",
+      "kind": "translate",
+      "prompt": "德翻中｜T8: Verpflegung & Kantine",
+      "q": "die Verpflegung",
+      "opts": [
+        "餐飲供應",
+        "沙拉自助吧",
+        "廚房值勤"
+      ],
+      "ans": 0,
+      "why": "die Verpflegung = 餐飲供應。常見搭配：die Verpflegung organisieren（安排餐飲）。",
+      "gloss": [
+        {
+          "zh": "餐飲供應",
+          "en": "catering / food provision",
+          "ex": "Das Unternehmen organisiert die Verpflegung für die Mitarbeitenden.",
+          "exZh": "公司為員工安排餐飲供應。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "沙拉自助吧 = das Salatbuffet",
+          "en": "salad bar / salad buffet"
+        },
+        {
+          "zh": "廚房值勤 = der Küchendienst",
+          "en": "kitchen duty"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0130",
+      "kind": "translate",
+      "prompt": "德翻中｜T8: Verpflegung & Kantine",
+      "q": "die Kantine（Pl. -n）",
+      "opts": [
+        "員工餐廳",
+        "廚房值勤",
+        "取消登記"
+      ],
+      "ans": 0,
+      "why": "die Kantine = 員工餐廳。常見搭配：in der Kantine essen（在員工餐廳用餐）。",
+      "gloss": [
+        {
+          "zh": "員工餐廳",
+          "en": "canteen / cafeteria",
+          "ex": "Im ersten Stock des Hauptgebäudes befindet sich unsere Kantine.",
+          "exZh": "主樓一樓設有我們的員工餐廳。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "廚房值勤 = der Küchendienst",
+          "en": "kitchen duty"
+        },
+        {
+          "zh": "取消登記 = die Abmeldung",
+          "en": "cancellation / deregistration"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0131",
+      "kind": "translate",
+      "prompt": "德翻中｜T8: Verpflegung & Kantine",
+      "q": "anbieten",
+      "opts": [
+        "提供",
+        "兌換",
+        "被更換"
+      ],
+      "ans": 0,
+      "why": "anbieten = 提供。常見搭配：drei warme Hauptgerichte anbieten（提供三道熱主菜）。",
+      "gloss": [
+        {
+          "zh": "提供",
+          "en": "to offer / provide",
+          "ex": "Täglich werden drei warme Hauptgerichte angeboten.",
+          "exZh": "每天提供三道熱主菜。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "兌換 = einlösen",
+          "en": "to redeem"
+        },
+        {
+          "zh": "被更換 = ausgetauscht werden",
+          "en": "to be exchanged / replaced"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0132",
+      "kind": "translate",
+      "prompt": "德翻中｜T8: Verpflegung & Kantine",
+      "q": "das Salatbuffet（Pl. -s）",
+      "opts": [
+        "沙拉自助吧",
+        "餐飲折扣券",
+        "員工餐廳"
+      ],
+      "ans": 0,
+      "why": "das Salatbuffet = 沙拉自助吧。常見搭配：am Salatbuffet nach Belieben zusammenstellen（在沙拉吧隨意搭配）。",
+      "gloss": [
+        {
+          "zh": "沙拉自助吧",
+          "en": "salad bar / salad buffet",
+          "ex": "Einen Salat kann man sich am reichhaltigen Salatbuffet nach Belieben selbst zusammenstellen.",
+          "exZh": "您可以在豐富的沙拉自助吧隨意搭配沙拉。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "餐飲折扣券 = der Essensgutschein",
+          "en": "meal voucher / discount voucher"
+        },
+        {
+          "zh": "員工餐廳 = die Kantine",
+          "en": "canteen / cafeteria"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0133",
+      "kind": "translate",
+      "prompt": "德翻中｜T8: Verpflegung & Kantine",
+      "q": "die Essensmarke（Pl. -n）",
+      "opts": [
+        "餐券",
+        "共用廚房",
+        "取消登記"
+      ],
+      "ans": 0,
+      "why": "die Essensmarke = 餐券。常見搭配：Essensmarken käuflich erwerben（購買餐券）。",
+      "gloss": [
+        {
+          "zh": "餐券",
+          "en": "meal voucher / meal ticket",
+          "ex": "In der Personalabteilung können hierfür Essensmarken käuflich erworben werden.",
+          "exZh": "餐券可在人事部門購買。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "共用廚房 = die Gemeinschaftsküche",
+          "en": "shared kitchen"
+        },
+        {
+          "zh": "取消登記 = die Abmeldung",
+          "en": "cancellation / deregistration"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0134",
+      "kind": "translate",
+      "prompt": "德翻中｜T8: Verpflegung & Kantine",
+      "q": "der Pausenraum（Pl. Pausenräume）",
+      "opts": [
+        "休息室",
+        "餐飲供應",
+        "沙拉自助吧"
+      ],
+      "ans": 0,
+      "why": "der Pausenraum = 休息室。常見搭配：im Pausenraum essen（在休息室用餐）。",
+      "gloss": [
+        {
+          "zh": "休息室",
+          "en": "break room",
+          "ex": "In jedem Stockwerk befindet sich außerdem ein Pausenraum mit einer Kaffeemaschine, einer Mikrowelle und einem Kühlschrank.",
+          "exZh": "此外每層樓都有一個配備咖啡機、微波爐和冰箱的休息室。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "餐飲供應 = die Verpflegung",
+          "en": "catering / food provision"
+        },
+        {
+          "zh": "沙拉自助吧 = das Salatbuffet",
+          "en": "salad bar / salad buffet"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0135",
+      "kind": "translate",
+      "prompt": "德翻中｜T8: Verpflegung & Kantine",
+      "q": "kostenfrei",
+      "opts": [
+        "免費",
+        "員工餐廳",
+        "沙拉自助吧"
+      ],
+      "ans": 0,
+      "why": "kostenfrei = 免費。常見搭配：kostenfrei zur Verfügung stellen（免費提供）。",
+      "gloss": [
+        {
+          "zh": "免費",
+          "en": "free of charge",
+          "ex": "Kaffee, Milch und Mineralwasser werden von der Firma kostenfrei zur Verfügung gestellt.",
+          "exZh": "咖啡、牛奶和礦泉水由公司免費提供。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "員工餐廳 = die Kantine",
+          "en": "canteen / cafeteria"
+        },
+        {
+          "zh": "沙拉自助吧 = das Salatbuffet",
+          "en": "salad bar / salad buffet"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0136",
+      "kind": "translate",
+      "prompt": "德翻中｜T8: Verpflegung & Kantine",
+      "q": "der Essensgutschein（Pl. -e）",
+      "opts": [
+        "餐飲折扣券",
+        "共用廚房",
+        "休息室"
+      ],
+      "ans": 0,
+      "why": "der Essensgutschein = 餐飲折扣券。常見搭配：Essensgutscheine anfordern（申請餐飲折扣券）。",
+      "gloss": [
+        {
+          "zh": "餐飲折扣券",
+          "en": "meal voucher / discount voucher",
+          "ex": "Sie können die Essensgutscheine über unser Internetportal anfordern.",
+          "exZh": "您可以通過我們的網路入口申請餐飲折扣券。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "共用廚房 = die Gemeinschaftsküche",
+          "en": "shared kitchen"
+        },
+        {
+          "zh": "休息室 = der Pausenraum",
+          "en": "break room"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0137",
+      "kind": "translate",
+      "prompt": "德翻中｜T8: Verpflegung & Kantine",
+      "q": "einlösen",
+      "opts": [
+        "兌換",
+        "員工餐廳",
+        "休息室"
+      ],
+      "ans": 0,
+      "why": "einlösen = 兌換。常見搭配：Gutscheine einlösen（兌換折扣券）。",
+      "gloss": [
+        {
+          "zh": "兌換",
+          "en": "to redeem",
+          "ex": "Die Gutscheine sind uneingeschränkt in unserer Cafeteria sowie im Restaurant Krönchen einlösbar.",
+          "exZh": "折扣券可在我們的咖啡廳及Krönchen餐廳無限制使用。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "員工餐廳 = die Kantine",
+          "en": "canteen / cafeteria"
+        },
+        {
+          "zh": "休息室 = der Pausenraum",
+          "en": "break room"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0138",
+      "kind": "translate",
+      "prompt": "德翻中｜T8: Verpflegung & Kantine",
+      "q": "verfallen",
+      "opts": [
+        "過期、失效",
+        "取消登記",
+        "餐飲供應"
+      ],
+      "ans": 0,
+      "why": "verfallen = 過期、失效。常見搭配：Gutscheine verfallen nicht（折扣券不會過期）。",
+      "gloss": [
+        {
+          "zh": "過期、失效",
+          "en": "to expire / lapse",
+          "ex": "Gutscheine, die Sie nicht einlösen, sind auch in den nächsten Monaten noch gültig.",
+          "exZh": "未使用的折扣券在之後幾個月仍然有效。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "取消登記 = die Abmeldung",
+          "en": "cancellation / deregistration"
+        },
+        {
+          "zh": "餐飲供應 = die Verpflegung",
+          "en": "catering / food provision"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0139",
+      "kind": "translate",
+      "prompt": "德翻中｜T8: Verpflegung & Kantine",
+      "q": "die Abmeldung（Pl. -en）",
+      "opts": [
+        "取消登記",
+        "員工餐廳",
+        "餐飲供應"
+      ],
+      "ans": 0,
+      "why": "die Abmeldung = 取消登記。常見搭配：kurzfristige Abmeldung（臨時取消）。",
+      "gloss": [
+        {
+          "zh": "取消登記",
+          "en": "cancellation / deregistration",
+          "ex": "Eine kurzfristige Abmeldung ist bis 10:30 Uhr am Vortag möglich.",
+          "exZh": "臨時取消可在前一天上午10:30前辦理。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "員工餐廳 = die Kantine",
+          "en": "canteen / cafeteria"
+        },
+        {
+          "zh": "餐飲供應 = die Verpflegung",
+          "en": "catering / food provision"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0140",
+      "kind": "translate",
+      "prompt": "德翻中｜T8: Verpflegung & Kantine",
+      "q": "die Gemeinschaftsküche（Pl. -n）",
+      "opts": [
+        "共用廚房",
+        "過期、失效",
+        "提供"
+      ],
+      "ans": 0,
+      "why": "die Gemeinschaftsküche = 共用廚房。常見搭配：in der Gemeinschaftsküche kochen（在共用廚房烹飪）。",
+      "gloss": [
+        {
+          "zh": "共用廚房",
+          "en": "shared kitchen",
+          "ex": "In unserem Betrieb haben wir zwei kleine Gemeinschaftsküchen, die alle Mitarbeitenden nutzen können.",
+          "exZh": "我們公司有兩個所有員工都可以使用的小型共用廚房。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "過期、失效 = verfallen",
+          "en": "to expire / lapse"
+        },
+        {
+          "zh": "提供 = anbieten",
+          "en": "to offer / provide"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0141",
+      "kind": "translate",
+      "prompt": "德翻中｜T8: Verpflegung & Kantine",
+      "q": "der Küchendienst",
+      "opts": [
+        "廚房值勤",
+        "兌換",
+        "員工餐廳"
+      ],
+      "ans": 0,
+      "why": "der Küchendienst = 廚房值勤。常見搭配：Küchendienst haben（值廚房班）。",
+      "gloss": [
+        {
+          "zh": "廚房值勤",
+          "en": "kitchen duty",
+          "ex": "Der Küchendienst erfolgt nach einem festen System in alphabetischer Reihenfolge.",
+          "exZh": "廚房值勤按照固定制度以姓氏字母順序進行。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "兌換 = einlösen",
+          "en": "to redeem"
+        },
+        {
+          "zh": "員工餐廳 = die Kantine",
+          "en": "canteen / cafeteria"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0142",
+      "kind": "translate",
+      "prompt": "德翻中｜T8: Verpflegung & Kantine",
+      "q": "ausgetauscht werden",
+      "opts": [
+        "被更換",
+        "休息室",
+        "取消登記"
+      ],
+      "ans": 0,
+      "why": "ausgetauscht werden = 被更換。常見搭配：regelmäßig ausgetauscht werden（定期更換）。",
+      "gloss": [
+        {
+          "zh": "被更換",
+          "en": "to be exchanged / replaced",
+          "ex": "Die Tanks werden täglich einmal am Abend von Herrn Nguyen vom externen Facilitymanagement ausgetauscht.",
+          "exZh": "水箱每天晚上由外部設施管理的Nguyen先生更換一次。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "休息室 = der Pausenraum",
+          "en": "break room"
+        },
+        {
+          "zh": "取消登記 = die Abmeldung",
+          "en": "cancellation / deregistration"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0143",
+      "kind": "translate",
+      "prompt": "德翻中｜T9: Krankmeldung & Urlaubsvertretung",
+      "q": "die Krankmeldung（Pl. -en）",
+      "opts": [
+        "病假通知",
+        "立即、毫不拖延地",
+        "重返工作"
+      ],
+      "ans": 0,
+      "why": "die Krankmeldung = 病假通知。常見搭配：eine Krankmeldung einreichen（提交病假通知）。",
+      "gloss": [
+        {
+          "zh": "病假通知",
+          "en": "sick notice / sick leave notification",
+          "ex": "Wenn Sie aus Krankheitsgründen nicht in der Lage sind, zur Arbeit zu kommen, ist dies dem Arbeitgeber unverzüglich mitzuteilen.",
+          "exZh": "若您因病無法上班，必須立即通知雇主。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "立即、毫不拖延地 = unverzüglich",
+          "en": "immediately / without delay"
+        },
+        {
+          "zh": "重返工作 = der Wiedereinstieg",
+          "en": "return to work"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0144",
+      "kind": "translate",
+      "prompt": "德翻中｜T9: Krankmeldung & Urlaubsvertretung",
+      "q": "unverzüglich",
+      "opts": [
+        "立即、毫不拖延地",
+        "考慮、顧及",
+        "自動回覆通知"
+      ],
+      "ans": 0,
+      "why": "unverzüglich = 立即、毫不拖延地。常見搭配：unverzüglich mitteilen（立即告知）。",
+      "gloss": [
+        {
+          "zh": "立即、毫不拖延地",
+          "en": "immediately / without delay",
+          "ex": "Die Krankmeldung ist dem Arbeitgeber unverzüglich mitzuteilen.",
+          "exZh": "病假通知必須立即告知雇主。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "考慮、顧及 = berücksichtigen",
+          "en": "to take into account / consider"
+        },
+        {
+          "zh": "自動回覆通知 = die Abwesenheitsnotiz",
+          "en": "out-of-office reply / absence note"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0145",
+      "kind": "translate",
+      "prompt": "德翻中｜T9: Krankmeldung & Urlaubsvertretung",
+      "q": "die Arbeitsunfähigkeitsbescheinigung（Pl. -en）",
+      "opts": [
+        "病假證明（AU）",
+        "轉發、轉寄",
+        "考慮、顧及"
+      ],
+      "ans": 0,
+      "why": "die Arbeitsunfähigkeitsbescheinigung = 病假證明（AU）。常見搭配：eine AU vorlegen（出示病假證明）。",
+      "gloss": [
+        {
+          "zh": "病假證明（AU）",
+          "en": "medical certificate (sick note)",
+          "ex": "Dauert die Arbeitsunfähigkeit länger als drei Tage, ist eine Arbeitsunfähigkeitsbescheinigung (AU) vom Arzt vorzulegen.",
+          "exZh": "若無法工作超過三天，必須出示醫生開具的病假證明。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "轉發、轉寄 = weiterleiten",
+          "en": "to forward / redirect"
+        },
+        {
+          "zh": "考慮、顧及 = berücksichtigen",
+          "en": "to take into account / consider"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0146",
+      "kind": "translate",
+      "prompt": "德翻中｜T9: Krankmeldung & Urlaubsvertretung",
+      "q": "die Arbeitsunfähigkeit",
+      "opts": [
+        "無法工作、病假狀態",
+        "自動回覆通知",
+        "記入帳戶、歸還"
+      ],
+      "ans": 0,
+      "why": "die Arbeitsunfähigkeit = 無法工作、病假狀態。常見搭配：Arbeitsunfähigkeit melden（申報無法工作）。",
+      "gloss": [
+        {
+          "zh": "無法工作、病假狀態",
+          "en": "incapacity for work",
+          "ex": "Dauert die Arbeitsunfähigkeit länger als drei Tage, muss eine AU vom Arzt vorzulegen.",
+          "exZh": "若無法工作超過三天，必須出示醫生的病假證明。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "自動回覆通知 = die Abwesenheitsnotiz",
+          "en": "out-of-office reply / absence note"
+        },
+        {
+          "zh": "記入帳戶、歸還 = gutschreiben",
+          "en": "to credit / give back"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0147",
+      "kind": "translate",
+      "prompt": "德翻中｜T9: Krankmeldung & Urlaubsvertretung",
+      "q": "berücksichtigen",
+      "opts": [
+        "考慮、顧及",
+        "證明文件",
+        "自動回覆通知"
+      ],
+      "ans": 0,
+      "why": "berücksichtigen = 考慮、顧及。常見搭配：Kalendertage berücksichtigen（考慮日曆天數）。",
+      "gloss": [
+        {
+          "zh": "考慮、顧及",
+          "en": "to take into account / consider",
+          "ex": "Hierbei sind die Kalendertage, nicht die Arbeitstage zu berücksichtigen.",
+          "exZh": "此處計算的是日曆天數，而非工作天數。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "證明文件 = der Nachweis",
+          "en": "proof / documentation"
+        },
+        {
+          "zh": "自動回覆通知 = die Abwesenheitsnotiz",
+          "en": "out-of-office reply / absence note"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0148",
+      "kind": "translate",
+      "prompt": "德翻中｜T9: Krankmeldung & Urlaubsvertretung",
+      "q": "gutschreiben",
+      "opts": [
+        "記入帳戶、歸還",
+        "證明文件",
+        "工作交接"
+      ],
+      "ans": 0,
+      "why": "gutschreiben = 記入帳戶、歸還。常見搭配：Urlaubstage gutschreiben（將假期天數記回帳戶）。",
+      "gloss": [
+        {
+          "zh": "記入帳戶、歸還",
+          "en": "to credit / give back",
+          "ex": "Der Urlaub in den Tagen der Krankheit gilt dann als nicht angetreten und Sie bekommen diese Urlaubstage gutgeschrieben.",
+          "exZh": "生病期間的假期視為未使用，這些假期天數將歸還給您。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "證明文件 = der Nachweis",
+          "en": "proof / documentation"
+        },
+        {
+          "zh": "工作交接 = die Übergabe",
+          "en": "handover / transfer of duties"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0149",
+      "kind": "translate",
+      "prompt": "德翻中｜T9: Krankmeldung & Urlaubsvertretung",
+      "q": "der Nachweis（Pl. -e）",
+      "opts": [
+        "證明文件",
+        "立即、毫不拖延地",
+        "重返工作"
+      ],
+      "ans": 0,
+      "why": "der Nachweis = 證明文件。常見搭配：einen Nachweis vorlegen（出示證明文件）。",
+      "gloss": [
+        {
+          "zh": "證明文件",
+          "en": "proof / documentation",
+          "ex": "In diesem Fall ist ein Nachweis vom Kinderarzt notwendig, in dem festgestellt wird, dass Ihr Kind Pflegebedarf hat.",
+          "exZh": "在這種情況下，需要兒科醫生開具的證明，說明您的孩子需要護理。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "立即、毫不拖延地 = unverzüglich",
+          "en": "immediately / without delay"
+        },
+        {
+          "zh": "重返工作 = der Wiedereinstieg",
+          "en": "return to work"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0150",
+      "kind": "translate",
+      "prompt": "德翻中｜T9: Krankmeldung & Urlaubsvertretung",
+      "q": "die Urlaubsvertretung（Pl. -en）",
+      "opts": [
+        "假期代理",
+        "轉發、轉寄",
+        "重返工作"
+      ],
+      "ans": 0,
+      "why": "die Urlaubsvertretung = 假期代理。常見搭配：eine Urlaubsvertretung bestimmen（確定假期代理人）。",
+      "gloss": [
+        {
+          "zh": "假期代理",
+          "en": "holiday cover / substitute during leave",
+          "ex": "Um sicherzustellen, dass der Arbeitsalltag auch während Ihrer Abwesenheit störungsfrei funktioniert, wird zusammen mit der Teamleitung eine Vertretung bestimmt.",
+          "exZh": "為確保您不在期間工作正常進行，將與團隊主管共同確定一位代理人。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "轉發、轉寄 = weiterleiten",
+          "en": "to forward / redirect"
+        },
+        {
+          "zh": "重返工作 = der Wiedereinstieg",
+          "en": "return to work"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0151",
+      "kind": "translate",
+      "prompt": "德翻中｜T9: Krankmeldung & Urlaubsvertretung",
+      "q": "die Übergabe",
+      "opts": [
+        "工作交接",
+        "自動回覆通知",
+        "轉發、轉寄"
+      ],
+      "ans": 0,
+      "why": "die Übergabe = 工作交接。常見搭配：eine Übergabe machen（進行工作交接）。",
+      "gloss": [
+        {
+          "zh": "工作交接",
+          "en": "handover / transfer of duties",
+          "ex": "Einige Tage vor Ihrem Urlaubsbeginn findet eine Übergabe statt, bei der Sie in einem persönlichen Gespräch die Aufgaben durchgehen.",
+          "exZh": "假期開始前幾天進行工作交接，您將與代理人當面逐一交接工作任務。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "自動回覆通知 = die Abwesenheitsnotiz",
+          "en": "out-of-office reply / absence note"
+        },
+        {
+          "zh": "轉發、轉寄 = weiterleiten",
+          "en": "to forward / redirect"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0152",
+      "kind": "translate",
+      "prompt": "德翻中｜T9: Krankmeldung & Urlaubsvertretung",
+      "q": "das Übergabeprotokoll（Pl. -e）",
+      "opts": [
+        "交接記錄",
+        "考慮、顧及",
+        "立即、毫不拖延地"
+      ],
+      "ans": 0,
+      "why": "das Übergabeprotokoll = 交接記錄。常見搭配：ein Übergabeprotokoll erstellen（建立交接記錄）。",
+      "gloss": [
+        {
+          "zh": "交接記錄",
+          "en": "handover log / minutes of handover",
+          "ex": "Wir empfehlen, zusätzlich ein Übergabeprotokoll zu erstellen, in dem Sie alle wichtigen Informationen schriftlich festhalten.",
+          "exZh": "我們建議另外製作交接記錄，將所有重要信息以書面形式記錄下來。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "考慮、顧及 = berücksichtigen",
+          "en": "to take into account / consider"
+        },
+        {
+          "zh": "立即、毫不拖延地 = unverzüglich",
+          "en": "immediately / without delay"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0153",
+      "kind": "translate",
+      "prompt": "德翻中｜T9: Krankmeldung & Urlaubsvertretung",
+      "q": "die Abwesenheitsnotiz（Pl. -en）",
+      "opts": [
+        "自動回覆通知",
+        "無法工作、病假狀態",
+        "病假證明（AU）"
+      ],
+      "ans": 0,
+      "why": "die Abwesenheitsnotiz = 自動回覆通知。常見搭配：die Abwesenheitsnotiz aktivieren（啟動自動回覆通知）。",
+      "gloss": [
+        {
+          "zh": "自動回覆通知",
+          "en": "out-of-office reply / absence note",
+          "ex": "Denken Sie daran, die Abwesenheitsnotiz rechtzeitig zu aktivieren.",
+          "exZh": "請記得及時啟動自動回覆通知。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "無法工作、病假狀態 = die Arbeitsunfähigkeit",
+          "en": "incapacity for work"
+        },
+        {
+          "zh": "病假證明（AU） = die Arbeitsunfähigkeitsbescheinigung",
+          "en": "medical certificate (sick note)"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0154",
+      "kind": "translate",
+      "prompt": "德翻中｜T9: Krankmeldung & Urlaubsvertretung",
+      "q": "weiterleiten",
+      "opts": [
+        "轉發、轉寄",
+        "重返工作",
+        "記入帳戶、歸還"
+      ],
+      "ans": 0,
+      "why": "weiterleiten = 轉發、轉寄。常見搭配：E-Mails weiterleiten（轉發電子郵件）。",
+      "gloss": [
+        {
+          "zh": "轉發、轉寄",
+          "en": "to forward / redirect",
+          "ex": "E-Mails bei Abwesenheit werden grundsätzlich weitergeleitet.",
+          "exZh": "缺席期間的電子郵件原則上將被轉發。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "重返工作 = der Wiedereinstieg",
+          "en": "return to work"
+        },
+        {
+          "zh": "記入帳戶、歸還 = gutschreiben",
+          "en": "to credit / give back"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0155",
+      "kind": "translate",
+      "prompt": "德翻中｜T9: Krankmeldung & Urlaubsvertretung",
+      "q": "der Wiedereinstieg",
+      "opts": [
+        "重返工作",
+        "記入帳戶、歸還",
+        "交接記錄"
+      ],
+      "ans": 0,
+      "why": "der Wiedereinstieg = 重返工作。常見搭配：den Wiedereinstieg erleichtern（使重返工作更順利）。",
+      "gloss": [
+        {
+          "zh": "重返工作",
+          "en": "return to work",
+          "ex": "Damit der Wiedereinstieg nach dem Urlaub gut gelingt, vereinbaren Sie für den ersten Arbeitstag bitte einen Termin mit Ihrer Vertretung.",
+          "exZh": "為使假期後重返工作順利，請在第一個工作日與您的代理人約好時間。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "記入帳戶、歸還 = gutschreiben",
+          "en": "to credit / give back"
+        },
+        {
+          "zh": "交接記錄 = das Übergabeprotokoll",
+          "en": "handover log / minutes of handover"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0156",
+      "kind": "translate",
+      "prompt": "德翻中｜T10: Büro & Arbeitsplatz",
+      "q": "das Homeoffice",
+      "opts": [
+        "居家辦公",
+        "活動櫃",
+        "權利、應享權益"
+      ],
+      "ans": 0,
+      "why": "das Homeoffice = 居家辦公。常見搭配：Homeoffice-Tage haben（有居家辦公日）。",
+      "gloss": [
+        {
+          "zh": "居家辦公",
+          "en": "home office / working from home",
+          "ex": "Wie Sie wissen, haben Sie Anspruch auf drei Tage Homeoffice pro Woche.",
+          "exZh": "如您所知，您每週有權享有三天居家辦公。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "活動櫃 = der Rollcontainer",
+          "en": "mobile pedestal / rolling cabinet"
+        },
+        {
+          "zh": "權利、應享權益 = der Anspruch",
+          "en": "entitlement / claim / right"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0157",
+      "kind": "translate",
+      "prompt": "德翻中｜T10: Büro & Arbeitsplatz",
+      "q": "der Anspruch（Pl. Ansprüche）",
+      "opts": [
+        "權利、應享權益",
+        "活動櫃",
+        "讀卡機"
+      ],
+      "ans": 0,
+      "why": "der Anspruch = 權利、應享權益。常見搭配：Anspruch auf etw. haben（有權享有某事）。",
+      "gloss": [
+        {
+          "zh": "權利、應享權益",
+          "en": "entitlement / claim / right",
+          "ex": "Sie haben Anspruch auf drei Tage Homeoffice pro Woche.",
+          "exZh": "您每週有權享有三天居家辦公。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "活動櫃 = der Rollcontainer",
+          "en": "mobile pedestal / rolling cabinet"
+        },
+        {
+          "zh": "讀卡機 = das Lesegerät",
+          "en": "reader / scanner"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0158",
+      "kind": "translate",
+      "prompt": "德翻中｜T10: Büro & Arbeitsplatz",
+      "q": "das Desk-Sharing",
+      "opts": [
+        "共用辦公桌",
+        "電子門禁與工時記錄系統",
+        "活動櫃"
+      ],
+      "ans": 0,
+      "why": "das Desk-Sharing = 共用辦公桌。常見搭配：im Rahmen des Desk-Sharings（在共用辦公桌制度框架內）。",
+      "gloss": [
+        {
+          "zh": "共用辦公桌",
+          "en": "desk sharing",
+          "ex": "Für die Präsenztage bieten wir Ihnen im Rahmen des Desk-Sharings flexible Arbeitsplätze.",
+          "exZh": "在到辦公室上班的日子，我們在共用辦公桌制度框架內提供靈活的工作站。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "電子門禁與工時記錄系統 = das Elektronische Zugangs- und Zeiterfassungssystem",
+          "en": "electronic access and time-recording system"
+        },
+        {
+          "zh": "活動櫃 = der Rollcontainer",
+          "en": "mobile pedestal / rolling cabinet"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0159",
+      "kind": "translate",
+      "prompt": "德翻中｜T10: Büro & Arbeitsplatz",
+      "q": "frei wählbar",
+      "opts": [
+        "可自由選擇的",
+        "讀卡機",
+        "居家辦公"
+      ],
+      "ans": 0,
+      "why": "frei wählbar = 可自由選擇的。常見搭配：Schreibtische sind frei wählbar（辦公桌可自由選擇）。",
+      "gloss": [
+        {
+          "zh": "可自由選擇的",
+          "en": "freely selectable / free choice",
+          "ex": "Die Schreibtische sind frei wählbar – nach dem Prinzip \"Wer zuerst kommt, mahlt zuerst\".",
+          "exZh": "辦公桌可自由選擇——按照先到先得的原則。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "讀卡機 = das Lesegerät",
+          "en": "reader / scanner"
+        },
+        {
+          "zh": "居家辦公 = das Homeoffice",
+          "en": "home office / working from home"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0160",
+      "kind": "translate",
+      "prompt": "德翻中｜T10: Büro & Arbeitsplatz",
+      "q": "der Rollcontainer（Pl. -）",
+      "opts": [
+        "活動櫃",
+        "讀卡機",
+        "大辦公室（開放式）"
+      ],
+      "ans": 0,
+      "why": "der Rollcontainer = 活動櫃。常見搭配：einen Rollcontainer erhalten（獲得一個活動櫃）。",
+      "gloss": [
+        {
+          "zh": "活動櫃",
+          "en": "mobile pedestal / rolling cabinet",
+          "ex": "Für Ihre Unterlagen und Ihre persönlichen Gegenstände erhalten Sie einen Rollcontainer zur alleinigen Nutzung.",
+          "exZh": "您將獲得一個專屬的活動櫃，用於存放文件和個人物品。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "讀卡機 = das Lesegerät",
+          "en": "reader / scanner"
+        },
+        {
+          "zh": "大辦公室（開放式） = der",
+          "en": "open-plan office"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0161",
+      "kind": "translate",
+      "prompt": "德翻中｜T10: Büro & Arbeitsplatz",
+      "q": "der",
+      "opts": [
+        "大辦公室（開放式）",
+        "可自由選擇的",
+        "讀卡機"
+      ],
+      "ans": 0,
+      "why": "der = 大辦公室（開放式）。常見搭配：im Großraumbüro arbeiten（在開放式辦公室工作）。",
+      "gloss": [
+        {
+          "zh": "大辦公室（開放式）",
+          "en": "open-plan office",
+          "ex": "In unserem Unternehmen gibt es in der dritten Etage einen Großraum, in dem mehrere Schreibtische stehen.",
+          "exZh": "我們公司三樓有一個設有多張辦公桌的大辦公室。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "可自由選擇的 = frei wählbar",
+          "en": "freely selectable / free choice"
+        },
+        {
+          "zh": "讀卡機 = das Lesegerät",
+          "en": "reader / scanner"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0162",
+      "kind": "translate",
+      "prompt": "德翻中｜T10: Büro & Arbeitsplatz",
+      "q": "die Stellwand（Pl. Stellwände）",
+      "opts": [
+        "隔板",
+        "活動櫃",
+        "讀卡機"
+      ],
+      "ans": 0,
+      "why": "die Stellwand = 隔板。常見搭配：durch Stellwände abgetrennt sein（被隔板隔開）。",
+      "gloss": [
+        {
+          "zh": "隔板",
+          "en": "partition / divider panel",
+          "ex": "Die Schreibtische sind nach drei Seiten durch Stellwände abgetrennt, sodass man konzentriert arbeiten kann.",
+          "exZh": "辦公桌三側都有隔板隔開，讓人可以專注工作。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "活動櫃 = der Rollcontainer",
+          "en": "mobile pedestal / rolling cabinet"
+        },
+        {
+          "zh": "讀卡機 = das Lesegerät",
+          "en": "reader / scanner"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0163",
+      "kind": "translate",
+      "prompt": "德翻中｜T10: Büro & Arbeitsplatz",
+      "q": "der Besprechungsraum（Pl. Besprechungsräume）",
+      "opts": [
+        "會議室",
+        "隔板",
+        "共用辦公桌"
+      ],
+      "ans": 0,
+      "why": "der Besprechungsraum = 會議室。常見搭配：im Besprechungsraum tagen（在會議室開會）。",
+      "gloss": [
+        {
+          "zh": "會議室",
+          "en": "meeting room",
+          "ex": "Im ersten Stock stehen Ihnen mehrere Besprechungsräume und kleine Büros zur Verfügung.",
+          "exZh": "一樓有幾個會議室和小辦公室供您使用。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "隔板 = die Stellwand",
+          "en": "partition / divider panel"
+        },
+        {
+          "zh": "共用辦公桌 = das Desk-Sharing",
+          "en": "desk sharing"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0164",
+      "kind": "translate",
+      "prompt": "德翻中｜T10: Büro & Arbeitsplatz",
+      "q": "das Elektronische Zugangs- und Zeiterfassungssystem",
+      "opts": [
+        "電子門禁與工時記錄系統",
+        "大辦公室（開放式）",
+        "可自由選擇的"
+      ],
+      "ans": 0,
+      "why": "das Elektronische Zugangs- und Zeiterfassungssystem = 電子門禁與工時記錄系統。常見搭配：das Zugangs- und Zeiterfassungssystem nutzen（使用門禁與工時記錄系統）。",
+      "gloss": [
+        {
+          "zh": "電子門禁與工時記錄系統",
+          "en": "electronic access and time-recording system",
+          "ex": "Für den Zugang zum Firmengebäude und die Erfassung der Arbeitszeit wurde Ihnen eine elektronische Karte ausgehändigt.",
+          "exZh": "為了進入公司大樓和記錄工作時間，我們已向您發放了一張電子卡。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "大辦公室（開放式） = der",
+          "en": "open-plan office"
+        },
+        {
+          "zh": "可自由選擇的 = frei wählbar",
+          "en": "freely selectable / free choice"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0165",
+      "kind": "translate",
+      "prompt": "德翻中｜T10: Büro & Arbeitsplatz",
+      "q": "das Lesegerät（Pl. -e）",
+      "opts": [
+        "讀卡機",
+        "電子門禁與工時記錄系統",
+        "調整、更正"
+      ],
+      "ans": 0,
+      "why": "das Lesegerät = 讀卡機。常見搭配：die Karte ans Lesegerät halten（將卡片靠近讀卡機）。",
+      "gloss": [
+        {
+          "zh": "讀卡機",
+          "en": "reader / scanner",
+          "ex": "Beim Betreten und Verlassen des Firmengebäudes halten Sie Ihre Karte an das elektronische Lesegerät.",
+          "exZh": "進出公司大樓時，請將您的卡片靠近電子讀卡機。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "電子門禁與工時記錄系統 = das Elektronische Zugangs- und Zeiterfassungssystem",
+          "en": "electronic access and time-recording system"
+        },
+        {
+          "zh": "調整、更正 = die Anpassung",
+          "en": "adjustment / correction"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0166",
+      "kind": "translate",
+      "prompt": "德翻中｜T10: Büro & Arbeitsplatz",
+      "q": "abziehen",
+      "opts": [
+        "扣除",
+        "電子門禁與工時記錄系統",
+        "大辦公室（開放式）"
+      ],
+      "ans": 0,
+      "why": "abziehen = 扣除。常見搭配：Pausen automatisch abziehen（自動扣除休息時間）。",
+      "gloss": [
+        {
+          "zh": "扣除",
+          "en": "to deduct / withhold",
+          "ex": "Die gesetzlichen Ruhepausen werden vom Erfassungssystem automatisch abgezogen.",
+          "exZh": "法定休息時間將由記錄系統自動扣除。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "電子門禁與工時記錄系統 = das Elektronische Zugangs- und Zeiterfassungssystem",
+          "en": "electronic access and time-recording system"
+        },
+        {
+          "zh": "大辦公室（開放式） = der",
+          "en": "open-plan office"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0167",
+      "kind": "translate",
+      "prompt": "德翻中｜T10: Büro & Arbeitsplatz",
+      "q": "die Anpassung（Pl. -en）",
+      "opts": [
+        "調整、更正",
+        "扣除",
+        "可自由選擇的"
+      ],
+      "ans": 0,
+      "why": "die Anpassung = 調整、更正。常見搭配：Anpassungen der erfassten Zeit vornehmen（對記錄時間進行調整）。",
+      "gloss": [
+        {
+          "zh": "調整、更正",
+          "en": "adjustment / correction",
+          "ex": "Sind Anpassungen der erfassten Zeit erforderlich, wenden Sie sich an Herrn Sangkam.",
+          "exZh": "如需對記錄時間進行調整，請聯繫Sangkam先生。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "扣除 = abziehen",
+          "en": "to deduct / withhold"
+        },
+        {
+          "zh": "可自由選擇的 = frei wählbar",
+          "en": "freely selectable / free choice"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0168",
+      "kind": "translate",
+      "prompt": "德翻中｜T12: Freizeitangebote & Benefits",
+      "q": "das Freizeitangebot（Pl. -e）",
+      "opts": [
+        "休閒活動項目",
+        "跑步小組",
+        "計劃中的"
+      ],
+      "ans": 0,
+      "why": "das Freizeitangebot = 休閒活動項目。常見搭配：betriebliche Freizeitangebote（公司休閒活動）。",
+      "gloss": [
+        {
+          "zh": "休閒活動項目",
+          "en": "leisure activity / recreational offer",
+          "ex": "Im Unternehmen gibt es regelmäßig Aktivitäten nach der Arbeit.",
+          "exZh": "公司定期舉辦下班後的活動。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "跑步小組 = die Laufgruppe",
+          "en": "running group"
+        },
+        {
+          "zh": "計劃中的 = geplant sein",
+          "en": "to be planned / scheduled"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0169",
+      "kind": "translate",
+      "prompt": "德翻中｜T12: Freizeitangebote & Benefits",
+      "q": "ungezwungen",
+      "opts": [
+        "輕鬆的、不拘束的",
+        "參與、參加",
+        "跑步小組"
+      ],
+      "ans": 0,
+      "why": "ungezwungen = 輕鬆的、不拘束的。常見搭配：ungezwungen miteinander ins Gespräch kommen（輕鬆地相互交流）。",
+      "gloss": [
+        {
+          "zh": "輕鬆的、不拘束的",
+          "en": "informal / relaxed / casual",
+          "ex": "Jeden letzten Freitag im Monat treffen sich interessierte Mitarbeitende, um ungezwungen miteinander ins Gespräch zu kommen.",
+          "exZh": "每個月最後一個週五，有興趣的員工聚在一起輕鬆交流。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "參與、參加 = sich beteiligen an",
+          "en": "to participate in / contribute to"
+        },
+        {
+          "zh": "跑步小組 = die Laufgruppe",
+          "en": "running group"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0170",
+      "kind": "translate",
+      "prompt": "德翻中｜T12: Freizeitangebote & Benefits",
+      "q": "der Aushang（Pl. Aushänge）",
+      "opts": [
+        "公告、張貼通知",
+        "加入",
+        "登山健行小組"
+      ],
+      "ans": 0,
+      "why": "der Aushang = 公告、張貼通知。常見搭配：auf den Aushang am Schwarzen Brett achten（注意公佈欄上的公告）。",
+      "gloss": [
+        {
+          "zh": "公告、張貼通知",
+          "en": "notice / posted announcement",
+          "ex": "Achten Sie bitte auf den Aushang am Schwarzen Brett.",
+          "exZh": "請注意公佈欄上的公告。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "加入 = sich anschließen",
+          "en": "to join / attach oneself to"
+        },
+        {
+          "zh": "登山健行小組 = die Wandergruppe",
+          "en": "hiking group"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0171",
+      "kind": "translate",
+      "prompt": "德翻中｜T12: Freizeitangebote & Benefits",
+      "q": "das",
+      "opts": [
+        "公佈欄",
+        "計劃中的",
+        "跑步小組"
+      ],
+      "ans": 0,
+      "why": "das = 公佈欄。常見搭配：am Schwarzen Brett aushängen（在公佈欄張貼）。",
+      "gloss": [
+        {
+          "zh": "公佈欄",
+          "en": "notice board / bulletin board",
+          "ex": "Der Veranstaltungsort wechselt, achten Sie bitte auf den Aushang am Schwarzen Brett.",
+          "exZh": "活動地點有所變化，請注意公佈欄上的公告。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "計劃中的 = geplant sein",
+          "en": "to be planned / scheduled"
+        },
+        {
+          "zh": "跑步小組 = die Laufgruppe",
+          "en": "running group"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0172",
+      "kind": "translate",
+      "prompt": "德翻中｜T12: Freizeitangebote & Benefits",
+      "q": "die Laufgruppe（Pl. -n）",
+      "opts": [
+        "跑步小組",
+        "休閒活動項目",
+        "計劃中的"
+      ],
+      "ans": 0,
+      "why": "die Laufgruppe = 跑步小組。常見搭配：sich der Laufgruppe anschließen（加入跑步小組）。",
+      "gloss": [
+        {
+          "zh": "跑步小組",
+          "en": "running group",
+          "ex": "Dort trifft sich jeden Donnerstag um 17 Uhr eine betriebsinterne Laufgruppe, der Sie sich anschließen können.",
+          "exZh": "那裡每週四下午5點有一個公司內部跑步小組，您可以加入。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "休閒活動項目 = das Freizeitangebot",
+          "en": "leisure activity / recreational offer"
+        },
+        {
+          "zh": "計劃中的 = geplant sein",
+          "en": "to be planned / scheduled"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0173",
+      "kind": "translate",
+      "prompt": "德翻中｜T12: Freizeitangebote & Benefits",
+      "q": "sich anschließen",
+      "opts": [
+        "加入",
+        "跑步小組",
+        "公佈欄"
+      ],
+      "ans": 0,
+      "why": "sich anschließen = 加入。常見搭配：sich der Laufgruppe anschließen（加入跑步小組）。",
+      "gloss": [
+        {
+          "zh": "加入",
+          "en": "to join / attach oneself to",
+          "ex": "Besonders neu zugezogene Mitarbeitende finden hier schnell Anschluss und lernen die Umgebung kennen.",
+          "exZh": "特別是新搬來的員工能在這裡迅速融入並了解周邊環境。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "跑步小組 = die Laufgruppe",
+          "en": "running group"
+        },
+        {
+          "zh": "公佈欄 = das",
+          "en": "notice board / bulletin board"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0174",
+      "kind": "translate",
+      "prompt": "德翻中｜T12: Freizeitangebote & Benefits",
+      "q": "die Wandergruppe（Pl. -n）",
+      "opts": [
+        "登山健行小組",
+        "加入",
+        "輕鬆的、不拘束的"
+      ],
+      "ans": 0,
+      "why": "die Wandergruppe = 登山健行小組。常見搭配：der Wandergruppe angehören（屬於登山健行小組）。",
+      "gloss": [
+        {
+          "zh": "登山健行小組",
+          "en": "hiking group",
+          "ex": "Wer das attraktive Umland kennenlernen will, kann sich unserer seit fünf Jahren aktiven Wandergruppe anschließen.",
+          "exZh": "想了解美麗周邊的人可以加入我們已活躍五年的登山健行小組。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "加入 = sich anschließen",
+          "en": "to join / attach oneself to"
+        },
+        {
+          "zh": "輕鬆的、不拘束的 = ungezwungen",
+          "en": "informal / relaxed / casual"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0175",
+      "kind": "translate",
+      "prompt": "德翻中｜T12: Freizeitangebote & Benefits",
+      "q": "sich beteiligen an",
+      "opts": [
+        "參與、參加",
+        "登山健行小組",
+        "公佈欄"
+      ],
+      "ans": 0,
+      "why": "sich beteiligen an = 參與、參加。常見搭配：sich an den Kosten beteiligen（分擔費用）。",
+      "gloss": [
+        {
+          "zh": "參與、參加",
+          "en": "to participate in / contribute to",
+          "ex": "Das Unternehmen beteiligt sich an den Kosten für das Fitnesscenter.",
+          "exZh": "公司將分擔健身中心的費用。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "登山健行小組 = die Wandergruppe",
+          "en": "hiking group"
+        },
+        {
+          "zh": "公佈欄 = das",
+          "en": "notice board / bulletin board"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0176",
+      "kind": "translate",
+      "prompt": "德翻中｜T12: Freizeitangebote & Benefits",
+      "q": "verlosen",
+      "opts": [
+        "抽獎贈送",
+        "加入",
+        "計劃中的"
+      ],
+      "ans": 0,
+      "why": "verlosen = 抽獎贈送。常見搭配：Eintrittskarten verlosen（抽獎發放門票）。",
+      "gloss": [
+        {
+          "zh": "抽獎贈送",
+          "en": "to raffle off / give away by lottery",
+          "ex": "Kulturell Interessierte sollten auf die Informationen unserer PR-Abteilung achten, über die regelmäßig Eintrittskarten für Oper, Theater und Fußballspiele verlost werden.",
+          "exZh": "對文化感興趣的人應關注我們公關部門的信息，定期抽獎發放歌劇、劇場和足球比賽的門票。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "加入 = sich anschließen",
+          "en": "to join / attach oneself to"
+        },
+        {
+          "zh": "計劃中的 = geplant sein",
+          "en": "to be planned / scheduled"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "le-einw-0177",
+      "kind": "translate",
+      "prompt": "德翻中｜T12: Freizeitangebote & Benefits",
+      "q": "geplant sein",
+      "opts": [
+        "計劃中的",
+        "輕鬆的、不拘束的",
+        "公佈欄"
+      ],
+      "ans": 0,
+      "why": "geplant sein = 計劃中的。常見搭配：Sprachkurse sind geplant（語言課程在計劃中）。",
+      "gloss": [
+        {
+          "zh": "計劃中的",
+          "en": "to be planned / scheduled",
+          "ex": "Geplant sind für das nächste Jahr mehrere Inhouse-Sprachkurse.",
+          "exZh": "明年計劃開設幾門內部語言課程。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "輕鬆的、不拘束的 = ungezwungen",
+          "en": "informal / relaxed / casual"
+        },
+        {
+          "zh": "公佈欄 = das",
+          "en": "notice board / bulletin board"
+        }
+      ],
+      "added": "2026-11-14"
+    }
+  ]
+}

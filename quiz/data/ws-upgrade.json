@@ -1,0 +1,1732 @@
+{
+  "topic": "ws-upgrade",
+  "schema": 1,
+  "questions": [
+    {
+      "id": "ws-upgrade-0001",
+      "kind": "vocab",
+      "q": "Der Kunde ist leider nicht zum Termin ___.",
+      "opts": [
+        "erschienen",
+        "erworben",
+        "begegnet"
+      ],
+      "ans": 0,
+      "why": "erscheinen = 出現、到場，完成式用 sein：ist erschienen。erwerben 是購得，begegnet 的語意是「遇見」，且要接 Dativ。職場例句：Die Kollegin ist pünktlich zum Meeting erschienen.",
+      "gloss": [
+        {
+          "zh": "erscheinen 的 Partizip II（出現、到場；完成式用 sein）",
+          "ex": "Der Kunde ist leider nicht zum Termin erschienen.",
+          "en": "appeared, showed up",
+          "exZh": "客戶很遺憾沒有出席約定的時間。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "erwerben 的 Partizip II（購得、取得）",
+          "ex": "Das Unternehmen hat neue Maschinen erworben.",
+          "en": "acquired",
+          "exZh": "公司購入了新機器。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "begegnen 的 Partizip II（遇見、面對；接 Dativ，完成式用 sein）",
+          "ex": "Im Beruf begegnet man häufig unerwarteten Herausforderungen.",
+          "en": "encountered",
+          "exZh": "在工作中經常會遇到意想不到的挑戰。",
+          "exSrc": "notes"
+        }
+      ],
+      "legacy": "A13",
+      "added": "2026-10-12"
+    },
+    {
+      "id": "ws-upgrade-0002",
+      "kind": "vocab",
+      "q": "Sie ist seit drei Jahren in dieser Abteilung ___.",
+      "opts": [
+        "tätig",
+        "verrichtet",
+        "konsumiert"
+      ],
+      "ans": 0,
+      "why": "tätig sein = 從事於、在職，後面常接 in／bei／als。verrichten 是「執行（工作）」，需要受詞（eine Arbeit verrichten）；konsumieren 是消費。職場例句：Er ist als Ingenieur bei einer Firma in Köln tätig.",
+      "gloss": [
+        {
+          "zh": "tätig sein 從事於、在職",
+          "ex": "Sie ist seit drei Jahren in dieser Abteilung tätig.",
+          "en": "active, employed",
+          "exZh": "她在這個部門已任職三年。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "verrichten 執行、做（工作）；需要受詞",
+          "ex": "Er verrichtet seine Arbeit stets sehr gründlich.",
+          "en": "performs (a task)",
+          "exZh": "他總是非常徹底地完成自己的工作。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "konsumieren 消費、飲用",
+          "ex": "Die Mitarbeiter konsumieren während der Pause Kaffee.",
+          "en": "consumes",
+          "exZh": "員工在休息時間喝咖啡。",
+          "exSrc": "notes"
+        }
+      ],
+      "legacy": "A14"
+    },
+    {
+      "id": "ws-upgrade-0003",
+      "kind": "vocab",
+      "q": "Bitte ___ Sie das aktuelle Formular.",
+      "opts": [
+        "verwenden",
+        "benötigen",
+        "erhalten"
+      ],
+      "ans": 0,
+      "why": "verwenden = 使用（工具、表格、方法），後面接受詞。benötigen 是「需要」，erhalten 是「收到」，語意不符。常見錯誤：把 benötigen 和 verwenden 都當成「用」。職場例句：Wir verwenden für alle Anträge dasselbe Formular.",
+      "gloss": [
+        {
+          "zh": "使用（工具、表格、方法）",
+          "ex": "Bitte verwenden Sie das aktuelle Formular.",
+          "en": "to use",
+          "exZh": "請使用最新的表格。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "需要",
+          "ex": "Für diesen Antrag benötigen wir Ihre Unterschrift.",
+          "en": "to need",
+          "exZh": "這份申請我們需要您的簽名。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "收到、獲得",
+          "ex": "Ich habe Ihre Nachricht erst gestern erhalten.",
+          "en": "to receive",
+          "exZh": "我昨天才收到您的訊息。",
+          "exSrc": "notes"
+        }
+      ],
+      "legacy": "A16"
+    },
+    {
+      "id": "ws-upgrade-0004",
+      "kind": "vocab",
+      "q": "Wir ___ eine pünktliche Lieferung.",
+      "opts": [
+        "gewährleisten",
+        "berücksichtigen",
+        "veranlassen"
+      ],
+      "ans": 0,
+      "why": "gewährleisten = 確保、保證（常用於承諾品質、期限、安全）。berücksichtigen 是「考量、顧及」，veranlassen 是「促使、安排進行」，都不表示保證。職場例句：Der Betrieb gewährleistet die Sicherheit aller Mitarbeitenden.",
+      "gloss": [
+        {
+          "zh": "確保、保證",
+          "ex": "Wir gewährleisten eine pünktliche Lieferung.",
+          "en": "to guarantee, to ensure",
+          "exZh": "我們保證準時交貨。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "考量、顧及",
+          "ex": "Bitte berücksichtigen Sie auch die Lieferzeiten.",
+          "en": "to take into account",
+          "exZh": "請也考量交貨時間。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "促使、安排進行",
+          "ex": "Wir haben sofort eine Überprüfung veranlasst.",
+          "en": "to arrange, to initiate",
+          "exZh": "我們立即安排了檢查。",
+          "exSrc": "notes"
+        }
+      ],
+      "legacy": "A17"
+    },
+    {
+      "id": "ws-upgrade-0005",
+      "kind": "vocab",
+      "q": "Wir konnten den vereinbarten Termin leider nicht ___.",
+      "opts": [
+        "einhalten",
+        "festlegen",
+        "abwarten"
+      ],
+      "ans": 0,
+      "why": "einhalten = 遵守、達成（期限、規定）；festlegen = 訂定（還沒決定的日期）；abwarten = 觀望等待。已經約定好的 Termin 才會「遵守」。職場例句：Bitte halten Sie die Frist unbedingt ein.",
+      "gloss": [
+        {
+          "zh": "遵守、達成（期限、規定）",
+          "ex": "Wir konnten den vereinbarten Termin leider nicht einhalten.",
+          "en": "to keep, to comply with",
+          "exZh": "很遺憾我們無法遵守約定的期限。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "確定、訂定（規則、日期、價格）",
+          "ex": "Wir müssen einen neuen Termin festlegen.",
+          "en": "to set, to determine",
+          "exZh": "我們必須訂一個新的日期。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "觀望、等待結果",
+          "ex": "Wir sollten die Rückmeldung des Kunden abwarten.",
+          "en": "to wait and see",
+          "exZh": "我們應該等客戶的回覆。",
+          "exSrc": "notes"
+        }
+      ],
+      "legacy": "A18"
+    },
+    {
+      "id": "ws-upgrade-0006",
+      "kind": "vocab",
+      "q": "Der Techniker hat den Fehler innerhalb einer Stunde ___.",
+      "opts": [
+        "behoben",
+        "bewältigt",
+        "erledigt"
+      ],
+      "ans": 0,
+      "why": "einen Fehler beheben = 排除故障或錯誤（beheben → behob → hat behoben）。bewältigen 用於克服挑戰或工作量，erledigen 用於完成任務，都不與 Fehler 搭配。職場例句：Die Störung wurde noch am selben Tag behoben.",
+      "gloss": [
+        {
+          "zh": "beheben 的 Partizip II（排除故障、問題）",
+          "ex": "Der Techniker hat den Fehler innerhalb einer Stunde behoben.",
+          "en": "fixed, remedied",
+          "exZh": "技術人員在一小時內排除了錯誤。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "bewältigen 的 Partizip II（克服、應付挑戰或工作量）",
+          "ex": "Sie hat den hohen Arbeitsaufwand erfolgreich bewältigt.",
+          "en": "coped with, managed",
+          "exZh": "她成功應付了龐大的工作量。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "erledigen 的 Partizip II（處理、完成任務）",
+          "ex": "Ich werde die Aufgabe noch heute erledigen.",
+          "en": "done, handled",
+          "exZh": "我今天就會把這項任務處理完。",
+          "exSrc": "notes"
+        }
+      ],
+      "legacy": "A19"
+    },
+    {
+      "id": "ws-upgrade-0007",
+      "kind": "vocab",
+      "q": "Der Termin ist ___ und kann nicht verschoben werden.",
+      "opts": [
+        "verbindlich",
+        "zügig",
+        "reibungslos"
+      ],
+      "ans": 0,
+      "why": "verbindlich = 具約束力的、確定的。zügig 是「迅速有效率」，reibungslos 是「順利」，都不能說明約定不可更改。職場例句：Bitte bestätigen Sie die Anmeldung verbindlich bis Freitag.",
+      "gloss": [
+        {
+          "zh": "具約束力的、確定的",
+          "ex": "Der Termin ist verbindlich und kann nicht verschoben werden.",
+          "en": "binding, definite",
+          "exZh": "這個日期是確定的，不能改期。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "迅速且有效率地",
+          "ex": "Der Antrag wird zügig bearbeitet.",
+          "en": "swiftly",
+          "exZh": "申請會被迅速處理。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "順利地、無摩擦地",
+          "ex": "Die Zusammenarbeit verlief reibungslos.",
+          "en": "smoothly",
+          "exZh": "合作進行得很順利。",
+          "exSrc": "notes"
+        }
+      ],
+      "legacy": "A20"
+    },
+    {
+      "id": "ws-upgrade-0008",
+      "kind": "vocab",
+      "q": "Ich kann den Standpunkt des Kunden gut ___.",
+      "opts": [
+        "nachvollziehen",
+        "vermuten",
+        "entdecken"
+      ],
+      "ans": 0,
+      "why": "nachvollziehen = 理解並能體會（立場、決定、理由），可搭配 Standpunkt、Entscheidung。vermuten 是猜測，entdecken 是發現，都不能用來「理解立場」。職場例句：Ich kann Ihre Bedenken gut nachvollziehen.",
+      "gloss": [
+        {
+          "zh": "理解、能體會（立場、決定）",
+          "ex": "Ich kann den Standpunkt des Kunden gut nachvollziehen.",
+          "en": "to understand, to comprehend",
+          "exZh": "我能很好地理解客戶的立場。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "猜測、推測",
+          "ex": "Ich vermute, dass die Lieferung sich verzögert.",
+          "en": "to assume, to suspect",
+          "exZh": "我猜測這次配送會延誤。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "發現",
+          "ex": "Wir haben einen Fehler im System entdeckt.",
+          "en": "to discover",
+          "exZh": "我們在系統中發現了一個錯誤。",
+          "exSrc": "notes"
+        }
+      ],
+      "legacy": "A21"
+    },
+    {
+      "id": "ws-upgrade-0009",
+      "kind": "vocab",
+      "q": "Der Kunde ___ die fehlerhafte Lieferung.",
+      "opts": [
+        "reklamiert",
+        "behauptet",
+        "erwidert"
+      ],
+      "ans": 0,
+      "why": "reklamieren = 針對有瑕疵的貨品或服務提出投訴（正式用語），可直接接受詞。behaupten 是「聲稱」，後面通常接 dass 或 zu + Inf.；erwidern 是「回應」。職場例句：Der Kunde reklamiert die falsche Rechnung.",
+      "gloss": [
+        {
+          "zh": "reklamieren 的第三人稱（投訴有瑕疵的貨品或服務）",
+          "ex": "Der Kunde reklamiert die fehlerhafte Lieferung.",
+          "en": "complains about, claims (a defect)",
+          "exZh": "客戶針對有缺陷的貨品提出投訴。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "behaupten 的第三人稱（聲稱、主張）",
+          "ex": "Der Kunde behauptet, das Paket nicht erhalten zu haben.",
+          "en": "claims, asserts",
+          "exZh": "客戶聲稱沒有收到包裹。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "erwidern 的第三人稱（回應、答覆）",
+          "ex": "Auf die Kritik hat er ruhig erwidert.",
+          "en": "replies",
+          "exZh": "面對批評，他冷靜地做出了回應。",
+          "exSrc": "notes"
+        }
+      ],
+      "legacy": "A22"
+    },
+    {
+      "id": "ws-upgrade-0010",
+      "kind": "vocab",
+      "q": "Die Schulung wird nächste Woche ___.",
+      "opts": [
+        "durchgeführt",
+        "aufgetreten",
+        "erwidert"
+      ],
+      "ans": 0,
+      "why": "durchführen = 執行、實施（Schulung、Projekt、Umfrage），Passiv：wird durchgeführt。auftreten 是不及物動詞（出現、發生），不能做被動；erwidern 是回應。職場例句：Die Umfrage wird im März durchgeführt.",
+      "gloss": [
+        {
+          "zh": "durchführen 的 Partizip II（執行、實施）",
+          "ex": "Wir führen die Schulung nächste Woche durch.",
+          "en": "carried out",
+          "exZh": "我們下週將進行培訓。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "auftreten 的 Partizip II（出現、發生；完成式用 sein）",
+          "ex": "Bei der Lieferung sind mehrere Probleme aufgetreten.",
+          "en": "occurred, appeared",
+          "exZh": "這次配送出現了好幾個問題。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "erwidern 的 Partizip II（回應、答覆），語意不符",
+          "note": "Schulung 搭配 durchführen",
+          "en": "(incorrect form)"
+        }
+      ],
+      "legacy": "A23"
+    },
+    {
+      "id": "ws-upgrade-0011",
+      "kind": "vocab",
+      "q": "Ich möchte Ihnen ___, dass sich der Termin ändert.",
+      "opts": [
+        "mitteilen",
+        "verfassen",
+        "entdecken"
+      ],
+      "ans": 0,
+      "why": "jdm. etwas mitteilen = 告知某人某事，後面可接 dass 子句。verfassen 是「撰寫」（文章、信件），entdecken 是「發現」。職場例句：Ich möchte Ihnen mitteilen, dass die Besprechung ausfällt.",
+      "gloss": [
+        {
+          "zh": "告知、通知",
+          "ex": "Ich möchte Ihnen mitteilen, dass der Termin sich ändert.",
+          "en": "to inform, to notify",
+          "exZh": "我想通知您，這個約定的時間有變動。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "撰寫（文章、信件）",
+          "ex": "Ich habe den Beschwerdebrief sorgfältig verfasst.",
+          "en": "to write, to compose",
+          "exZh": "我仔細地撰寫了這份投訴信。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "發現",
+          "ex": "Wir haben einen Fehler im System entdeckt.",
+          "en": "to discover",
+          "exZh": "我們在系統中發現了一個錯誤。",
+          "exSrc": "notes"
+        }
+      ],
+      "legacy": "A24"
+    },
+    {
+      "id": "ws-upgrade-0012",
+      "kind": "vocab",
+      "q": "Bei der Lieferung sind mehrere Probleme ___.",
+      "opts": [
+        "aufgetreten",
+        "erläutert",
+        "verfasst"
+      ],
+      "ans": 0,
+      "why": "auftreten = 出現、發生（問題、錯誤、症狀），完成式用 sein：sind aufgetreten。erläutern 和 verfassen 都需要受詞，不能與 sind 組成完成式。職場例句：Im Laufe des Projekts sind Schwierigkeiten aufgetreten.",
+      "gloss": [
+        {
+          "zh": "auftreten 的 Partizip II（出現、發生；完成式用 sein）",
+          "ex": "Bei der Lieferung sind mehrere Probleme aufgetreten.",
+          "en": "occurred, appeared",
+          "exZh": "這次配送出現了好幾個問題。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "erläutern 的 Partizip II（詳細說明、闡述）",
+          "ex": "Der Lehrer erläutert die Regel anhand eines Beispiels.",
+          "en": "explained in detail",
+          "exZh": "老師透過一個例子詳細說明了這個規則。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "verfassen 的 Partizip II（撰寫）",
+          "ex": "Ich habe den Beschwerdebrief sorgfältig verfasst.",
+          "en": "written",
+          "exZh": "我仔細地撰寫了這份投訴信。",
+          "exSrc": "notes"
+        }
+      ],
+      "legacy": "A25"
+    },
+    {
+      "id": "ws-upgrade-0013",
+      "kind": "vocab",
+      "q": "Ich kann diese Entscheidung nicht ___.",
+      "hint": "A2 說法：verstehen（升級成 B2 用字）",
+      "opts": [
+        "begreifen",
+        "verfassen",
+        "verzehren"
+      ],
+      "ans": 0,
+      "why": "begreifen 是 verstehen 的 B2 用字（理解、領悟）。verfassen = 撰寫（A2：schreiben），意思不同；verzehren = 食用、消耗（A2：essen），意思不同。 begreifen 偏「智力上的理解、想通」；nachvollziehen 偏「換位理解、能跟上對方的邏輯或感受」。",
+      "gloss": [
+        {
+          "zh": "begreifen（理解、領悟）；A2 說法：verstehen",
+          "en": "understand / grasp",
+          "ex": "Ich kann diese Entscheidung nicht begreifen.",
+          "exZh": "我無法理解這個決定。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "verfassen（撰寫）；A2 說法：schreiben",
+          "en": "compose",
+          "ex": "Ich habe den Beschwerdebrief sorgfältig verfasst.",
+          "exZh": "我仔細地撰寫了這份投訴信。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "verzehren（食用、消耗）；A2 說法：essen",
+          "en": "consume",
+          "ex": "Bitte verzehren Sie die Speisen innerhalb von zwei Tagen.",
+          "exZh": "請在兩天內食用完這些食物。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-upgrade-0014",
+      "kind": "vocab",
+      "q": "Wir ___, das Projekt zu verschieben.",
+      "hint": "A2 說法：denken（升級成 B2 用字）",
+      "opts": [
+        "erwägen",
+        "behaupten",
+        "veranlassen"
+      ],
+      "ans": 0,
+      "why": "erwägen 是 denken 的 B2 用字（考慮、衡量）。behaupten = 聲稱、主張（A2：sagen），意思不同；veranlassen = 促使、安排進行（A2：machen, dass），意思不同。",
+      "gloss": [
+        {
+          "zh": "erwägen（考慮、衡量）；A2 說法：denken",
+          "en": "weigh / consider",
+          "ex": "Wir erwägen, das Projekt zu verschieben.",
+          "exZh": "我們正在考慮將這個專案延後。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "behaupten（聲稱、主張）；A2 說法：sagen",
+          "en": "claim",
+          "ex": "Der Kunde behauptet, das Paket nicht erhalten zu haben.",
+          "exZh": "客戶聲稱沒有收到包裹。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "veranlassen（促使、安排進行）；A2 說法：machen, dass",
+          "en": "arrange / cause to happen",
+          "ex": "Wir haben sofort eine Überprüfung veranlasst.",
+          "exZh": "我們立刻安排進行了一次檢查。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-upgrade-0015",
+      "kind": "vocab",
+      "q": "Wir ___ hauptsächlich per E-Mail.",
+      "hint": "A2 說法：sprechen（升級成 B2 用字）",
+      "opts": [
+        "kommunizieren",
+        "verweilen",
+        "residieren"
+      ],
+      "ans": 0,
+      "why": "kommunizieren 是 sprechen 的 B2 用字（溝通）。verweilen = 停留、逗留（A2：bleiben），意思不同；residieren = 居住、駐留（A2：wohnen），意思不同。",
+      "gloss": [
+        {
+          "zh": "kommunizieren（溝通）；A2 說法：sprechen",
+          "en": "communicate",
+          "ex": "Wir kommunizieren hauptsächlich per E-Mail.",
+          "exZh": "我們主要透過電子郵件溝通。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "verweilen（停留、逗留）；A2 說法：bleiben",
+          "en": "linger / stay",
+          "ex": "Die Gäste verweilen gerne länger im Foyer.",
+          "exZh": "客人們喜歡在大廳多停留一會兒。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "residieren（居住、駐留）；A2 說法：wohnen",
+          "en": "reside",
+          "ex": "Die Firma residiert seit Jahren in München.",
+          "exZh": "這間公司多年來駐留在慕尼黑。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-upgrade-0016",
+      "kind": "vocab",
+      "q": "Wir ___ Ihnen die Unterlagen noch heute.",
+      "hint": "A2 說法：schicken（升級成 B2 用字）",
+      "opts": [
+        "übermitteln",
+        "verzehren",
+        "begleichen"
+      ],
+      "ans": 0,
+      "why": "übermitteln 是 schicken 的 B2 用字（傳達、傳送）。verzehren = 食用、消耗（A2：essen），意思不同；begleichen = 結清、償付（A2：zahlen），意思不同。",
+      "gloss": [
+        {
+          "zh": "übermitteln（傳達、傳送）；A2 說法：schicken",
+          "en": "transmit",
+          "ex": "Wir übermitteln Ihnen die Unterlagen noch heute.",
+          "exZh": "我們今天就會把文件傳送給您。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "verzehren（食用、消耗）；A2 說法：essen",
+          "en": "consume",
+          "ex": "Bitte verzehren Sie die Speisen innerhalb von zwei Tagen.",
+          "exZh": "請在兩天內食用完這些食物。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "begleichen（結清、償付）；A2 說法：zahlen",
+          "en": "settle (a bill)",
+          "ex": "Die offene Rechnung wurde bereits begleichen.",
+          "exZh": "未付的帳款已經結清了。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-upgrade-0017",
+      "kind": "vocab",
+      "q": "Dafür müssen wir eine kurze Verzögerung ___.",
+      "hint": "A2 說法：akzeptieren（升級成 B2 用字）",
+      "opts": [
+        "in Kauf nehmen",
+        "verfassen",
+        "verzehren"
+      ],
+      "ans": 0,
+      "why": "in Kauf nehmen 是 akzeptieren 的 B2 用字（接受（不利的後果））。verfassen = 撰寫（A2：schreiben），意思不同；verzehren = 食用、消耗（A2：essen），意思不同。",
+      "gloss": [
+        {
+          "zh": "in Kauf nehmen（接受（不利的後果））；A2 說法：akzeptieren",
+          "en": "accept (a drawback)",
+          "ex": "Dafür müssen wir eine kurze Verzögerung in Kauf nehmen.",
+          "exZh": "為此我們必須接受短暫的延誤。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "verfassen（撰寫）；A2 說法：schreiben",
+          "en": "compose",
+          "ex": "Ich habe den Beschwerdebrief sorgfältig verfasst.",
+          "exZh": "我仔細地撰寫了這份投訴信。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "verzehren（食用、消耗）；A2 說法：essen",
+          "en": "consume",
+          "ex": "Bitte verzehren Sie die Speisen innerhalb von zwei Tagen.",
+          "exZh": "請在兩天內食用完這些食物。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-upgrade-0018",
+      "kind": "vocab",
+      "q": "Bitte ___ Sie die Speisen innerhalb von zwei Tagen.",
+      "hint": "A2 說法：essen（升級成 B2 用字）",
+      "opts": [
+        "verzehren",
+        "begleichen",
+        "verfassen"
+      ],
+      "ans": 0,
+      "why": "verzehren 是 essen 的 B2 用字（食用、消耗）。begleichen = 結清、償付（A2：zahlen），意思不同；verfassen = 撰寫（A2：schreiben），意思不同。",
+      "gloss": [
+        {
+          "zh": "verzehren（食用、消耗）；A2 說法：essen",
+          "en": "consume",
+          "ex": "Bitte verzehren Sie die Speisen innerhalb von zwei Tagen.",
+          "exZh": "請在兩天內食用完這些食物。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "begleichen（結清、償付）；A2 說法：zahlen",
+          "en": "settle (a bill)",
+          "ex": "Die offene Rechnung wurde bereits begleichen.",
+          "exZh": "未付的帳款已經結清了。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "verfassen（撰寫）；A2 說法：schreiben",
+          "en": "compose",
+          "ex": "Ich habe den Beschwerdebrief sorgfältig verfasst.",
+          "exZh": "我仔細地撰寫了這份投訴信。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-upgrade-0019",
+      "kind": "vocab",
+      "q": "Die Gäste ___ gerne länger im Foyer.",
+      "hint": "A2 說法：bleiben（升級成 B2 用字）",
+      "opts": [
+        "verweilen",
+        "erscheinen",
+        "begleichen"
+      ],
+      "ans": 0,
+      "why": "verweilen 是 bleiben 的 B2 用字（停留、逗留）。erscheinen = 出現、到場（A2：kommen），意思不同；begleichen = 結清、償付（A2：zahlen），意思不同。",
+      "gloss": [
+        {
+          "zh": "verweilen（停留、逗留）；A2 說法：bleiben",
+          "en": "linger / stay",
+          "ex": "Die Gäste verweilen gerne länger im Foyer.",
+          "exZh": "客人們喜歡在大廳多停留一會兒。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "erscheinen（出現、到場）；A2 說法：kommen",
+          "en": "appear",
+          "ex": "Der Kunde ist leider nicht zum Termin erschienen.",
+          "exZh": "客戶很遺憾並沒有出席這次約定。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "begleichen（結清、償付）；A2 說法：zahlen",
+          "en": "settle (a bill)",
+          "ex": "Die offene Rechnung wurde bereits begleichen.",
+          "exZh": "未付的帳款已經結清了。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-upgrade-0020",
+      "kind": "vocab",
+      "q": "Wir möchten den Arbeitsablauf weiter ___.",
+      "hint": "A2 說法：verbessern（升級成 B2 用字）",
+      "opts": [
+        "optimieren",
+        "verzehren",
+        "begleichen"
+      ],
+      "ans": 0,
+      "why": "optimieren 是 verbessern 的 B2 用字（優化）。verzehren = 食用、消耗（A2：essen），意思不同；begleichen = 結清、償付（A2：zahlen），意思不同。",
+      "gloss": [
+        {
+          "zh": "optimieren（優化）；A2 說法：verbessern",
+          "en": "optimize",
+          "ex": "Wir möchten den Arbeitsablauf weiter optimieren.",
+          "exZh": "我們想要進一步優化工作流程。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "verzehren（食用、消耗）；A2 說法：essen",
+          "en": "consume",
+          "ex": "Bitte verzehren Sie die Speisen innerhalb von zwei Tagen.",
+          "exZh": "請在兩天內食用完這些食物。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "begleichen（結清、償付）；A2 說法：zahlen",
+          "en": "settle (a bill)",
+          "ex": "Die offene Rechnung wurde bereits begleichen.",
+          "exZh": "未付的帳款已經結清了。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-upgrade-0021",
+      "kind": "vocab",
+      "q": "Die Aufgabe lässt sich ___ erledigen.",
+      "hint": "A2 說法：einfach（升級成 B2 用字）",
+      "opts": [
+        "mühelos",
+        "erneut",
+        "beinahe"
+      ],
+      "ans": 0,
+      "why": "mühelos 是 einfach 的 B2 用字（輕鬆地、不費力）。erneut = 再次（A2：wieder），意思不同；beinahe = 幾乎（A2：fast），意思不同。",
+      "gloss": [
+        {
+          "zh": "mühelos（輕鬆地、不費力）；A2 說法：einfach",
+          "en": "effortless",
+          "ex": "Die Aufgabe lässt sich mühelos erledigen.",
+          "exZh": "這項任務可以輕鬆完成。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "erneut（再次）；A2 說法：wieder",
+          "en": "again",
+          "ex": "Bitte prüfen Sie die Angaben erneut.",
+          "exZh": "請再次檢查這些資料。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "beinahe（幾乎）；A2 說法：fast",
+          "en": "almost",
+          "ex": "Wir haben das Ziel beinahe erreicht.",
+          "exZh": "我們幾乎達成了目標。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-upgrade-0022",
+      "kind": "vocab",
+      "q": "Gute Kommunikation ist im Team ___.",
+      "hint": "A2 說法：wichtig（升級成 B2 用字）",
+      "opts": [
+        "unverzichtbar",
+        "winzig",
+        "lärmend"
+      ],
+      "ans": 0,
+      "why": "unverzichtbar 是 wichtig 的 B2 用字（不可或缺的）。winzig = 微小的（A2：klein），意思不同；lärmend = 吵雜的（A2：laut），意思不同。 比 wesentlich 語氣更強，強調「少了它根本行不通」，常用於強調關鍵能力或條件。",
+      "gloss": [
+        {
+          "zh": "unverzichtbar（不可或缺的）；A2 說法：wichtig",
+          "en": "indispensable",
+          "ex": "Gute Kommunikation ist im Team unverzichtbar.",
+          "exZh": "良好的溝通在團隊中是不可或缺的。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "winzig（微小的）；A2 說法：klein",
+          "en": "tiny",
+          "ex": "Es gab nur einen winzigen Unterschied zwischen den beiden Versionen.",
+          "exZh": "兩個版本之間只有一個微小的差異。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "lärmend（吵雜的）；A2 說法：laut",
+          "en": "noisy",
+          "ex": "Die lärmende Maschine wurde inzwischen ausgetauscht.",
+          "exZh": "那台吵雜的機器目前已經被換掉了。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-upgrade-0023",
+      "kind": "vocab",
+      "q": "Die Nachfrage nach diesem Produkt ist ___ gestiegen.",
+      "hint": "A2 說法：groß（升級成 B2 用字）",
+      "opts": [
+        "enorm",
+        "winzig",
+        "mangelhaft"
+      ],
+      "ans": 0,
+      "why": "enorm 是 groß 的 B2 用字（巨大的）。winzig = 微小的（A2：klein），意思不同；mangelhaft = 有缺陷的、不足的（A2：schlecht），意思不同。",
+      "gloss": [
+        {
+          "zh": "enorm（巨大的）；A2 說法：groß",
+          "en": "huge",
+          "ex": "Die Nachfrage nach diesem Produkt ist enorm gestiegen.",
+          "exZh": "這項產品的需求大幅增加了。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "winzig（微小的）；A2 說法：klein",
+          "en": "tiny",
+          "ex": "Es gab nur einen winzigen Unterschied zwischen den beiden Versionen.",
+          "exZh": "兩個版本之間只有一個微小的差異。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "mangelhaft（有缺陷的、不足的）；A2 說法：schlecht",
+          "en": "deficient",
+          "ex": "Die Qualitätskontrolle war in diesem Fall mangelhaft.",
+          "exZh": "這次的品質管控有所不足。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-upgrade-0024",
+      "kind": "vocab",
+      "q": "Das Formular muss ___ ausgefüllt werden.",
+      "hint": "A2 說法：ganz（升級成 B2 用字）",
+      "opts": [
+        "vollständig",
+        "gelegentlich",
+        "umgehend"
+      ],
+      "ans": 0,
+      "why": "vollständig 是 ganz 的 B2 用字（完整地）。gelegentlich = 偶爾（A2：manchmal），意思不同；umgehend = 立即地（正式用語）（A2：sofort），意思不同。",
+      "gloss": [
+        {
+          "zh": "vollständig（完整地）；A2 說法：ganz",
+          "en": "completely",
+          "ex": "Das Formular muss vollständig ausgefüllt werden.",
+          "exZh": "這份表格必須完整填寫。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "gelegentlich（偶爾）；A2 說法：manchmal",
+          "en": "occasionally",
+          "ex": "Gelegentlich kommt es zu kurzen Verzögerungen.",
+          "exZh": "偶爾會出現短暫的延誤。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "umgehend（立即地（正式用語））；A2 說法：sofort",
+          "en": "immediately (formal)",
+          "ex": "Wir werden uns umgehend um Ihr Anliegen kümmern.",
+          "exZh": "我們會立即處理您的事情。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-upgrade-0025",
+      "kind": "vocab",
+      "q": "Es stehen ___ Mitarbeiter zur Verfügung.",
+      "hint": "A2 說法：genügend（升級成 B2 用字）",
+      "opts": [
+        "ausreichend",
+        "erneut",
+        "bedauerlicherweise"
+      ],
+      "ans": 0,
+      "why": "ausreichend 是 genügend 的 B2 用字（足夠的）。erneut = 再次（A2：wieder），意思不同；bedauerlicherweise = 遺憾地（A2：leider），意思不同。",
+      "gloss": [
+        {
+          "zh": "ausreichend（足夠的）；A2 說法：genügend",
+          "en": "sufficient",
+          "ex": "Es stehen ausreichend Mitarbeiter zur Verfügung.",
+          "exZh": "目前有足夠的員工可以調度。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "erneut（再次）；A2 說法：wieder",
+          "en": "again",
+          "ex": "Bitte prüfen Sie die Angaben erneut.",
+          "exZh": "請再次檢查這些資料。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "bedauerlicherweise（遺憾地）；A2 說法：leider",
+          "en": "unfortunately",
+          "ex": "Bedauerlicherweise können wir den Termin nicht einhalten.",
+          "exZh": "很遺憾，我們無法遵守這個期限。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-upgrade-0026",
+      "kind": "vocab",
+      "q": "Wir haben das Ziel ___ erreicht.",
+      "hint": "A2 說法：fast（升級成 B2 用字）",
+      "opts": [
+        "beinahe",
+        "gelegentlich",
+        "selbstverständlich"
+      ],
+      "ans": 0,
+      "why": "beinahe 是 fast 的 B2 用字（幾乎）。gelegentlich = 偶爾（A2：manchmal），意思不同；selbstverständlich = 不言而喻地、自然地（A2：natürlich），意思不同。",
+      "gloss": [
+        {
+          "zh": "beinahe（幾乎）；A2 說法：fast",
+          "en": "almost",
+          "ex": "Wir haben das Ziel beinahe erreicht.",
+          "exZh": "我們幾乎達成了目標。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "gelegentlich（偶爾）；A2 說法：manchmal",
+          "en": "occasionally",
+          "ex": "Gelegentlich kommt es zu kurzen Verzögerungen.",
+          "exZh": "偶爾會出現短暫的延誤。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "selbstverständlich（不言而喻地、自然地）；A2 說法：natürlich",
+          "en": "naturally / of course",
+          "ex": "Selbstverständlich kümmern wir uns sofort um Ihr Anliegen.",
+          "exZh": "我們當然會立即處理您的事情。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-upgrade-0027",
+      "kind": "vocab",
+      "q": "Ich überprüfe die Bestellungen ___.",
+      "hint": "A2 說法：jeden Tag（升級成 B2 用字）",
+      "opts": [
+        "täglich",
+        "beinahe",
+        "vollständig"
+      ],
+      "ans": 0,
+      "why": "täglich 是 jeden Tag 的 B2 用字（每天）。beinahe = 幾乎（A2：fast），意思不同；vollständig = 完整地（A2：ganz），意思不同。",
+      "gloss": [
+        {
+          "zh": "täglich（每天）；A2 說法：jeden Tag",
+          "en": "daily",
+          "ex": "Ich überprüfe die Bestellungen täglich.",
+          "exZh": "我每天都會檢查訂單。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "beinahe（幾乎）；A2 說法：fast",
+          "en": "almost",
+          "ex": "Wir haben das Ziel beinahe erreicht.",
+          "exZh": "我們幾乎達成了目標。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "vollständig（完整地）；A2 說法：ganz",
+          "en": "completely",
+          "ex": "Das Formular muss vollständig ausgefüllt werden.",
+          "exZh": "這份表格必須完整填寫。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-upgrade-0028",
+      "kind": "vocab",
+      "q": "Die Anforderungen ändern sich ___.",
+      "hint": "A2 說法：immer（升級成 B2 用字）",
+      "opts": [
+        "ständig",
+        "mühelos",
+        "vollständig"
+      ],
+      "ans": 0,
+      "why": "ständig 是 immer 的 B2 用字（不斷地、持續地）。mühelos = 輕鬆地、不費力（A2：einfach），意思不同；vollständig = 完整地（A2：ganz），意思不同。",
+      "gloss": [
+        {
+          "zh": "ständig（不斷地、持續地）；A2 說法：immer",
+          "en": "constantly",
+          "ex": "Die Anforderungen ändern sich ständig.",
+          "exZh": "這些需求一直在不斷變化。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "mühelos（輕鬆地、不費力）；A2 說法：einfach",
+          "en": "effortless",
+          "ex": "Die Aufgabe lässt sich mühelos erledigen.",
+          "exZh": "這項任務可以輕鬆完成。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "vollständig（完整地）；A2 說法：ganz",
+          "en": "completely",
+          "ex": "Das Formular muss vollständig ausgefüllt werden.",
+          "exZh": "這份表格必須完整填寫。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-upgrade-0029",
+      "kind": "vocab",
+      "q": "Diese Frage wird ___ gestellt.",
+      "hint": "A2 說法：oft（升級成 B2 用字）",
+      "opts": [
+        "häufig",
+        "vollständig",
+        "mangelhaft"
+      ],
+      "ans": 0,
+      "why": "häufig 是 oft 的 B2 用字（經常、頻繁地）。vollständig = 完整地（A2：ganz），意思不同；mangelhaft = 有缺陷的、不足的（A2：schlecht），意思不同。",
+      "gloss": [
+        {
+          "zh": "häufig（經常、頻繁地）；A2 說法：oft",
+          "en": "frequently",
+          "ex": "Diese Frage wird häufig gestellt.",
+          "exZh": "這個問題經常被提出。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "vollständig（完整地）；A2 說法：ganz",
+          "en": "completely",
+          "ex": "Das Formular muss vollständig ausgefüllt werden.",
+          "exZh": "這份表格必須完整填寫。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "mangelhaft（有缺陷的、不足的）；A2 說法：schlecht",
+          "en": "deficient",
+          "ex": "Die Qualitätskontrolle war in diesem Fall mangelhaft.",
+          "exZh": "這次的品質管控有所不足。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-upgrade-0030",
+      "kind": "vocab",
+      "q": "Bitte prüfen Sie die Angaben ___.",
+      "hint": "A2 說法：wieder（升級成 B2 用字）",
+      "opts": [
+        "erneut",
+        "beinahe",
+        "rasch"
+      ],
+      "ans": 0,
+      "why": "erneut 是 wieder 的 B2 用字（再次）。beinahe = 幾乎（A2：fast），意思不同；rasch = 迅速地（A2：schnell），意思不同。",
+      "gloss": [
+        {
+          "zh": "erneut（再次）；A2 說法：wieder",
+          "en": "again",
+          "ex": "Bitte prüfen Sie die Angaben erneut.",
+          "exZh": "請再次檢查這些資料。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "beinahe（幾乎）；A2 說法：fast",
+          "en": "almost",
+          "ex": "Wir haben das Ziel beinahe erreicht.",
+          "exZh": "我們幾乎達成了目標。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "rasch（迅速地）；A2 說法：schnell",
+          "en": "quickly",
+          "ex": "Wir haben rasch auf die Beschwerde reagiert.",
+          "exZh": "我們對這項投訴迅速做出了反應。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-upgrade-0031",
+      "kind": "vocab",
+      "q": "Die Unterlagen sind ___ versendet worden.",
+      "hint": "A2 說法：schon（升級成 B2 用字）",
+      "opts": [
+        "bereits",
+        "ebenfalls",
+        "demnächst"
+      ],
+      "ans": 0,
+      "why": "bereits 是 schon 的 B2 用字（已經）。ebenfalls = 同樣地、也（A2：auch），意思不同；demnächst = 近期、不久（A2：bald），意思不同。",
+      "gloss": [
+        {
+          "zh": "bereits（已經）；A2 說法：schon",
+          "en": "already",
+          "ex": "Die Unterlagen sind bereits versendet worden.",
+          "exZh": "這些文件已經寄出了。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "ebenfalls（同樣地、也）；A2 說法：auch",
+          "en": "likewise",
+          "ex": "Die zweite Abteilung ist ebenfalls betroffen.",
+          "exZh": "第二個部門同樣也受到了影響。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "demnächst（近期、不久）；A2 說法：bald",
+          "en": "soon",
+          "ex": "Die neuen Richtlinien werden demnächst veröffentlicht.",
+          "exZh": "新的規範將在近期公布。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-upgrade-0032",
+      "kind": "vocab",
+      "q": "Wir haben ___ auf die Beschwerde reagiert.",
+      "hint": "A2 說法：schnell（升級成 B2 用字）",
+      "opts": [
+        "rasch",
+        "gelegentlich",
+        "erneut"
+      ],
+      "ans": 0,
+      "why": "rasch 是 schnell 的 B2 用字（迅速地）。gelegentlich = 偶爾（A2：manchmal），意思不同；erneut = 再次（A2：wieder），意思不同。",
+      "gloss": [
+        {
+          "zh": "rasch（迅速地）；A2 說法：schnell",
+          "en": "quickly",
+          "ex": "Wir haben rasch auf die Beschwerde reagiert.",
+          "exZh": "我們對這項投訴迅速做出了反應。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "gelegentlich（偶爾）；A2 說法：manchmal",
+          "en": "occasionally",
+          "ex": "Gelegentlich kommt es zu kurzen Verzögerungen.",
+          "exZh": "偶爾會出現短暫的延誤。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "erneut（再次）；A2 說法：wieder",
+          "en": "again",
+          "ex": "Bitte prüfen Sie die Angaben erneut.",
+          "exZh": "請再次檢查這些資料。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-upgrade-0033",
+      "kind": "vocab",
+      "q": "Wir werden uns ___ um Ihr Anliegen kümmern.",
+      "hint": "A2 說法：sofort（升級成 B2 用字）",
+      "opts": [
+        "umgehend",
+        "gelegentlich",
+        "ebenfalls"
+      ],
+      "ans": 0,
+      "why": "umgehend 是 sofort 的 B2 用字（立即地（正式用語））。gelegentlich = 偶爾（A2：manchmal），意思不同；ebenfalls = 同樣地、也（A2：auch），意思不同。 umgehend 是商業書信中「立刻」最常見的正式用法；auf Anhieb 則特指「第一次嘗試就成功」，意思不同，不可互換。",
+      "gloss": [
+        {
+          "zh": "umgehend（立即地（正式用語））；A2 說法：sofort",
+          "en": "immediately (formal)",
+          "ex": "Wir werden uns umgehend um Ihr Anliegen kümmern.",
+          "exZh": "我們會立即處理您的事情。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "gelegentlich（偶爾）；A2 說法：manchmal",
+          "en": "occasionally",
+          "ex": "Gelegentlich kommt es zu kurzen Verzögerungen.",
+          "exZh": "偶爾會出現短暫的延誤。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "ebenfalls（同樣地、也）；A2 說法：auch",
+          "en": "likewise",
+          "ex": "Die zweite Abteilung ist ebenfalls betroffen.",
+          "exZh": "第二個部門同樣也受到了影響。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-upgrade-0034",
+      "kind": "vocab",
+      "q": "Das Problem konnte ___ gelöst werden.",
+      "hint": "A2 說法：sofort（升級成 B2 用字）",
+      "opts": [
+        "auf Anhieb",
+        "ständig",
+        "ebenfalls"
+      ],
+      "ans": 0,
+      "why": "auf Anhieb 是 sofort 的 B2 用字（一下子就、第一次就……）。ständig = 不斷地、持續地（A2：immer），意思不同；ebenfalls = 同樣地、也（A2：auch），意思不同。",
+      "gloss": [
+        {
+          "zh": "auf Anhieb（一下子就、第一次就……）；A2 說法：sofort",
+          "en": "right away (on the first try)",
+          "ex": "Das Problem konnte auf Anhieb gelöst werden.",
+          "exZh": "這個問題一次就被解決了。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "ständig（不斷地、持續地）；A2 說法：immer",
+          "en": "constantly",
+          "ex": "Die Anforderungen ändern sich ständig.",
+          "exZh": "這些需求一直在不斷變化。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "ebenfalls（同樣地、也）；A2 說法：auch",
+          "en": "likewise",
+          "ex": "Die zweite Abteilung ist ebenfalls betroffen.",
+          "exZh": "第二個部門同樣也受到了影響。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-upgrade-0035",
+      "kind": "vocab",
+      "q": "Die neuen Richtlinien werden ___ veröffentlicht.",
+      "hint": "A2 說法：bald（升級成 B2 用字）",
+      "opts": [
+        "demnächst",
+        "mühelos",
+        "gelegentlich"
+      ],
+      "ans": 0,
+      "why": "demnächst 是 bald 的 B2 用字（近期、不久）。mühelos = 輕鬆地、不費力（A2：einfach），意思不同；gelegentlich = 偶爾（A2：manchmal），意思不同。",
+      "gloss": [
+        {
+          "zh": "demnächst（近期、不久）；A2 說法：bald",
+          "en": "soon",
+          "ex": "Die neuen Richtlinien werden demnächst veröffentlicht.",
+          "exZh": "新的規範將在近期公布。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "mühelos（輕鬆地、不費力）；A2 說法：einfach",
+          "en": "effortless",
+          "ex": "Die Aufgabe lässt sich mühelos erledigen.",
+          "exZh": "這項任務可以輕鬆完成。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "gelegentlich（偶爾）；A2 說法：manchmal",
+          "en": "occasionally",
+          "ex": "Gelegentlich kommt es zu kurzen Verzögerungen.",
+          "exZh": "偶爾會出現短暫的延誤。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-upgrade-0036",
+      "kind": "vocab",
+      "q": "Die Ware wurde ___ geliefert.",
+      "hint": "A2 說法：pünktlich（升級成 B2 用字）",
+      "opts": [
+        "rechtzeitig",
+        "mangelhaft",
+        "vollständig"
+      ],
+      "ans": 0,
+      "why": "rechtzeitig 是 pünktlich 的 B2 用字（及時、準時）。mangelhaft = 有缺陷的、不足的（A2：schlecht），意思不同；vollständig = 完整地（A2：ganz），意思不同。",
+      "gloss": [
+        {
+          "zh": "rechtzeitig（及時、準時）；A2 說法：pünktlich",
+          "en": "punctually / in time",
+          "ex": "Die Ware wurde rechtzeitig geliefert.",
+          "exZh": "貨品有及時送達。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "mangelhaft（有缺陷的、不足的）；A2 說法：schlecht",
+          "en": "deficient",
+          "ex": "Die Qualitätskontrolle war in diesem Fall mangelhaft.",
+          "exZh": "這次的品質管控有所不足。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "vollständig（完整地）；A2 說法：ganz",
+          "en": "completely",
+          "ex": "Das Formular muss vollständig ausgefüllt werden.",
+          "exZh": "這份表格必須完整填寫。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-upgrade-0037",
+      "kind": "vocab",
+      "q": "Nach der langen Schicht war ich völlig ___.",
+      "hint": "A2 說法：müde（升級成 B2 用字）",
+      "opts": [
+        "erschöpft",
+        "zuverlässig",
+        "faszinierend"
+      ],
+      "ans": 0,
+      "why": "erschöpft 是 müde 的 B2 用字（疲憊不堪）。zuverlässig = 可靠的（A2：gut），意思不同；faszinierend = 引人入勝的（A2：interessant），意思不同。",
+      "gloss": [
+        {
+          "zh": "erschöpft（疲憊不堪）；A2 說法：müde",
+          "en": "exhausted",
+          "ex": "Nach der langen Schicht war ich völlig erschöpft.",
+          "exZh": "經過長時間的班次後，我感到非常疲憊。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "zuverlässig（可靠的）；A2 說法：gut",
+          "en": "reliable",
+          "ex": "Unser Lieferant arbeitet sehr zuverlässig.",
+          "exZh": "我們的供應商工作非常可靠。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "faszinierend（引人入勝的）；A2 說法：interessant",
+          "en": "fascinating",
+          "ex": "Die Forschungsergebnisse waren wirklich faszinierend.",
+          "exZh": "這些研究結果真的非常引人入勝。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-upgrade-0038",
+      "kind": "vocab",
+      "q": "Der Kunde war mit der Lösung sehr ___.",
+      "hint": "A2 說法：glücklich（升級成 B2 用字）",
+      "opts": [
+        "zufrieden",
+        "erschöpft",
+        "einwandfrei"
+      ],
+      "ans": 0,
+      "why": "zufrieden 是 glücklich 的 B2 用字（滿意的）。erschöpft = 疲憊不堪（A2：müde），意思不同；einwandfrei = 無瑕的、完美無缺的（A2：gut），意思不同。",
+      "gloss": [
+        {
+          "zh": "zufrieden（滿意的）；A2 說法：glücklich",
+          "en": "content",
+          "ex": "Der Kunde war mit der Lösung sehr zufrieden.",
+          "exZh": "客戶對這個解決方案非常滿意。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "erschöpft（疲憊不堪）；A2 說法：müde",
+          "en": "exhausted",
+          "ex": "Nach der langen Schicht war ich völlig erschöpft.",
+          "exZh": "經過長時間的班次後，我感到非常疲憊。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "einwandfrei（無瑕的、完美無缺的）；A2 說法：gut",
+          "en": "flawless / impeccable",
+          "ex": "Die Ausführung der Arbeiten war einwandfrei.",
+          "exZh": "這些工作的執行完美無缺。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-upgrade-0039",
+      "kind": "vocab",
+      "q": "Die Forschungsergebnisse waren wirklich ___.",
+      "hint": "A2 說法：interessant（升級成 B2 用字）",
+      "opts": [
+        "faszinierend",
+        "erschöpft",
+        "geräuscharm"
+      ],
+      "ans": 0,
+      "why": "faszinierend 是 interessant 的 B2 用字（引人入勝的）。erschöpft = 疲憊不堪（A2：müde），意思不同；geräuscharm = 低噪音的（A2：leise），意思不同。",
+      "gloss": [
+        {
+          "zh": "faszinierend（引人入勝的）；A2 說法：interessant",
+          "en": "fascinating",
+          "ex": "Die Forschungsergebnisse waren wirklich faszinierend.",
+          "exZh": "這些研究結果真的非常引人入勝。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "erschöpft（疲憊不堪）；A2 說法：müde",
+          "en": "exhausted",
+          "ex": "Nach der langen Schicht war ich völlig erschöpft.",
+          "exZh": "經過長時間的班次後，我感到非常疲憊。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "geräuscharm（低噪音的）；A2 說法：leise",
+          "en": "quiet / low-noise",
+          "ex": "Die neue Anlage arbeitet deutlich geräuschärmer.",
+          "exZh": "這套新設備運作起來明顯更安靜。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-upgrade-0040",
+      "kind": "vocab",
+      "q": "Die Materialien sind ___ und qualitativ hochwertig.",
+      "hint": "A2 說法：günstig（升級成 B2 用字）",
+      "opts": [
+        "preiswert",
+        "lärmend",
+        "geräuscharm"
+      ],
+      "ans": 0,
+      "why": "preiswert 是 günstig 的 B2 用字（價格實惠的）。lärmend = 吵雜的（A2：laut），意思不同；geräuscharm = 低噪音的（A2：leise），意思不同。",
+      "gloss": [
+        {
+          "zh": "preiswert（價格實惠的）；A2 說法：günstig",
+          "en": "affordable",
+          "ex": "Die Materialien sind preiswert und qualitativ hochwertig.",
+          "exZh": "這些材料價格實惠且品質優良。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "lärmend（吵雜的）；A2 說法：laut",
+          "en": "noisy",
+          "ex": "Die lärmende Maschine wurde inzwischen ausgetauscht.",
+          "exZh": "那台吵雜的機器目前已經被換掉了。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "geräuscharm（低噪音的）；A2 說法：leise",
+          "en": "quiet / low-noise",
+          "ex": "Die neue Anlage arbeitet deutlich geräuschärmer.",
+          "exZh": "這套新設備運作起來明顯更安靜。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-upgrade-0041",
+      "kind": "vocab",
+      "q": "Die Qualitätskontrolle war in diesem Fall ___.",
+      "hint": "A2 說法：schlecht（升級成 B2 用字）",
+      "opts": [
+        "mangelhaft",
+        "faszinierend",
+        "geräuscharm"
+      ],
+      "ans": 0,
+      "why": "mangelhaft 是 schlecht 的 B2 用字（有缺陷的、不足的）。faszinierend = 引人入勝的（A2：interessant），意思不同；geräuscharm = 低噪音的（A2：leise），意思不同。",
+      "gloss": [
+        {
+          "zh": "mangelhaft（有缺陷的、不足的）；A2 說法：schlecht",
+          "en": "deficient",
+          "ex": "Die Qualitätskontrolle war in diesem Fall mangelhaft.",
+          "exZh": "這次的品質管控有所不足。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "faszinierend（引人入勝的）；A2 說法：interessant",
+          "en": "fascinating",
+          "ex": "Die Forschungsergebnisse waren wirklich faszinierend.",
+          "exZh": "這些研究結果真的非常引人入勝。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "geräuscharm（低噪音的）；A2 說法：leise",
+          "en": "quiet / low-noise",
+          "ex": "Die neue Anlage arbeitet deutlich geräuschärmer.",
+          "exZh": "這套新設備運作起來明顯更安靜。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-upgrade-0042",
+      "kind": "vocab",
+      "q": "Unser Lieferant arbeitet sehr ___.",
+      "hint": "A2 說法：gut（升級成 B2 用字）",
+      "opts": [
+        "zuverlässig",
+        "lärmend",
+        "erschöpft"
+      ],
+      "ans": 0,
+      "why": "zuverlässig 是 gut 的 B2 用字（可靠的）。lärmend = 吵雜的（A2：laut），意思不同；erschöpft = 疲憊不堪（A2：müde），意思不同。",
+      "gloss": [
+        {
+          "zh": "zuverlässig（可靠的）；A2 說法：gut",
+          "en": "reliable",
+          "ex": "Unser Lieferant arbeitet sehr zuverlässig.",
+          "exZh": "我們的供應商工作非常可靠。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "lärmend（吵雜的）；A2 說法：laut",
+          "en": "noisy",
+          "ex": "Die lärmende Maschine wurde inzwischen ausgetauscht.",
+          "exZh": "那台吵雜的機器目前已經被換掉了。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "erschöpft（疲憊不堪）；A2 說法：müde",
+          "en": "exhausted",
+          "ex": "Nach der langen Schicht war ich völlig erschöpft.",
+          "exZh": "經過長時間的班次後，我感到非常疲憊。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-upgrade-0043",
+      "kind": "vocab",
+      "q": "Das Vorgehen war in dieser Situation ___.",
+      "hint": "A2 說法：passend（升級成 B2 用字）",
+      "opts": [
+        "angemessen",
+        "lärmend",
+        "erschöpft"
+      ],
+      "ans": 0,
+      "why": "angemessen 是 passend 的 B2 用字（恰當的、合理的）。lärmend = 吵雜的（A2：laut），意思不同；erschöpft = 疲憊不堪（A2：müde），意思不同。",
+      "gloss": [
+        {
+          "zh": "angemessen（恰當的、合理的）；A2 說法：passend",
+          "en": "appropriate",
+          "ex": "Das Vorgehen war in dieser Situation angemessen.",
+          "exZh": "這樣的做法在這個情況下是恰當的。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "lärmend（吵雜的）；A2 說法：laut",
+          "en": "noisy",
+          "ex": "Die lärmende Maschine wurde inzwischen ausgetauscht.",
+          "exZh": "那台吵雜的機器目前已經被換掉了。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "erschöpft（疲憊不堪）；A2 說法：müde",
+          "en": "exhausted",
+          "ex": "Nach der langen Schicht war ich völlig erschöpft.",
+          "exZh": "經過長時間的班次後，我感到非常疲憊。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-upgrade-0044",
+      "kind": "vocab",
+      "q": "Die Ausführung der Arbeiten war ___.",
+      "hint": "A2 說法：gut（升級成 B2 用字）",
+      "opts": [
+        "einwandfrei",
+        "lärmend",
+        "winzig"
+      ],
+      "ans": 0,
+      "why": "einwandfrei 是 gut 的 B2 用字（無瑕的、完美無缺的）。lärmend = 吵雜的（A2：laut），意思不同；winzig = 微小的（A2：klein），意思不同。",
+      "gloss": [
+        {
+          "zh": "einwandfrei（無瑕的、完美無缺的）；A2 說法：gut",
+          "en": "flawless / impeccable",
+          "ex": "Die Ausführung der Arbeiten war einwandfrei.",
+          "exZh": "這些工作的執行完美無缺。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "lärmend（吵雜的）；A2 說法：laut",
+          "en": "noisy",
+          "ex": "Die lärmende Maschine wurde inzwischen ausgetauscht.",
+          "exZh": "那台吵雜的機器目前已經被換掉了。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "winzig（微小的）；A2 說法：klein",
+          "en": "tiny",
+          "ex": "Es gab nur einen winzigen Unterschied zwischen den beiden Versionen.",
+          "exZh": "兩個版本之間只有一個微小的差異。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-upgrade-0045",
+      "kind": "vocab",
+      "q": "Die zweite Abteilung ist ___ betroffen.",
+      "hint": "A2 說法：auch（升級成 B2 用字）",
+      "opts": [
+        "ebenfalls",
+        "mühelos",
+        "winzig"
+      ],
+      "ans": 0,
+      "why": "ebenfalls 是 auch 的 B2 用字（同樣地、也）。mühelos = 輕鬆地、不費力（A2：einfach），意思不同；winzig = 微小的（A2：klein），意思不同。",
+      "gloss": [
+        {
+          "zh": "ebenfalls（同樣地、也）；A2 說法：auch",
+          "en": "likewise",
+          "ex": "Die zweite Abteilung ist ebenfalls betroffen.",
+          "exZh": "第二個部門同樣也受到了影響。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "mühelos（輕鬆地、不費力）；A2 說法：einfach",
+          "en": "effortless",
+          "ex": "Die Aufgabe lässt sich mühelos erledigen.",
+          "exZh": "這項任務可以輕鬆完成。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "winzig（微小的）；A2 說法：klein",
+          "en": "tiny",
+          "ex": "Es gab nur einen winzigen Unterschied zwischen den beiden Versionen.",
+          "exZh": "兩個版本之間只有一個微小的差異。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-upgrade-0046",
+      "kind": "vocab",
+      "q": "Bitte beschreiben Sie das Problem möglichst ___.",
+      "hint": "A2 說法：genau（升級成 B2 用字）",
+      "opts": [
+        "präzise",
+        "erneut",
+        "gelegentlich"
+      ],
+      "ans": 0,
+      "why": "präzise 是 genau 的 B2 用字（精確地）。erneut = 再次（A2：wieder），意思不同；gelegentlich = 偶爾（A2：manchmal），意思不同。",
+      "gloss": [
+        {
+          "zh": "präzise（精確地）；A2 說法：genau",
+          "en": "precisely",
+          "ex": "Bitte beschreiben Sie das Problem möglichst präzise.",
+          "exZh": "請盡可能精確地描述這個問題。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "erneut（再次）；A2 說法：wieder",
+          "en": "again",
+          "ex": "Bitte prüfen Sie die Angaben erneut.",
+          "exZh": "請再次檢查這些資料。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "gelegentlich（偶爾）；A2 說法：manchmal",
+          "en": "occasionally",
+          "ex": "Gelegentlich kommt es zu kurzen Verzögerungen.",
+          "exZh": "偶爾會出現短暫的延誤。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "id": "ws-upgrade-0047",
+      "kind": "vocab",
+      "q": "Der Plan war gut, ___ fehlte die Zeit zur Umsetzung.",
+      "hint": "A2 說法：aber（升級成 B2 用字）",
+      "opts": [
+        "jedoch",
+        "beinahe",
+        "rechtzeitig"
+      ],
+      "ans": 0,
+      "why": "jedoch 是 aber 的 B2 用字（然而、但是）。beinahe = 幾乎（A2：fast），意思不同；rechtzeitig = 及時、準時（A2：pünktlich），意思不同。",
+      "gloss": [
+        {
+          "zh": "jedoch（然而、但是）；A2 說法：aber",
+          "en": "however",
+          "ex": "Der Plan war gut, jedoch fehlte die Zeit zur Umsetzung.",
+          "exZh": "這個計畫很好，然而卻缺乏執行的時間。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "beinahe（幾乎）；A2 說法：fast",
+          "en": "almost",
+          "ex": "Wir haben das Ziel beinahe erreicht.",
+          "exZh": "我們幾乎達成了目標。",
+          "exSrc": "notes"
+        },
+        {
+          "zh": "rechtzeitig（及時、準時）；A2 說法：pünktlich",
+          "en": "punctually / in time",
+          "ex": "Die Ware wurde rechtzeitig geliefert.",
+          "exZh": "貨品有及時送達。",
+          "exSrc": "notes"
+        }
+      ],
+      "added": "2026-11-14"
+    }
+  ]
+}
