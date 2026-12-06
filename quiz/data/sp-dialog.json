@@ -1253,42 +1253,38 @@
     },
     {
       "id": "sp-dialog-0033",
-      "kind": "translate",
-      "prompt": "德翻中",
-      "q": "konfrontiert sein mit",
+      "kind": "collocation",
+      "q": "Wir sind ___ einem ernsthaften Problem konfrontiert.",
       "opts": [
-        "面臨（某事）",
-        "忙於（某事）",
-        "與…有關聯"
+        "mit",
+        "von",
+        "bei"
       ],
       "ans": 0,
-      "why": "konfrontiert sein mit = 面臨；開場點題用語。",
+      "why": "「mit etwas konfrontiert sein」：搭配固定用 mit，不用 von 或 bei。",
       "gloss": [
         {
-          "pos": "動詞片語",
-          "zh": "面臨（某事）",
-          "en": "to be faced with",
-          "de": "konfrontiert sein mit",
+          "pos": "介系詞（+ Dat.）",
+          "zh": "與…；konfrontiert sein mit = 面臨",
+          "en": "with",
           "ex": "Wir sind mit einem ernsthaften Problem konfrontiert.",
           "exZh": "我們正面臨一個嚴重的問題。",
           "exSrc": "notes"
         },
         {
-          "pos": "動詞片語",
-          "zh": "忙於（某事）",
-          "en": "to be busy with",
-          "de": "beschäftigt sein mit",
-          "ex": "Ich bin gerade mit einem Bericht beschäftigt.",
-          "exZh": "我現在正忙著寫一份報告。",
+          "pos": "介系詞（+ Dat.）",
+          "zh": "從…、關於",
+          "en": "from, of",
+          "ex": "Das Paket kommt von unserem Lieferanten.",
+          "exZh": "這個包裹來自我們的供應商。",
           "exSrc": "extra"
         },
         {
-          "pos": "動詞片語",
-          "zh": "與…有關聯、相連",
-          "en": "to be connected with",
-          "de": "verbunden sein mit",
-          "ex": "Das Problem ist mit dem Vertrag verbunden.",
-          "exZh": "這個問題和合約有關。",
+          "pos": "介系詞（+ Dat.）",
+          "zh": "在…那裡、在…時",
+          "en": "at, with",
+          "ex": "Ich arbeite bei einer großen Firma.",
+          "exZh": "我在一家大公司工作。",
           "exSrc": "extra"
         }
       ],
@@ -1296,42 +1292,38 @@
     },
     {
       "id": "sp-dialog-0034",
-      "kind": "translate",
-      "prompt": "德翻中",
-      "q": "unverzüglich",
+      "kind": "vocab",
+      "q": "Ich bin nicht sicher, wie wir am besten vorgehen sollen, um es ___ zu lösen.",
       "opts": [
-        "立刻、毫不延遲",
-        "無法避免的",
-        "無法理解的"
+        "unverzüglich",
+        "unverständlich",
+        "unverbindlich"
       ],
       "ans": 0,
-      "why": "unverzüglich = sofort（正式）。",
+      "why": "unverzüglich = sofort（正式）。unverständlich 是「無法理解」，unverbindlich 是「不具約束力」。",
       "gloss": [
         {
           "pos": "副詞",
           "zh": "立刻、毫不延遲",
           "en": "immediately",
-          "de": "unverzüglich",
-          "ex": "Wie können wir das Problem unverzüglich lösen?",
-          "exZh": "我們要怎麼立刻解決這個問題？",
+          "ex": "Ich bin nicht sicher, wie wir am besten vorgehen sollen, um es unverzüglich zu lösen.",
+          "exZh": "我不確定我們最好怎麼處理，才能立刻解決它。",
           "exSrc": "notes"
-        },
-        {
-          "pos": "形容詞",
-          "zh": "無法避免的",
-          "en": "unavoidable",
-          "de": "unvermeidlich",
-          "ex": "Eine Verzögerung ist leider unvermeidlich.",
-          "exZh": "延誤很遺憾無法避免。",
-          "exSrc": "extra"
         },
         {
           "pos": "形容詞",
           "zh": "無法理解的",
           "en": "incomprehensible",
-          "de": "unverständlich",
           "ex": "Seine Erklärung war völlig unverständlich.",
           "exZh": "他的說明完全無法理解。",
+          "exSrc": "extra"
+        },
+        {
+          "pos": "形容詞",
+          "zh": "不具約束力的",
+          "en": "non-binding",
+          "ex": "Das Angebot ist unverbindlich.",
+          "exZh": "這個報價不具約束力。",
           "exSrc": "extra"
         }
       ],
@@ -1339,42 +1331,38 @@
     },
     {
       "id": "sp-dialog-0035",
-      "kind": "translate",
-      "prompt": "德翻中",
-      "q": "schildern",
+      "kind": "grammar",
+      "q": "Gestern ___ der Kunde uns den Vorfall ausführlich.",
       "opts": [
-        "描述、陳述",
-        "削皮",
-        "切換"
+        "schilderte",
+        "geschildert",
+        "schildern"
       ],
       "ans": 0,
-      "why": "etwas schildern = 描述（經過、情況）。",
+      "why": "schildern 是規則動詞：schildert → schilderte → hat geschildert。單獨一句用 Präteritum 時不需要助動詞。",
       "gloss": [
         {
-          "pos": "動詞",
-          "zh": "描述、陳述",
-          "en": "to describe",
-          "de": "schildern",
-          "ex": "Könntest du mir kurz schildern, was genau vorgefallen ist?",
-          "exZh": "你可以簡短地描述一下到底發生了什麼嗎？",
-          "exSrc": "notes"
-        },
-        {
-          "pos": "動詞",
-          "zh": "削皮、剝皮",
-          "en": "to peel",
-          "de": "schälen",
-          "ex": "Er schält die Kartoffeln für das Mittagessen.",
-          "exZh": "他在為午餐削馬鈴薯皮。",
+          "pos": "動詞（Präteritum）",
+          "zh": "描述了（schildern 的過去式）",
+          "en": "described",
+          "ex": "Gestern schilderte der Kunde uns den Vorfall ausführlich.",
+          "exZh": "昨天客戶詳細向我們描述了這起事件。",
           "exSrc": "extra"
         },
         {
-          "pos": "動詞",
-          "zh": "切換、接通",
-          "en": "to switch",
-          "de": "schalten",
-          "ex": "Bitte schalten Sie das Gerät aus.",
-          "exZh": "請關掉設備。",
+          "pos": "Partizip II",
+          "zh": "（已）描述（要搭配 hat）",
+          "en": "described",
+          "ex": "Der Kunde hat den Vorfall geschildert.",
+          "exZh": "客戶描述了這起事件。",
+          "exSrc": "extra"
+        },
+        {
+          "pos": "動詞（Infinitiv）",
+          "zh": "描述",
+          "en": "to describe",
+          "ex": "Könnten Sie den Vorfall bitte kurz schildern?",
+          "exZh": "您可以簡短描述一下這起事件嗎？",
           "exSrc": "extra"
         }
       ],
@@ -1382,42 +1370,38 @@
     },
     {
       "id": "sp-dialog-0036",
-      "kind": "translate",
-      "prompt": "德翻中",
-      "q": "in Angriff nehmen",
+      "kind": "collocation",
+      "q": "Welchen Schritt sollten wir zuerst in Angriff ___?",
       "opts": [
-        "著手處理",
-        "加以利用",
-        "納入考慮"
+        "nehmen",
+        "machen",
+        "bringen"
       ],
       "ans": 0,
-      "why": "etwas in Angriff nehmen = 著手做某事。",
+      "why": "etwas in Angriff nehmen = 著手做某事；動詞固定是 nehmen。",
       "gloss": [
         {
-          "pos": "動詞片語",
-          "zh": "著手處理",
-          "en": "to tackle",
-          "de": "in Angriff nehmen",
+          "pos": "動詞（Infinitiv）",
+          "zh": "拿；in Angriff nehmen = 著手處理",
+          "en": "to take",
           "ex": "Welchen Schritt sollten wir zuerst in Angriff nehmen?",
           "exZh": "我們應該先著手哪一步？",
           "exSrc": "notes"
         },
         {
-          "pos": "動詞片語",
-          "zh": "利用、佔用",
-          "en": "to make use of",
-          "de": "in Anspruch nehmen",
-          "ex": "Wir nehmen die Beratung gern in Anspruch.",
-          "exZh": "我們很樂意利用這項諮詢服務。",
+          "pos": "動詞（Infinitiv）",
+          "zh": "做",
+          "en": "to make, to do",
+          "ex": "Wir machen morgen eine Pause.",
+          "exZh": "我們明天休息一下。",
           "exSrc": "extra"
         },
         {
-          "pos": "動詞片語",
-          "zh": "考慮",
-          "en": "to consider",
-          "de": "in Betracht ziehen",
-          "ex": "Wir ziehen einen zuverlässigeren Anbieter in Betracht.",
-          "exZh": "我們考慮一個更可靠的供應商。",
+          "pos": "動詞（Infinitiv）",
+          "zh": "帶來、拿來",
+          "en": "to bring",
+          "ex": "Bringen Sie bitte die Unterlagen mit.",
+          "exZh": "請把文件帶來。",
           "exSrc": "extra"
         }
       ],
@@ -1425,42 +1409,38 @@
     },
     {
       "id": "sp-dialog-0037",
-      "kind": "translate",
-      "prompt": "德翻中",
-      "q": "Kontakt aufnehmen",
+      "kind": "collocation",
+      "q": "Ich würde vorschlagen, zunächst ___ mit dem Lieferanten aufzunehmen.",
       "opts": [
-        "取得聯繫",
-        "保持聯絡",
-        "中斷聯繫"
+        "Kontakt",
+        "Rücksicht",
+        "Platz"
       ],
       "ans": 0,
-      "why": "Kontakt aufnehmen = 開始聯繫；與 Kontakt halten（保持聯絡）不同。",
+      "why": "Kontakt aufnehmen mit jdm. = 與某人取得聯繫。",
       "gloss": [
         {
-          "pos": "動詞片語",
-          "zh": "取得聯繫、開始聯絡",
-          "en": "to get in touch",
-          "de": "Kontakt aufnehmen",
-          "ex": "Ich würde vorschlagen, zunächst Kontakt mit dem Anbieter aufzunehmen.",
+          "pos": "名詞 m.（der Kontakt）",
+          "zh": "聯繫、接觸",
+          "en": "contact",
+          "ex": "Ich würde vorschlagen, zunächst Kontakt mit dem Lieferanten aufzunehmen.",
           "exZh": "我建議先與供應商取得聯繫。",
           "exSrc": "notes"
         },
         {
-          "pos": "動詞片語",
-          "zh": "保持聯絡",
-          "en": "to keep in touch",
-          "de": "Kontakt halten",
-          "ex": "Wir halten weiter Kontakt zu unseren Kunden.",
-          "exZh": "我們持續與客戶保持聯絡。",
+          "pos": "名詞 f.（die Rücksicht）",
+          "zh": "顧慮、體諒（Rücksicht nehmen auf）",
+          "en": "consideration",
+          "ex": "Bitte nehmen Sie Rücksicht auf Ihre Kollegen.",
+          "exZh": "請體諒您的同事。",
           "exSrc": "extra"
         },
         {
-          "pos": "動詞片語",
-          "zh": "中斷聯繫",
-          "en": "to break off contact",
-          "de": "den Kontakt abbrechen",
-          "ex": "Er hat den Kontakt zu der Firma abgebrochen.",
-          "exZh": "他中斷了與那家公司的聯繫。",
+          "pos": "名詞 m.（der Platz）",
+          "zh": "位置、空間",
+          "en": "space, seat",
+          "ex": "Hier ist noch ein Platz frei.",
+          "exZh": "這裡還有一個空位。",
           "exSrc": "extra"
         }
       ],
@@ -1468,42 +1448,38 @@
     },
     {
       "id": "sp-dialog-0038",
-      "kind": "translate",
-      "prompt": "德翻中",
-      "q": "die Ursache klären",
+      "kind": "collocation",
+      "q": "Erstens sollten wir die ___ klären und das Problem so schnell wie möglich beheben.",
       "opts": [
-        "釐清原因",
-        "消除原因",
-        "說出原因"
+        "Ursache",
+        "Hoffnung",
+        "Mühe"
       ],
       "ans": 0,
-      "why": "die Ursache klären = 把原因弄清楚。",
+      "why": "die Ursache klären = 釐清原因；Ursache 與 Problem、Fehler 常一起出現。",
       "gloss": [
         {
-          "pos": "動詞片語",
-          "zh": "釐清原因",
-          "en": "to clarify the cause",
-          "de": "die Ursache klären",
-          "ex": "Erstens sollten wir die Ursache klären.",
-          "exZh": "第一，我們應該釐清原因。",
+          "pos": "名詞 f.（die Ursache）",
+          "zh": "原因",
+          "en": "cause",
+          "ex": "Erstens sollten wir die Ursache klären und das Problem so schnell wie möglich beheben.",
+          "exZh": "第一，我們應該釐清原因，並盡快排除問題。",
           "exSrc": "notes"
         },
         {
-          "pos": "動詞片語",
-          "zh": "消除原因",
-          "en": "to eliminate the cause",
-          "de": "die Ursache beseitigen",
-          "ex": "Wir müssen die Ursache beseitigen.",
-          "exZh": "我們必須消除原因。",
+          "pos": "名詞 f.（die Hoffnung）",
+          "zh": "希望",
+          "en": "hope",
+          "ex": "Wir haben die Hoffnung noch nicht aufgegeben.",
+          "exZh": "我們還沒有放棄希望。",
           "exSrc": "extra"
         },
         {
-          "pos": "動詞片語",
-          "zh": "說出原因",
-          "en": "to name the cause",
-          "de": "die Ursache nennen",
-          "ex": "Der Techniker nennt die Ursache des Fehlers.",
-          "exZh": "技術人員說出了錯誤的原因。",
+          "pos": "名詞 f.（die Mühe）",
+          "zh": "努力、辛苦",
+          "en": "effort",
+          "ex": "Sie hat sich große Mühe gegeben.",
+          "exZh": "她付出了很大的努力。",
           "exSrc": "extra"
         }
       ],
@@ -1511,42 +1487,38 @@
     },
     {
       "id": "sp-dialog-0039",
-      "kind": "translate",
-      "prompt": "德翻中",
-      "q": "einen alternativen Anbieter suchen",
+      "kind": "grammar",
+      "q": "Wäre es sinnvoll, den Vertrag zu kündigen und einen alternativen ___ zu suchen?",
       "opts": [
-        "尋找替代供應商",
-        "更換供應商",
-        "比較價格"
+        "Anbieter",
+        "Angebot",
+        "Anlieger"
       ],
       "ans": 0,
-      "why": "alternativer Anbieter = 替代供應商（Anbieter = 提供者、供應商）。",
+      "why": "alternativen 是陽性四格詞尾（einen alternativen …），所以後面要陽性名詞 Anbieter（der Anbieter）。Angebot 是中性。",
       "gloss": [
         {
-          "pos": "動詞片語",
-          "zh": "尋找替代供應商",
-          "en": "to look for an alternative supplier",
-          "de": "einen alternativen Anbieter suchen",
-          "ex": "Ich möchte nachfragen, ob es sinnvoll wäre, einen alternativen Anbieter zu suchen.",
-          "exZh": "我想問，尋找一家替代供應商是否有意義。",
+          "pos": "名詞 m.（der Anbieter）",
+          "zh": "提供者、供應商",
+          "en": "provider, supplier",
+          "ex": "Wäre es sinnvoll, den Vertrag zu kündigen und einen alternativen Anbieter zu suchen?",
+          "exZh": "與目前的公司終止合約，並尋找另一家供應商會有意義嗎？",
           "exSrc": "notes"
         },
         {
-          "pos": "動詞片語",
-          "zh": "更換供應商",
-          "en": "to switch supplier",
-          "de": "den Anbieter wechseln",
-          "ex": "Wir haben den Anbieter gewechselt.",
-          "exZh": "我們換了供應商。",
+          "pos": "名詞 n.（das Angebot）",
+          "zh": "報價、提供的東西",
+          "en": "offer",
+          "ex": "Wir haben Ihr Angebot geprüft.",
+          "exZh": "我們檢查了您的報價。",
           "exSrc": "extra"
         },
         {
-          "pos": "動詞片語",
-          "zh": "比較價格",
-          "en": "to compare prices",
-          "de": "Preise vergleichen",
-          "ex": "Er vergleicht die Preise von drei Lieferanten.",
-          "exZh": "他比較三家供應商的價格。",
+          "pos": "名詞 m.（der Anlieger）",
+          "zh": "鄰居、沿線住戶",
+          "en": "resident (adjacent)",
+          "ex": "Anlieger dürfen die Straße befahren.",
+          "exZh": "沿線住戶可以通行這條路。",
           "exSrc": "extra"
         }
       ],
@@ -1554,42 +1526,38 @@
     },
     {
       "id": "sp-dialog-0040",
-      "kind": "translate",
-      "prompt": "德翻中",
-      "q": "in Betracht ziehen",
+      "kind": "collocation",
+      "q": "Einerseits sollten wir langfristig in Betracht ___, einen zuverlässigeren Anbieter zu finden.",
       "opts": [
-        "考慮",
-        "加以利用",
-        "著手處理"
+        "ziehen",
+        "nehmen",
+        "kommen"
       ],
       "ans": 0,
-      "why": "in Betracht ziehen = 考慮。",
+      "why": "in Betracht ziehen = 考慮某事（主動）；in Betracht kommen = 可被考慮（被動、不及物），後面不能接賓語 zu-Satz。",
       "gloss": [
         {
-          "pos": "動詞片語",
-          "zh": "考慮",
-          "en": "to consider",
-          "de": "in Betracht ziehen",
+          "pos": "動詞（Infinitiv）",
+          "zh": "拉；in Betracht ziehen = 考慮",
+          "en": "to draw; to consider",
           "ex": "Einerseits sollten wir langfristig in Betracht ziehen, einen zuverlässigeren Anbieter zu finden.",
           "exZh": "一方面，我們長期應該考慮找一個更可靠的供應商。",
           "exSrc": "notes"
         },
         {
-          "pos": "動詞片語",
-          "zh": "利用、佔用",
-          "en": "to make use of",
-          "de": "in Anspruch nehmen",
-          "ex": "Wir nehmen die Beratung gern in Anspruch.",
-          "exZh": "我們很樂意利用這項諮詢服務。",
+          "pos": "動詞（Infinitiv）",
+          "zh": "拿；in Kauf nehmen = 接受（代價）",
+          "en": "to take",
+          "ex": "Wir müssen die Kosten in Kauf nehmen.",
+          "exZh": "我們必須接受這些成本。",
           "exSrc": "extra"
         },
         {
-          "pos": "動詞片語",
-          "zh": "著手處理",
-          "en": "to tackle",
-          "de": "in Angriff nehmen",
-          "ex": "Wir nehmen das Problem sofort in Angriff.",
-          "exZh": "我們立刻著手處理這個問題。",
+          "pos": "動詞（Infinitiv）",
+          "zh": "來；in Betracht kommen = 可被考慮",
+          "en": "to come",
+          "ex": "Dieser Anbieter kommt nicht in Betracht.",
+          "exZh": "這家供應商不在考慮範圍內。",
           "exSrc": "extra"
         }
       ],
@@ -1597,42 +1565,38 @@
     },
     {
       "id": "sp-dialog-0041",
-      "kind": "translate",
-      "prompt": "德翻中",
-      "q": "künftig",
+      "kind": "vocab",
+      "q": "Wir sollten das Problem unverzüglich beheben, um solche Situationen ___ zu vermeiden.",
       "opts": [
-        "今後、未來",
-        "終於",
-        "剛才"
+        "künftig",
+        "kürzlich",
+        "neulich"
       ],
       "ans": 0,
-      "why": "künftig = in Zukunft。",
+      "why": "künftig = in Zukunft。kürzlich、neulich 都指過去，不能搭配「避免」未來的情況。",
       "gloss": [
         {
           "pos": "副詞",
           "zh": "今後、未來",
           "en": "in future",
-          "de": "künftig",
-          "ex": "…, um solche Situationen künftig zu vermeiden.",
-          "exZh": "……以便未來避免這類情況。",
+          "ex": "Wir sollten das Problem unverzüglich beheben, um solche Situationen künftig zu vermeiden.",
+          "exZh": "我們應該立刻排除問題，以便未來避免這類情況。",
           "exSrc": "notes"
         },
         {
           "pos": "副詞",
-          "zh": "終於",
-          "en": "finally",
-          "de": "endlich",
-          "ex": "Endlich ist die Lieferung angekommen.",
-          "exZh": "貨物終於到了。",
+          "zh": "最近、不久前",
+          "en": "recently",
+          "ex": "Wir haben kürzlich den Anbieter gewechselt.",
+          "exZh": "我們最近換了供應商。",
           "exSrc": "extra"
         },
         {
           "pos": "副詞",
-          "zh": "剛才、剛剛",
-          "en": "just now",
-          "de": "soeben",
-          "ex": "Der Kunde hat soeben angerufen.",
-          "exZh": "客戶剛剛打了電話。",
+          "zh": "前幾天、最近",
+          "en": "the other day",
+          "ex": "Neulich habe ich ihn im Büro getroffen.",
+          "exZh": "前幾天我在辦公室遇到他。",
           "exSrc": "extra"
         }
       ],
@@ -1640,42 +1604,38 @@
     },
     {
       "id": "sp-dialog-0042",
-      "kind": "translate",
-      "prompt": "德翻中",
-      "q": "jdn. auf dem Laufenden halten",
+      "kind": "collocation",
+      "q": "Ja, gerne! Ich werde dich auf dem Laufenden ___.",
       "opts": [
-        "讓某人隨時知情",
-        "讓某人等待",
-        "棄某人於不顧"
+        "halten",
+        "bleiben",
+        "machen"
       ],
       "ans": 0,
-      "why": "auf dem Laufenden halten = 隨時通知進展。",
+      "why": "jdn. auf dem Laufenden halten：動詞用 halten；bleiben 是不及物（auf dem Laufenden bleiben = 自己保持掌握最新情況）。",
       "gloss": [
         {
-          "pos": "動詞片語",
-          "zh": "讓某人隨時知情",
-          "en": "to keep someone posted",
-          "de": "jdn. auf dem Laufenden halten",
-          "ex": "Ich werde dich auf dem Laufenden halten.",
-          "exZh": "我會隨時讓你知道進展。",
+          "pos": "動詞（Infinitiv）",
+          "zh": "保持；auf dem Laufenden halten = 隨時讓某人知情",
+          "en": "to keep",
+          "ex": "Ja, gerne! Ich werde dich auf dem Laufenden halten.",
+          "exZh": "好的，樂意！我會隨時讓你知道進展。",
           "exSrc": "notes"
         },
         {
-          "pos": "動詞片語",
-          "zh": "讓某人等待",
-          "en": "to keep someone waiting",
-          "de": "jdn. warten lassen",
-          "ex": "Wir wollen die Kunden nicht warten lassen.",
-          "exZh": "我們不想讓客戶久等。",
+          "pos": "動詞（Infinitiv）",
+          "zh": "留下、保持（不及物）",
+          "en": "to stay",
+          "ex": "Wir bleiben noch bis Freitag hier.",
+          "exZh": "我們還要在這裡待到週五。",
           "exSrc": "extra"
         },
         {
-          "pos": "動詞片語",
-          "zh": "棄某人於不顧",
-          "en": "to let someone down",
-          "de": "jdn. im Stich lassen",
-          "ex": "Der Lieferant hat uns im Stich gelassen.",
-          "exZh": "供應商讓我們失望（棄我們於不顧）。",
+          "pos": "動詞（Infinitiv）",
+          "zh": "做",
+          "en": "to make, to do",
+          "ex": "Ich mache die Aufgabe heute fertig.",
+          "exZh": "我今天會把任務完成。",
           "exSrc": "extra"
         }
       ],
@@ -1683,39 +1643,38 @@
     },
     {
       "id": "sp-dialog-0043",
-      "kind": "translate",
-      "prompt": "中翻德",
-      "q": "把任務分配給大家",
+      "kind": "collocation",
+      "q": "Dann können wir die ___ aufteilen: Ich übernehme die Suche nach einem neuen Anbieter.",
       "opts": [
-        "die Aufgaben aufteilen",
-        "die Aufgaben übernehmen",
-        "die Aufgaben delegieren"
+        "Aufgaben",
+        "Absichten",
+        "Ursachen"
       ],
       "ans": 0,
-      "why": "aufteilen = 分配、分成幾份；übernehmen = 接手；delegieren = 委派給別人。",
+      "why": "Aufgaben aufteilen = 分配任務；Absichten（意圖）、Ursachen（原因）不能被「分配」。",
       "gloss": [
         {
-          "pos": "動詞片語",
-          "zh": "分配任務",
-          "en": "to divide the tasks",
-          "ex": "Dann können wir die Aufgaben aufteilen.",
-          "exZh": "那我們就來分配任務吧。",
+          "pos": "名詞 Pl.（die Aufgabe）",
+          "zh": "任務、工作",
+          "en": "tasks",
+          "ex": "Dann können wir die Aufgaben aufteilen: Ich übernehme die Suche nach einem neuen Anbieter.",
+          "exZh": "那我們就來分配任務：我負責尋找新的供應商。",
           "exSrc": "notes"
         },
         {
-          "pos": "動詞片語",
-          "zh": "接手任務",
-          "en": "to take on the tasks",
-          "ex": "Ich übernehme die Aufgaben von meinem Kollegen.",
-          "exZh": "我接手同事的任務。",
+          "pos": "名詞 Pl.（die Absicht）",
+          "zh": "意圖",
+          "en": "intentions",
+          "ex": "Er hat keine bösen Absichten.",
+          "exZh": "他沒有惡意。",
           "exSrc": "extra"
         },
         {
-          "pos": "動詞片語",
-          "zh": "把任務委派出去",
-          "en": "to delegate the tasks",
-          "ex": "Die Chefin delegiert die Aufgaben an das Team.",
-          "exZh": "主管把任務委派給團隊。",
+          "pos": "名詞 Pl.（die Ursache）",
+          "zh": "原因",
+          "en": "causes",
+          "ex": "Die Ursachen sind noch unklar.",
+          "exZh": "原因還不清楚。",
           "exSrc": "extra"
         }
       ],
@@ -1723,39 +1682,38 @@
     },
     {
       "id": "sp-dialog-0044",
-      "kind": "translate",
-      "prompt": "中翻德",
-      "q": "我負責這件事",
+      "kind": "grammar",
+      "q": "Ich übernehme die Suche, du ___ dich darum, mit dem aktuellen Anbieter Kontakt aufzunehmen.",
       "opts": [
-        "Ich übernehme das.",
-        "Ich überlege das.",
-        "Ich vermeide das."
+        "kümmerst",
+        "kümmern",
+        "kümmert"
       ],
       "ans": 0,
-      "why": "übernehmen = 接手、負責。",
+      "why": "主詞是 du，動詞要用 2. Pers. Sg.：du kümmerst dich。kümmern 配 wir / sie，kümmert 配 er / sie / ihr。",
       "gloss": [
         {
-          "pos": "句子",
-          "zh": "我負責這件事",
-          "en": "I will take care of it",
-          "ex": "Ich übernehme die Suche nach einem neuen Anbieter.",
-          "exZh": "我來負責尋找新的供應商。",
+          "pos": "動詞（2. Pers. Sg.）",
+          "zh": "負責處理（sich kümmern）",
+          "en": "you take care of",
+          "ex": "Ich übernehme die Suche, du kümmerst dich darum, mit dem aktuellen Anbieter Kontakt aufzunehmen.",
+          "exZh": "我負責找新供應商，你負責去聯繫現在的供應商。",
           "exSrc": "notes"
         },
         {
-          "pos": "句子",
-          "zh": "我在考慮這件事",
-          "en": "I am thinking about it",
-          "ex": "Ich überlege das noch.",
-          "exZh": "我還在考慮這件事。",
+          "pos": "動詞（Infinitiv / 1.、3. Pers. Pl.）",
+          "zh": "負責處理",
+          "en": "to take care of",
+          "ex": "Wir kümmern uns um die Bestellung.",
+          "exZh": "我們負責處理訂單。",
           "exSrc": "extra"
         },
         {
-          "pos": "句子",
-          "zh": "我避免這件事",
-          "en": "I avoid it",
-          "ex": "Ich vermeide solche Fehler.",
-          "exZh": "我避免這類錯誤。",
+          "pos": "動詞（3. Pers. Sg. / 2. Pers. Pl.）",
+          "zh": "負責處理",
+          "en": "takes care of",
+          "ex": "Sie kümmert sich um die Kunden.",
+          "exZh": "她負責照顧客戶。",
           "exSrc": "extra"
         }
       ],
@@ -1763,39 +1721,38 @@
     },
     {
       "id": "sp-dialog-0045",
-      "kind": "translate",
-      "prompt": "中翻德",
-      "q": "這真的很令人遺憾。",
+      "kind": "vocab",
+      "q": "Wir ___ sehr, dass es zu Problemen gekommen ist.",
       "opts": [
-        "Das ist wirklich bedauerlich.",
-        "Das ist wirklich bedenklich.",
-        "Das ist wirklich erfreulich."
+        "bedauern",
+        "bedanken",
+        "bedeuten"
       ],
       "ans": 0,
-      "why": "bedauerlich = 令人遺憾；bedenklich 是「令人擔憂」，erfreulich 是「令人高興」。",
+      "why": "bedauern, dass … = 對……感到遺憾（正式、職場信件常用）；bedanken 是 sich bedanken für；bedeuten 是「意味著」。",
       "gloss": [
         {
-          "pos": "句子",
-          "zh": "這真的很令人遺憾。",
-          "en": "That is really regrettable.",
-          "ex": "Das ist wirklich bedauerlich.",
-          "exZh": "這真的很令人遺憾。",
+          "pos": "動詞（hat bedauert）",
+          "zh": "遺憾、對…感到抱歉",
+          "en": "to regret",
+          "ex": "Wir bedauern sehr, dass es zu Problemen gekommen ist.",
+          "exZh": "我們對發生問題深表遺憾。",
           "exSrc": "notes"
         },
         {
-          "pos": "句子",
-          "zh": "這真的令人擔憂。",
-          "en": "That is really worrying.",
-          "ex": "Die Entwicklung ist wirklich bedenklich.",
-          "exZh": "這個發展真的令人擔憂。",
+          "pos": "動詞（sich bedanken）",
+          "zh": "道謝",
+          "en": "to thank",
+          "ex": "Wir bedanken uns für Ihr Verständnis.",
+          "exZh": "我們感謝您的理解。",
           "exSrc": "extra"
         },
         {
-          "pos": "句子",
-          "zh": "這真的令人高興。",
-          "en": "That is really pleasing.",
-          "ex": "Das Ergebnis ist wirklich erfreulich.",
-          "exZh": "這個結果真的令人高興。",
+          "pos": "動詞（hat bedeutet）",
+          "zh": "意味著",
+          "en": "to mean",
+          "ex": "Das bedeutet zusätzliche Kosten.",
+          "exZh": "這意味著額外的成本。",
           "exSrc": "extra"
         }
       ],

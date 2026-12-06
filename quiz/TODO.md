@@ -40,3 +40,11 @@
 - [ ] ws-wf（73，例句不含選項 64）、ws-unreg（123，缺例句 127）
 - [ ] ws-klett / ws-praep / ws-arbeit / ws-upgrade / ws-verw / sb-konn：主要缺詞性（機器可輔助標註後人工抽查）
 原則：動詞要寫不定式中文意思；每個選項都要有包含該選項的德文例句＋中譯；沒有的說法直接寫「沒有這種用法」並給正確說法。
+
+## 推薦題（2026-12-06）
+- 清單在 data/rec.json，由 `python3 tools/make_rec.py` 產生（老師＝NVV「★ 重點」45 個搭配→109 題；我的＝口說對話＋App 內 ★；AI＝Claude 精選 161 題）。
+- [ ] AI 推薦還沒挑的主題：ws-klett、ws-wf、ws-unreg、le-einw、mt-vok（在 make_rec.py 的 AI_PICKS 加題號即可）
+- [ ] 她自己在筆記頁勾選過的（*_checkpoint.json 的 fav / unfamiliar / 論壇用過的）要不要匯入「我的推薦」：需確認哪些檔案代表「我喜歡用」
+## 翻譯題改句子選擇題（2026-12-06 決定）
+她不要「德翻中／中翻德」選項式翻譯題，改成「一個句子＋選項」。sp-dialog 已改完。還有 788 題 translate：mt-vok 584、le-einw 135、sr-beschw 36、sr-forum 13、sb-konn 6、sr-gram 1。
+做法：每個單字造（或從筆記抄）一個職場句子，挖空，3 個德文選項；順便補齊詞性、中英、例句（與解說補齊計畫同一輪做，建議 Opus 5.5 High、每次一個主題）。

@@ -128,6 +128,7 @@ textarea{width:100%;min-height:90px;font:13px/1.4 ui-monospace,monospace;border:
 #toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));transform:translateX(-50%);background:#222;color:#fff;padding:10px 16px;border-radius:10px;font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .2s;max-width:90vw;z-index:9}
 #toast.on{opacity:.95}
 .center{text-align:center}
+.tag.rec{margin-left:6px;font-weight:600}.tag.rec.teacher{background:#fde9c8;color:#7a4b00}.tag.rec.mine{background:#d8ecff;color:#0b4a85}.tag.rec.ai{background:#e6dcfb;color:#4b2a8a}
 .wkgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:8px}
 .wkgrid label{display:flex;flex-direction:column;gap:3px;font-size:.8rem;color:var(--mute)}
 .wkgrid select{padding:6px 4px}
@@ -155,7 +156,7 @@ details summary{cursor:pointer;color:var(--acc);font-size:.9rem}
 /* ============ 設定 ============ */
 const GH = "https://yiting-yttseng.github.io/telc-B2-Beruf-Vorbereitung/"; // 筆記頁網址
 const LS = "b2quiz.progress.v1";
-const DEFAULTS = { dailyGoal: 20, session: 10, theme: "auto", rate: 0.9, weekly: [0, 3, 3, 3, 3, 3, 5] }; // weekly[0]=週日 … weekly[6]=週六
+const DEFAULTS = { dailyGoal: 20, session: 10, theme: "auto", rate: 0.9, weekly: [0, 3, 3, 3, 3, 3, 5], recOnly: false, recKinds: ["teacher", "mine", "ai"] }; // weekly[0]=週日 … weekly[6]=週六
 const WD = ["日", "一", "二", "三", "四", "五", "六"];
 
 /* ============ 小工具 ============ */
@@ -208,7 +209,11 @@ function dayStreak() {
 }
 
 /* ============ 題庫載入 ============ */
-let REG = null, BUNDLE = null;
+let REG = null, BUNDLE = null, REC = { teacher: [], mine: [], ai: [] };
+const REC_LABEL = { teacher: "老師推薦", mine: "我的推薦", ai: "AI 推薦" };
+function recTags(id) { const t = []; ["teacher", "mine", "ai"].forEach(k => { if ((REC[k] || []).includes(id) || (k === "mine" && isStar(id))) t.push(k); }); return t; }
+function recSet() { const s = new Set(); P.settings.recKinds.forEach(k => { (REC[k] || []).forEach(id => s.add(id)); if (k === "mine") P.starred.forEach(id => s.add(id)); }); return s; }
+const recOn = () => !!P.settings.recOnly;
 const DATA = {}, QI = {};
 const topicOf = id => id.replace(/-\d{4}$/, "");
 const T = id => REG.topics.find(t => t.id === id);
@@ -320,7 +325,8 @@ function renderHome() {
   const dtxt = !ds.n ? "今天休息日" : ds.done >= ds.total && ds.total ? `今天的 ${ds.total} 題完成了 ✓` : ds.done ? `已完成 ${ds.done} / ${ds.total} 題` : `今天 ${ds.n} 題`;
   let h = `<div class="top"><h1>德文 B2 題庫</h1><button class="icon" onclick="go('#/cal')" aria-label="歷史日曆" title="歷史日曆">📅</button><button class="icon" onclick="go('#/settings')" aria-label="設定" title="設定">⚙️</button></div>
   <div class="card"><div class="row sp"><div><b>每日練習</b><div class="mute small">週${WD[new Date().getDay()]}・${dtxt}</div></div>
-    <button class="btn pri" id="daily" ${ds.n ? "" : "disabled"}>${ds.done && ds.done >= ds.total ? "再看一次" : ds.done ? "繼續" : "開始"}</button></div></div>
+    <button class="btn pri" id="daily" ${ds.n ? "" : "disabled"}>${ds.done && ds.done >= ds.total ? "再看一次" : ds.done ? "繼續" : "開始"}</button></div>
+    <div class="row sp" style="margin-top:10px"><div class="mute small">只練推薦題（老師・我的・AI 共 ${recSet().size} 題）</div><button class="chip" id="reconly" aria-pressed="${recOn()}">${recOn() ? "開啟中" : "關閉"}</button></div></div>
   <div class="card">
     <div class="stats">
       <div><div class="big">${d.n}<span class="mute small"> / ${goal}</span></div><div class="mute small">今日作答</div></div>
@@ -348,6 +354,7 @@ function renderHome() {
   h += `<div class="foot">題庫共 ${fmt(total)} 題・記錄只存在這個瀏覽器，可在 ⚙️ 匯出備份<br><a href="${GH}" target="_blank" rel="noopener">telc B2 Beruf 學習筆記 ↗</a></div>`;
   app().innerHTML = h;
   $("#daily").onclick = startDaily;
+  $("#reconly").onclick = () => { P.settings.recOnly = !P.settings.recOnly; saveP(); renderHome(); };
   $("#quick").onclick = async () => {
     await loadTopics(REG.topics.map(t => t.id));
     start({ type: "all", title: "混合練習", mode: "smart" });
@@ -362,7 +369,7 @@ async function renderTopic(id) {
   const subs = (t.subs || []).map(s => ({ ...s, n: qs.filter(q => q.sub === s.id).length })).filter(s => s.n);
   const selSub = VIEW.sub[id] || "";
   const mode = VIEW.mode[id] || "smart";
-  const pool = poolTopic(id, selSub);
+  const pool = buildPool({ type: "topic", topic: id, sub: selSub });
   const nwPool = pool.filter(q => inWrong(A(q.id))).length;
   const unPool = pool.filter(q => !A(q.id)).length;
   let h = `<div class="top"><button class="icon" onclick="go('#/')" aria-label="回首頁">←</button><h1>${esc(t.title)}</h1></div>
@@ -383,6 +390,7 @@ async function renderTopic(id) {
       <button data-m="smart" aria-pressed="${mode === "smart"}">新題優先 <span class="mute small">${unPool}</span></button>
       <button data-m="wrong" aria-pressed="${mode === "wrong"}">只做錯題 <span class="mute small">${nwPool}</span></button>
       <button data-m="random" aria-pressed="${mode === "random"}">隨機</button></div>
+    ${recOn() ? `<div class="hint" style="margin-top:10px">目前只顯示推薦題（這個主題 ${pool.length} 題）。可到首頁關閉。</div>` : ""}
     <div class="btns"><button class="btn pri" id="go" ${mode === "wrong" && !nwPool ? "disabled" : ""}>開始練習（${Math.min(+P.settings.session, mode === "wrong" ? nwPool : pool.length)} 題）</button></div>
   </div>
   <details id="browse" ${VIEW.browse === id ? "open" : ""}><summary>瀏覽全部題目和答案</summary><div class="list" id="blist" style="margin-top:10px"></div></details>`;
@@ -420,8 +428,9 @@ function itemHTML(q, res) {
 
 /* ============ 練習 ============ */
 function buildPool(src) {
-  if (src.type === "topic") return poolTopic(src.topic, src.sub);
-  if (src.type === "all") return Object.values(DATA).flat();
+  const f = a => { if (!recOn()) return a; const r = recSet(); return a.filter(q => r.has(q.id)); };
+  if (src.type === "topic") return f(poolTopic(src.topic, src.sub));
+  if (src.type === "all") return f(Object.values(DATA).flat());
   if (src.type === "wrong") return wrongIds().filter(id => !src.topic || topicOf(id) === src.topic).map(id => QI[id]).filter(Boolean);
   if (src.type === "star") return P.starred.map(id => QI[id]).filter(Boolean);
   return [];
@@ -433,7 +442,7 @@ async function startDaily() {
   busy(true); try { await loadTopics(REG.topics.map(x => x.id)); } finally { busy(false); }
   const ds = P.dailySet, answered = ids => (P.log[t] || []).some(e => ids.includes(e[0]));
   if (!ds || ds.date !== t || (ds.ids.length !== n && !answered(ds.ids)) || !ds.ids.every(id => QI[id])) {
-    P.dailySet = { date: t, ids: pick(Object.values(DATA).flat(), n, "smart").map(q => q.id) }; saveP();
+    P.dailySet = { date: t, ids: pick(buildPool({ type: "all" }), n, "smart").map(q => q.id) }; saveP();
   }
   start({ type: "daily", title: "今日練習 " + t, ids: P.dailySet.ids });
 }
@@ -461,7 +470,7 @@ function renderQuiz() {
     <div class="bar"><i style="width:${pct(S.i, S.list.length)}%"></i></div><span class="cnt">${S.i + 1} / ${S.list.length}</span>
     <button class="icon" id="star" aria-label="收藏" title="收藏">${isStar(q.id) ? "★" : "☆"}</button></div>
   <div class="card">
-    <span class="tag">${esc(t.title)}${sub ? "・" + esc(sub) : ""}</span>`;
+    <span class="tag">${esc(t.title)}${sub ? "・" + esc(sub) : ""}</span>${recTags(q.id).map(k => `<span class="tag rec ${k}">${REC_LABEL[k]}</span>`).join("")}`;
   if (q.prompt) h += `<div class="prompt">${esc(q.prompt)}</div>`;
   if (q.passage) h += `<div class="passage">${q.passage.split(/\n\s*\n/).map(p => `<p>${esc(p)}</p>`).join("")}</div>`;
   h += `<div class="q" id="qt">${hasBlank ? stemHTML(q, S.answered) : esc(q.q)}${!hasBlank && isDe(q.q) ? " " + spk(q.q) : ""}</div>`;
@@ -609,6 +618,7 @@ function renderSettings() {
   <div class="card">
     <div class="set"><span>每日目標</span><select id="goal">${opt(s.dailyGoal, [10, 20, 30, 50, 100], x => x + " 題")}</select></div>
     <div class="set" style="display:block"><div>每日練習題數（0 = 休息）</div><div class="wkgrid">${WD.slice(1).concat(WD[0]).map((w, k) => { const di = (k + 1) % 7; return `<label>週${w}<select data-wd="${di}">${opt(s.weekly[di], [0, 1, 2, 3, 4, 5, 6, 8, 10, 15, 20])}</select></label>`; }).join("")}</div></div>
+    <div class="set" style="display:block"><div>推薦題包含哪些（開啟「只練推薦題」時）</div><div class="chips" style="margin-top:8px">${["teacher", "mine", "ai"].map(k => `<button class="chip" data-rk="${k}" aria-pressed="${s.recKinds.includes(k)}">${REC_LABEL[k]}</button>`).join("")}</div><div class="mute small" style="margin-top:6px">「我的推薦」包含口說對話題，以及你按 ★ 收藏的題目。</div></div>
     <div class="set"><span>每組題數</span><select id="ses">${opt(s.session, [5, 10, 15, 20, 30], x => x + " 題")}</select></div>
     <div class="set"><span>外觀</span><select id="theme">${opt(s.theme, ["auto", "light", "dark"], x => ({ auto: "跟隨系統", light: "淺色", dark: "深色" })[x])}</select></div>
     <div class="set"><span>朗讀速度 <span class="mute small" id="rv">${s.rate}</span></span><span class="row"><input type="range" id="rate" min="0.6" max="1.2" step="0.05" value="${s.rate}"><button class="spk" data-say="Ich freue mich auf Ihre Antwort.">🔊</button></span></div>
@@ -636,6 +646,7 @@ function renderSettings() {
   const set = (k, v) => { P.settings[k] = v; saveP(); };
   $("#goal").onchange = e => set("dailyGoal", +e.target.value);
   $("#ses").onchange = e => set("session", +e.target.value);
+  $$("[data-rk]").forEach(b => b.onclick = () => { const k = b.dataset.rk, a = P.settings.recKinds.includes(k) ? P.settings.recKinds.filter(x => x !== k) : [...P.settings.recKinds, k]; set("recKinds", a); b.setAttribute("aria-pressed", a.includes(k)); });
   $$("[data-wd]").forEach(el => el.onchange = () => { const w = P.settings.weekly.slice(); w[+el.dataset.wd] = +el.value; set("weekly", w); });
   $("#theme").onchange = e => { set("theme", e.target.value); applyTheme(); };
   $("#rate").oninput = e => { set("rate", +e.target.value); $("#rv").textContent = e.target.value; };
@@ -725,9 +736,9 @@ document.addEventListener("keydown", e => {
 
 /* ============ 啟動 ============ */
 (async function init() {
-  try { REG = await getJSON("data/topics.json"); }
+  try { REG = await getJSON("data/topics.json"); try { REC = await getJSON("data/rec.json"); } catch (e) {} }
   catch (e) {
-    try { BUNDLE = await loadBundle(); REG = BUNDLE.topics; }
+    try { BUNDLE = await loadBundle(); REG = BUNDLE.topics; REC = BUNDLE.rec || REC; }
     catch (e2) {
       app().innerHTML = `<div class="card"><b>無法載入題庫</b><p class="mute small">直接從電腦開啟檔案時，瀏覽器不允許讀取 JSON。請確認 <code>data/bundle.js</code> 存在（執行 <code>python3 tools/validate.py</code> 會自動產生），或上傳到 GitHub Pages 後用網址開啟。</p></div>`;
       return;
