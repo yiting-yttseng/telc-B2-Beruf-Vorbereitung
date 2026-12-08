@@ -20,24 +20,28 @@
           "en": "to demonstrate, to show, to present",
           "ex": "Der Techniker führt die neue Maschine vor.",
           "exZh": "技術人員示範這台新機器。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "aus：可分離動詞 ausführen（執行；說明、闡述）的前綴",
           "en": "to execute, to carry out; to elaborate",
           "ex": "Könnten Sie diesen Punkt bitte näher ausführen?",
           "exZh": "您能進一步說明這一點嗎？",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "ein：可分離動詞 einführen（引進、介紹；進口）的前綴",
           "en": "to introduce, to implement; to import",
           "ex": "Das Unternehmen führt ein neues Qualitätssystem ein.",
           "exZh": "公司引進了新的品質系統。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0002",
@@ -57,24 +61,28 @@
           "en": "to produce, to manufacture",
           "ex": "Das Unternehmen stellt Bauteile für die Automobilindustrie her.",
           "exZh": "該公司為汽車業製造零組件。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "aus：可分離動詞 ausstellen（開具（文件）；展示（展品））的前綴",
           "en": "to issue (documents); to exhibit",
           "ex": "Das Arbeitsamt stellt nach Antragstellung einen Bescheid aus.",
           "exZh": "就業服務中心在申請後開具一份通知書。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "auf：可分離動詞 aufstellen（制定、建立；豎立；組建）的前綴",
           "en": "to draw up, to establish; to erect; to form (a team)",
           "ex": "Das Team hat klare Regeln für die Zusammenarbeit aufgestellt.",
           "exZh": "團隊為合作制定了明確的規則。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0003",
@@ -94,24 +102,28 @@
           "en": "to present, to submit (a request); to give a presentation",
           "ex": "Die Ergebnisse werden im nächsten Meeting vorgetragen.",
           "exZh": "結果將在下次會議中呈報。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "beigetragen：beitragen（貢獻、有助於）的 Partizip II",
           "en": "to contribute to, to help",
           "ex": "Jeder kann zum Erfolg des Teams beitragen.",
           "exZh": "每個人都可以為團隊的成功做出貢獻。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "eingetragen：eintragen（填入、登記、記入）的 Partizip II",
           "en": "to enter, to register, to fill in",
           "ex": "Bitte tragen Sie Ihre persönlichen Angaben in das Formular ein.",
           "exZh": "請將您的個人資料填入表格中。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0004",
@@ -131,24 +143,28 @@
           "en": "foresight, forethought",
           "ex": "Aller Voraussicht nach wird das Projekt im Juni abgeschlossen.",
           "exZh": "按照預期，該項目將在六月完成。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "Rücksicht（體諒、顧慮）",
           "en": "consideration, regard",
           "ex": "Bitte nehmen Sie Rücksicht auf Ihre Kollegen.",
           "exZh": "請顧及您的同事。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "Absicht（意圖、目的）",
           "en": "intention, purpose",
           "ex": "Er hat die Datei mit Absicht gelöscht.",
           "exZh": "他故意刪除了那個檔案。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0005",
@@ -168,24 +184,28 @@
           "en": "to determine, to set, to establish",
           "ex": "Ich möchte mich noch nicht festlegen.",
           "exZh": "我還不想表態。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "vorlegen（提交、出示（文件））",
           "en": "to submit, to present, to produce (documents)",
           "ex": "Bitte legen Sie alle erforderlichen Unterlagen vor.",
           "exZh": "請提交所有必要的文件。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "hinterlegen（存放、寄存；留存（資料））",
           "en": "to deposit, to store, to leave (for safekeeping)",
           "ex": "Bitte hinterlegen Sie Ihre Kontaktdaten im System.",
           "exZh": "請在系統中存入您的聯繫資料。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0006",
@@ -205,24 +225,28 @@
           "en": "to contribute to, to help",
           "ex": "Jeder kann zum Erfolg des Teams beitragen.",
           "exZh": "每個人都可以為團隊的成功做出貢獻。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "betragen（總計、達到（金額/數量））",
           "en": "to amount to, to total, to come to",
           "ex": "Der Gesamtbetrag beträgt 1.200 Euro.",
           "exZh": "總金額為1,200歐元。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "vortragen（呈報、提出（意見/要求）；演講）",
           "en": "to present, to submit (a request); to give a presentation",
           "ex": "Sie trug ihr Anliegen direkt dem Vorgesetzten vor.",
           "exZh": "她直接向上司提出了她的訴求。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0007",
@@ -242,24 +266,28 @@
           "en": "to spend (money); to distribute; to pass oneself off as",
           "ex": "Die Schutzausrüstung wird am Eingang ausgegeben.",
           "exZh": "防護裝備在入口處發放。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "zugegeben：zugeben（承認、坦承）的 Partizip II",
           "en": "to admit, to confess, to acknowledge",
           "ex": "Er musste zugeben, dass er einen Fehler gemacht hatte.",
           "exZh": "他不得不承認自己犯了一個錯誤。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "wrong"
         },
         {
           "zh": "vorgegeben：vorgeben（規定、預先給定；假裝）的 Partizip II",
           "en": "to prescribe, to set (a standard); to pretend, to claim",
           "ex": "Die Geschäftsleitung gibt klare Richtlinien vor.",
           "exZh": "管理層制定了明確的方針。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "wrong"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0008",
@@ -279,24 +307,28 @@
           "en": "to enter, to step into",
           "ex": "Das Labor darf nur mit Schutzausrüstung betreten werden.",
           "exZh": "進入實驗室必須穿戴防護裝備。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "zurücktreten（辭職、退位；退後一步）",
           "en": "to resign, to step down; to step back",
           "ex": "Der Vorsitzende ist überraschend von seinem Amt zurückgetreten.",
           "exZh": "主席意外地辭去了職務。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "antreten（就職、開始（職務）；應考）",
           "en": "to take up (a position); to sit (an exam)",
           "ex": "Sie tritt am ersten Mai ihre neue Stelle an.",
           "exZh": "她在五月一日就任新職位。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0009",
@@ -316,24 +348,28 @@
           "en": "to stop; to continue; to urge",
           "ex": "Das schlechte Wetter hält bereits seit einer Woche an.",
           "exZh": "壞天氣已經持續一週了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "ein：可分離動詞 einhalten（遵守、遵循（規定、期限））的前綴",
           "en": "to comply with, to observe, to keep (a deadline)",
           "ex": "Alle Mitarbeiter müssen die Sicherheitsvorschriften einhalten.",
           "exZh": "所有員工必須遵守安全規定。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "aus：可分離動詞 aushalten（忍受、承受）的前綴",
           "en": "to endure, to bear, to stand",
           "ex": "Den Termindruck konnte sie kaum noch aushalten.",
           "exZh": "她幾乎無法承受時間壓力了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0010",
@@ -353,24 +389,28 @@
           "en": "to determine, to find out, to establish",
           "ex": "Wir haben festgestellt, dass die Simulation einen systematischen Fehler enthält.",
           "exZh": "我們發現模擬中存在系統性錯誤。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "ausgestellt：ausstellen（開具（文件）；展示（展品））的 Partizip II",
           "en": "to issue (documents); to exhibit",
           "ex": "Das Arbeitsamt stellt nach Antragstellung einen Bescheid aus.",
           "exZh": "就業服務中心在申請後開具一份通知書。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "wrong"
         },
         {
           "zh": "eingestellt：einstellen（僱用；調整；停止）的 Partizip II",
           "en": "to hire; to adjust; to cease",
           "ex": "Das Unternehmen stellt dieses Jahr zehn neue Ingenieure ein.",
           "exZh": "公司今年招聘十名新工程師。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0011",
@@ -390,24 +430,28 @@
           "en": "to record; to absorb; to admit",
           "ex": "Wir nehmen Ihren Antrag gerne in die Bearbeitung auf.",
           "exZh": "我們很樂意將您的申請納入處理程序。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "abgenommen：abnehmen（取下、減少；驗收；體重減輕）的 Partizip II",
           "en": "to take off; to decrease; to lose weight; to accept (inspection)",
           "ex": "Die Nachfrage hat in den letzten Monaten abgenommen.",
           "exZh": "過去幾個月需求量有所下降。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "teilgenommen：teilnehmen（參加、參與）的 Partizip II",
           "en": "to participate, to take part",
           "ex": "Ich nehme an dem Deutschkurs der Bundesagentur für Arbeit teil.",
           "exZh": "我參加了聯邦就業局的德語課程。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0012",
@@ -427,24 +471,28 @@
           "en": "insight, understanding; admission of fault",
           "ex": "Er zeigte keine Einsicht und wiederholte denselben Fehler.",
           "exZh": "他毫無悔意，重複了同樣的錯誤。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "Rücksicht（體諒、顧慮）",
           "en": "consideration, regard",
           "ex": "Bitte nehmen Sie Rücksicht auf Ihre Kollegen.",
           "exZh": "請顧及您的同事。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "Voraussicht（預見、遠見）",
           "en": "foresight, forethought",
           "ex": "Aller Voraussicht nach wird das Projekt im Juni abgeschlossen.",
           "exZh": "按照預期，該項目將在六月完成。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0013",
@@ -464,24 +512,28 @@
           "en": "in accordance with, pursuant to, according to",
           "ex": "Die Zahlung erfolgt gemäß dem vereinbarten Zahlungsplan.",
           "exZh": "付款按照商定的付款計畫進行。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "ordnungsgemäß（按規定的、合乎規定的）",
           "en": "proper, in accordance with regulations, duly",
           "ex": "Das Formular muss ordnungsgemäß ausgefüllt und unterschrieben werden.",
           "exZh": "表格必須按規定填寫完整並簽名。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "maßgeblich（決定性的、主要的；標準性的）",
           "en": "decisive, authoritative, significant",
           "ex": "Sie hat maßgeblich zum Erfolg des Projekts beigetragen.",
           "exZh": "她對項目的成功做出了決定性的貢獻。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0014",
@@ -501,24 +553,28 @@
           "en": "to accept; to assume",
           "ex": "Sie hat das Jobangebot angenommen.",
           "exZh": "她接受了那份工作邀約。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "teilgenommen：teilnehmen（參加、參與）的 Partizip II",
           "en": "to participate, to take part",
           "ex": "Ich nehme an dem Deutschkurs der Bundesagentur für Arbeit teil.",
           "exZh": "我參加了聯邦就業局的德語課程。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "abgenommen：abnehmen（取下、減少；驗收；體重減輕）的 Partizip II",
           "en": "to take off; to decrease; to lose weight; to accept (inspection)",
           "ex": "Die Nachfrage hat in den letzten Monaten abgenommen.",
           "exZh": "過去幾個月需求量有所下降。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0015",
@@ -538,24 +594,28 @@
           "en": "to take off (clothing); to sit (an exam); to file (documents)",
           "ex": "Sie hat die Abschlussprüfung erfolgreich abgelegt.",
           "exZh": "她成功地通過了畢業考試。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "verlegen（改期、遷移；出版；放錯地方）",
           "en": "to postpone; to relocate; to publish; to misplace",
           "ex": "Der Termin muss leider verlegt werden.",
           "exZh": "很遺憾，日期必須改期。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "hinterlegen（存放、寄存；留存（資料））",
           "en": "to deposit, to store, to leave (for safekeeping)",
           "ex": "Bitte hinterlegen Sie Ihre Kontaktdaten im System.",
           "exZh": "請在系統中存入您的聯繫資料。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0016",
@@ -575,24 +635,28 @@
           "en": "to participate, to take part",
           "ex": "Ich nehme an dem Deutschkurs der Bundesagentur für Arbeit teil.",
           "exZh": "我參加了聯邦就業局的德語課程。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "an：可分離動詞 annehmen（接受；假設、推測）的前綴",
           "en": "to accept; to assume",
           "ex": "Ich nehme an, dass die Simulation korrekt ist.",
           "exZh": "我推測模擬結果是正確的。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "auf：可分離動詞 aufnehmen（錄取、吸收；錄音、錄影）的前綴",
           "en": "to record; to absorb; to admit",
           "ex": "Wir nehmen Ihren Antrag gerne in die Bearbeitung auf.",
           "exZh": "我們很樂意將您的申請納入處理程序。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0017",
@@ -612,24 +676,28 @@
           "en": "to discuss, to talk over",
           "ex": "Wir besprechen die Simulationsergebnisse im nächsten Meeting.",
           "exZh": "我們在下次會議中討論模擬結果。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "versprechen（承諾；說錯話（sich versprechen））",
           "en": "to promise; to make a slip of the tongue",
           "ex": "Er hat versprochen, pünktlich zu sein.",
           "exZh": "他承諾準時到。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "widersprechen（反駁、反對）",
           "en": "to contradict, to object",
           "ex": "Ich muss Ihrer Einschätzung hier widersprechen.",
           "exZh": "在這一點上，我必須反駁您的評估。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0018",
@@ -649,24 +717,28 @@
           "en": "to point out, to draw attention to",
           "ex": "Der Bericht weist auf mögliche Fehlerquellen hin.",
           "exZh": "報告指出了可能的錯誤來源。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "nach：可分離動詞 nachweisen（證明、提供證明）的前綴",
           "en": "to prove, to demonstrate, to provide evidence",
           "ex": "Sie müssen Ihre Sprachkenntnisse durch ein Zertifikat nachweisen.",
           "exZh": "您必須透過證書證明您的語言能力。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "an：可分離動詞 anweisen（指示、指派；匯款（同 überweisen））的前綴",
           "en": "to instruct, to direct; to transfer (payment)",
           "ex": "Der Vorgesetzte wies die Mitarbeiter an, das System zu aktualisieren.",
           "exZh": "上司指示員工更新系統。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0019",
@@ -686,24 +758,28 @@
           "en": "to hire; to adjust; to cease",
           "ex": "Die Fabrik hat die Produktion vorübergehend eingestellt.",
           "exZh": "工廠暫時停止了生產。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "aufgestellt：aufstellen（制定、建立；豎立；組建）的 Partizip II",
           "en": "to draw up, to establish; to erect; to form (a team)",
           "ex": "Das Team hat klare Regeln für die Zusammenarbeit aufgestellt.",
           "exZh": "團隊為合作制定了明確的規則。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "ausgestellt：ausstellen（開具（文件）；展示（展品））的 Partizip II",
           "en": "to issue (documents); to exhibit",
           "ex": "Das Arbeitsamt stellt nach Antragstellung einen Bescheid aus.",
           "exZh": "就業服務中心在申請後開具一份通知書。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "wrong"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0020",
@@ -723,24 +799,28 @@
           "en": "to include, to lock in",
           "ex": "Die Regelung schließt auch Teilzeitkräfte ein.",
           "exZh": "這項規定也包含兼職員工。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "ab：可分離動詞 abschließen（鎖上、完成、簽訂（合約））的前綴",
           "en": "to lock up, to conclude, to sign (a contract)",
           "ex": "Sie hat ihre Ausbildung erfolgreich abgeschlossen.",
           "exZh": "她成功完成了職業培訓。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "aus：可分離動詞 ausschließen（排除、把……關在外面）的前綴",
           "en": "to exclude, to lock out",
           "ex": "Wir können technische Fehler nicht vollständig ausschließen.",
           "exZh": "我們無法完全排除技術錯誤。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0021",
@@ -760,24 +840,28 @@
           "en": "to participate, to take part",
           "ex": "An der Konferenz haben über 50 Personen teilgenommen.",
           "exZh": "超過五十人參加了這場會議。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "angenommen：annehmen（接受；假設、推測）的 Partizip II",
           "en": "to accept; to assume",
           "ex": "Ich nehme an, dass die Simulation korrekt ist.",
           "exZh": "我推測模擬結果是正確的。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "zugenommen：zunehmen（增加、上升；體重增加）的 Partizip II",
           "en": "to increase, to grow; to gain weight",
           "ex": "Der Bedarf an Fachkräften nimmt stetig zu.",
           "exZh": "對專業人才的需求持續增加。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "wrong"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0022",
@@ -797,24 +881,28 @@
           "en": "caution, care",
           "ex": "Vorsicht ist besser als Nachsicht.",
           "exZh": "謹慎勝過事後後悔。（諺語）",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "Voraussicht（預見、遠見）",
           "en": "foresight, forethought",
           "ex": "Aller Voraussicht nach wird das Projekt im Juni abgeschlossen.",
           "exZh": "按照預期，該項目將在六月完成。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "Übersicht（概覽、總覽）",
           "en": "overview, summary",
           "ex": "Die folgende Tabelle gibt eine Übersicht über die Ergebnisse.",
           "exZh": "下表提供了結果的概覽。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0023",
@@ -834,24 +922,28 @@
           "en": "to work, to have an effect; to appear, to seem",
           "ex": "Die Maßnahme wirkt abschreckend auf potenzielle Täter.",
           "exZh": "這項措施對潛在違規者產生嚇阻效果。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "auswirken（產生影響、造成效果）",
           "en": "to affect, to have an impact on",
           "ex": "Der Fehler in der Simulation wirkt sich auf alle Ergebnisse aus.",
           "exZh": "模擬中的錯誤影響了所有結果。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "bewirken（造成、引發（某結果））",
           "en": "to cause, to bring about, to achieve",
           "ex": "Diese Maßnahme hat kaum etwas bewirkt.",
           "exZh": "這項措施幾乎沒有達成任何效果。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0024",
@@ -871,24 +963,28 @@
           "en": "to unlock, to open up",
           "ex": "Kannst du bitte die Tür aufschließen?",
           "exZh": "你能幫忙開一下門嗎？",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "aus：可分離動詞 ausschließen（排除、把……關在外面）的前綴",
           "en": "to exclude, to lock out",
           "ex": "Wir können technische Fehler nicht vollständig ausschließen.",
           "exZh": "我們無法完全排除技術錯誤。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "ein：可分離動詞 einschließen（包含、把……關進去）的前綴",
           "en": "to include, to lock in",
           "ex": "Der Preis schließt alle Gebühren ein.",
           "exZh": "價格包含所有費用。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0025",
@@ -908,24 +1004,28 @@
           "en": "to record, to note down; to hold on to; to hold fast",
           "ex": "Sie hält an ihrem Plan fest, obwohl es Schwierigkeiten gibt.",
           "exZh": "儘管有困難，她仍堅持自己的計畫。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "ein：可分離動詞 einhalten（遵守、遵循（規定、期限））的前綴",
           "en": "to comply with, to observe, to keep (a deadline)",
           "ex": "Alle Mitarbeiter müssen die Sicherheitsvorschriften einhalten.",
           "exZh": "所有員工必須遵守安全規定。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "ab：可分離動詞 abhalten（舉行（會議）；阻止（某人做某事））的前綴",
           "en": "to hold (a meeting); to prevent, to keep from",
           "ex": "Wir halten morgen ein wichtiges Meeting ab.",
           "exZh": "我們明天將舉行一場重要會議。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0026",
@@ -945,24 +1045,28 @@
           "en": "to intervene, to step in, to interfere",
           "ex": "Bei diesem Fehler muss die Teamleitung eingreifen.",
           "exZh": "發生這個錯誤時，團隊領導必須介入。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "aufgreifen（重新提起、採納（想法/議題））",
           "en": "to pick up, to take up (an idea/topic)",
           "ex": "Ihre Idee wurde im nächsten Meeting wieder aufgegriffen.",
           "exZh": "您的想法在下次會議中被重新提出。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "ergreifen（採取（措施）；抓住；選擇（職業））",
           "en": "to take (measures); to seize; to take up (a profession)",
           "ex": "Das Unternehmen muss sofort Maßnahmen ergreifen.",
           "exZh": "公司必須立即採取措施。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0027",
@@ -982,24 +1086,28 @@
           "en": "to draw up, to establish; to erect; to form (a team)",
           "ex": "Das Unternehmen ist gut aufgestellt für die Zukunft.",
           "exZh": "公司為未來做好了充分準備。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "eingestellt：einstellen（僱用；調整；停止）的 Partizip II",
           "en": "to hire; to adjust; to cease",
           "ex": "Das Unternehmen stellt dieses Jahr zehn neue Ingenieure ein.",
           "exZh": "公司今年招聘十名新工程師。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "festgestellt：feststellen（確認、發現、查明）的 Partizip II",
           "en": "to determine, to find out, to establish",
           "ex": "Wir haben festgestellt, dass die Simulation einen systematischen Fehler enthält.",
           "exZh": "我們發現模擬中存在系統性錯誤。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0028",
@@ -1019,24 +1127,28 @@
           "en": "to lock up, to conclude, to sign (a contract)",
           "ex": "Sie hat ihre Ausbildung erfolgreich abgeschlossen.",
           "exZh": "她成功完成了職業培訓。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "eingeschlossen：einschließen（包含、把……關進去）的 Partizip II",
           "en": "to include, to lock in",
           "ex": "Der Preis schließt alle Gebühren ein.",
           "exZh": "價格包含所有費用。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "wrong"
         },
         {
           "zh": "ausgeschlossen：ausschließen（排除、把……關在外面）的 Partizip II",
           "en": "to exclude, to lock out",
           "ex": "Wir können technische Fehler nicht vollständig ausschließen.",
           "exZh": "我們無法完全排除技術錯誤。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0029",
@@ -1056,24 +1168,28 @@
           "en": "to transfer (money); to refer (to a specialist)",
           "ex": "Bitte überweisen Sie den Betrag auf folgendes Konto.",
           "exZh": "請將金額匯至以下帳戶。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "unterweisen（指導、教導、講解（正式））",
           "en": "to instruct, to brief, to train",
           "ex": "Neue Mitarbeiter werden in die Sicherheitsvorschriften unterwiesen.",
           "exZh": "新員工會接受安全規定的指導說明。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "verweisen（指引、轉介、引用）",
           "en": "to refer to, to direct to",
           "ex": "In diesem Fall verweisen wir auf unsere allgemeinen Geschäftsbedingungen.",
           "exZh": "在這種情況下，我們引用我們的一般交易條款。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0030",
@@ -1093,24 +1209,28 @@
           "en": "to cause, to bring about, to achieve",
           "ex": "Mit einem klaren Konzept kann man viel bewirken.",
           "exZh": "有了清晰的方案，可以達成很多事情。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "wirken（產生效果、起作用；看起來（像））",
           "en": "to work, to have an effect; to appear, to seem",
           "ex": "Die Maßnahme wirkt abschreckend auf potenzielle Täter.",
           "exZh": "這項措施對潛在違規者產生嚇阻效果。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "auswirken（產生影響、造成效果）",
           "en": "to affect, to have an impact on",
           "ex": "Der Fehler in der Simulation wirkt sich auf alle Ergebnisse aus.",
           "exZh": "模擬中的錯誤影響了所有結果。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0031",
@@ -1130,24 +1250,28 @@
           "en": "to take place, to occur, to be carried out (formal)",
           "ex": "Die Zahlung erfolgt innerhalb von 30 Tagen nach Rechnungsstellung.",
           "exZh": "付款將在開具發票後30天內完成。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "verfolgt：verfolgen（追蹤、追求（目標）；跟蹤）的變化形",
           "en": "to track, to pursue (a goal); to follow",
           "ex": "Das Unternehmen verfolgt eine klare Wachstumsstrategie.",
           "exZh": "公司採取了明確的增長策略。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "befolgt：befolgen（遵守、執行（指示/規定））的變化形",
           "en": "to follow, to comply with, to obey",
           "ex": "Bitte befolgen Sie die Sicherheitsanweisungen.",
           "exZh": "請遵守安全指示。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "wrong"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0032",
@@ -1167,24 +1291,28 @@
           "en": "to introduce, to implement; to import",
           "ex": "Neue Mitarbeiter werden in ihre Aufgaben eingeführt.",
           "exZh": "新員工被帶入熟悉各自的任務。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "ausgeführt：ausführen（執行；說明、闡述）的 Partizip II",
           "en": "to execute, to carry out; to elaborate",
           "ex": "Könnten Sie diesen Punkt bitte näher ausführen?",
           "exZh": "您能進一步說明這一點嗎？",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "vorgeführt：vorführen（示範、展示、放映）的 Partizip II",
           "en": "to demonstrate, to show, to present",
           "ex": "Der Techniker führt die neue Maschine vor.",
           "exZh": "技術人員示範這台新機器。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0033",
@@ -1204,24 +1332,28 @@
           "en": "intention, purpose",
           "ex": "Er hat die Datei mit Absicht gelöscht.",
           "exZh": "他故意刪除了那個檔案。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "Vorsicht（小心、謹慎）",
           "en": "caution, care",
           "ex": "Vorsicht ist besser als Nachsicht.",
           "exZh": "謹慎勝過事後後悔。（諺語）",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "Aussicht（前景、展望；景色）",
           "en": "prospect, outlook; view",
           "ex": "Die Aussichten auf dem Arbeitsmarkt sind derzeit gut.",
           "exZh": "目前就業市場的前景良好。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0034",
@@ -1241,24 +1373,28 @@
           "en": "to introduce, to implement; to import",
           "ex": "Das Unternehmen führt ein neues Qualitätssystem ein.",
           "exZh": "公司引進了新的品質系統。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "aus：可分離動詞 ausführen（執行；說明、闡述）的前綴",
           "en": "to execute, to carry out; to elaborate",
           "ex": "Könnten Sie diesen Punkt bitte näher ausführen?",
           "exZh": "您能進一步說明這一點嗎？",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "vor：可分離動詞 vorführen（示範、展示、放映）的前綴",
           "en": "to demonstrate, to show, to present",
           "ex": "Der Techniker führt die neue Maschine vor.",
           "exZh": "技術人員示範這台新機器。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0035",
@@ -1278,24 +1414,28 @@
           "en": "to close, to lock; to conclude (logically)",
           "ex": "Das Geschäft schließt um 20 Uhr.",
           "exZh": "店鋪在晚上八點關門。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "abschließen（鎖上、完成、簽訂（合約））",
           "en": "to lock up, to conclude, to sign (a contract)",
           "ex": "Sie hat ihre Ausbildung erfolgreich abgeschlossen.",
           "exZh": "她成功完成了職業培訓。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "einschließen（包含、把……關進去）",
           "en": "to include, to lock in",
           "ex": "Der Preis schließt alle Gebühren ein.",
           "exZh": "價格包含所有費用。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0036",
@@ -1315,24 +1455,28 @@
           "en": "to contradict, to object",
           "ex": "Ich muss Ihrer Einschätzung hier widersprechen.",
           "exZh": "在這一點上，我必須反駁您的評估。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "ansprechen（跟某人說話、提及（問題）；吸引）",
           "en": "to address, to approach; to bring up (an issue); to appeal to",
           "ex": "Ich möchte ein wichtiges Problem ansprechen.",
           "exZh": "我想提出一個重要的問題。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "absprechen（事先協商、說好）",
           "en": "to arrange, to agree in advance",
           "ex": "In Absprache mit der Teamleiterin habe ich den Termin verschoben.",
           "exZh": "在與團隊領導協調後，我把會議改期了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0037",
@@ -1352,24 +1496,28 @@
           "en": "to summarize, to sum up",
           "ex": "Können Sie die wichtigsten Punkte kurz zusammenfassen?",
           "exZh": "您能簡短概括一下要點嗎？",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "umfassen（包含、涵蓋）",
           "en": "to include, to cover, to encompass",
           "ex": "Die Ausbildung umfasst theoretische und praktische Teile.",
           "exZh": "培訓包含理論和實踐部分。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "befassen（處理、研究（sich befassen mit））",
           "en": "to deal with, to concern oneself with",
           "ex": "In meiner Forschung befasse ich mich mit Materialsimulation.",
           "exZh": "在我的研究中，我研究材料模擬。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0038",
@@ -1389,24 +1537,28 @@
           "en": "to execute, to carry out; to elaborate",
           "ex": "Könnten Sie diesen Punkt bitte näher ausführen?",
           "exZh": "您能進一步說明這一點嗎？",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "weiterführen（繼續進行、延續）",
           "en": "to continue, to carry on",
           "ex": "Das Forschungsprojekt wird im nächsten Jahr weitergeführt.",
           "exZh": "這個研究項目將在明年繼續進行。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "einführen（引進、介紹；進口）",
           "en": "to introduce, to implement; to import",
           "ex": "Das Unternehmen führt ein neues Qualitätssystem ein.",
           "exZh": "公司引進了新的品質系統。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0039",
@@ -1426,24 +1578,28 @@
           "en": "decisive, authoritative, significant",
           "ex": "Die Qualität der Daten ist maßgeblich für das Simulationsergebnis.",
           "exZh": "資料品質對模擬結果有決定性影響。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "ordnungsgemäß（按規定的、合乎規定的）",
           "en": "proper, in accordance with regulations, duly",
           "ex": "Das Formular muss ordnungsgemäß ausgefüllt und unterschrieben werden.",
           "exZh": "表格必須按規定填寫完整並簽名。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "gemäß（根據、依照（介系詞，接 Dativ））",
           "en": "in accordance with, pursuant to, according to",
           "ex": "Gemäß den Vorschriften muss jeder Mitarbeiter eine Einweisung erhalten.",
           "exZh": "根據規定，每位員工必須接受指導說明。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0040",
@@ -1463,24 +1619,28 @@
           "en": "to take up (a position); to sit (an exam)",
           "ex": "Sie tritt am ersten Mai ihre neue Stelle an.",
           "exZh": "她在五月一日就任新職位。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "auf：可分離動詞 auftreten（出現、發生；舉止、表現；上臺）的前綴",
           "en": "to appear, to occur; to behave; to perform",
           "ex": "In der Simulation traten unerwartete Fehler auf.",
           "exZh": "模擬中出現了意外的錯誤。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "zurück：可分離動詞 zurücktreten（辭職、退位；退後一步）的前綴",
           "en": "to resign, to step down; to step back",
           "ex": "Der Vorsitzende ist überraschend von seinem Amt zurückgetreten.",
           "exZh": "主席意外地辭去了職務。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0041",
@@ -1500,24 +1660,28 @@
           "en": "to enter, to register, to fill in",
           "ex": "Der Termin wurde in den Kalender eingetragen.",
           "exZh": "約定時間已記入行事曆。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "vorgetragen：vortragen（呈報、提出（意見/要求）；演講）的 Partizip II",
           "en": "to present, to submit (a request); to give a presentation",
           "ex": "Sie trug ihr Anliegen direkt dem Vorgesetzten vor.",
           "exZh": "她直接向上司提出了她的訴求。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "beigetragen：beitragen（貢獻、有助於）的 Partizip II",
           "en": "to contribute to, to help",
           "ex": "Jeder kann zum Erfolg des Teams beitragen.",
           "exZh": "每個人都可以為團隊的成功做出貢獻。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0042",
@@ -1537,24 +1701,28 @@
           "en": "to arrange, to agree in advance",
           "ex": "In Absprache mit der Teamleiterin habe ich den Termin verschoben.",
           "exZh": "在與團隊領導協調後，我把會議改期了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "versprechen（承諾；說錯話（sich versprechen））",
           "en": "to promise; to make a slip of the tongue",
           "ex": "Er hat versprochen, pünktlich zu sein.",
           "exZh": "他承諾準時到。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "widersprechen（反駁、反對）",
           "en": "to contradict, to object",
           "ex": "Ich muss Ihrer Einschätzung hier widersprechen.",
           "exZh": "在這一點上，我必須反駁您的評估。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0043",
@@ -1574,24 +1742,28 @@
           "en": "to transfer (data); to delegate (a task); to translate",
           "ex": "Die Aufgabe wurde dem neuen Mitarbeiter übertragen.",
           "exZh": "這項任務被授權給了新員工。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "betragen（總計、達到（金額/數量））",
           "en": "to amount to, to total, to come to",
           "ex": "Der Gesamtbetrag beträgt 1.200 Euro.",
           "exZh": "總金額為1,200歐元。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "vortragen（呈報、提出（意見/要求）；演講）",
           "en": "to present, to submit (a request); to give a presentation",
           "ex": "Sie trug ihr Anliegen direkt dem Vorgesetzten vor.",
           "exZh": "她直接向上司提出了她的訴求。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0044",
@@ -1611,24 +1783,28 @@
           "en": "to submit, to present, to produce (documents)",
           "ex": "Bitte legen Sie alle erforderlichen Unterlagen vor.",
           "exZh": "請提交所有必要的文件。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "festlegen（確定、制定、規定）",
           "en": "to determine, to set, to establish",
           "ex": "Wir müssen den Abgabetermin klar festlegen.",
           "exZh": "我們必須明確確定交件日期。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "ablegen（放下（衣物）；參加（考試）；存放（文件））",
           "en": "to take off (clothing); to sit (an exam); to file (documents)",
           "ex": "Sie hat die Abschlussprüfung erfolgreich abgelegt.",
           "exZh": "她成功地通過了畢業考試。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0045",
@@ -1648,24 +1824,28 @@
           "en": "prospect, outlook; view",
           "ex": "Der Chef stellte eine Gehaltserhöhung in Aussicht.",
           "exZh": "老闆暗示有可能加薪。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "Vorsicht（小心、謹慎）",
           "en": "caution, care",
           "ex": "Vorsicht ist besser als Nachsicht.",
           "exZh": "謹慎勝過事後後悔。（諺語）",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "Einsicht（理解、洞察；認識錯誤）",
           "en": "insight, understanding; admission of fault",
           "ex": "Er zeigte keine Einsicht und wiederholte denselben Fehler.",
           "exZh": "他毫無悔意，重複了同樣的錯誤。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0046",
@@ -1685,24 +1865,28 @@
           "en": "to give up; to assign (homework); to send (a parcel)",
           "ex": "Sie hat ihren Job aufgegeben, um eine neue Stelle anzutreten.",
           "exZh": "她放棄了工作，去接任新職位。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "abgegeben：abgeben（提交、上交；發射；充當）的 Partizip II",
           "en": "to hand in, to submit; to give off; to act as",
           "ex": "Bitte geben Sie das Formular bis Freitag ab.",
           "exZh": "請在週五前提交表格。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "vorgegeben：vorgeben（規定、預先給定；假裝）的 Partizip II",
           "en": "to prescribe, to set (a standard); to pretend, to claim",
           "ex": "Die Geschäftsleitung gibt klare Richtlinien vor.",
           "exZh": "管理層制定了明確的方針。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "wrong"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0047",
@@ -1722,24 +1906,28 @@
           "en": "to take (measures); to seize; to take up (a profession)",
           "ex": "Das Unternehmen muss sofort Maßnahmen ergreifen.",
           "exZh": "公司必須立即採取措施。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "zugreifen（存取（資料）；抓住機會；動手（拿食物））",
           "en": "to access (data); to grab an opportunity; to help oneself",
           "ex": "Nur autorisierte Benutzer dürfen auf diese Daten zugreifen.",
           "exZh": "只有授權用戶才可以存取這些資料。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "begreifen（理解、領悟）",
           "en": "to comprehend, to grasp, to understand",
           "ex": "Ich begreife nicht, warum der Fehler immer wieder auftritt.",
           "exZh": "我不理解為什麼這個錯誤一再出現。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0048",
@@ -1759,24 +1947,28 @@
           "en": "regarding, concerning, with respect to",
           "ex": "Bezüglich Ihrer Anfrage teilen wir Ihnen mit, dass die Lieferung verzögert wird.",
           "exZh": "關於您的詢問，我們告知您貨物將延誤。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "beziehungsweise（或者；分別是；更確切地說）",
           "en": "or; respectively; or rather",
           "ex": "Die Proben wurden bei 200 bzw. 400 Grad Celsius getestet.",
           "exZh": "樣品分別在攝氏 200 度和 400 度下進行測試。（respectively：兩個對應值）",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "bezogen auf（就……而言、針對……的（過去分詞用法））",
           "en": "with regard to, in relation to",
           "ex": "Bezogen auf die letzte Anfrage möchten wir Folgendes klären.",
           "exZh": "就上次的詢問，我們想澄清以下幾點。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0049",
@@ -1796,24 +1988,28 @@
           "en": "to compare",
           "ex": "Man sollte die Angebote sorgfältig vergleichen.",
           "exZh": "應該仔細比較各個報價。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "ausgleichen（補償、平衡、彌補）",
           "en": "to compensate, to balance out, to offset",
           "ex": "Sport kann einen guten Ausgleich zum Büroalltag schaffen.",
           "exZh": "運動可以為辦公室日常生活提供良好的平衡。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "begleichen（結清、償還（款項））",
           "en": "to settle, to pay off, to clear",
           "ex": "Die Firma hat die offene Rechnung innerhalb von 30 Tagen beglichen.",
           "exZh": "公司在30天內結清了未付的帳單。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0050",
@@ -1833,24 +2029,28 @@
           "en": "to point out, to draw attention to",
           "ex": "Ich möchte darauf hinweisen, dass die Frist am Freitag endet.",
           "exZh": "我想指出，截止日期是週五。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "unterweisen（指導、教導、講解（正式））",
           "en": "to instruct, to brief, to train",
           "ex": "Neue Mitarbeiter werden in die Sicherheitsvorschriften unterwiesen.",
           "exZh": "新員工會接受安全規定的指導說明。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "überweisen（匯款；轉診）",
           "en": "to transfer (money); to refer (to a specialist)",
           "ex": "Bitte überweisen Sie den Betrag auf folgendes Konto.",
           "exZh": "請將金額匯至以下帳戶。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0051",
@@ -1870,24 +2070,28 @@
           "en": "to comply with, to observe, to keep (a deadline)",
           "ex": "Alle Mitarbeiter müssen die Sicherheitsvorschriften einhalten.",
           "exZh": "所有員工必須遵守安全規定。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "abgehalten：abhalten（舉行（會議）；阻止（某人做某事））的 Partizip II",
           "en": "to hold (a meeting); to prevent, to keep from",
           "ex": "Wir halten morgen ein wichtiges Meeting ab.",
           "exZh": "我們明天將舉行一場重要會議。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "wrong"
         },
         {
           "zh": "ausgehalten：aushalten（忍受、承受）的 Partizip II",
           "en": "to endure, to bear, to stand",
           "ex": "Den Termindruck konnte sie kaum noch aushalten.",
           "exZh": "她幾乎無法承受時間壓力了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "wrong"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0052",
@@ -1907,24 +2111,28 @@
           "en": "to inform, to notify, to communicate",
           "ex": "Hiermit teilen wir Ihnen mit, dass Ihre Bewerbung eingegangen ist.",
           "exZh": "茲通知您，您的申請已收到。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "erteilen（給予、授予（正式））",
           "en": "to grant, to give formally, to issue",
           "ex": "Der Vorgesetzte erteilte dem Team einen neuen Auftrag.",
           "exZh": "上司向團隊下達了一項新任務。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "verteilen（分發、分配、散布）",
           "en": "to distribute, to hand out, to spread",
           "ex": "Die Aufgaben wurden gleichmäßig im Team verteilt.",
           "exZh": "任務在團隊中被均勻分配。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0053",
@@ -1944,24 +2152,28 @@
           "en": "regrettable, unfortunate",
           "ex": "Es ist bedauerlich, dass das Projekt abgebrochen wurde.",
           "exZh": "很遺憾這個項目被中止了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "ausdauernd（有毅力的、持之以恆的）",
           "en": "persevering, persistent, enduring",
           "ex": "Für eine Promotion braucht man eine ausdauernde Arbeitsweise.",
           "exZh": "攻讀博士需要持之以恆的工作方式。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "dauerhaft（持久的、長久的）",
           "en": "lasting, permanent, durable",
           "ex": "Wir suchen nach einer dauerhaften Lösung für dieses Problem.",
           "exZh": "我們正在尋找這個問題的持久解決方案。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0054",
@@ -1981,24 +2193,28 @@
           "en": "to respond to, to address (a point); to enter into (an agreement); to shrink",
           "ex": "Ich möchte näher auf diesen Punkt eingehen.",
           "exZh": "我想詳細討論這一點。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "umgehen（應對、處理（mit）；繞過、規避（mit Akk.））",
           "en": "to deal with, to handle; to bypass, to circumvent",
           "ex": "Wie gehen Sie mit Konflikten im Team um?",
           "exZh": "您如何應對團隊中的衝突？",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "vorübergehen（暫時的、過去的（vorübergehend）；經過）",
           "en": "to pass by; temporary (vorübergehend)",
           "ex": "Die Produktion wurde vorübergehend eingestellt.",
           "exZh": "生產被暫時停止了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0055",
@@ -2018,24 +2234,28 @@
           "en": "to erect, to establish, to set up",
           "ex": "In der Innenstadt wurde ein neues Forschungszentrum errichtet.",
           "exZh": "市中心建立了一個新的研究中心。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "ausrichten（傳達（訊息）；舉辦；對準方向）",
           "en": "to convey (a message); to organise; to align",
           "ex": "Unser Angebot ist auf internationale Kunden ausgerichtet.",
           "exZh": "我們的服務是針對國際客戶的。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "berichten（報告、報導、彙報）",
           "en": "to report, to inform",
           "ex": "Sie berichtet regelmäßig über den Fortschritt des Projekts.",
           "exZh": "她定期彙報項目進度。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0056",
@@ -2055,24 +2275,28 @@
           "en": "to determine, to set, to establish",
           "ex": "Wir müssen den Abgabetermin klar festlegen.",
           "exZh": "我們必須明確確定交件日期。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "vorgelegt：vorlegen（提交、出示（文件））的 Partizip II",
           "en": "to submit, to present, to produce (documents)",
           "ex": "Bitte legen Sie alle erforderlichen Unterlagen vor.",
           "exZh": "請提交所有必要的文件。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "abgelegt：ablegen（放下（衣物）；參加（考試）；存放（文件））的 Partizip II",
           "en": "to take off (clothing); to sit (an exam); to file (documents)",
           "ex": "Sie hat die Abschlussprüfung erfolgreich abgelegt.",
           "exZh": "她成功地通過了畢業考試。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0057",
@@ -2092,24 +2316,28 @@
           "en": "to behave; restrained (adj.)",
           "ex": "Im Vorstellungsgespräch sollte man sich professionell verhalten.",
           "exZh": "面試時應該表現得專業。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "einhalten（遵守、遵循（規定、期限））",
           "en": "to comply with, to observe, to keep (a deadline)",
           "ex": "Alle Mitarbeiter müssen die Sicherheitsvorschriften einhalten.",
           "exZh": "所有員工必須遵守安全規定。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "aushalten（忍受、承受）",
           "en": "to endure, to bear, to stand",
           "ex": "Den Termindruck konnte sie kaum noch aushalten.",
           "exZh": "她幾乎無法承受時間壓力了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0058",
@@ -2129,24 +2357,28 @@
           "en": "to prove, to demonstrate, to provide evidence",
           "ex": "Sie müssen Ihre Sprachkenntnisse durch ein Zertifikat nachweisen.",
           "exZh": "您必須透過證書證明您的語言能力。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "unterweisen（指導、教導、講解（正式））",
           "en": "to instruct, to brief, to train",
           "ex": "Neue Mitarbeiter werden in die Sicherheitsvorschriften unterwiesen.",
           "exZh": "新員工會接受安全規定的指導說明。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "verweisen（指引、轉介、引用）",
           "en": "to refer to, to direct to",
           "ex": "In diesem Fall verweisen wir auf unsere allgemeinen Geschäftsbedingungen.",
           "exZh": "在這種情況下，我們引用我們的一般交易條款。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0059",
@@ -2166,24 +2398,28 @@
           "en": "confidence, optimism",
           "ex": "Seine Zuversicht hat uns alle motiviert.",
           "exZh": "他的信心激勵了我們所有人。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "Rücksicht（體諒、顧慮）",
           "en": "consideration, regard",
           "ex": "Bitte nehmen Sie Rücksicht auf Ihre Kollegen.",
           "exZh": "請顧及您的同事。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "Vorsicht（小心、謹慎）",
           "en": "caution, care",
           "ex": "Vorsicht ist besser als Nachsicht.",
           "exZh": "謹慎勝過事後後悔。（諺語）",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0060",
@@ -2203,24 +2439,28 @@
           "en": "to report, to inform",
           "ex": "Sie berichtet regelmäßig über den Fortschritt des Projekts.",
           "exZh": "她定期彙報項目進度。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "errichten（建立、建造、設立）",
           "en": "to erect, to establish, to set up",
           "ex": "In der Innenstadt wurde ein neues Forschungszentrum errichtet.",
           "exZh": "市中心建立了一個新的研究中心。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "einrichten（佈置（房間）；設立；安排）",
           "en": "to furnish; to set up; to arrange",
           "ex": "Sie haben ihre neue Wohnung modern eingerichtet.",
           "exZh": "她們把新公寓佈置得很現代。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0061",
@@ -2240,24 +2480,28 @@
           "en": "to summarize, to sum up",
           "ex": "Die Ergebnisse werden stichpunktartig zusammengefasst.",
           "exZh": "結果以要點形式概括。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "umgefasst：umfassen（包含、涵蓋）的 Partizip II",
           "en": "to include, to cover, to encompass",
           "ex": "Die Ausbildung umfasst theoretische und praktische Teile.",
           "exZh": "培訓包含理論和實踐部分。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "wrong"
         },
         {
           "zh": "aufgefasst：auffassen（理解、詮釋（某事為……））的 Partizip II",
           "en": "to interpret, to understand, to perceive",
           "ex": "Diese Bemerkung wurde als Kritik aufgefasst.",
           "exZh": "這句話被理解為批評。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0062",
@@ -2277,24 +2521,28 @@
           "en": "to comprehend, to grasp, to understand",
           "ex": "Ich begreife nicht, warum der Fehler immer wieder auftritt.",
           "exZh": "我不理解為什麼這個錯誤一再出現。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "ergreifen（採取（措施）；抓住；選擇（職業））",
           "en": "to take (measures); to seize; to take up (a profession)",
           "ex": "Das Unternehmen muss sofort Maßnahmen ergreifen.",
           "exZh": "公司必須立即採取措施。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "eingreifen（介入、干預）",
           "en": "to intervene, to step in, to interfere",
           "ex": "Bei diesem Fehler muss die Teamleitung eingreifen.",
           "exZh": "發生這個錯誤時，團隊領導必須介入。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0063",
@@ -2314,24 +2562,28 @@
           "en": "to proceed, to take action; to have priority",
           "ex": "Wir müssen methodisch vorgehen, um das Problem zu lösen.",
           "exZh": "我們必須有條理地進行，以解決問題。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "umgehen（應對、處理（mit）；繞過、規避（mit Akk.））",
           "en": "to deal with, to handle; to bypass, to circumvent",
           "ex": "Wie gehen Sie mit Konflikten im Team um?",
           "exZh": "您如何應對團隊中的衝突？",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "eingehen（回應、深入討論；簽訂；縮水）",
           "en": "to respond to, to address (a point); to enter into (an agreement); to shrink",
           "ex": "Ich möchte näher auf diesen Punkt eingehen.",
           "exZh": "我想詳細討論這一點。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0064",
@@ -2351,24 +2603,28 @@
           "en": "consideration, regard",
           "ex": "Bitte nehmen Sie Rücksicht auf Ihre Kollegen.",
           "exZh": "請顧及您的同事。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "Hinsicht（方面、角度）",
           "en": "respect, regard, aspect",
           "ex": "In dieser Hinsicht unterscheidet sich unser Modell von den anderen.",
           "exZh": "在這方面，我們的模型與其他模型有所不同。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "Vorsicht（小心、謹慎）",
           "en": "caution, care",
           "ex": "Vorsicht ist besser als Nachsicht.",
           "exZh": "謹慎勝過事後後悔。（諺語）",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0065",
@@ -2388,24 +2644,28 @@
           "en": "to furnish; to set up; to arrange",
           "ex": "Sie haben ihre neue Wohnung modern eingerichtet.",
           "exZh": "她們把新公寓佈置得很現代。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "ausrichten（傳達（訊息）；舉辦；對準方向）",
           "en": "to convey (a message); to organise; to align",
           "ex": "Unser Angebot ist auf internationale Kunden ausgerichtet.",
           "exZh": "我們的服務是針對國際客戶的。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "berichten（報告、報導、彙報）",
           "en": "to report, to inform",
           "ex": "Sie berichtet regelmäßig über den Fortschritt des Projekts.",
           "exZh": "她定期彙報項目進度。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0066",
@@ -2425,24 +2685,28 @@
           "en": "to address, to approach; to bring up (an issue); to appeal to",
           "ex": "Ich möchte ein wichtiges Problem ansprechen.",
           "exZh": "我想提出一個重要的問題。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "versprechen（承諾；說錯話（sich versprechen））",
           "en": "to promise; to make a slip of the tongue",
           "ex": "Er hat versprochen, pünktlich zu sein.",
           "exZh": "他承諾準時到。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "widersprechen（反駁、反對）",
           "en": "to contradict, to object",
           "ex": "Ich muss Ihrer Einschätzung hier widersprechen.",
           "exZh": "在這一點上，我必須反駁您的評估。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0067",
@@ -2462,24 +2726,28 @@
           "en": "respect, regard, aspect",
           "ex": "In dieser Hinsicht unterscheidet sich unser Modell von den anderen.",
           "exZh": "在這方面，我們的模型與其他模型有所不同。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "Aussicht（前景、展望；景色）",
           "en": "prospect, outlook; view",
           "ex": "Die Aussichten auf dem Arbeitsmarkt sind derzeit gut.",
           "exZh": "目前就業市場的前景良好。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "Einsicht（理解、洞察；認識錯誤）",
           "en": "insight, understanding; admission of fault",
           "ex": "Er zeigte keine Einsicht und wiederholte denselben Fehler.",
           "exZh": "他毫無悔意，重複了同樣的錯誤。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0068",
@@ -2499,24 +2767,28 @@
           "en": "to distribute, to hand out, to spread",
           "ex": "Die Aufgaben wurden gleichmäßig im Team verteilt.",
           "exZh": "任務在團隊中被均勻分配。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "mitteilen（告知、通知）",
           "en": "to inform, to notify, to communicate",
           "ex": "Hiermit teilen wir Ihnen mit, dass Ihre Bewerbung eingegangen ist.",
           "exZh": "茲通知您，您的申請已收到。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "erteilen（給予、授予（正式））",
           "en": "to grant, to give formally, to issue",
           "ex": "Der Vorgesetzte erteilte dem Team einen neuen Auftrag.",
           "exZh": "上司向團隊下達了一項新任務。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0069",
@@ -2536,24 +2808,28 @@
           "en": "overview, summary",
           "ex": "Die folgende Tabelle gibt eine Übersicht über die Ergebnisse.",
           "exZh": "下表提供了結果的概覽。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "Rücksicht（體諒、顧慮）",
           "en": "consideration, regard",
           "ex": "Bitte nehmen Sie Rücksicht auf Ihre Kollegen.",
           "exZh": "請顧及您的同事。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "Vorsicht（小心、謹慎）",
           "en": "caution, care",
           "ex": "Vorsicht ist besser als Nachsicht.",
           "exZh": "謹慎勝過事後後悔。（諺語）",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0070",
@@ -2573,24 +2849,28 @@
           "en": "to convey (a message); to organise; to align",
           "ex": "Können Sie ihm ausrichten, dass die Besprechung verschoben wird?",
           "exZh": "您能轉告他會議改期了嗎？",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "errichten（建立、建造、設立）",
           "en": "to erect, to establish, to set up",
           "ex": "In der Innenstadt wurde ein neues Forschungszentrum errichtet.",
           "exZh": "市中心建立了一個新的研究中心。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "einrichten（佈置（房間）；設立；安排）",
           "en": "to furnish; to set up; to arrange",
           "ex": "Sie haben ihre neue Wohnung modern eingerichtet.",
           "exZh": "她們把新公寓佈置得很現代。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0071",
@@ -2610,24 +2890,28 @@
           "en": "to access (data); to grab an opportunity; to help oneself",
           "ex": "Auf die Datei kann ich von zu Hause aus zugreifen.",
           "exZh": "我可以從家裡存取這個檔案。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "begreifen（理解、領悟）",
           "en": "to comprehend, to grasp, to understand",
           "ex": "Ich begreife nicht, warum der Fehler immer wieder auftritt.",
           "exZh": "我不理解為什麼這個錯誤一再出現。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "ergreifen（採取（措施）；抓住；選擇（職業））",
           "en": "to take (measures); to seize; to take up (a profession)",
           "ex": "Das Unternehmen muss sofort Maßnahmen ergreifen.",
           "exZh": "公司必須立即採取措施。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0072",
@@ -2647,24 +2931,28 @@
           "en": "to enter; to join; to occur",
           "ex": "Sie ist letztes Jahr in den Betriebsrat eingetreten.",
           "exZh": "她去年加入了職工委員會。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "angetreten：antreten（就職、開始（職務）；應考）的 Partizip II",
           "en": "to take up (a position); to sit (an exam)",
           "ex": "Sie tritt am ersten Mai ihre neue Stelle an.",
           "exZh": "她在五月一日就任新職位。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "wrong"
         },
         {
           "zh": "zurückgetreten：zurücktreten（辭職、退位；退後一步）的 Partizip II",
           "en": "to resign, to step down; to step back",
           "ex": "Der Vorsitzende ist überraschend von seinem Amt zurückgetreten.",
           "exZh": "主席意外地辭去了職務。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-wf-0073",
@@ -2684,24 +2972,28 @@
           "en": "to state, to provide (information); to indicate; to show off",
           "ex": "Der Preis wird auf der Rechnung angegeben.",
           "exZh": "價格標示在發票上。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "vorgegeben：vorgeben（規定、預先給定；假裝）的 Partizip II",
           "en": "to prescribe, to set (a standard); to pretend, to claim",
           "ex": "Die Geschäftsleitung gibt klare Richtlinien vor.",
           "exZh": "管理層制定了明確的方針。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "wrong"
         },
         {
           "zh": "zugegeben：zugeben（承認、坦承）的 Partizip II",
           "en": "to admit, to confess, to acknowledge",
           "ex": "Er musste zugeben, dass er einen Fehler gemacht hatte.",
           "exZh": "他不得不承認自己犯了一個錯誤。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "wrong"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     }
   ]
 }

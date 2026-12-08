@@ -18,17 +18,21 @@
           "zh": "索取報價",
           "ex": "Daher möchten wir das Training auf Trampolinen in unser Programm aufnehmen und bei verschiedenen Anbietern Angebote einholen.",
           "exZh": "因此，我們希望將彈床訓練納入課程，並向不同供應商【索取報價】。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "請人估算訂單"
+          "zh": "請人估算訂單",
+          "src": "notes"
         },
         {
-          "zh": "提出詢問"
+          "zh": "提出詢問",
+          "src": "notes"
         }
       ],
       "hint": "因此，我們希望將彈床訓練納入課程，並向不同供應商＿＿。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0002",
@@ -43,20 +47,24 @@
       "why": "aufmerksam machen auf + Akk. 後面接「被介紹的對象」。這裡是「被介紹認識貴公司」，所以用 Ihr Unternehmen。",
       "gloss": [
         {
-          "zh": "一個問題"
+          "zh": "一個問題",
+          "src": "notes"
         },
         {
           "zh": "您的公司",
           "ex": "Von Partnerfirmen sind wir auf Ihr Unternehmen aufmerksam gemacht worden.",
           "exZh": "我們是透過合作廠商得知【您的公司】的。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "更多細節"
+          "zh": "更多細節",
+          "src": "notes"
         }
       ],
       "hint": "我們是透過合作廠商得知＿＿的。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0003",
@@ -71,20 +79,24 @@
       "why": "speziell haben uns zwei Modelle zugesagt = 我們對兩款型號特別感興趣。zusagen = 中意、感興趣（口語）。",
       "gloss": [
         {
-          "zh": "對資料有興趣（搭配錯誤）"
+          "zh": "對資料有興趣（搭配錯誤）",
+          "src": "notes"
         },
         {
-          "zh": "被報價說服（搭配錯誤）"
+          "zh": "被報價說服（搭配錯誤）",
+          "src": "notes"
         },
         {
           "zh": "中意了型號（zusagen）",
           "ex": "Speziell haben uns zwei Modelle zugesagt, zu denen wir gern ein unverbindliches Angebot mit folgender Stückzahl hätten:",
           "exZh": "我們對兩款【中意了型號（zusagen）】特別感興趣，並希望獲得以下數量的不具約束力報價：",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
       "hint": "我們對兩款＿＿特別感興趣，並希望獲得以下數量的不具約束力報價：",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0004",
@@ -102,17 +114,21 @@
           "zh": "目前的條件",
           "ex": "Bitte teilen Sie uns auch mit, wie Ihre aktuellen Konditionen sind.",
           "exZh": "請也告知我們您的【目前的條件】。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "所選的付款方式"
+          "zh": "所選的付款方式",
+          "src": "notes"
         },
         {
-          "zh": "想要的條件"
+          "zh": "想要的條件",
+          "src": "notes"
         }
       ],
       "hint": "請也告知我們您的＿＿。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0005",
@@ -130,17 +146,21 @@
           "zh": "基於透明度的理由",
           "ex": "Aus Gründen der Transparenz möchte ich Sie darauf hinweisen, dass besonders eine zeitnahe Lieferung entscheidend für uns ist, da wir bald mit dem Training beginnen möchten.",
           "exZh": "基於【基於透明度的理由】，我想提醒您，及時交貨對我們尤為重要，因為我們希望盡快開始訓練課程。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "顧慮供應商"
+          "zh": "顧慮供應商",
+          "src": "notes"
         },
         {
-          "zh": "擔心帳單"
+          "zh": "擔心帳單",
+          "src": "notes"
         }
       ],
       "hint": "基於＿＿，我想提醒您，及時交貨對我們尤為重要，因為我們希望盡快開始訓練課程。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0006",
@@ -158,17 +178,21 @@
           "zh": "您目前的報價",
           "ex": "Auf der diesjährigen Target Computer-Messe sind wir auf Ihr aktuelles Angebot im Bereich Multimedia aufmerksam geworden: den PC VXL aus der Serie IIP.",
           "exZh": "在今年的 Target 電腦展上，我們注意到了【您目前的報價】多媒體領域的產品：IIP 系列的 PC VXL。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "您的高度興趣"
+          "zh": "您的高度興趣",
+          "src": "notes"
         },
         {
-          "zh": "您最新的資料"
+          "zh": "您最新的資料",
+          "src": "notes"
         }
       ],
       "hint": "在今年的 Target 電腦展上，我們注意到了＿＿多媒體領域的產品：IIP 系列的 PC VXL。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0007",
@@ -183,20 +207,24 @@
       "why": "eine detaillierte Aufstellung der Kosten schicken = 寄送詳細費用明細。Aufstellung = 清單、明細表，是詢價信請求報價資料的標準用語。",
       "gloss": [
         {
-          "zh": "未付金額"
+          "zh": "未付金額",
+          "src": "notes"
         },
         {
-          "zh": "約定的金額"
+          "zh": "約定的金額",
+          "src": "notes"
         },
         {
           "zh": "一份詳細的明細",
           "ex": "Bitte schicken Sie uns eine detaillierte Aufstellung der Kosten über eine Abnahme von 12 PCs inklusive der Lieferung an unsere Niederlassung in Furtwangen.",
           "exZh": "請寄給我們【一份詳細的明細】，包含運送至我們 Furtwangen 分公司的12台電腦的費用，並請告知您的交貨期、保固條件和付款方式。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
       "hint": "請寄給我們＿＿，包含運送至我們 Furtwangen 分公司的12台電腦的費用，並請告知您的交貨期、保固條件和付款方式。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0008",
@@ -211,20 +239,24 @@
       "why": "einen Folgeauftrag erteilen = 下後續訂單。語境是說「如果條件好，還會繼續訂購」，所以是 Folgeauftrag（後續訂單）。",
       "gloss": [
         {
-          "zh": "長期委託（轉帳付款）"
+          "zh": "長期委託（轉帳付款）",
+          "src": "notes"
         },
         {
-          "zh": "第一次訂單"
+          "zh": "第一次訂單",
+          "src": "notes"
         },
         {
           "zh": "這筆後續訂單",
           "ex": "Da wir weitere Geräte für unseren Firmensitz in Bad Boll benötigen, würden wir Ihnen bei guten Konditionen gerne auch diesen Folgeauftrag erteilen.",
           "exZh": "由於我們在 Bad Boll 的總部還需要更多設備，在良好條件下我們也很樂意再給您【這筆後續訂單】。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
       "hint": "由於我們在 Bad Boll 的總部還需要更多設備，在良好條件下我們也很樂意再給您＿＿。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0009",
@@ -239,20 +271,24 @@
       "why": "unter welchen Bedingungen Rabatte anbieten = 在什麼條件下提供折扣。Bedingungen = 條件，詢價時詢問折扣條件的標準用法。",
       "gloss": [
         {
-          "zh": "出於什麼意圖"
+          "zh": "出於什麼意圖",
+          "src": "notes"
         },
         {
           "zh": "在什麼條件下",
           "ex": "Können Sie uns daher schon heute mitteilen, unter welchen Bedingungen Sie Rabatte anbieten?",
           "exZh": "因此請您今天就告知我們，【在什麼條件下】您提供折扣？",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "為了什麼目的"
+          "zh": "為了什麼目的",
+          "src": "notes"
         }
       ],
       "hint": "因此請您今天就告知我們，＿＿您提供折扣？",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0010",
@@ -270,17 +306,21 @@
           "zh": "關於我們的詢問",
           "ex": "Alle noch offenen Fragen bezüglich unserer Anfrage kann Ihnen unsere Geschäftsführerin Frau Dr. Weser gerne beantworten.",
           "exZh": "所有尚未回答的問題【關於我們的詢問】，我們的執行長 Dr. Weser 女士可以為您解答。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "關於這張訂單"
+          "zh": "關於這張訂單",
+          "src": "notes"
         },
         {
-          "zh": "關於我們的交貨"
+          "zh": "關於我們的交貨",
+          "src": "notes"
         }
       ],
       "hint": "所有尚未回答的問題＿＿，我們的執行長 Dr. Weser 女士可以為您解答。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0011",
@@ -295,20 +335,24 @@
       "why": "Wir freuen uns auf Ihr unverbindliches Angebot. = 我們期待您不具約束力的報價。詢價信結尾的標準套語。",
       "gloss": [
         {
-          "zh": "良好的合作"
+          "zh": "良好的合作",
+          "src": "notes"
         },
         {
-          "zh": "快速的解決"
+          "zh": "快速的解決",
+          "src": "notes"
         },
         {
           "zh": "您不具約束力的報價",
           "ex": "Wir freuen uns auf Ihr unverbindliches Angebot bis zum 02. Februar 20…",
           "exZh": "我們期待【您不具約束力的報價】，最遲到2月2日。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
       "hint": "我們期待＿＿，最遲到2月2日。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0012",
@@ -323,20 +367,24 @@
       "why": "das Interesse wecken = 激起興趣。這是固定搭配：Interesse wecken（喚起興趣）。注意主詞是「手機殼系列」，所以用第三人稱：hat mein Interesse geweckt。",
       "gloss": [
         {
-          "zh": "引起了興趣（被關注）"
+          "zh": "引起了興趣（被關注）",
+          "src": "notes"
         },
         {
           "zh": "引起了我的興趣",
           "ex": "vor einer Woche habe ich Ihren Messestand in Berlin besucht und Ihre Kollektion an Smartphonehüllen hat mein Interesse geweckt.",
           "exZh": "一週前我參觀了您在柏林的展覽攤位，您的手機殼系列【引起了我的興趣】。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "喚起了我的各種興趣（搭配錯誤）"
+          "zh": "喚起了我的各種興趣（搭配錯誤）",
+          "src": "notes"
         }
       ],
       "hint": "一週前我參觀了您在柏林的展覽攤位，您的手機殼系列＿＿。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0013",
@@ -351,20 +399,24 @@
       "why": "genauere Informationen einholen = 獲取更詳細的資訊。詢價信中請求產品資訊的標準表達。",
       "gloss": [
         {
-          "zh": "吸引人的條件"
+          "zh": "吸引人的條件",
+          "src": "notes"
         },
         {
-          "zh": "更好的報價"
+          "zh": "更好的報價",
+          "src": "notes"
         },
         {
           "zh": "更詳細的資訊",
           "ex": "Deshalb hätten wir gern genauere Informationen dazu.",
           "exZh": "因此我們很希望得到【更詳細的資訊】。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
       "hint": "因此我們很希望得到＿＿。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0014",
@@ -379,20 +431,24 @@
       "why": "mitteilen, welche Rabatte Sie anbieten = 告知您提供什麼折扣。Rabatt anbieten（提供折扣）是固定搭配。",
       "gloss": [
         {
-          "zh": "您採用哪種折讓（搭配錯誤）"
+          "zh": "您採用哪種折讓（搭配錯誤）",
+          "src": "notes"
         },
         {
           "zh": "您提供哪些折扣",
           "ex": "Teilen Sie uns bitte daher auch gern mit, welche Rabatte Sie anbieten.",
           "exZh": "請也告知我們【您提供哪些折扣】。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "您期待哪些減價"
+          "zh": "您期待哪些減價",
+          "src": "notes"
         }
       ],
       "hint": "請也告知我們＿＿。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0015",
@@ -410,17 +466,21 @@
           "zh": "寄送試用品",
           "ex": "Geben Sie uns bitte auch Auskunft über mögliche Farbmuster und für eine Zusendung von Probeexemplaren wären wir sehr dankbar.",
           "exZh": "請也提供可選的顏色樣式，如果能提供【寄送試用品】，我們將非常感謝。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "提供剩餘品"
+          "zh": "提供剩餘品",
+          "src": "notes"
         },
         {
-          "zh": "免費贈品"
+          "zh": "免費贈品",
+          "src": "notes"
         }
       ],
       "hint": "請也提供可選的顏色樣式，如果能提供＿＿，我們將非常感謝。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0016",
@@ -435,20 +495,24 @@
       "why": "ein unverbindliches Angebot unterbreiten = 提出不具約束力的報價。unverbindlich = 不具約束力的，是詢價階段的標準用詞。",
       "gloss": [
         {
-          "zh": "一份簡單的報價"
+          "zh": "一份簡單的報價",
+          "src": "notes"
         },
         {
           "zh": "一份不具約束力的報價",
           "ex": "Können Sie uns ein unverbindliches Angebot über 250 Hüllen mit Firmenlogo unterbreiten?",
           "exZh": "您能向我們【一份不具約束力的報價】250個附公司標誌的手機殼嗎？",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "一份無傷大雅的報價"
+          "zh": "一份無傷大雅的報價",
+          "src": "notes"
         }
       ],
       "hint": "您能向我們＿＿250個附公司標誌的手機殼嗎？",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0017",
@@ -463,20 +527,24 @@
       "why": "Liefer- und Zahlungsbedingungen = 交貨條件與付款條件。這是詢價信必問的兩個核心條件。",
       "gloss": [
         {
-          "zh": "您的工作與休息時間"
+          "zh": "您的工作與休息時間",
+          "src": "notes"
         },
         {
-          "zh": "您的帳戶與銀行業務"
+          "zh": "您的帳戶與銀行業務",
+          "src": "notes"
         },
         {
           "zh": "您的交貨與付款條件",
           "ex": "Bitte teilen Sie uns auch Ihre Liefer- und Zahlungsbedingungen mit.",
           "exZh": "請也告知我們【您的交貨與付款條件】。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
       "hint": "請也告知我們＿＿。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0018",
@@ -491,20 +559,24 @@
       "why": "die Geschäftstätigkeit beenden = 結束營業/服務。語境是清潔公司「結束服務關係」，所以選 c。",
       "gloss": [
         {
-          "zh": "開始工作"
+          "zh": "開始工作",
+          "src": "notes"
         },
         {
-          "zh": "擴大業務領域"
+          "zh": "擴大業務領域",
+          "src": "notes"
         },
         {
           "zh": "結束營業",
           "ex": "Da unser gegenwärtiger Reinigungsdienst zum Ende des Quartals seine Geschäftstätigkeit beendet, sind wir auf der Suche nach einem neuen Kooperationspartner.",
           "exZh": "由於我們目前的清潔服務在本季度末【結束營業】，我們正在尋找新的合作夥伴。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
       "hint": "由於我們目前的清潔服務在本季度末＿＿，我們正在尋找新的合作夥伴。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0019",
@@ -522,17 +594,21 @@
           "zh": "經推薦",
           "ex": "Auf Empfehlung unserer Hauptverwaltung wenden wir uns deshalb an Sie.",
           "exZh": "【經推薦】我們的總部，因此我們聯繫了您。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "為了這份報價"
+          "zh": "為了這份報價",
+          "src": "notes"
         },
         {
-          "zh": "為了詢價"
+          "zh": "為了詢價",
+          "src": "notes"
         }
       ],
       "hint": "＿＿我們的總部，因此我們聯繫了您。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0020",
@@ -547,20 +623,24 @@
       "why": "die folgenden Räumlichkeiten = 以下各場地。Räumlichkeiten（複數）= 各個房間/場地，後接具體列表時的標準用詞。",
       "gloss": [
         {
-          "zh": "選定的場地"
+          "zh": "選定的場地",
+          "src": "notes"
         },
         {
           "zh": "以下的空間",
           "ex": "Die Reinigungsarbeiten umfassen folgende Räumlichkeiten:",
           "exZh": "清潔工作包含【以下的空間】：",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "下列建築物"
+          "zh": "下列建築物",
+          "src": "notes"
         }
       ],
       "hint": "清潔工作包含＿＿：",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0021",
@@ -575,20 +655,24 @@
       "why": "die stattfindenden Kurse berücksichtigen = 考量正在進行的課程。清潔時需避開課程時間，所以要考量 stattfindende Kurse（正在進行的課程）。",
       "gloss": [
         {
-          "zh": "預告的活動"
+          "zh": "預告的活動",
+          "src": "notes"
         },
         {
-          "zh": "關閉的空間"
+          "zh": "關閉的空間",
+          "src": "notes"
         },
         {
           "zh": "正在舉行的課程",
           "ex": "Wir bitten Sie, bei Ihrer Planung die von morgens um 9.00 bis abends um 21.00 Uhr stattfindenden Kurse zu berücksichtigen.",
           "exZh": "請在規劃時將每天早上9點至晚上9點【正在舉行的課程】納入考量。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
       "hint": "請在規劃時將每天早上9點至晚上9點＿＿納入考量。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0022",
@@ -606,17 +690,21 @@
           "zh": "一份報價",
           "ex": "Wenn Sie freie Kapazitäten haben sollten, senden Sie uns bitte umgehend ein Angebot zu.",
           "exZh": "如果您有空閒的工作能量，請立即寄給我們【一份報價】。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "一張訂單"
+          "zh": "一張訂單",
+          "src": "notes"
         },
         {
-          "zh": "一項委託"
+          "zh": "一項委託",
+          "src": "notes"
         }
       ],
       "hint": "如果您有空閒的工作能量，請立即寄給我們＿＿。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0023",
@@ -631,20 +719,24 @@
       "why": "einen Termin vereinbaren = 約定時間。「可以約好時間來看場地」是商業信函中安排現場勘查的常見說法。",
       "gloss": [
         {
-          "zh": "提供試用日"
+          "zh": "提供試用日",
+          "src": "notes"
         },
         {
           "zh": "約定時間",
           "ex": "Für eine Besichtigung der Räumlichkeiten können Sie auf Wunsch gern einen Termin vereinbaren.",
           "exZh": "如您有興趣，歡迎【約定時間】場地。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "索取資訊"
+          "zh": "索取資訊",
+          "src": "notes"
         }
       ],
       "hint": "如您有興趣，歡迎＿＿場地。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0024",
@@ -659,20 +751,24 @@
       "why": "這是報價回覆信，開頭「Bezugnehmend auf Ihre Anfrage」= 關於您的詢價。Bestellung = 已確認的訂單；Anfrage = 尚未確認的詢問。",
       "gloss": [
         {
-          "zh": "您的報價"
+          "zh": "您的報價",
+          "src": "notes"
         },
         {
-          "zh": "您的訂單"
+          "zh": "您的訂單",
+          "src": "notes"
         },
         {
           "zh": "您的詢問",
           "ex": "Bezugnehmend auf Ihre Anfrage vom 1.12. können wir Ihnen die folgenden Webkameras empfehlen:",
           "exZh": "關於您【您的詢問】12月1日的來函，我們可以向您推薦以下網路攝影機：",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
       "hint": "關於您＿＿12月1日的來函，我們可以向您推薦以下網路攝影機：",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0025",
@@ -687,20 +783,24 @@
       "why": "verweisen auf + AGB 是標準商業用語，表示「詳細條款請見一般商業條款」。",
       "gloss": [
         {
-          "zh": "本信的附件"
+          "zh": "本信的附件",
+          "src": "notes"
         },
         {
-          "zh": "在您那邊的交貨"
+          "zh": "在您那邊的交貨",
+          "src": "notes"
         },
         {
           "zh": "一般商業條款（AGB）",
           "ex": "Für weitere technische Details verweisen wir auf die Allgemeinen Geschäftsbedingungen (AGB).",
           "exZh": "更多技術細節請參閱【一般商業條款（AGB）】。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
       "hint": "更多技術細節請參閱＿＿。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0026",
@@ -715,20 +815,24 @@
       "why": "Preise verstehen sich inklusive MwSt. 是固定說法，verstehen sich = 被理解為、包含。",
       "gloss": [
         {
-          "zh": "費用提高"
+          "zh": "費用提高",
+          "src": "notes"
         },
         {
-          "zh": "資料包含"
+          "zh": "資料包含",
+          "src": "notes"
         },
         {
           "zh": "價格含…",
           "ex": "Die Preise verstehen sich inklusiv gesetzlicher Mehrwertsteuer von 19%.",
           "exZh": "【價格含…】含19%法定增值稅。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
       "hint": "＿＿含19%法定增值稅。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0027",
@@ -746,17 +850,21 @@
           "zh": "我們保證交貨",
           "ex": "Die Lieferung garantieren wir innerhalb von fünf Werktagen nach Eingang der Bestellung.",
           "exZh": "【我們保證交貨】在收到訂單後五個工作天內。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "付款"
+          "zh": "付款",
+          "src": "notes"
         },
         {
-          "zh": "我們處理可能的折扣"
+          "zh": "我們處理可能的折扣",
+          "src": "notes"
         }
       ],
       "hint": "＿＿在收到訂單後五個工作天內。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0028",
@@ -771,20 +879,24 @@
       "why": "da es sich um einen Erstauftrag handelt = 由於這是首次訂購。Erstauftrag = 第一筆訂單，所以給新客優惠。",
       "gloss": [
         {
-          "zh": "長期合作"
+          "zh": "長期合作",
+          "src": "notes"
         },
         {
           "zh": "第一次訂單",
           "ex": "Da es sich bei einer Bestellung Ihrerseits um einen Erstauftrag handelt, kommen wir Ihnen gerne mit einem Neukundenrabatt von 10% entgegen.",
           "exZh": "由於您這次是【第一次訂單】，我們願意給予10%的新客優惠。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "良好的商業關係"
+          "zh": "良好的商業關係",
+          "src": "notes"
         }
       ],
       "hint": "由於您這次是＿＿，我們願意給予10%的新客優惠。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0029",
@@ -799,20 +911,24 @@
       "why": "zur Verfügung stehen = 隨時待命、可供使用。stehen Ihnen jederzeit zur Verfügung 是商業信函的標準結尾語。",
       "gloss": [
         {
-          "zh": "幫助"
+          "zh": "幫助",
+          "src": "notes"
         },
         {
           "zh": "可供使用",
           "ex": "Wir versichern Ihnen eine pünktliche und sorgfältige Ausführung Ihrer Bestellung und stehen Ihnen für Rückfragen jederzeit zur Verfügung.",
           "exZh": "我們保證準時且細心地執行您的訂單，如有任何疑問，【可供使用】。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "回答"
+          "zh": "回答",
+          "src": "notes"
         }
       ],
       "hint": "我們保證準時且細心地執行您的訂單，如有任何疑問，＿＿。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0030",
@@ -827,20 +943,24 @@
       "why": "sich für das angenehme Gespräch bedanken = 感謝愉快的洽談。這是商業信函開頭的套語，表示回憶起雙方在展會上的交流。",
       "gloss": [
         {
-          "zh": "慷慨的配合"
+          "zh": "慷慨的配合",
+          "src": "notes"
         },
         {
-          "zh": "書面報價"
+          "zh": "書面報價",
+          "src": "notes"
         },
         {
           "zh": "愉快的洽談",
           "ex": "Auch ich möchte mich für das angenehme Gespräch letzte Woche auf der Bio-Food-Messe in Stuttgart bedanken.",
           "exZh": "我也想感謝您上週在斯圖加特Bio-Food博覽會上的【愉快的洽談】。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
       "hint": "我也想感謝您上週在斯圖加特Bio-Food博覽會上的＿＿。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0031",
@@ -855,20 +975,24 @@
       "why": "von der Qualität unserer Produkte überzeugen = 讓您對我們產品的品質信服。這是報價信說明己方產品優勢的常見表達。",
       "gloss": [
         {
-          "zh": "我們事務的急迫性"
+          "zh": "我們事務的急迫性",
+          "src": "notes"
         },
         {
-          "zh": "我們訂單的優先順序"
+          "zh": "我們訂單的優先順序",
+          "src": "notes"
         },
         {
           "zh": "我們產品的品質",
           "ex": "Es freut mich sehr, dass ich Sie und Ihr Team von der Qualität unserer Produkte überzeugen konnte.",
           "exZh": "我很高興能讓您和您的團隊對【我們產品的品質】留下深刻印象。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
       "hint": "我很高興能讓您和您的團隊對＿＿留下深刻印象。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0032",
@@ -883,20 +1007,24 @@
       "why": "Im Anhang finden Sie die aktuelle Preisliste = 隨附最新價格表。這是報價信中附上價格資訊的標準說法。",
       "gloss": [
         {
-          "zh": "更新後的帳單"
+          "zh": "更新後的帳單",
+          "src": "notes"
         },
         {
           "zh": "目前的價目表",
           "ex": "Im Anhang finden Sie die aktuelle Preisliste für unsere saisonalen Erzeugnisse aus Rohmilchkäse aus der Alpenregion.",
           "exZh": "隨附我們來自阿爾卑斯地區生乳起司的當季產品【目前的價目表】。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "詳細的工作明細"
+          "zh": "詳細的工作明細",
+          "src": "notes"
         }
       ],
       "hint": "隨附我們來自阿爾卑斯地區生乳起司的當季產品＿＿。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0033",
@@ -911,20 +1039,24 @@
       "why": "vorerst eine monatliche Lieferung anbieten = 暫時提供每月一次的配送。語境是說明初始配送頻率。",
       "gloss": [
         {
-          "zh": "免費退貨"
+          "zh": "免費退貨",
+          "src": "notes"
         },
         {
           "zh": "每月送貨",
           "ex": "Ihrem Wunsch gemäß bieten wir Ihnen vorerst eine monatliche Lieferung.",
           "exZh": "依照您的要求，我們暫時提供您【每月送貨】。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "快速取貨"
+          "zh": "快速取貨",
+          "src": "notes"
         }
       ],
       "hint": "依照您的要求，我們暫時提供您＿＿。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0034",
@@ -939,20 +1071,24 @@
       "why": "in Absprache mit der Speditionsfirma = 與物流公司協商後。in Absprache mit = 在與…協調之下，表示需要先跟對方確認。",
       "gloss": [
         {
-          "zh": "應…的要求"
+          "zh": "應…的要求",
+          "src": "notes"
         },
         {
-          "zh": "應…的詢問"
+          "zh": "應…的詢問",
+          "src": "notes"
         },
         {
           "zh": "與…協調一致",
           "ex": "Die Terminierung kann auch kurzfristig in Absprache mit der Speditionsfirma angepasst werden.",
           "exZh": "配送時間也可以根據【與…協調一致】物流公司的情況臨時調整。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
       "hint": "配送時間也可以根據＿＿物流公司的情況臨時調整。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0035",
@@ -967,20 +1103,24 @@
       "why": "die Zahlung muss zum Monatsletzten erfolgen = 付款必須在每月底前完成。zum Monatsletzten = 在月底；erfolgen = 完成（正式用語）。",
       "gloss": [
         {
-          "zh": "含催繳費用"
+          "zh": "含催繳費用",
+          "src": "notes"
         },
         {
-          "zh": "考慮取消期限"
+          "zh": "考慮取消期限",
+          "src": "notes"
         },
         {
           "zh": "於月底付款",
           "ex": "Die Zahlung muss jeweils zum Monatsletzten erfolgen.",
           "exZh": "付款必須【於月底付款】。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
       "hint": "付款必須＿＿。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0036",
@@ -998,17 +1138,21 @@
           "zh": "一份有吸引力的報價",
           "ex": "Gern wollen wir Ihnen ein attraktives Angebot unterbreiten.",
           "exZh": "我們很樂意向您【一份有吸引力的報價】。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "一份內容豐富的方案"
+          "zh": "一份內容豐富的方案",
+          "src": "notes"
         },
         {
-          "zh": "一個新專案"
+          "zh": "一個新專案",
+          "src": "notes"
         }
       ],
       "hint": "我們很樂意向您＿＿。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0037",
@@ -1023,20 +1167,24 @@
       "why": "Fahrzeuge zur Verfügung stellen = 提供車輛使用。zur Verfügung stellen 是「使…可供使用」的固定搭配。",
       "gloss": [
         {
-          "zh": "開立帳單"
+          "zh": "開立帳單",
+          "src": "notes"
         },
         {
           "zh": "供您使用",
           "ex": "Wir stellen Ihnen in unserem Service-Kompl-Angebot fünf moderne Elektrofahrzeuge zur Verfügung.",
           "exZh": "在我們的綜合服務方案中，我們為您提供五輛現代電動車【供您使用】。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "備貨"
+          "zh": "備貨",
+          "src": "notes"
         }
       ],
       "hint": "在我們的綜合服務方案中，我們為您提供五輛現代電動車＿＿。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0038",
@@ -1051,20 +1199,24 @@
       "why": "Die Abrechnung erfolgt als Tages-/Wochen-/Monatspauschale = 費用以日/週/月套餐計算。Abrechnung = 結算、計費方式。",
       "gloss": [
         {
-          "zh": "確切的結算"
+          "zh": "確切的結算",
+          "src": "notes"
         },
         {
           "zh": "所算出的款項（搭配錯誤）",
           "ex": "Die genaue Abrechnung erfolgt als Tages-, Wochen- oder Monatspauschale.",
           "exZh": "【所算出的款項（搭配錯誤）】以日費、週費或月費套餐計算。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "想要的金額"
+          "zh": "想要的金額",
+          "src": "notes"
         }
       ],
       "hint": "＿＿以日費、週費或月費套餐計算。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0039",
@@ -1082,17 +1234,21 @@
           "zh": "自費租用",
           "ex": "Es besteht außerdem die Möglichkeit, dass Ihre Mitarbeitenden individuell Autos für Ihren Weg zur Arbeit bzw. nach Hause auf eigene Kosten mieten.",
           "exZh": "此外，您的員工也可以個人方式預訂車輛上下班使用【自費租用】。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "按營運成本使用"
+          "zh": "按營運成本使用",
+          "src": "notes"
         },
         {
-          "zh": "依喜好訂購"
+          "zh": "依喜好訂購",
+          "src": "notes"
         }
       ],
       "hint": "此外，您的員工也可以個人方式預訂車輛上下班使用＿＿。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0040",
@@ -1110,17 +1266,21 @@
           "zh": "幾分鐘內",
           "ex": "In wenigen Minuten steht das gewünschte Fahrzeug bereit.",
           "exZh": "【幾分鐘內】，預訂的車輛即可就位。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "隨著時間"
+          "zh": "隨著時間",
+          "src": "notes"
         },
         {
-          "zh": "逐漸地"
+          "zh": "逐漸地",
+          "src": "notes"
         }
       ],
       "hint": "＿＿，預訂的車輛即可就位。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0041",
@@ -1135,20 +1295,24 @@
       "why": "eine kurze Bestätigung schicken = 寄送簡短確認。這是報價信結尾請對方回覆確認的標準說法。",
       "gloss": [
         {
-          "zh": "一份詳細的概覽"
+          "zh": "一份詳細的概覽",
+          "src": "notes"
         },
         {
-          "zh": "一份粗略的規劃"
+          "zh": "一份粗略的規劃",
+          "src": "notes"
         },
         {
           "zh": "一份簡短的確認",
           "ex": "Sollten Sie sich für das Angebot entscheiden, schicken Sie uns einfach eine kurze Bestätigung.",
           "exZh": "如果您決定使用此方案，請直接寄給我們【一份簡短的確認】。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
       "hint": "如果您決定使用此方案，請直接寄給我們＿＿。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0042",
@@ -1166,17 +1330,21 @@
           "zh": "我們目前的報價",
           "ex": "Gerne schicken wir Ihnen in der Anlage unser aktuelles Angebot zu Pflegeprodukten mit einer detaillierten Preisliste zu.",
           "exZh": "我們很樂意隨附【我們目前的報價】，連同一份詳細的護理產品價格表。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "我們詳盡的諮詢"
+          "zh": "我們詳盡的諮詢",
+          "src": "notes"
         },
         {
-          "zh": "我們豐富的服務"
+          "zh": "我們豐富的服務",
+          "src": "notes"
         }
       ],
       "hint": "我們很樂意隨附＿＿，連同一份詳細的護理產品價格表。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0043",
@@ -1191,20 +1359,24 @@
       "why": "Spezialist für professionellen Bedarf = 專業需求的專家。語境是說明這家公司的專業定位。",
       "gloss": [
         {
-          "zh": "職業進修"
+          "zh": "職業進修",
+          "src": "notes"
         },
         {
-          "zh": "專業要求"
+          "zh": "專業要求",
+          "src": "notes"
         },
         {
           "zh": "專業上的需求",
           "ex": "Als Spezialist für professionellen Bedarf bieten wir Ihnen neben einer Auswahl an hochwertigen Marken auch ein neues Programm an, das Ihnen und Ihren Kund*innen hilft, Termine online zeitsparend zu vereinbaren.",
           "exZh": "作為【專業上的需求】的專業人士，我們除了提供多種高品質品牌選擇外，還提供一個新程式，幫助您和您的客戶在線上＿＿。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
       "hint": "作為＿＿的專業人士，我們除了提供多種高品質品牌選擇外，還提供一個新程式，幫助您和您的客戶在線上＿＿。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0044",
@@ -1219,20 +1391,24 @@
       "why": "Termine zeitsparend vereinbaren = 節省時間地預約。這個程式的功能是讓客戶自己在線上預約，節省電話時間。",
       "gloss": [
         {
-          "zh": "限期聘用"
+          "zh": "限期聘用",
+          "src": "notes"
         },
         {
-          "zh": "短時間內計費"
+          "zh": "短時間內計費",
+          "src": "notes"
         },
         {
           "zh": "節省時間地約定",
           "ex": "Als Spezialist für professionellen Bedarf bieten wir Ihnen neben einer Auswahl an hochwertigen Marken auch ein neues Programm an, das Ihnen und Ihren Kund*innen hilft, Termine online zeitsparend zu vereinbaren.",
           "exZh": "作為＿＿的專業人士，我們除了提供多種高品質品牌選擇外，還提供一個新程式，幫助您和您的客戶在線上【節省時間地約定】。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
       "hint": "作為＿＿的專業人士，我們除了提供多種高品質品牌選擇外，還提供一個新程式，幫助您和您的客戶在線上＿＿。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0045",
@@ -1247,20 +1423,24 @@
       "why": "etw. zur Verfügung stellen = 提供使用。kostenlos zur Verfügung stellen = 免費提供。這是固定搭配。",
       "gloss": [
         {
-          "zh": "委託"
+          "zh": "委託",
+          "src": "notes"
         },
         {
-          "zh": "開立帳單"
+          "zh": "開立帳單",
+          "src": "notes"
         },
         {
           "zh": "提供使用",
           "ex": "Den Zugang zu diesem Programm möchten wir Ihnen als Neukundin für ein Jahr kostenlos zur Verfügung stellen.",
           "exZh": "我們希望作為新客戶的歡迎禮，免費為您提供這個程式一年的使用權【提供使用】。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
       "hint": "我們希望作為新客戶的歡迎禮，免費為您提供這個程式一年的使用權＿＿。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0046",
@@ -1275,20 +1455,24 @@
       "why": "ein Abonnement mit Kündigungsfrist abschließen = 以通知期簽訂訂閱合約。Abonnement = 訂閱，語境是說明之後轉為付費訂閱的條件。",
       "gloss": [
         {
-          "zh": "退回商品"
+          "zh": "退回商品",
+          "src": "notes"
         },
         {
           "zh": "簽訂訂閱",
           "ex": "Danach können Sie mit einer dreimonatigen Kündigungsfrist ein Abonnement abschließen.",
           "exZh": "之後您可以以三個月的通知期【簽訂訂閱】。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "下訂單"
+          "zh": "下訂單",
+          "src": "notes"
         }
       ],
       "hint": "之後您可以以三個月的通知期＿＿。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0047",
@@ -1303,20 +1487,24 @@
       "why": "zu den zufriedenen Kunden zählen = 加入滿意客戶的行列。這是報價信結尾的常見激勵語，強調服務品質。",
       "gloss": [
         {
-          "zh": "良好的商業夥伴"
+          "zh": "良好的商業夥伴",
+          "src": "notes"
         },
         {
-          "zh": "新的供應商"
+          "zh": "新的供應商",
+          "src": "notes"
         },
         {
           "zh": "滿意的客戶",
           "ex": "Wir freuen uns auf Ihre Bestellung und hoffen, auch Sie bald zu unseren zufriedenen Kunden zu zählen.",
           "exZh": "我們期待您的訂單，並希望也能讓您加入我們的【滿意的客戶】行列。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
       "hint": "我們期待您的訂單，並希望也能讓您加入我們的＿＿行列。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0048",
@@ -1331,20 +1519,24 @@
       "why": "Interesse an unseren Produkten = 對我們產品的興趣。sich bedanken für das Interesse an etw. 是報價回覆信開頭的標準語。",
       "gloss": [
         {
-          "zh": "您的報價"
+          "zh": "您的報價",
+          "src": "notes"
         },
         {
           "zh": "我們的產品",
           "ex": "wir bedanken uns für Ihr Interesse an unseren Produkten!",
           "exZh": "感謝您對【我們的產品】的興趣！",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "我們的訂單"
+          "zh": "我們的訂單",
+          "src": "notes"
         }
       ],
       "hint": "感謝您對＿＿的興趣！",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0049",
@@ -1359,20 +1551,24 @@
       "why": "zunächst noch weitere Informationen benötigen = 目前還需要更多資訊。zunächst（首先、目前）+ noch（還）表示「在繼續之前還需要」。",
       "gloss": [
         {
-          "zh": "之前也"
+          "zh": "之前也",
+          "src": "notes"
         },
         {
-          "zh": "暫時已經"
+          "zh": "暫時已經",
+          "src": "notes"
         },
         {
           "zh": "目前還",
           "ex": "Allerdings benötigen wir zunächst noch weitere Informationen.",
           "exZh": "但我們【目前還】需要更多資訊。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
       "hint": "但我們＿＿需要更多資訊。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0050",
@@ -1390,17 +1586,21 @@
           "zh": "偏好的材料",
           "ex": "Haben Sie auch ein bevorzugtes Material (Metall oder Kunststoff) oder möchten Sie ein Angebot für beide Varianten?",
           "exZh": "您也有【偏好的材料】（金屬或塑膠）的偏好嗎，還是希望我們為兩種選項都提供報價？",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "另一種商品"
+          "zh": "另一種商品",
+          "src": "notes"
         },
         {
-          "zh": "另外的需求"
+          "zh": "另外的需求",
+          "src": "notes"
         }
       ],
       "hint": "您也有＿＿（金屬或塑膠）的偏好嗎，還是希望我們為兩種選項都提供報價？",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0051",
@@ -1415,20 +1615,24 @@
       "why": "sich mit jmdm. in Verbindung setzen = 與某人取得聯繫。這是固定搭配，表示「主動聯繫」。",
       "gloss": [
         {
-          "zh": "保持對話"
+          "zh": "保持對話",
+          "src": "notes"
         },
         {
           "zh": "與您聯絡",
           "ex": "Die Fenster wird unser Mitarbeiter Herr Zumwinkel dann vor Ort ausmessen und sich zur Terminvereinbarung direkt mit Ihnen in Verbindung setzen.",
           "exZh": "我們的員工 Zumwinkel 先生將到現場測量窗戶尺寸，並直接與您【與您聯絡】。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "與…取得接觸"
+          "zh": "與…取得接觸",
+          "src": "notes"
         }
       ],
       "hint": "我們的員工 Zumwinkel 先生將到現場測量窗戶尺寸，並直接與您＿＿。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0052",
@@ -1443,20 +1647,24 @@
       "why": "weitere Fragen haben = 有進一步的問題。這是商業信函中提供聯絡管道時的標準說法。",
       "gloss": [
         {
-          "zh": "收到緊急來電"
+          "zh": "收到緊急來電",
+          "src": "notes"
         },
         {
-          "zh": "給出新的提示"
+          "zh": "給出新的提示",
+          "src": "notes"
         },
         {
           "zh": "還有其他問題",
           "ex": "Sollten Sie in der Zwischenzeit weitere Fragen haben, können Sie sich selbstverständlich gerne an mich wenden.",
           "exZh": "如果在此期間【還有其他問題】，您當然可以隨時聯繫我。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
       "hint": "如果在此期間＿＿，您當然可以隨時聯繫我。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0053",
@@ -1474,17 +1682,21 @@
           "zh": "您及時的回覆",
           "ex": "Ich freue mich auf Ihre zeitnahe Rückmeldung!",
           "exZh": "我期待【您及時的回覆】！",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "您詳細的報告"
+          "zh": "您詳細的報告",
+          "src": "notes"
         },
         {
-          "zh": "我們較長的會面"
+          "zh": "我們較長的會面",
+          "src": "notes"
         }
       ],
       "hint": "我期待＿＿！",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0054",
@@ -1502,17 +1714,21 @@
           "zh": "您的詢問",
           "ex": "vielen Dank für Ihre Anfrage vom 12.04.20XX. In der Anlage erhalten Sie das gewünschte Angebot für eine virtuelle Telefonanlage, um die Kommunikation in Ihrem Unternehmen zu optimieren.",
           "exZh": "非常感謝您【您的詢問】，日期為4月12日。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "您的申請"
+          "zh": "您的申請",
+          "src": "notes"
         },
         {
-          "zh": "您的訂單"
+          "zh": "您的訂單",
+          "src": "notes"
         }
       ],
       "hint": "非常感謝您＿＿，日期為4月12日。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0055",
@@ -1527,20 +1743,24 @@
       "why": "In der Anlage erhalten Sie das Angebot = 隨函附件您將收到報價。In der Anlage（隨附件）是商業信函中說明附件內容的標準用語。",
       "gloss": [
         {
-          "zh": "根據您的確認"
+          "zh": "根據您的確認",
+          "src": "notes"
         },
         {
           "zh": "附上",
           "ex": "vielen Dank für Ihre Anfrage vom 12.04.20XX. In der Anlage erhalten Sie das gewünschte Angebot für eine virtuelle Telefonanlage, um die Kommunikation in Ihrem Unternehmen zu optimieren.",
           "exZh": "【附上】，您將收到您所需的虛擬電話系統報價，以優化您公司的通訊。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "隨著承諾"
+          "zh": "隨著承諾",
+          "src": "notes"
         }
       ],
       "hint": "＿＿，您將收到您所需的虛擬電話系統報價，以優化您公司的通訊。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0056",
@@ -1558,17 +1778,21 @@
           "zh": "它提供",
           "ex": "Sie bietet alle Funktionen herkömmlicher Telefonanlagen.",
           "exZh": "【它提供】傳統電話系統的所有功能。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "它得到"
+          "zh": "它得到",
+          "src": "notes"
         },
         {
-          "zh": "它取得"
+          "zh": "它取得",
+          "src": "notes"
         }
       ],
       "hint": "＿＿傳統電話系統的所有功能。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0057",
@@ -1583,20 +1807,24 @@
       "why": "den beiliegenden Unterlagen entnehmen = 從隨附文件中查看得知。beiliegende Unterlagen（隨附文件）是描述附件資料最常見的說法。",
       "gloss": [
         {
-          "zh": "所附的簡介"
+          "zh": "所附的簡介",
+          "src": "notes"
         },
         {
-          "zh": "所寄出的信"
+          "zh": "所寄出的信",
+          "src": "notes"
         },
         {
           "zh": "隨附的文件",
           "ex": "Den beiliegenden Unterlagen können Sie den genauen Funktionsumfang der für Sie zusammengestellten Telefonanlage entnehmen.",
           "exZh": "您可以從【隨附的文件】中查看為您配置的電話系統的詳細功能範圍。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
       "hint": "您可以從＿＿中查看為您配置的電話系統的詳細功能範圍。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0058",
@@ -1614,17 +1842,21 @@
           "zh": "樂意調整",
           "ex": "Falls sich unsere Preiskalkulation außerhalb Ihrer Preisvorstellungen bewegt, können wir das Angebot gern anpassen.",
           "exZh": "如果我們的報價超出您的預期價格範圍，我們可以【樂意調整】這份報價。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "向您提出"
+          "zh": "向您提出",
+          "src": "notes"
         },
         {
-          "zh": "不收回"
+          "zh": "不收回",
+          "src": "notes"
         }
       ],
       "hint": "如果我們的報價超出您的預期價格範圍，我們可以＿＿這份報價。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0059",
@@ -1639,20 +1871,24 @@
       "why": "nach Ihrer Zusage herstellen = 在您確認後製作完成。Zusage（確認、承諾）指客戶下單確認，herstellen（製作/安裝）符合電話系統客製化的語境。",
       "gloss": [
         {
-          "zh": "在下單後交貨"
+          "zh": "在下單後交貨",
+          "src": "notes"
         },
         {
           "zh": "在您同意後製作",
           "ex": "Wir könnten die Telefonanlage spätestens vier Wochen nach Ihrer Zusage herstellen.",
           "exZh": "我們最快可以在四週內【在您同意後製作】電話系統。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "在交貨前訂購"
+          "zh": "在交貨前訂購",
+          "src": "notes"
         }
       ],
       "hint": "我們最快可以在四週內＿＿電話系統。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0060",
@@ -1667,20 +1903,24 @@
       "why": "wir danken Ihnen für Ihre Anfrage = 感謝您的詢問。這是報價信開頭的標準用語，對應對方先前的詢價行為。",
       "gloss": [
         {
-          "zh": "您的求職信"
+          "zh": "您的求職信",
+          "src": "notes"
         },
         {
           "zh": "您的詢問",
           "ex": "wir danken Ihnen für Ihre Anfrage vom 15.07.20XX und unterbreiten Ihnen folgendes Angebot:",
           "exZh": "感謝您【您的詢問】，日期為7月15日，我們向您提呈以下報價：",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "您的抵達"
+          "zh": "您的抵達",
+          "src": "notes"
         }
       ],
       "hint": "感謝您＿＿，日期為7月15日，我們向您提呈以下報價：",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0061",
@@ -1695,20 +1935,24 @@
       "why": "die Lieferzeit beträgt ca. 2 Wochen = 交貨期約為2週。beträgt（betragen的第三人稱單數）用來說明具體的時間或金額。",
       "gloss": [
         {
-          "zh": "報價包含"
+          "zh": "報價包含",
+          "src": "notes"
         },
         {
           "zh": "交貨時間為",
           "ex": "Die Lieferzeit beträgt ca. 2 Wochen, nachdem der Auftrag erteilt wurde.",
           "exZh": "下單後約2週【交貨時間為】。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "交貨包含"
+          "zh": "交貨包含",
+          "src": "notes"
         }
       ],
       "hint": "下單後約2週＿＿。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0062",
@@ -1723,20 +1967,24 @@
       "why": "ohne Abzug fällig sein = 不扣除（折扣）到期應付。意指30天內須全額付清，沒有提前付款折扣。",
       "gloss": [
         {
-          "zh": "與費用有關"
+          "zh": "與費用有關",
+          "src": "notes"
         },
         {
-          "zh": "利息較高"
+          "zh": "利息較高",
+          "src": "notes"
         },
         {
           "zh": "無扣除地到期",
           "ex": "Wir weisen Sie darauf hin, dass der Kaufpreis innerhalb von 30 Tagen nach Rechnungsdatum ohne Abzug fällig ist.",
           "exZh": "我們提醒您，購買價款須在發票日後30天內【無扣除地到期】。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
       "hint": "我們提醒您，購買價款須在發票日後30天內＿＿。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0063",
@@ -1754,17 +2002,21 @@
           "zh": "高品質的材料",
           "ex": "Die WMF XV-125 ist aus hochwertigem Material hergestellt, um höchste Stabilität und Langlebigkeit zu gewährleisten.",
           "exZh": "WMF XV-125 採用【高品質的材料】製造，以確保最高的穩定性與耐用性。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "現代的設計"
+          "zh": "現代的設計",
+          "src": "notes"
         },
         {
-          "zh": "新穎的技術"
+          "zh": "新穎的技術",
+          "src": "notes"
         }
       ],
       "hint": "WMF XV-125 採用＿＿製造，以確保最高的穩定性與耐用性。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0064",
@@ -1779,20 +2031,24 @@
       "why": "das Angebot findet Ihre Zustimmung = 您對這份報價表示同意。固定搭配 Zustimmung finden（獲得認同），是報價信中期待對方接受的禮貌說法。",
       "gloss": [
         {
-          "zh": "很快會交貨"
+          "zh": "很快會交貨",
+          "src": "notes"
         },
         {
           "zh": "得到您的同意",
           "ex": "Wir würden uns sehr freuen, wenn unser Angebot Ihre Zustimmung findet.",
           "exZh": "如果您【得到您的同意】我們的報價，我們會非常高興。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "正在討論"
+          "zh": "正在討論",
+          "src": "notes"
         }
       ],
       "hint": "如果您＿＿我們的報價，我們會非常高興。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0065",
@@ -1807,20 +2063,24 @@
       "why": "jederzeit zur Verfügung stehen = 隨時可供使用、隨時為您服務。這是商業信函結尾提供聯絡管道的標準套語。",
       "gloss": [
         {
-          "zh": "通話"
+          "zh": "通話",
+          "src": "notes"
         },
         {
-          "zh": "諮詢"
+          "zh": "諮詢",
+          "src": "notes"
         },
         {
           "zh": "可供使用",
           "ex": "Für Fragen stehe ich Ihnen jederzeit zur Verfügung.",
           "exZh": "如有任何問題，我隨時【可供使用】。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
       "hint": "如有任何問題，我隨時＿＿。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0066",
@@ -1835,20 +2095,24 @@
       "why": "erläutern = 說明、解釋。在洽談中說明的是「報價內容」= das Angebot。Angaben = 資訊；Antwort = 答覆。",
       "gloss": [
         {
-          "zh": "您的資料"
+          "zh": "您的資料",
+          "src": "notes"
         },
         {
           "zh": "您的報價",
           "ex": "vielen Dank für das interessante Gespräch, bei dem Sie mir Ihr Angebot nochmals erläutert haben.",
           "exZh": "非常感謝您在那次愉快的洽談中再次為我說明【您的報價】。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "您的答覆"
+          "zh": "您的答覆",
+          "src": "notes"
         }
       ],
       "hint": "非常感謝您在那次愉快的洽談中再次為我說明＿＿。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0067",
@@ -1863,20 +2127,24 @@
       "why": "den Leistungsbereich erweitern = 擴大服務範圍。Leistungsbereich = 業務範圍、服務領域。",
       "gloss": [
         {
-          "zh": "上一筆訂單"
+          "zh": "上一筆訂單",
+          "src": "notes"
         },
         {
-          "zh": "以前的工作證明"
+          "zh": "以前的工作證明",
+          "src": "notes"
         },
         {
           "zh": "目前的服務範圍",
           "ex": "Wir sind ein Heizungs- und Sanitärunternehmen und möchten unseren aktuellen Leistungsbereich um Badmodernisierungen erweitern.",
           "exZh": "我們是一家暖氣與衛浴工程公司，希望將【目前的服務範圍】擴展到浴室翻新領域。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
       "hint": "我們是一家暖氣與衛浴工程公司，希望將＿＿擴展到浴室翻新領域。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0068",
@@ -1891,20 +2159,24 @@
       "why": "langfristige Zusammenarbeit = 長期合作。這是商業信函中表達合作意向的常見用語。",
       "gloss": [
         {
-          "zh": "短期的投資（搭配錯誤）"
+          "zh": "短期的投資（搭配錯誤）",
+          "src": "notes"
         },
         {
           "zh": "長期的合作",
           "ex": "Daher sind wir an einer langfristigen Zusammenarbeit mit Ihnen interessiert, denn Ihr umfangreiches Warensortiment im Bereich hochwertiger Bad-, Boden- und Wandfliesen hat uns überzeugt.",
           "exZh": "因此，我們有意與您進行【長期的合作】，因為貴公司在高品質浴室、地板及牆面磁磚方面豐富的商品種類令我們信服。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "暫時的工作"
+          "zh": "暫時的工作",
+          "src": "notes"
         }
       ],
       "hint": "因此，我們有意與您進行＿＿，因為貴公司在高品質浴室、地板及牆面磁磚方面豐富的商品種類令我們信服。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0069",
@@ -1919,20 +2191,24 @@
       "why": "die versprochene Lieferung = 所承諾的貨物（訂購項目）。語境是「gemäß Ihrem Angebot bitten wir um die versprochene Lieferung von:」，後接具體數量清單，表示「依照您的報價，我們訂購以下貨物」。",
       "gloss": [
         {
-          "zh": "已預告的退貨"
+          "zh": "已預告的退貨",
+          "src": "notes"
         },
         {
-          "zh": "龐大的召回"
+          "zh": "龐大的召回",
+          "src": "notes"
         },
         {
           "zh": "答應過的交貨",
           "ex": "Gemäß Ihrem Angebot vom 01.12. bitten wir um die versprochene Lieferung von:",
           "exZh": "依照您12月1日的報價，我們訂購【答應過的交貨】如下：",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
       "hint": "依照您12月1日的報價，我們訂購＿＿如下：",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0070",
@@ -1947,20 +2223,24 @@
       "why": "alle genannten Preise sind Nettopreise = 所列所有價格均為未稅價。genannte Preise = 所提到的價格。",
       "gloss": [
         {
-          "zh": "所列的費用"
+          "zh": "所列的費用",
+          "src": "notes"
         },
         {
           "zh": "所述的價格",
           "ex": "Alle genannten Preise sind Nettopreise.",
           "exZh": "所列【所述的價格】均為未稅價格。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "所給的尺寸"
+          "zh": "所給的尺寸",
+          "src": "notes"
         }
       ],
       "hint": "所列＿＿均為未稅價格。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0071",
@@ -1975,20 +2255,24 @@
       "why": "mit weiteren Aufträgen rechnen = 可預期更多訂單。rechnen mit = 預期、指望得到。這是下訂單信結尾激勵供應商的常見語。",
       "gloss": [
         {
-          "zh": "指望新的供應商"
+          "zh": "指望新的供應商",
+          "src": "notes"
         },
         {
           "zh": "預期更多的訂單",
           "ex": "Bei fristgerechter Abwicklung und einwandfreier Lieferung der Ware können Sie in Zukunft mit weiteren Aufträgen rechnen.",
           "exZh": "如果能按時處理並完好交貨，【預期更多的訂單】。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "聽到新的報價"
+          "zh": "聽到新的報價",
+          "src": "notes"
         }
       ],
       "hint": "如果能按時處理並完好交貨，＿＿。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0072",
@@ -2003,20 +2287,24 @@
       "why": "etw. zur Auswahl stellen = 提供選擇。語境是對方提供了多個場地選項供客戶選擇。",
       "gloss": [
         {
-          "zh": "引發了契機（搭配錯誤）"
+          "zh": "引發了契機（搭配錯誤）",
+          "src": "notes"
         },
         {
-          "zh": "表達了（搭配錯誤）"
+          "zh": "表達了（搭配錯誤）",
+          "src": "notes"
         },
         {
           "zh": "提供給您選擇",
           "ex": "Wir haben uns im Team abgesprochen und für den zweiten Veranstaltungsort (Sky Lounge) entschieden, den Sie uns zur Auswahl gestellt haben.",
           "exZh": "我們在團隊中討論後，決定選擇您【提供給您選擇】的第二個場地（Sky Lounge）。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
       "hint": "我們在團隊中討論後，決定選擇您＿＿的第二個場地（Sky Lounge）。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0073",
@@ -2034,17 +2322,21 @@
           "zh": "價格為",
           "ex": "Für einen kompletten Tag beträgt der Preis dann 800 Euro zuzüglich Mehrwertsteuer.",
           "exZh": "租用整天【價格為】800歐元另加增值稅。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "帳單收到"
+          "zh": "帳單收到",
+          "src": "notes"
         },
         {
-          "zh": "費用由…承擔"
+          "zh": "費用由…承擔",
+          "src": "notes"
         }
       ],
       "hint": "租用整天＿＿800歐元另加增值稅。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0074",
@@ -2059,20 +2351,24 @@
       "why": "Wie besprochen = 如我們所討論的。這是訂單確認信中回顧電話/會議內容的標準套語。",
       "gloss": [
         {
-          "zh": "更精確地說"
+          "zh": "更精確地說",
+          "src": "notes"
         },
         {
-          "zh": "這樣看來"
+          "zh": "這樣看來",
+          "src": "notes"
         },
         {
           "zh": "如先前所說",
           "ex": "Wie besprochen, möchten wir zusätzlich eine Karaoke-Musikanlage mieten.",
           "exZh": "【如先前所說】，我們另外想租借一套卡拉OK音響設備。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
       "hint": "＿＿，我們另外想租借一套卡拉OK音響設備。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0075",
@@ -2087,20 +2383,24 @@
       "why": "auf einen Sonderwunsch flexibel reagieren = 靈活回應特殊需求。語境是感謝對方願意配合額外的設備要求。",
       "gloss": [
         {
-          "zh": "不予體諒"
+          "zh": "不予體諒",
+          "src": "notes"
         },
         {
-          "zh": "毫無問題地放棄"
+          "zh": "毫無問題地放棄",
+          "src": "notes"
         },
         {
           "zh": "如此靈活地回應",
           "ex": "Ganz herzlichen Dank noch mal, dass Sie auf unseren Sonderwunsch so flexibel reagiert haben und bereit sind, zusätzliche Mikrofone und Lautsprecher zur Verfügung zu stellen.",
           "exZh": "非常感謝您對我們的特殊要求【如此靈活地回應】，並願意提供額外的麥克風和揚聲器。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
       "hint": "非常感謝您對我們的特殊要求＿＿，並願意提供額外的麥克風和揚聲器。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0076",
@@ -2115,20 +2415,24 @@
       "why": "der Gesamtpreis erhöht sich auf … = 總價提高至…。語境是加上音響設備租金後，總費用從800增加到1150歐元。",
       "gloss": [
         {
-          "zh": "金額與…有關"
+          "zh": "金額與…有關",
+          "src": "notes"
         },
         {
           "zh": "總價提高為",
           "ex": "Der Gesamtpreis erhöht sich damit auf 1150 Euro zuzüglich Mehrwertsteuer.",
           "exZh": "因此總計【總價提高為】1150歐元另加增值稅。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "分期付款進行"
+          "zh": "分期付款進行",
+          "src": "notes"
         }
       ],
       "hint": "因此總計＿＿1150歐元另加增值稅。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0077",
@@ -2143,20 +2447,24 @@
       "why": "etw. nicht in Rechnung stellen = 不計入帳單/不收費。in Rechnung stellen（開帳收費）的否定形式，是商業信函中說明不收取某費用的標準表達。",
       "gloss": [
         {
-          "zh": "委託他人"
+          "zh": "委託他人",
+          "src": "notes"
         },
         {
           "zh": "開立帳單",
           "ex": "Dass Sie uns für den Auf- und Abbau der Technik keine zusätzlichen Kosten in Rechnung stellen, freut uns sehr.",
           "exZh": "您不額外收取技術設備架設和拆除的費用【開立帳單】，這讓我們非常高興。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "提供購買"
+          "zh": "提供購買",
+          "src": "notes"
         }
       ],
       "hint": "您不額外收取技術設備架設和拆除的費用＿＿，這讓我們非常高興。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0078",
@@ -2171,20 +2479,24 @@
       "why": "vielen Dank für Ihr Interesse an ... = 非常感謝您對…的興趣。這是商業信函的標準開場白。",
       "gloss": [
         {
-          "zh": "您的報價"
+          "zh": "您的報價",
+          "src": "notes"
         },
         {
           "zh": "您的興趣",
           "ex": "vielen Dank für Ihr Interesse an unserem Renovierungsservice.",
           "exZh": "非常感謝您對我們翻新服務的【您的興趣】。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "您的訂單"
+          "zh": "您的訂單",
+          "src": "notes"
         }
       ],
       "hint": "非常感謝您對我們翻新服務的＿＿。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0079",
@@ -2199,20 +2511,24 @@
       "why": "die auszuführenden Arbeiten = 待執行的工程。這是估價單中說明「報價對象」的標準表達。",
       "gloss": [
         {
-          "zh": "已預告的交貨"
+          "zh": "已預告的交貨",
+          "src": "notes"
         },
         {
-          "zh": "已確認的訂單"
+          "zh": "已確認的訂單",
+          "src": "notes"
         },
         {
           "zh": "待施工的工程項目",
           "ex": "Aufgrund unserer Beratung in Ihrem Haus schicke ich Ihnen mein Angebot für die auszuführenden Arbeiten:",
           "exZh": "根據我在您府上的現場評估，我將針對【待施工的工程項目】的估價單寄給您：",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
       "hint": "根據我在您府上的現場評估，我將針對＿＿的估價單寄給您：",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0080",
@@ -2227,20 +2543,24 @@
       "why": "Preise verstehen sich zusätzlich der gesetzlichen Mehrwertsteuer = 價格需另加法定增值稅。這是估價單的標準說明。",
       "gloss": [
         {
-          "zh": "所有已給的折扣"
+          "zh": "所有已給的折扣",
+          "src": "notes"
         },
         {
           "zh": "法定的增值稅",
           "ex": "Die Preise verstehen sich zusätzlich der gesetzlichen Mehrwertsteuer.",
           "exZh": "以上價格需另加【法定的增值稅】。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "所詢問的數量"
+          "zh": "所詢問的數量",
+          "src": "notes"
         }
       ],
       "hint": "以上價格需另加＿＿。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0081",
@@ -2255,20 +2575,24 @@
       "why": "Bei unserem Kostenvoranschlag gehen wir davon aus, dass ... = 在我們的估價中，我們假設…。這是估價單中說明「前提條件」的標準語。",
       "gloss": [
         {
-          "zh": "為了您的訂單確認"
+          "zh": "為了您的訂單確認",
+          "src": "notes"
         },
         {
-          "zh": "在我們施工後"
+          "zh": "在我們施工後",
+          "src": "notes"
         },
         {
           "zh": "在我們的估價單中",
           "ex": "Bei unserem Kostenvoranschlag gehen wir davon aus, dass die zu bearbeitenden Flächen frei zugänglich sind.",
           "exZh": "【在我們的估價單中】，我們假設待施工的面積可自由進入。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
       "hint": "＿＿，我們假設待施工的面積可自由進入。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0082",
@@ -2286,17 +2610,21 @@
           "zh": "我們給予早付折扣",
           "ex": "Bei Zahlung innerhalb von zehn Tagen nach Rechnungsdatum gewähren wir einen Skonto von 2%.",
           "exZh": "在發票日後十天內付款可享【我們給予早付折扣】2%的優惠。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "我們承擔費用"
+          "zh": "我們承擔費用",
+          "src": "notes"
         },
         {
-          "zh": "我們收取費用"
+          "zh": "我們收取費用",
+          "src": "notes"
         }
       ],
       "hint": "在發票日後十天內付款可享＿＿2%的優惠。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0083",
@@ -2314,17 +2642,21 @@
           "zh": "我們為您提供詢問服務",
           "ex": "Selbstverständlich stehen wir Ihnen für Rückfragen jederzeit zur Verfügung.",
           "exZh": "【我們為您提供詢問服務】隨時為您服務。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "我們適合後續訂單"
+          "zh": "我們適合後續訂單",
+          "src": "notes"
         },
         {
-          "zh": "我們給您諮詢"
+          "zh": "我們給您諮詢",
+          "src": "notes"
         }
       ],
       "hint": "＿＿隨時為您服務。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0084",
@@ -2339,20 +2671,24 @@
       "why": "abbuchen = 從帳戶扣款。bezahlen = 付款（主動）；abbuchen = 被動扣款。這裡強調已從客戶帳戶扣款，所以用 abbuchen。",
       "gloss": [
         {
-          "zh": "已付款"
+          "zh": "已付款",
+          "src": "notes"
         },
         {
           "zh": "已從帳戶扣款",
           "ex": "Sie haben uns darauf hingewiesen, dass die von Ihnen zu zahlenden 720 € für den Ihnen am 18.5. gelieferten Multifunktionsdrucker XC bereits am 20.5. abgebucht wurden.",
           "exZh": "您提醒我們，您需支付的720歐元——用於5月18日寄送給您的多功能印表機XC——已於5月20日【已從帳戶扣款】。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "已開立帳單"
+          "zh": "已開立帳單",
+          "src": "notes"
         }
       ],
       "hint": "您提醒我們，您需支付的720歐元——用於5月18日寄送給您的多功能印表機XC——已於5月20日＿＿。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0085",
@@ -2367,20 +2703,24 @@
       "why": "den Fehler korrigieren = 更正錯誤。查核後的結果是確認並更正了錯誤。",
       "gloss": [
         {
-          "zh": "取消交貨"
+          "zh": "取消交貨",
+          "src": "notes"
         },
         {
           "zh": "更正錯誤",
           "ex": "Wir haben die Angelegenheit sofort überprüft und konnten den Fehler korrigieren.",
           "exZh": "我們已立即查核此事，並【更正錯誤】。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "下訂單"
+          "zh": "下訂單",
+          "src": "notes"
         }
       ],
       "hint": "我們已立即查核此事，並＿＿。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0086",
@@ -2395,20 +2735,24 @@
       "why": "demnach ausgeglichen = 因此已結清。ausgeglichen sein = 收支平衡、已結清。demnach = 因此（連接前文邏輯）。",
       "gloss": [
         {
-          "zh": "不再透支"
+          "zh": "不再透支",
+          "src": "notes"
         },
         {
           "zh": "因此已結清",
           "ex": "Ihre Zahlung vom 20.5. ist am 21.5. bei uns eingegangen und Ihr Konto ist demnach ausgeglichen.",
           "exZh": "您5月20日的付款已於5月21日收到，您的帳戶【因此已結清】。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "因此已存入"
+          "zh": "因此已存入",
+          "src": "notes"
         }
       ],
       "hint": "您5月20日的付款已於5月21日收到，您的帳戶＿＿。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0087",
@@ -2423,20 +2767,24 @@
       "why": "Als Entgegenkommen für die Unannehmlichkeiten = 作為對造成不便的補償。Entgegenkommen = 善意姿態、通融。",
       "gloss": [
         {
-          "zh": "在更正時"
+          "zh": "在更正時",
+          "src": "notes"
         },
         {
           "zh": "作為補償",
           "ex": "Als Entgegenkommen für die Unannehmlichkeiten, die Ihnen entstanden sind, gewähren wir Ihnen bei der nächsten Bestellung einen Rabatt von 10%.",
           "exZh": "【作為補償】給您造成的不便，我們在您下次訂購時給予10%的折扣。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "為了求原諒"
+          "zh": "為了求原諒",
+          "src": "notes"
         }
       ],
       "hint": "＿＿給您造成的不便，我們在您下次訂購時給予10%的折扣。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0088",
@@ -2454,17 +2802,21 @@
           "zh": "類似的錯誤",
           "ex": "Wir entschuldigen uns noch einmal für das Versehen und versichern Ihnen, dass in Zukunft ähnliche Fehler nicht mehr auftreten werden.",
           "exZh": "我們再次為此疏失道歉，並向您保證，【類似的錯誤】將不再發生。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "未付金額"
+          "zh": "未付金額",
+          "src": "notes"
         },
         {
-          "zh": "錯誤的退款"
+          "zh": "錯誤的退款",
+          "src": "notes"
         }
       ],
       "hint": "我們再次為此疏失道歉，並向您保證，＿＿將不再發生。",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-anfr-0089",
@@ -2479,20 +2831,24 @@
       "why": "Wir freuen uns auf weitere Aufträge aus Ihrem Haus = 我們期待您的進一步委託。aus Ihrem Haus = 來自貴公司（商業套語）。",
       "gloss": [
         {
-          "zh": "良好的商業關係"
+          "zh": "良好的商業關係",
+          "src": "notes"
         },
         {
-          "zh": "快速的報價"
+          "zh": "快速的報價",
+          "src": "notes"
         },
         {
           "zh": "更多的訂單",
           "ex": "Wir freuen uns auf weitere Aufträge aus Ihrem Haus und verbleiben",
           "exZh": "我們期待【更多的訂單】，並致上",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
       "hint": "我們期待＿＿，並致上",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     }
   ]
 }

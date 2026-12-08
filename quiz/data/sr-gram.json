@@ -19,20 +19,24 @@
           "ex": "Wenn ich es gewusst hätte, hätte ich mich früher beworben.",
           "en": "would have … would have",
           "exZh": "如果我早點知道，我就會早點應徵。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "extra"
         },
         {
           "zh": "第一個 hatte 是直說法過去式，不能與 Konjunktiv II 的 hätte 混用",
           "ex": "Ich hatte keine Zeit.",
-          "en": "(mixed forms, incorrect)"
+          "en": "(mixed forms, incorrect)",
+          "src": "wrong"
         },
         {
           "zh": "wissen 的完成式用 haben，不能用 wäre",
           "ex": "Wenn er gekommen wäre, hätten wir gesprochen.",
-          "en": "(wrong auxiliary)"
+          "en": "(wrong auxiliary)",
+          "src": "wrong"
         }
       ],
-      "legacy": "C9"
+      "legacy": "C9",
+      "srcq": false
     },
     {
       "id": "sr-gram-0002",
@@ -51,24 +55,28 @@
           "ex": "Der Antrag ist bis Freitag einzureichen.",
           "en": "is",
           "exZh": "申請必須在週五前提出。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "sich lassen + Inf. 可以被…（Passiv 替代）",
           "ex": "Das Problem lässt sich schnell lösen.",
           "en": "lets, allows",
           "exZh": "這個問題可以很快解決。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "werden 用於 Passiv 或 Futur，不接 zu + Inf. 的這種用法",
           "ex": "Der Antrag wird bis Freitag eingereicht.",
           "en": "will, becomes",
           "exZh": "申請會在週五前被提出。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         }
       ],
-      "legacy": "C10"
+      "legacy": "C10",
+      "srcq": true
     },
     {
       "id": "sr-gram-0003",
@@ -87,24 +95,28 @@
           "ex": "Der Termin kam kurzfristig, sodass ich nicht teilnehmen konnte.",
           "en": "so that (result)",
           "exZh": "這個預約很臨時，所以我無法參加。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "為了（目的，主詞不同時用 damit）",
           "ex": "Bei Reklamationen muss man freundlich bleiben, damit unzufriedene Kunden das Unternehmen nicht verlassen.",
           "en": "so that",
           "exZh": "客訴時必須保持友善，才不會讓不滿的客戶離開公司。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "儘管（從句，動詞在句尾）",
           "ex": "Obwohl ich das Unternehmen verlasse, behalte ich die Zusammenarbeit in guter Erinnerung.",
           "en": "although",
           "exZh": "儘管我要離開公司，我仍會記得這段美好的合作。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "legacy": "C11"
+      "legacy": "C11",
+      "srcq": true
     },
     {
       "id": "sr-gram-0004",
@@ -123,24 +135,28 @@
           "ex": "Er ruft an, um einen Termin zu vereinbaren.",
           "en": "in order to",
           "exZh": "他打電話是為了約時間。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "damit 後面是完整從句，不與 zu 連用",
           "ex": "Er ruft an, damit wir einen Termin vereinbaren.",
           "en": "so that (cannot take zu)",
           "exZh": "他打電話，好讓我們約時間。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "wrong"
         },
         {
           "zh": "沒有…就…",
           "ex": "Sie unterschrieb den Vertrag, ohne ihn zu lesen.",
           "en": "without … -ing",
           "exZh": "她沒讀合約就簽了名。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         }
       ],
-      "legacy": "C12"
+      "legacy": "C12",
+      "srcq": true
     },
     {
       "id": "sr-gram-0005",
@@ -160,20 +176,24 @@
           "ex": "Ich möchte Sie darüber informieren, dass sich der Termin verschoben hat.",
           "en": "I would like to inform you that I have passed the B2 language exam.",
           "exZh": "我想通知您，約定的時間已經改期。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "extra"
         },
         {
           "zh": "完成式要用 Partizip II abgelegt，不是不定式 ablegen",
           "note": "正確：… erfolgreich abgelegt habe",
-          "en": "(incorrect form)"
+          "en": "(incorrect form)",
+          "src": "wrong"
         },
         {
           "zh": "dass 子句是從句，助動詞 habe 要放句尾",
           "note": "正確：dass ich … abgelegt habe",
-          "en": "(incorrect word order)"
+          "en": "(incorrect word order)",
+          "src": "wrong"
         }
       ],
-      "legacy": "C14"
+      "legacy": "C14",
+      "srcq": false
     },
     {
       "id": "sr-gram-0006",
@@ -192,24 +212,28 @@
           "ex": "Je mehr Erfahrung man hat, desto leichter fällt die Arbeit.",
           "en": "the … the (comparative)",
           "exZh": "經驗越多，工作越輕鬆。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "denn 因為（對等連接詞），不與 je 搭配",
           "ex": "Eine rasche Antwort wäre wichtig, denn das Pflegezentrum schließt Ende des Jahres.",
           "en": "because, for",
           "exZh": "盡快回覆很重要，因為照護中心年底關閉。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "wrong"
         },
         {
           "zh": "sondern 而是（nicht … sondern），不與 je 搭配",
           "ex": "Ich interessiere mich nicht nur für EDV, sondern auch für Elektronik.",
           "en": "but rather",
           "exZh": "我不只對電腦資料處理有興趣，也對電子學有興趣。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "legacy": "C21"
+      "legacy": "C21",
+      "srcq": true
     },
     {
       "id": "sr-gram-0007",
@@ -228,20 +252,24 @@
           "ex": "Es handelt sich um einen Fehler in der Rechnung.",
           "en": "itself (es handelt sich um = it is about)",
           "exZh": "這涉及發票上的一個錯誤。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "反身代名詞不對；es 是第三人稱，要用 sich",
           "note": "正確：Es handelt sich um …",
-          "en": "(incorrect form)"
+          "en": "(incorrect form)",
+          "src": "wrong"
         },
         {
           "zh": "反身代名詞不對；es 是第三人稱，要用 sich",
           "note": "正確：Es handelt sich um …",
-          "en": "(incorrect form)"
+          "en": "(incorrect form)",
+          "src": "notes"
         }
       ],
-      "legacy": "C22"
+      "legacy": "C22",
+      "srcq": true
     },
     {
       "id": "sr-gram-0008",
@@ -260,24 +288,28 @@
           "ex": "Anstatt lange zu telefonieren, schreibe ich lieber eine kurze E-Mail.",
           "en": "instead of",
           "exZh": "我寧可寫封短信，而不是講很久的電話。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "ohne … zu + Inf. 沒有…就…，語意不符",
           "ex": "Sie unterschrieb den Vertrag, ohne ihn zu lesen.",
           "en": "without",
           "exZh": "她沒讀合約就簽了名。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "um … zu + Inf. 為了…，語意不符",
           "ex": "Er ruft an, um einen Termin zu vereinbaren.",
           "en": "in order to",
           "exZh": "他打電話是為了約時間。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         }
       ],
-      "legacy": "C23"
+      "legacy": "C23",
+      "srcq": true
     },
     {
       "id": "sr-gram-0009",
@@ -296,24 +328,28 @@
           "ex": "Während ich im Ausland gearbeitet habe, habe ich viel gelernt.",
           "en": "while, during",
           "exZh": "在國外工作期間，我學到很多。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "obwohl 儘管（讓步），語意不符",
           "ex": "Obwohl wir viel Arbeit haben, bleiben wir ruhig.",
           "en": "although",
           "exZh": "儘管工作很多，我們依然保持冷靜。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "denn 因為（對等連接詞，動詞在第二位），不能放句首當從句",
           "ex": "Bitte antworten Sie schnell, denn die Frist läuft ab.",
           "en": "because",
           "exZh": "請盡快回覆，因為期限快到了。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "wrong"
         }
       ],
-      "legacy": "C24"
+      "legacy": "C24",
+      "srcq": true
     },
     {
       "id": "sr-gram-0010",
@@ -332,20 +368,24 @@
           "ex": "Die angekündigten Maßnahmen wurden bisher nicht umgesetzt.",
           "en": "announced",
           "exZh": "已宣布的措施迄今尚未落實。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "沒有加形容詞詞尾；名詞前的 Partizip II 要變格",
           "note": "正確：die angekündigten Maßnahmen",
-          "en": "(incorrect form)"
+          "en": "(incorrect form)",
+          "src": "notes"
         },
         {
           "zh": "Partizip I（正在宣布的），語意不符",
           "note": "正確：die angekündigten Maßnahmen",
-          "en": "(incorrect form)"
+          "en": "(incorrect form)",
+          "src": "wrong"
         }
       ],
-      "legacy": "C33"
+      "legacy": "C33",
+      "srcq": true
     },
     {
       "id": "sr-gram-0011",
@@ -362,17 +402,21 @@
         {
           "zh": "Konjunktiv II von finden",
           "ex": "Wir fänden es sehr bedauerlich, wenn diese Erfahrung Ihr Vertrauen in unseren Service dauerhaft beschädigt hätte.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "Präteritum，不是委婉的虛擬語氣"
+          "zh": "Präteritum，不是委婉的虛擬語氣",
+          "src": "wrong"
         },
         {
-          "zh": "Präsens，與 wenn 子句的 hätte 時態／語氣不一致"
+          "zh": "Präsens，與 wenn 子句的 hätte 時態／語氣不一致",
+          "src": "notes"
         }
       ],
       "hint": "Konjunktiv II",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0012",
@@ -389,17 +433,21 @@
         {
           "zh": "Konjunktiv II von wissen",
           "ex": "Wir wüssten gerne, ob sich das Problem durch eine sofortige Ersatzlieferung lösen ließe, oder ob Sie eine Erstattung bevorzugen würden.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "extra"
         },
         {
-          "zh": "Präteritum，不是虛擬語氣"
+          "zh": "Präteritum，不是虛擬語氣",
+          "src": "wrong"
         },
         {
-          "zh": "Präsens，不是 Konjunktiv II"
+          "zh": "Präsens，不是 Konjunktiv II",
+          "src": "notes"
         }
       ],
       "hint": "Konjunktiv II（客氣詢問）",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": false
     },
     {
       "id": "sr-gram-0013",
@@ -416,17 +464,21 @@
         {
           "zh": "Konjunktiv II von lassen",
           "ex": "Wir wüssten gerne, ob sich das Problem durch eine sofortige Ersatzlieferung lösen ließe, oder ob Sie eine Erstattung bevorzugen würden.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "複數形，與主詞 das Problem 不符"
+          "zh": "複數形，與主詞 das Problem 不符",
+          "src": "notes"
         },
         {
-          "zh": "Präsens，不是 Konjunktiv II"
+          "zh": "Präsens，不是 Konjunktiv II",
+          "src": "notes"
         }
       ],
       "hint": "Konjunktiv II",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0014",
@@ -443,17 +495,21 @@
         {
           "zh": "Konjunktiv II von bleiben",
           "ex": "Als kurzfristige Maßnahme bliebe uns nur, Ihnen ein gleichwertiges Ersatzprodukt umgehend zuzusenden, bis die defekte Einheit repariert ist.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "Konjunktiv I，不是 Konjunktiv II"
+          "zh": "Konjunktiv I，不是 Konjunktiv II",
+          "src": "wrong"
         },
         {
-          "zh": "Präteritum，不是虛擬語氣"
+          "zh": "Präteritum，不是虛擬語氣",
+          "src": "wrong"
         }
       ],
       "hint": "Konjunktiv II",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0015",
@@ -470,17 +526,21 @@
         {
           "zh": "Konjunktiv II von kommen",
           "ex": "Es käme letztlich darauf an, ob das Unternehmen diese Maßnahme wirklich für alle Mitarbeitenden gerecht gestaltet.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "Präsens，不是 Konjunktiv II"
+          "zh": "Präsens，不是 Konjunktiv II",
+          "src": "notes"
         },
         {
-          "zh": "Präteritum，不是虛擬語氣"
+          "zh": "Präteritum，不是虛擬語氣",
+          "src": "notes"
         }
       ],
       "hint": "Konjunktiv II",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0016",
@@ -497,17 +557,21 @@
         {
           "zh": "Konjunktiv II von gehen",
           "ex": "Meiner Meinung nach ginge das nur, wenn auch die Mitarbeitenden aktiv in die Planung einbezogen würden.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "Präsens，不是 Konjunktiv II"
+          "zh": "Präsens，不是 Konjunktiv II",
+          "src": "notes"
         },
         {
-          "zh": "Präteritum，不是虛擬語氣"
+          "zh": "Präteritum，不是虛擬語氣",
+          "src": "wrong"
         }
       ],
       "hint": "Konjunktiv II",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0017",
@@ -524,17 +588,21 @@
         {
           "zh": "Konjunktiv II von sehen",
           "ex": "Das sähe für viele Kolleginnen und Kollegen fairer aus, wenn die Fitnessstudio-Mitgliedschaft freiwillig wäre.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "Präsens，不是 Konjunktiv II"
+          "zh": "Präsens，不是 Konjunktiv II",
+          "src": "notes"
         },
         {
-          "zh": "Präteritum，不是虛擬語氣"
+          "zh": "Präteritum，不是虛擬語氣",
+          "src": "wrong"
         }
       ],
       "hint": "Konjunktiv II",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0018",
@@ -551,17 +619,21 @@
         {
           "zh": "Konjunktiv II von brauchen",
           "ex": "Man brauchte eigentlich keine neuen Regelungen, wenn die Kommunikation zwischen Führung und Belegschaft von vornherein transparenter wäre.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "Präsens，與 wenn … wäre 的 KII 不一致"
+          "zh": "Präsens，與 wenn … wäre 的 KII 不一致",
+          "src": "wrong"
         },
         {
-          "zh": "複數／不定詞，與主詞 man 不符"
+          "zh": "複數／不定詞，與主詞 man 不符",
+          "src": "notes"
         }
       ],
       "hint": "Konjunktiv II",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0019",
@@ -578,16 +650,20 @@
         {
           "zh": "als ob + Konjunktiv II",
           "ex": "Zu den Problemen bei der Lieferung kam es dadurch, dass in unserem System ein Fehler aufgetreten ist, der wirkte, als ob die Bestellung nie eingegangen wäre.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "直說法過去式，als ob 後要用虛擬式"
+          "zh": "直說法過去式，als ob 後要用虛擬式",
+          "src": "notes"
         },
         {
-          "zh": "直說法現在式，als ob 後要用虛擬式"
+          "zh": "直說法現在式，als ob 後要用虛擬式",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0020",
@@ -604,16 +680,20 @@
         {
           "zh": "als + Konjunktiv II（倒裝，省略 ob）",
           "ex": "Wir verstehen, dass die Situation für Sie so wirkte, als wäre Ihre Beschwerde gar nicht angekommen.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "省略 ob 時動詞要緊接 als，不能再放 ob"
+          "zh": "省略 ob 時動詞要緊接 als，不能再放 ob",
+          "src": "wrong"
         },
         {
-          "zh": "直說法過去式，非真實比較要用 Konjunktiv II"
+          "zh": "直說法過去式，非真實比較要用 Konjunktiv II",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0021",
@@ -630,16 +710,20 @@
         {
           "zh": "als ob + Konjunktiv II（被動）",
           "ex": "Manchmal hat man als Mitarbeitender das Gefühl, als ob solche Entscheidungen über unsere Köpfe hinweg getroffen würden.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "直說法過去式，als ob 後要用虛擬式"
+          "zh": "直說法過去式，als ob 後要用虛擬式",
+          "src": "notes"
         },
         {
-          "zh": "Partizip II，不能當變位動詞"
+          "zh": "Partizip II，不能當變位動詞",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0022",
@@ -656,17 +740,21 @@
         {
           "zh": "als wenn = als ob（好像）",
           "ex": "Es sieht manchmal aus, als wenn die Firma mit solchen Regelungen nur Kosten sparen wollte, ohne wirklich an das Wohlbefinden der Mitarbeitenden zu denken.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "als weil 不是固定連接詞"
+          "zh": "als weil 不是固定連接詞",
+          "src": "wrong"
         },
         {
-          "zh": "weil als 不是固定連接詞"
+          "zh": "weil als 不是固定連接詞",
+          "src": "wrong"
         }
       ],
       "hint": "「好像是…一樣」",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0023",
@@ -683,16 +771,20 @@
         {
           "zh": "Konjunktiv II der Vergangenheit（被動＋情態動詞）",
           "ex": "Zu den Mängeln an dem Produkt kam es dadurch, dass die Qualitätskontrolle bei der letzten Produktionscharge nicht ausreichend durchgeführt wurde – was bei regelmäßigen Überprüfungen hätte verhindert werden können.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "hatte 是直說法過去完成式，不是虛擬式"
+          "zh": "hatte 是直說法過去完成式，不是虛擬式",
+          "src": "wrong"
         },
         {
-          "zh": "被動式的完成要用 hätte，不是 wäre"
+          "zh": "被動式的完成要用 hätte，不是 wäre",
+          "src": "wrong"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0024",
@@ -709,16 +801,20 @@
         {
           "zh": "Konjunktiv II der Vergangenheit（被動＋sollen）",
           "ex": "Wir räumen ein, dass Sie über die Lieferverzögerung frühzeitig hätten informiert werden sollen – das war ein klares Versäumnis unsererseits.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "從屬子句裡 werden 與情態動詞的順序應為 … werden sollen"
+          "zh": "從屬子句裡 werden 與情態動詞的順序應為 … werden sollen",
+          "src": "wrong"
         },
         {
-          "zh": "情態動詞的完成式助動詞用 haben，不是 sein"
+          "zh": "情態動詞的完成式助動詞用 haben，不是 sein",
+          "src": "wrong"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0025",
@@ -735,16 +831,20 @@
         {
           "zh": "Konjunktiv II der Vergangenheit（省略 wenn 的倒裝）",
           "ex": "Wäre die Bestellung korrekt erfasst worden, wäre es gar nicht erst zu dieser Verzögerung gekommen.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "被動的完成式 erfasst worden 搭配 sein → wäre，不是 hätte"
+          "zh": "被動的完成式 erfasst worden 搭配 sein → wäre，不是 hätte",
+          "src": "notes"
         },
         {
-          "zh": "直說法過去式，不是假設語氣"
+          "zh": "直說法過去式，不是假設語氣",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0026",
@@ -761,17 +861,21 @@
         {
           "zh": "Konjunktiv II der Vergangenheit（被動＋müssen）",
           "ex": "Eine solche Regelung hätte vorab mit dem Betriebsrat abgestimmt werden müssen.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "情態動詞的完成式助動詞用 haben，不是 sein"
+          "zh": "情態動詞的完成式助動詞用 haben，不是 sein",
+          "src": "notes"
         },
         {
-          "zh": "直說法過去式，缺乏「本應」的語氣"
+          "zh": "直說法過去式，缺乏「本應」的語氣",
+          "src": "notes"
         }
       ],
       "hint": "「本來應該…」",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0027",
@@ -788,16 +892,20 @@
         {
           "zh": "Konjunktiv II der Vergangenheit（省略 wenn 的倒裝）",
           "ex": "Wäre das Jobticket von Anfang an kostenlos eingeführt worden, ohne gleichzeitig Parkgebühren zu erheben, wäre der Widerstand wohl deutlich geringer ausgefallen.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "被動的完成式 eingeführt worden 搭配 sein → wäre"
+          "zh": "被動的完成式 eingeführt worden 搭配 sein → wäre",
+          "src": "notes"
         },
         {
-          "zh": "würde 後面不能接 eingeführt worden"
+          "zh": "würde 後面不能接 eingeführt worden",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0028",
@@ -814,16 +922,20 @@
         {
           "zh": "sich lassen + Infinitiv = 可以被…",
           "ex": "Um das Problem zu beheben, lässt sich die fehlerhafte Ware umgehend durch ein einwandfreies Ersatzprodukt ersetzen.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "ist 不能接 sich + 不定詞"
+          "zh": "ist 不能接 sich + 不定詞",
+          "src": "notes"
         },
         {
-          "zh": "wird 與 sich … ersetzen 搭配不合"
+          "zh": "wird 與 sich … ersetzen 搭配不合",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0029",
@@ -840,16 +952,20 @@
         {
           "zh": "ist + zu + Infinitiv = 必須被…",
           "ex": "Um das Problem zu beheben, ist die ursprüngliche Rechnung zu ignorieren und ausschließlich die korrigierte Version im Anhang zu verwenden.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "wird 後面不接 zu + Infinitiv"
+          "zh": "wird 後面不接 zu + Infinitiv",
+          "src": "notes"
         },
         {
-          "zh": "hat 在這裡不能表示被動義務"
+          "zh": "hat 在這裡不能表示被動義務",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0030",
@@ -866,16 +982,20 @@
         {
           "zh": "-bar 形容詞 = 可以被…的",
           "ex": "Zu den Problemen mit der Lieferzeit kam es dadurch, dass ein Streik beim Logistikdienstleister zu unvorhergesehenen Verzögerungen geführt hat – dies war leider nicht vermeidbar.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "不是標準形容詞"
+          "zh": "不是標準形容詞",
+          "src": "wrong"
         },
         {
-          "zh": "vermeidend 是 Partizip I，語意不符"
+          "zh": "vermeidend 是 Partizip I，語意不符",
+          "src": "wrong"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0031",
@@ -892,16 +1012,20 @@
         {
           "zh": "sich lassen 的 Konjunktiv II（複數）",
           "ex": "Viele dieser Konflikte ließen sich durch eine offene Kommunikation von vornherein vermeiden.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "單數形，與複數主詞 Konflikte 不符"
+          "zh": "單數形，與複數主詞 Konflikte 不符",
+          "src": "notes"
         },
         {
-          "zh": "Präsens 單數，與主詞 Konflikte 不符"
+          "zh": "Präsens 單數，與主詞 Konflikte 不符",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0032",
@@ -918,16 +1042,20 @@
         {
           "zh": "ist nicht + zu + Infinitiv（可分動詞）",
           "ex": "Es ist klar zu sagen: Eine dauerhafte Raumtemperatur von 19 Grad ist ohne medizinische Begründung nicht durchzusetzen.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "缺少 zu"
+          "zh": "缺少 zu",
+          "src": "wrong"
         },
         {
-          "zh": "可分動詞的 zu 要插在字首和動詞之間"
+          "zh": "可分動詞的 zu 要插在字首和動詞之間",
+          "src": "wrong"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0033",
@@ -944,16 +1072,20 @@
         {
           "zh": "-bar 形容詞 = 可被接受的",
           "ex": "Eine tägliche Mehrarbeit von 15 Minuten für die Nutzung des Raucherraums ist für viele schlicht nicht zumutbar – das ist rechtlich fragwürdig.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "zumutend 不是這個意思的形容詞"
+          "zh": "zumutend 不是這個意思的形容詞",
+          "src": "wrong"
         },
         {
-          "zh": "不是標準形容詞"
+          "zh": "不是標準形容詞",
+          "src": "wrong"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0034",
@@ -970,17 +1102,21 @@
         {
           "zh": "Partizip I 當形容詞 = 持續的",
           "ex": "Zu den anhaltenden Problemen mit unserem Service kam es dadurch, dass unsere zuständige Mitarbeiterin sich derzeit in Elternzeit befindet und die entsprechenden Vertretungsregelungen noch nicht vollständig greifen.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "Partizip II，意思是「被停止的」"
+          "zh": "Partizip II，意思是「被停止的」",
+          "src": "wrong"
         },
         {
-          "zh": "不定詞，不能直接當形容詞"
+          "zh": "不定詞，不能直接當形容詞",
+          "src": "wrong"
         }
       ],
       "hint": "「持續的」問題",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0035",
@@ -997,17 +1133,21 @@
         {
           "zh": "Partizip I 當形容詞 = 日益增長的",
           "ex": "Die wachsende Unzufriedenheit unter den Mitarbeitenden zeigt deutlich, dass die bestehenden Regelungen dringend überarbeitet werden müssen.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "Partizip II，意思是「已經長成的」"
+          "zh": "Partizip II，意思是「已經長成的」",
+          "src": "wrong"
         },
         {
-          "zh": "不定詞，不能直接當形容詞"
+          "zh": "不定詞，不能直接當形容詞",
+          "src": "wrong"
         }
       ],
       "hint": "「日益增長的」",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0036",
@@ -1024,16 +1164,20 @@
         {
           "zh": "Partizip II 當形容詞 = 被…的",
           "ex": "Wenn versprochene Verbesserungen ausbleiben, schwindet das Vertrauen in die Glaubwürdigkeit der Geschäftsleitung.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "Partizip I，語意是「在承諾的」，主動"
+          "zh": "Partizip I，語意是「在承諾的」，主動",
+          "src": "wrong"
         },
         {
-          "zh": "不定詞，不能直接當形容詞"
+          "zh": "不定詞，不能直接當形容詞",
+          "src": "wrong"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0037",
@@ -1050,16 +1194,20 @@
         {
           "zh": "sobald = 一…就…",
           "ex": "Wir werden Sie über den genauen Liefertermin informieren, sobald dieser feststeht.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "während 表示同時／對比，不表示「一旦」"
+          "zh": "während 表示同時／對比，不表示「一旦」",
+          "src": "notes"
         },
         {
-          "zh": "obwohl 是「儘管」，語意不符"
+          "zh": "obwohl 是「儘管」，語意不符",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0038",
@@ -1076,17 +1224,21 @@
         {
           "zh": "während = 反觀、相對於（對比）",
           "ex": "Während andere Anbieter bei einem solchen Fehler sofort reagiert hätten, haben wir Sie leider zu lange warten lassen – das bedauern wir sehr.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "damit 表示目的，語意不符"
+          "zh": "damit 表示目的，語意不符",
+          "src": "notes"
         },
         {
-          "zh": "nachdem 表示先後順序，不表示對比"
+          "zh": "nachdem 表示先後順序，不表示對比",
+          "src": "notes"
         }
       ],
       "hint": "Kontrast（對比）",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0039",
@@ -1103,16 +1255,20 @@
         {
           "zh": "nachdem = 在…之後",
           "ex": "Nachdem wir Ihre Reklamation geprüft hatten, haben wir sofort Maßnahmen eingeleitet und einen alternativen Versanddienstleister beauftragt.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "bevor 是「在…之前」，與 Plusquamperfekt 不合"
+          "zh": "bevor 是「在…之前」，與 Plusquamperfekt 不合",
+          "src": "notes"
         },
         {
-          "zh": "obwohl 是「儘管」，語意不符"
+          "zh": "obwohl 是「儘管」，語意不符",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0040",
@@ -1129,16 +1285,20 @@
         {
           "zh": "sobald = 一…就…",
           "ex": "Sobald eine offizielle Stellungnahme der Geschäftsleitung vorliegt, sollten alle betroffenen Mitarbeitenden informiert werden.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "obwohl 是「儘管」，語意不符"
+          "zh": "obwohl 是「儘管」，語意不符",
+          "src": "notes"
         },
         {
-          "zh": "damit 表示目的，語意不符"
+          "zh": "damit 表示目的，語意不符",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0041",
@@ -1155,17 +1315,21 @@
         {
           "zh": "während = 反觀（對比）",
           "ex": "Während manche Kolleginnen und Kollegen das Fitnessstudio-Angebot begrüßen, sehen andere im Gehaltsabzug eine ungerechtfertigte Einschränkung.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "nachdem 表示先後順序，語意不符"
+          "zh": "nachdem 表示先後順序，語意不符",
+          "src": "notes"
         },
         {
-          "zh": "weil 表示原因，語意不符"
+          "zh": "weil 表示原因，語意不符",
+          "src": "notes"
         }
       ],
       "hint": "Kontrast（對比）",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0042",
@@ -1182,16 +1346,20 @@
         {
           "zh": "Plusquamperfekt（nachdem 子句）",
           "ex": "Nachdem die Firma das Jobticket eingeführt hatte, stiegen auch die Parkgebühren – das hatte kaum jemand erwartet.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "現在完成式，與主句 Präteritum 的時態不一致"
+          "zh": "現在完成式，與主句 Präteritum 的時態不一致",
+          "src": "notes"
         },
         {
-          "zh": "ist 不能搭配 eingeführt hatte 的形式"
+          "zh": "ist 不能搭配 eingeführt hatte 的形式",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0043",
@@ -1208,16 +1376,20 @@
         {
           "zh": "sodass = 以致於（結果）",
           "ex": "Zu den Problemen bei der Lieferung kam es dadurch, dass beim Verpackungsprozess ein interner Fehler aufgetreten ist, sodass ein Teil der bestellten Waren versehentlich nicht eingepackt wurde.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "damit 表示目的，不是結果"
+          "zh": "damit 表示目的，不是結果",
+          "src": "notes"
         },
         {
-          "zh": "obwohl 是「儘管」，語意不符"
+          "zh": "obwohl 是「儘管」，語意不符",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0044",
@@ -1234,16 +1406,20 @@
         {
           "zh": "so … dass = 如此…以致於",
           "ex": "Zu den Problemen mit dem Catering bei der Konferenz kam es dadurch, dass die Temperaturen an diesem Tag so ungewöhnlich niedrig waren, dass die Speisen schneller als erwartet abgekühlt sind.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "weil 表示原因，語意不符"
+          "zh": "weil 表示原因，語意不符",
+          "src": "notes"
         },
         {
-          "zh": "ob 是「是否」，語意不符"
+          "zh": "ob 是「是否」，語意不符",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0045",
@@ -1260,16 +1436,20 @@
         {
           "zh": "sodass = 以致於（結果）",
           "ex": "Die Raumtemperatur wurde auf 19 Grad gesenkt, sodass viele Kolleginnen und Kollegen nicht mehr ausreichend konzentriert arbeiten können.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "sondern 是並列連接詞，要搭配否定"
+          "zh": "sondern 是並列連接詞，要搭配否定",
+          "src": "notes"
         },
         {
-          "zh": "bevor 是「在…之前」，語意不符"
+          "zh": "bevor 是「在…之前」，語意不符",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0046",
@@ -1286,16 +1466,20 @@
         {
           "zh": "so … dass = 如此…以致於",
           "ex": "Der Druck durch die ständige Erreichbarkeit über das Firmenhandy ist so hoch, dass einige Mitarbeitende bereits über einen Wechsel nachdenken.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "ob 是「是否」，語意不符"
+          "zh": "ob 是「是否」，語意不符",
+          "src": "notes"
         },
         {
-          "zh": "als 用於比較，so … als 不表示結果"
+          "zh": "als 用於比較，so … als 不表示結果",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0047",
@@ -1312,16 +1496,20 @@
         {
           "zh": "indem = 藉由…（方式）",
           "ex": "Um das Problem zu beheben, haben wir eine interne Besprechung abgehalten, indem erfahrene Mitarbeitende der Vertretung die Abläufe detailliert erläutert haben.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "obwohl 是「儘管」，語意不符"
+          "zh": "obwohl 是「儘管」，語意不符",
+          "src": "notes"
         },
         {
-          "zh": "bevor 是「在…之前」，語意不符"
+          "zh": "bevor 是「在…之前」，語意不符",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0048",
@@ -1338,16 +1526,20 @@
         {
           "zh": "dadurch, dass = 因為…（方式／原因）",
           "ex": "Zu den Problemen mit der Rechnung kam es dadurch, dass wir kürzlich ein internes Systemupdate zum Schutz vor Cyberangriffen durchgeführt haben.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "dafür 不與 kam es 搭配"
+          "zh": "dafür 不與 kam es 搭配",
+          "src": "notes"
         },
         {
-          "zh": "kam es dazu, dass 是另一個句型（導致…），不與 Zu den Problemen … kam es 連用"
+          "zh": "kam es dazu, dass 是另一個句型（導致…），不與 Zu den Problemen … kam es 連用",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0049",
@@ -1364,16 +1556,20 @@
         {
           "zh": "indem = 藉由…",
           "ex": "Indem man die Mitarbeitenden aktiv in Entscheidungsprozesse einbindet, lässt sich die Motivation deutlich steigern.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "obwohl 是「儘管」，語意不符"
+          "zh": "obwohl 是「儘管」，語意不符",
+          "src": "notes"
         },
         {
-          "zh": "damit 表示目的，語意不符"
+          "zh": "damit 表示目的，語意不符",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0050",
@@ -1390,16 +1586,20 @@
         {
           "zh": "dadurch, dass = 因為…",
           "ex": "Dadurch, dass die Firma das Firmenhandy auch für private Nutzung freigibt, entsteht eine schwer kontrollierbare Grauzone zwischen Arbeit und Freizeit.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "darum, dass 不是固定連接詞"
+          "zh": "darum, dass 不是固定連接詞",
+          "src": "wrong"
         },
         {
-          "zh": "dazu, dass 不是固定連接詞"
+          "zh": "dazu, dass 不是固定連接詞",
+          "src": "wrong"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0051",
@@ -1416,16 +1616,20 @@
         {
           "zh": "weil = 因為",
           "ex": "Zu den Mängeln an dem Produkt kam es dadurch, dass wir kürzlich auf einen neuen Hersteller umgestiegen sind, weil unser bisheriger Lieferant die Produktion eingestellt hatte.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "obwohl 是「儘管」，語意不符"
+          "zh": "obwohl 是「儘管」，語意不符",
+          "src": "notes"
         },
         {
-          "zh": "damit 表示目的，語意不符"
+          "zh": "damit 表示目的，語意不符",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0052",
@@ -1442,16 +1646,20 @@
         {
           "zh": "da = 既然、由於（原因）",
           "ex": "Da unsere zuständige Mitarbeiterin sich derzeit in Elternzeit befindet und ihre Vertretung die spezifischen Anforderungen zunächst nicht vollständig erfasst hatte, kam es zu den beschriebenen Problemen.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "obwohl 是「儘管」，語意不符"
+          "zh": "obwohl 是「儘管」，語意不符",
+          "src": "notes"
         },
         {
-          "zh": "damit 表示目的，語意不符"
+          "zh": "damit 表示目的，語意不符",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0053",
@@ -1468,16 +1676,20 @@
         {
           "zh": "zumal = 何況、尤其是因為",
           "ex": "Wir entschuldigen uns aufrichtig für die entstandenen Unannehmlichkeiten, zumal dieser Fehler bei sorgfältigerer Kontrolle hätte vermieden werden können.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "obwohl 是「儘管」，語意不符"
+          "zh": "obwohl 是「儘管」，語意不符",
+          "src": "notes"
         },
         {
-          "zh": "sodass 表示結果，語意不符"
+          "zh": "sodass 表示結果，語意不符",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0054",
@@ -1494,16 +1706,20 @@
         {
           "zh": "weil = 因為",
           "ex": "Viele Mitarbeitende sind gegen die Regelung, weil sie keine Möglichkeit hatten, bei der Entscheidung mitzuwirken.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "obwohl 是「儘管」，語意不符"
+          "zh": "obwohl 是「儘管」，語意不符",
+          "src": "notes"
         },
         {
-          "zh": "damit 表示目的，語意不符"
+          "zh": "damit 表示目的，語意不符",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0055",
@@ -1520,16 +1736,20 @@
         {
           "zh": "da = 既然（原因）",
           "ex": "Da die Maßnahme alle Mitarbeitenden direkt betrifft, wäre eine transparente Kommunikation vorab selbstverständlich gewesen.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "dass 引導內容，不表示原因"
+          "zh": "dass 引導內容，不表示原因",
+          "src": "notes"
         },
         {
-          "zh": "ob 是「是否」，語意不符"
+          "zh": "ob 是「是否」，語意不符",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0056",
@@ -1546,16 +1766,20 @@
         {
           "zh": "zumal = 何況",
           "ex": "Die Gehaltsabzüge sind besonders schwer zu akzeptieren, zumal das Unternehmen im letzten Quartal Gewinne verzeichnet hat.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "obwohl 是「儘管」，語意不符"
+          "zh": "obwohl 是「儘管」，語意不符",
+          "src": "notes"
         },
         {
-          "zh": "damit 表示目的，語意不符"
+          "zh": "damit 表示目的，語意不符",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0057",
@@ -1572,16 +1796,20 @@
         {
           "zh": "obwohl = 儘管",
           "ex": "Obwohl wir unser System kürzlich aktualisiert haben, um solche Fehler zu verhindern, kam es in diesem Fall leider noch einmal zu einem Eingabeproblem.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "weil 表示原因，語意不符"
+          "zh": "weil 表示原因，語意不符",
+          "src": "notes"
         },
         {
-          "zh": "damit 表示目的，語意不符"
+          "zh": "damit 表示目的，語意不符",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0058",
@@ -1598,16 +1826,20 @@
         {
           "zh": "trotzdem = 儘管如此（副詞，動詞第二位）",
           "ex": "Wir haben sofort Maßnahmen eingeleitet und eine korrigierte Rechnung erstellt. Trotzdem bitten wir Sie, uns die Gelegenheit zu geben, den Schaden vollständig zu beheben – Ihre Zufriedenheit hat für uns oberste Priorität.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "obwohl 是從屬連接詞，動詞要放句尾"
+          "zh": "obwohl 是從屬連接詞，動詞要放句尾",
+          "src": "notes"
         },
         {
-          "zh": "weil 表示原因，語意不符"
+          "zh": "weil 表示原因，語意不符",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0059",
@@ -1624,16 +1856,20 @@
         {
           "zh": "obwohl = 儘管",
           "ex": "Obwohl das Ziel der Maßnahme – die Gesundheit der Mitarbeitenden zu fördern – grundsätzlich zu begrüßen ist, halte ich den Gehaltsabzug als Finanzierungsmodell für nicht durchdacht.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "trotzdem 之後動詞要在第二位，這句動詞放句尾"
+          "zh": "trotzdem 之後動詞要在第二位，這句動詞放句尾",
+          "src": "notes"
         },
         {
-          "zh": "deshalb 表示因果，語意不符"
+          "zh": "deshalb 表示因果，語意不符",
+          "src": "wrong"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0060",
@@ -1650,16 +1886,20 @@
         {
           "zh": "trotzdem = 儘管如此",
           "ex": "Das Unternehmen hat uns über die Regelung informiert. Trotzdem fehlte jede Möglichkeit zur Mitsprache oder Rückmeldung – das verstärkt das Gefühl, dass unsere Meinungen keine Rolle spielen.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "obwohl 引導從句，動詞要放句尾"
+          "zh": "obwohl 引導從句，動詞要放句尾",
+          "src": "notes"
         },
         {
-          "zh": "weil 表示原因，語意不符"
+          "zh": "weil 表示原因，語意不符",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0061",
@@ -1676,16 +1916,20 @@
         {
           "zh": "um … zu = 為了",
           "ex": "Um das Problem zu beheben, werden wir umgehend einen Techniker schicken, um das mangelhafte Produkt zu ersetzen und sicherzustellen, dass die Arbeiten fachgerecht ausgeführt werden.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "damit 後面不接 zu + Infinitiv"
+          "zh": "damit 後面不接 zu + Infinitiv",
+          "src": "notes"
         },
         {
-          "zh": "ohne … zu 表示「沒有…」，語意不符"
+          "zh": "ohne … zu 表示「沒有…」，語意不符",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0062",
@@ -1702,16 +1946,20 @@
         {
           "zh": "damit = 為了（主詞不同）",
           "ex": "Wir haben die Rechnung erneut erstellt und senden Ihnen diese mit dieser E-Mail als Anhang zu, damit Ihnen alle relevanten Unterlagen vorliegen.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "um … zu 要有 zu + 不定詞，這句有獨立主詞（Ihnen … vorliegen）"
+          "zh": "um … zu 要有 zu + 不定詞，這句有獨立主詞（Ihnen … vorliegen）",
+          "src": "notes"
         },
         {
-          "zh": "ohne 表示「沒有」，語意不符"
+          "zh": "ohne 表示「沒有」，語意不符",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0063",
@@ -1728,16 +1976,20 @@
         {
           "zh": "anstatt … zu = 而不是…",
           "ex": "Anstatt sofort auf Ihre Anfrage zu reagieren, haben wir Ihnen leider unnötig lange Wartezeiten zugemutet – das bedauern wir sehr.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "um … zu 表示目的，語意不符"
+          "zh": "um … zu 表示目的，語意不符",
+          "src": "notes"
         },
         {
-          "zh": "damit 表示目的，且後面要有完整子句"
+          "zh": "damit 表示目的，且後面要有完整子句",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0064",
@@ -1754,16 +2006,20 @@
         {
           "zh": "anstatt dass = 而不是（主詞不同）",
           "ex": "Anstatt dass unsere zuständige Mitarbeiterin Sie proaktiv über die Verzögerung informiert hat, mussten Sie selbst mehrfach nachfragen.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "anstatt … zu 的主詞必須與主句相同，這句的主詞不同"
+          "zh": "anstatt … zu 的主詞必須與主句相同，這句的主詞不同",
+          "src": "wrong"
         },
         {
-          "zh": "damit 表示目的，語意不符"
+          "zh": "damit 表示目的，語意不符",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0065",
@@ -1780,16 +2036,20 @@
         {
           "zh": "ohne … zu = 沒有…就…",
           "ex": "Zu den Mängeln an dem Produkt kam es dadurch, dass es offensichtlich versendet wurde, ohne es vorher ausreichend auf Funktionsfähigkeit zu prüfen.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "um … zu 表示目的，語意不符"
+          "zh": "um … zu 表示目的，語意不符",
+          "src": "notes"
         },
         {
-          "zh": "damit 表示目的，且後面不接 zu + Infinitiv"
+          "zh": "damit 表示目的，且後面不接 zu + Infinitiv",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0066",
@@ -1806,16 +2066,20 @@
         {
           "zh": "ohne dass = 沒有…（主詞不同）",
           "ex": "Die Reparatur wurde abgeschlossen, ohne dass Sie darüber informiert wurden – das war ein Versäumnis.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "ohne … zu 的主詞必須與主句相同，這句的主詞不同"
+          "zh": "ohne … zu 的主詞必須與主句相同，這句的主詞不同",
+          "src": "wrong"
         },
         {
-          "zh": "um dass 不是正確的連接詞"
+          "zh": "um dass 不是正確的連接詞",
+          "src": "wrong"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0067",
@@ -1832,16 +2096,20 @@
         {
           "zh": "um … zu = 為了",
           "ex": "Eine solche Maßnahme sollte transparent kommuniziert werden, um das Vertrauen der Belegschaft nicht zu beschädigen.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "damit 後面不接 zu + Infinitiv"
+          "zh": "damit 後面不接 zu + Infinitiv",
+          "src": "notes"
         },
         {
-          "zh": "anstatt … zu 表示「而不是」，語意不符"
+          "zh": "anstatt … zu 表示「而不是」，語意不符",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0068",
@@ -1858,16 +2126,20 @@
         {
           "zh": "damit = 為了（主詞不同）",
           "ex": "Es wäre sinnvoll, alle Beteiligten frühzeitig einzubinden, damit die Regelung auf mehr Akzeptanz stößt.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "um … zu 的主詞需相同，這句有獨立主詞（die Regelung）"
+          "zh": "um … zu 的主詞需相同，這句有獨立主詞（die Regelung）",
+          "src": "notes"
         },
         {
-          "zh": "ohne 表示「沒有」，語意不符"
+          "zh": "ohne 表示「沒有」，語意不符",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0069",
@@ -1884,16 +2156,20 @@
         {
           "zh": "anstatt … zu = 而不是…",
           "ex": "Anstatt pauschal Gehalt zu kürzen, hätte man auch andere, weniger einschneidende Wege finden können.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "um … zu 表示目的，語意不符"
+          "zh": "um … zu 表示目的，語意不符",
+          "src": "notes"
         },
         {
-          "zh": "damit 後面要有完整子句，不接 zu + Infinitiv"
+          "zh": "damit 後面要有完整子句，不接 zu + Infinitiv",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0070",
@@ -1910,16 +2186,20 @@
         {
           "zh": "ohne … zu = 沒有…就…",
           "ex": "Die neue Regelung wurde eingeführt, ohne die langfristigen Folgen für die Gesundheit der Mitarbeitenden zu bedenken.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "um … zu 表示目的，語意不符"
+          "zh": "um … zu 表示目的，語意不符",
+          "src": "notes"
         },
         {
-          "zh": "damit 表示目的，且後面不接 zu + Infinitiv"
+          "zh": "damit 表示目的，且後面不接 zu + Infinitiv",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0071",
@@ -1936,16 +2216,20 @@
         {
           "zh": "關係代名詞 der（陽性主格）",
           "ex": "Um das Problem zu beheben, werden wir die korrekte Ware umgehend versenden und einen Kurier beauftragen, der die fehlerhafte Lieferung bei Ihnen abholt.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "Akkusativ，這裡 Kurier 是子句主詞"
+          "zh": "Akkusativ，這裡 Kurier 是子句主詞",
+          "src": "notes"
         },
         {
-          "zh": "Dativ，這裡 Kurier 是子句主詞"
+          "zh": "Dativ，這裡 Kurier 是子句主詞",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0072",
@@ -1962,16 +2246,20 @@
         {
           "zh": "Alles, was … = 所有…的事",
           "ex": "Alles, was wir bisher unternommen haben, diente dazu, diesen Fehler so schnell wie möglich zu beheben.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "das 指具體中性名詞，不能接在 Alles 後面"
+          "zh": "das 指具體中性名詞，不能接在 Alles 後面",
+          "src": "notes"
         },
         {
-          "zh": "dass 是連接詞，不是關係代名詞"
+          "zh": "dass 是連接詞，不是關係代名詞",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0073",
@@ -1988,16 +2276,20 @@
         {
           "zh": "satzwertiges was（指整個主句）",
           "ex": "Wir haben Ihre Beschwerde sofort intern weitergeleitet und Maßnahmen eingeleitet, was wir Ihnen hiermit schriftlich bestätigen.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "das 只能指單一的中性名詞，這裡指的是整個句子"
+          "zh": "das 只能指單一的中性名詞，這裡指的是整個句子",
+          "src": "notes"
         },
         {
-          "zh": "dass 是連接詞，不是關係代名詞"
+          "zh": "dass 是連接詞，不是關係代名詞",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0074",
@@ -2014,16 +2306,20 @@
         {
           "zh": "關係副詞 wo（指情境）",
           "ex": "Es gibt Situationen im Arbeitsalltag, wo eine klare Regelung Orientierung gibt und Konflikte verhindert.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "was 不能指代名詞 Situationen"
+          "zh": "was 不能指代名詞 Situationen",
+          "src": "notes"
         },
         {
-          "zh": "wer 是疑問詞，不是關係詞"
+          "zh": "wer 是疑問詞，不是關係詞",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0075",
@@ -2040,16 +2336,20 @@
         {
           "zh": "satzwertiges was（指整個主句）",
           "ex": "Die Entscheidung wurde ohne Beteiligung der Belegschaft getroffen, was viele Kolleginnen und Kollegen verständlicherweise verärgert.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "das 只能指單一的中性名詞，這句 Entscheidung 是陰性"
+          "zh": "das 只能指單一的中性名詞，這句 Entscheidung 是陰性",
+          "src": "notes"
         },
         {
-          "zh": "dass 是連接詞，不是關係代名詞"
+          "zh": "dass 是連接詞，不是關係代名詞",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0076",
@@ -2066,16 +2366,20 @@
         {
           "zh": "sowohl … als auch = 既…又…",
           "ex": "Zu den Problemen mit der Lieferung kam es dadurch, dass sowohl die Produktionskette als auch der Versandprozess durch das Systemupdate beeinträchtigt wurden.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "entweder 要搭配 oder"
+          "zh": "entweder 要搭配 oder",
+          "src": "notes"
         },
         {
-          "zh": "weder 要搭配 noch"
+          "zh": "weder 要搭配 noch",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0077",
@@ -2092,16 +2396,20 @@
         {
           "zh": "entweder … oder = 要嘛…要嘛…",
           "ex": "Um das Problem zu beheben, können wir Ihnen entweder eine vollständige Rückerstattung anbieten oder umgehend ein einwandfreies Ersatzprodukt zusenden.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "sowohl 要搭配 als auch"
+          "zh": "sowohl 要搭配 als auch",
+          "src": "notes"
         },
         {
-          "zh": "weder 要搭配 noch"
+          "zh": "weder 要搭配 noch",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0078",
@@ -2118,16 +2426,20 @@
         {
           "zh": "weder … noch = 既不…也不…",
           "ex": "Wir möchten sicherstellen, dass Ihnen weder zusätzliche Kosten noch weitere Unannehmlichkeiten entstehen.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "entweder 要搭配 oder"
+          "zh": "entweder 要搭配 oder",
+          "src": "notes"
         },
         {
-          "zh": "sowohl 要搭配 als auch"
+          "zh": "sowohl 要搭配 als auch",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0079",
@@ -2144,16 +2456,20 @@
         {
           "zh": "zwar … aber = 雖然…但是…",
           "ex": "Zwar können wir die entstandene Verzögerung nicht mehr rückgängig machen, aber wir werden alles daransetzen, den Schaden so gut wie möglich zu beheben.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "weder 要搭配 noch"
+          "zh": "weder 要搭配 noch",
+          "src": "notes"
         },
         {
-          "zh": "sowohl 要搭配 als auch"
+          "zh": "sowohl 要搭配 als auch",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0080",
@@ -2170,16 +2486,20 @@
         {
           "zh": "nicht nur … sondern auch",
           "ex": "Das Firmenhandy bedeutet nicht nur ständige Erreichbarkeit außerhalb der Arbeitszeit, sondern auch eine erhebliche psychische Belastung.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "nicht nur 後面的搭配是 sondern auch，不是 aber"
+          "zh": "nicht nur 後面的搭配是 sondern auch，不是 aber",
+          "src": "notes"
         },
         {
-          "zh": "als 不能搭配 nicht nur"
+          "zh": "als 不能搭配 nicht nur",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0081",
@@ -2196,16 +2516,20 @@
         {
           "zh": "einerseits … andererseits",
           "ex": "Einerseits schätze ich die Intention hinter dem kostenlosen Jobticket, andererseits halte ich die gleichzeitige Einführung von Parkgebühren für keine faire Lösung.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "einerseits 已經出現在前半，後半要用 andererseits"
+          "zh": "einerseits 已經出現在前半，後半要用 andererseits",
+          "src": "notes"
         },
         {
-          "zh": "sowohl 要搭配 als auch"
+          "zh": "sowohl 要搭配 als auch",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0082",
@@ -2222,16 +2546,20 @@
         {
           "zh": "je … desto … = 越…越…",
           "ex": "Je weniger die Mitarbeitenden in solche Entscheidungen einbezogen werden, desto größer wird der Widerstand.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "denn 是「因為」，語意不符"
+          "zh": "denn 是「因為」，語意不符",
+          "src": "wrong"
         },
         {
-          "zh": "sondern 前面必須有否定"
+          "zh": "sondern 前面必須有否定",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0083",
@@ -2248,16 +2576,20 @@
         {
           "zh": "es handelt sich um + Akk.",
           "ex": "Bei dem beschriebenen Problem handelt es sich um einen technischen Fehler in unserem Abrechnungssystem.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "man 不是這個句型的主詞"
+          "zh": "man 不是這個句型的主詞",
+          "src": "notes"
         },
         {
-          "zh": "das 不是這個句型的主詞"
+          "zh": "das 不是這個句型的主詞",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0084",
@@ -2274,16 +2606,20 @@
         {
           "zh": "es liegt an + Dat.",
           "ex": "Es liegt nun an uns, diesen Fehler schnellstmöglich zu korrigieren.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "liegen 不搭配 auf"
+          "zh": "liegen 不搭配 auf",
+          "src": "notes"
         },
         {
-          "zh": "liegen 不搭配 für"
+          "zh": "liegen 不搭配 für",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0085",
@@ -2300,16 +2636,20 @@
         {
           "zh": "es ist zu beachten = 必須注意",
           "ex": "Es ist zu beachten, dass die ursprüngliche Rechnung ungültig ist.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "zum 是 zu + dem，後面不是名詞"
+          "zh": "zum 是 zu + dem，後面不是名詞",
+          "src": "notes"
         },
         {
-          "zh": "um 要搭配 zu + Infinitiv 才能表示目的"
+          "zh": "um 要搭配 zu + Infinitiv 才能表示目的",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0086",
@@ -2326,16 +2666,20 @@
         {
           "zh": "es steht fest, dass … = 可以確定…",
           "ex": "Es steht fest, dass eine bessere Kommunikation im Vorfeld viele dieser Konflikte hätte verhindern können.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "es liegt 搭配 an，不搭配 fest"
+          "zh": "es liegt 搭配 an，不搭配 fest",
+          "src": "notes"
         },
         {
-          "zh": "hängen 要搭配 ab"
+          "zh": "hängen 要搭配 ab",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0087",
@@ -2352,16 +2696,20 @@
         {
           "zh": "es kommt darauf an, ob … = 這要看是否…",
           "ex": "Es kommt letztlich darauf an, ob das Unternehmen bereit ist, auf die konkreten Bedürfnisse seiner Mitarbeitenden einzugehen.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "ankommen 搭配 auf，不是 an"
+          "zh": "ankommen 搭配 auf，不是 an",
+          "src": "wrong"
         },
         {
-          "zh": "ankommen 搭配 auf，不是 für"
+          "zh": "ankommen 搭配 auf，不是 für",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0088",
@@ -2378,16 +2726,20 @@
         {
           "zh": "es bleibt abzuwarten, ob … = 還有待觀察",
           "ex": "Es bleibt abzuwarten, ob die angekündigten Maßnahmen tatsächlich umgesetzt werden.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "缺少 zu"
+          "zh": "缺少 zu",
+          "src": "wrong"
         },
         {
-          "zh": "可分動詞的 zu 要插在中間"
+          "zh": "可分動詞的 zu 要插在中間",
+          "src": "wrong"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-gram-0089",
@@ -2404,16 +2756,20 @@
         {
           "zh": "hängt davon ab, ob/wie … = 取決於…",
           "ex": "Ob ich das Jobticket wirklich nutzen kann, hängt davon ab, wie gut mein Wohnort an den öffentlichen Nahverkehr angebunden ist.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "abhängen 搭配 von，不是 für"
+          "zh": "abhängen 搭配 von，不是 für",
+          "src": "notes"
         },
         {
-          "zh": "abhängen 搭配 von，不是 auf"
+          "zh": "abhängen 搭配 von，不是 auf",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     }
   ]
 }

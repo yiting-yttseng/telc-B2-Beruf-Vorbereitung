@@ -19,24 +19,28 @@
           "ex": "Obwohl ich das Unternehmen verlasse, behalte ich die Zusammenarbeit in guter Erinnerung.",
           "en": "although",
           "exZh": "儘管我要離開公司，我仍會記得這段美好的合作。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "儘管如此（副詞，動詞緊接第二位）",
           "ex": "Das Gespräch war sehr kurz, trotzdem hat es mich überzeugt.",
           "en": "nevertheless",
           "exZh": "面談很短，但還是說服了我。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "因此（副詞）",
           "ex": "Ich werde Ende des Jahres umziehen, deshalb bitte ich um eine schnelle Bearbeitung.",
           "en": "therefore",
           "exZh": "我年底要搬家，所以請求盡快處理。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         }
       ],
-      "legacy": "C1"
+      "legacy": "C1",
+      "srcq": true
     },
     {
       "id": "sb-konn-0002",
@@ -55,24 +59,28 @@
           "ex": "Das Gespräch war sehr kurz, trotzdem hat es mich überzeugt.",
           "en": "nevertheless",
           "exZh": "面談很短，但還是說服了我。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "儘管（從句，動詞在句尾）",
           "ex": "Obwohl ich das Unternehmen verlasse, behalte ich die Zusammenarbeit in guter Erinnerung.",
           "en": "although",
           "exZh": "儘管我要離開公司，我仍會記得這段美好的合作。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "因為（從句，動詞在句尾）",
           "ex": "Ich bin beeindruckt, weil Sie das Gespräch auf Augenhöhe geführt haben.",
           "en": "because",
           "exZh": "我印象深刻，因為您平等地進行了這場談話。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "legacy": "C2"
+      "legacy": "C2",
+      "srcq": true
     },
     {
       "id": "sb-konn-0003",
@@ -91,24 +99,28 @@
           "ex": "Eine rasche Antwort wäre wichtig, denn das Pflegezentrum schließt Ende des Jahres.",
           "en": "because, for",
           "exZh": "盡快回覆很重要，因為照護中心年底關閉。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "因此（副詞）",
           "ex": "Ich werde Ende des Jahres umziehen, deshalb bitte ich um eine schnelle Bearbeitung.",
           "en": "therefore",
           "exZh": "我年底要搬家，所以請求盡快處理。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "而是（nicht … sondern）",
           "ex": "Ich interessiere mich nicht nur für EDV, sondern auch für Elektronik.",
           "en": "but rather",
           "exZh": "我不只對電腦資料處理有興趣，也對電子學有興趣。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "legacy": "C3"
+      "legacy": "C3",
+      "srcq": true
     },
     {
       "id": "sb-konn-0004",
@@ -127,24 +139,28 @@
           "ex": "Ich werde Ende des Jahres umziehen, deswegen bitte ich um eine schnelle Bearbeitung.",
           "en": "for that reason",
           "exZh": "我年底要搬家，因此請求盡快處理。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "儘管（從句，動詞在句尾）",
           "ex": "Obwohl ich das Unternehmen verlasse, behalte ich die Zusammenarbeit in guter Erinnerung.",
           "en": "although",
           "exZh": "儘管我要離開公司，我仍會記得這段美好的合作。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "在…之後（從句）；此句語意不通，動詞要在句尾",
           "ex": "Nachdem ich die E-Mail gelesen hatte, rief ich an.",
           "en": "after (conj.)",
           "exZh": "我讀完郵件後就打了電話。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         }
       ],
-      "legacy": "C4"
+      "legacy": "C4",
+      "srcq": true
     },
     {
       "id": "sb-konn-0005",
@@ -163,24 +179,28 @@
           "ex": "Nachdem mehr als ein Monat vergangen ist, wollte ich freundlich nachfragen.",
           "en": "after (conj.)",
           "exZh": "一個多月過去後，我想友善地詢問一下。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "在…之前（從句）",
           "ex": "Bevor ich offiziell kündige, habe ich noch eine Frage.",
           "en": "before (conj.)",
           "exZh": "在我正式離職之前，我還有一個問題。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "透過…的方式（從句）",
           "ex": "Mein Praktikum habe ich absolviert, indem ich zwei Wochen lang die Techniker begleiten durfte.",
           "en": "by (doing)",
           "exZh": "我的實習是這樣完成的：我獲准陪同技術人員兩週。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "legacy": "C5"
+      "legacy": "C5",
+      "srcq": true
     },
     {
       "id": "sb-konn-0006",
@@ -199,24 +219,28 @@
           "ex": "Ich interessiere mich nicht nur für EDV, sondern auch für Elektronik.",
           "en": "but rather",
           "exZh": "我不只對電腦資料處理有興趣，也對電子學有興趣。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "但是",
           "ex": "Ich bedaure es sehr, auszuscheiden. Aber ich werde Ende des Jahres ins Ausland ziehen.",
           "en": "but",
           "exZh": "我很遺憾要離職，但我年底要搬到國外。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "因為（後接主句語序）",
           "ex": "Eine rasche Antwort wäre wichtig, denn das Pflegezentrum schließt Ende des Jahres.",
           "en": "because, for",
           "exZh": "盡快回覆很重要，因為照護中心年底關閉。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "legacy": "C6"
+      "legacy": "C6",
+      "srcq": true
     },
     {
       "id": "sb-konn-0007",
@@ -235,24 +259,28 @@
           "ex": "Die Stelle passt sowohl zu meiner Ausbildung als auch zu meinen Interessen.",
           "en": "as well as",
           "exZh": "這個職位既符合我的學歷，也符合我的興趣。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "nicht nur … sondern auch 不只…而且…",
           "ex": "Ich interessiere mich nicht nur für EDV, sondern auch für Elektronik.",
           "en": "but also",
           "exZh": "我不只對電腦資料處理有興趣，也對電子學有興趣。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "或者（entweder … oder）",
           "ex": "Sie können entweder anrufen oder eine E-Mail schreiben.",
           "en": "or",
           "exZh": "您可以打電話，或寄電子郵件。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         }
       ],
-      "legacy": "C7"
+      "legacy": "C7",
+      "srcq": true
     },
     {
       "id": "sb-konn-0008",
@@ -271,24 +299,28 @@
           "ex": "Mein Praktikum habe ich absolviert, indem ich zwei Wochen lang die Techniker begleiten durfte.",
           "en": "by (doing)",
           "exZh": "我的實習是這樣完成的：我獲准陪同技術人員兩週。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "為了（目的，主詞不同時用 damit）",
           "ex": "Bei Reklamationen muss man freundlich bleiben, damit unzufriedene Kunden das Unternehmen nicht verlassen.",
           "en": "so that",
           "exZh": "客訴時必須保持友善，才不會讓不滿的客戶離開公司。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "以致於（結果從句）",
           "ex": "Der Termin kam kurzfristig, sodass ich nicht teilnehmen konnte.",
           "en": "so that (result)",
           "exZh": "這個預約很臨時，所以我無法參加。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "wrong"
         }
       ],
-      "legacy": "C8"
+      "legacy": "C8",
+      "srcq": true
     },
     {
       "id": "sb-konn-0009",
@@ -307,25 +339,29 @@
           "ex": "Eine rasche Antwort wäre wichtig, denn das Pflegezentrum schließt Ende des Jahres.",
           "en": "because, for",
           "exZh": "盡快回覆很重要，因為照護中心年底關閉。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "因此（副詞）",
           "ex": "Ich werde Ende des Jahres umziehen, deshalb bitte ich um eine schnelle Bearbeitung.",
           "en": "therefore",
           "exZh": "我年底要搬家，所以請求盡快處理。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "儘管如此（副詞，動詞緊接第二位）",
           "ex": "Das Gespräch war sehr kurz, trotzdem hat es mich überzeugt.",
           "en": "nevertheless",
           "exZh": "面談很短，但還是說服了我。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
       "legacy": "C13",
-      "added": "2026-10-12"
+      "added": "2026-10-12",
+      "srcq": true
     },
     {
       "id": "sb-konn-0010",
@@ -344,24 +380,28 @@
           "ex": "Da ich an der Stelle außerordentlich interessiert bin, würde ich mich über eine Einladung sehr freuen.",
           "en": "since, as",
           "exZh": "因為我對這個職位特別有興趣，若能收到面試邀請我會很高興。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "因此（副詞，動詞緊接第二位）",
           "ex": "Daher muss ich mich schnell nach einer neuen Stelle umsehen.",
           "en": "therefore",
           "exZh": "因此我必須盡快另覓新職。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "然而（副詞，動詞緊接第二位）",
           "ex": "Eine Tätigkeit bei Ihnen würde mir jedoch mehr zusagen.",
           "en": "however",
           "exZh": "不過，在貴公司工作會更合我意。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "legacy": "C15"
+      "legacy": "C15",
+      "srcq": true
     },
     {
       "id": "sb-konn-0011",
@@ -380,24 +420,28 @@
           "ex": "Allerdings habe ich noch 13 Tage Resturlaub.",
           "en": "however, though",
           "exZh": "不過，我還有 13 天的剩餘假期。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "儘管（從句，動詞在句尾）",
           "ex": "Obwohl ich das Unternehmen verlasse, behalte ich die Zusammenarbeit in guter Erinnerung.",
           "en": "although",
           "exZh": "儘管我要離開公司，我仍會記得這段美好的合作。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "因為（從句，動詞在句尾）",
           "ex": "Ich bin beeindruckt, weil Sie das Gespräch auf Augenhöhe geführt haben.",
           "en": "because",
           "exZh": "我印象深刻，因為您平等地進行了這場談話。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "legacy": "C16"
+      "legacy": "C16",
+      "srcq": true
     },
     {
       "id": "sb-konn-0012",
@@ -416,24 +460,28 @@
           "ex": "Das Praktikum war sehr lehrreich, folglich konnte ich viel über die Branche lernen.",
           "en": "consequently",
           "exZh": "這次實習很有收穫，所以我學到很多這個行業的知識。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "儘管（從句，動詞在句尾）",
           "ex": "Obwohl ich das Unternehmen verlasse, behalte ich die Zusammenarbeit in guter Erinnerung.",
           "en": "although",
           "exZh": "儘管我要離開公司，我仍會記得這段美好的合作。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "而是（nicht … sondern）",
           "ex": "Ich interessiere mich nicht nur für EDV, sondern auch für Elektronik.",
           "en": "but rather",
           "exZh": "我不只對電腦資料處理有興趣，也對電子學有興趣。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "legacy": "C17"
+      "legacy": "C17",
+      "srcq": true
     },
     {
       "id": "sb-konn-0013",
@@ -452,24 +500,28 @@
           "ex": "Leider habe ich seitdem nichts mehr von Ihrem Unternehmen gehört.",
           "en": "since then",
           "exZh": "很遺憾，從那之後我就沒再收到貴公司的消息。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "在…之前（從句，動詞在句尾）",
           "ex": "Bevor ich offiziell kündige, habe ich noch eine Frage.",
           "en": "before (conj.)",
           "exZh": "在我正式離職之前，我還有一個問題。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "透過…的方式（從句）",
           "ex": "Mein Praktikum habe ich absolviert, indem ich zwei Wochen lang die Techniker begleiten durfte.",
           "en": "by (doing)",
           "exZh": "我的實習是這樣完成的：我獲准陪同技術人員兩週。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "legacy": "C18"
+      "legacy": "C18",
+      "srcq": true
     },
     {
       "id": "sb-konn-0014",
@@ -488,24 +540,28 @@
           "ex": "Inzwischen habe ich die Sprachprüfung Deutsch für den Beruf B2 erfolgreich abgelegt.",
           "en": "meanwhile, by now",
           "exZh": "我現在已經成功通過職場德語 B2 考試。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "在…之後（從句）",
           "ex": "Nachdem mehr als ein Monat vergangen ist, wollte ich freundlich nachfragen.",
           "en": "after (conj.)",
           "exZh": "一個多月過去後，我想友善地詢問一下。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "在…之前（從句）",
           "ex": "Bevor ich offiziell kündige, habe ich noch eine Frage.",
           "en": "before (conj.)",
           "exZh": "在我正式離職之前，我還有一個問題。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "legacy": "C19"
+      "legacy": "C19",
+      "srcq": true
     },
     {
       "id": "sb-konn-0015",
@@ -524,24 +580,28 @@
           "ex": "Sobald ich Ihre Antwort erhalte, melde ich mich sofort.",
           "en": "as soon as",
           "exZh": "我一收到您的回覆就會馬上聯絡您。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "儘管（讓步從句），語意不符",
           "ex": "Obwohl ich das Unternehmen verlasse, behalte ich die Zusammenarbeit in guter Erinnerung.",
           "en": "although",
           "exZh": "儘管我要離開公司，我仍會記得這段美好的合作。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "為了（目的從句），語意不符",
           "ex": "Bei Reklamationen muss man freundlich bleiben, damit unzufriedene Kunden das Unternehmen nicht verlassen.",
           "en": "so that",
           "exZh": "客訴時必須保持友善，才不會讓不滿的客戶離開公司。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "legacy": "C20"
+      "legacy": "C20",
+      "srcq": true
     },
     {
       "id": "sb-konn-0016",
@@ -560,24 +620,28 @@
           "ex": "Ich möchte noch einmal betonen, dass ich es sehr bedaure, aus Ihrem Unternehmen auszuscheiden.",
           "en": "that",
           "exZh": "我想再次強調，我對於離開貴公司感到非常遺憾。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "ob 間接問句（是否），帶不確定或疑問語氣",
           "ex": "Ich würde gerne wissen, ob Sie damit einverstanden sind.",
           "en": "whether, if",
           "exZh": "我想知道您是否同意。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "因為（後接主句語序）",
           "ex": "Eine rasche Antwort wäre wichtig, denn das Pflegezentrum schließt Ende des Jahres.",
           "en": "because, for",
           "exZh": "盡快回覆很重要，因為照護中心年底關閉。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "legacy": "C25"
+      "legacy": "C25",
+      "srcq": true
     },
     {
       "id": "sb-konn-0017",
@@ -596,24 +660,28 @@
           "ex": "Ich würde gerne wissen, ob Sie damit einverstanden sind.",
           "en": "whether, if",
           "exZh": "我想知道您是否同意。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "dass 純陳述事實，沒有疑問意涵，語意不符",
           "ex": "Ich möchte noch einmal betonen, dass ich es sehr bedaure, aus Ihrem Unternehmen auszuscheiden.",
           "en": "that",
           "exZh": "我想再次強調，我對於離開貴公司感到非常遺憾。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "wenn 如果、當…時（條件或時間從句），語意不符",
           "ex": "Ich würde mich sehr freuen, wenn ich Ihr Unternehmen zukünftig unterstützen könnte.",
           "en": "if, when",
           "exZh": "如果我將來能支持貴公司，我會很高興。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "legacy": "C26"
+      "legacy": "C26",
+      "srcq": true
     },
     {
       "id": "sb-konn-0018",
@@ -632,24 +700,28 @@
           "ex": "Ich würde mich sehr freuen, wenn ich Ihr Unternehmen zukünftig unterstützen könnte.",
           "en": "if",
           "exZh": "如果我將來能支持貴公司，我會很高興。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "ob 是否（間接問句），語意不符",
           "ex": "Ich würde gerne wissen, ob Sie damit einverstanden sind.",
           "en": "whether, if",
           "exZh": "我想知道您是否同意。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "dass 內容子句，語意不符（這裡要表達條件）",
           "ex": "Ich möchte noch einmal betonen, dass ich es sehr bedaure, aus Ihrem Unternehmen auszuscheiden.",
           "en": "that",
           "exZh": "我想再次強調，我對於離開貴公司感到非常遺憾。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "legacy": "C27"
+      "legacy": "C27",
+      "srcq": true
     },
     {
       "id": "sb-konn-0019",
@@ -668,24 +740,28 @@
           "ex": "Eine Tätigkeit bei Ihnen würde mir mehr zusagen, allein schon aufgrund der guten Erreichbarkeit des Arbeitsplatzes.",
           "en": "because of, due to",
           "exZh": "在貴公司工作會更合我意，光是工作地點交通便利這點就是原因。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "obwohl 是連接詞，後面接完整子句，不接名詞片語",
           "ex": "Obwohl ich das Unternehmen verlasse, behalte ich die Zusammenarbeit in guter Erinnerung.",
           "en": "although",
           "exZh": "儘管我要離開公司，我仍會記得這段美好的合作。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "deshalb 是副詞，不接名詞片語",
           "ex": "Ich werde Ende des Jahres umziehen, deshalb bitte ich um eine schnelle Bearbeitung.",
           "en": "therefore",
           "exZh": "我年底要搬家，所以請求盡快處理。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         }
       ],
-      "legacy": "C28"
+      "legacy": "C28",
+      "srcq": true
     },
     {
       "id": "sb-konn-0020",
@@ -704,24 +780,28 @@
           "ex": "Vor drei Monaten habe ich meinen Arbeitsvertrag gekündigt.",
           "en": "ago, before (preposition)",
           "exZh": "三個月前我提出了離職。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "在…之前（從句）",
           "ex": "Bevor ich offiziell kündige, habe ich noch eine Frage.",
           "en": "before (conj.)",
           "exZh": "在我正式離職之前，我還有一個問題。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "在…之後（從句）",
           "ex": "Nachdem mehr als ein Monat vergangen ist, wollte ich freundlich nachfragen.",
           "en": "after (conj.)",
           "exZh": "一個多月過去後，我想友善地詢問一下。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "legacy": "C29"
+      "legacy": "C29",
+      "srcq": true
     },
     {
       "id": "sb-konn-0021",
@@ -740,20 +820,24 @@
           "ex": "Sollten Sie Fragen dazu haben, stehe ich jederzeit zur Verfügung.",
           "en": "should (you have questions)",
           "exZh": "如果您對此還有問題，歡迎隨時與我聯繫。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "wollten 是「想要」的過去式，不能表達「萬一、如果」的條件",
           "note": "正確：Sollten Sie Fragen haben, …",
-          "en": "(incorrect form)"
+          "en": "(incorrect form)",
+          "src": "notes"
         },
         {
           "zh": "mussten 是「必須」的過去式，不能表達「萬一、如果」的條件",
           "note": "正確：Sollten Sie Fragen haben, …",
-          "en": "(incorrect form)"
+          "en": "(incorrect form)",
+          "src": "wrong"
         }
       ],
-      "legacy": "C32"
+      "legacy": "C32",
+      "srcq": true
     },
     {
       "id": "sb-konn-0022",
@@ -772,24 +856,28 @@
           "en": "as",
           "ex": "Man war sehr zufrieden, wie Sie dem Zeugnis entnehmen können.",
           "exZh": "大家很滿意，這點您可以從證明中看出。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "在那裡（關係副詞）",
           "en": "where",
           "ex": "Das Unternehmen, wo ich mein Praktikum gemacht habe, liegt in Goslar.",
           "exZh": "我實習的那家公司位於Goslar。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "透過…的方式（從屬連接詞）",
           "en": "by (doing)",
           "ex": "Mein Praktikum habe ich absolviert, indem ich zwei Wochen lang die Techniker begleiten durfte.",
           "exZh": "我完成實習的方式，是跟著技師工作了兩週。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0023",
@@ -808,24 +896,28 @@
           "en": "therefore",
           "ex": "Daher muss ich mich schnell nach einer neuen Stelle umsehen.",
           "exZh": "因此我必須趕快找新工作。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "儘管、雖然（從屬連接詞）",
           "en": "although",
           "ex": "Obwohl ich das Unternehmen verlasse, behalte ich die Zusammenarbeit in guter Erinnerung.",
           "exZh": "雖然我要離開公司，我仍會記得這段良好的合作。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "因為（最常見因果從屬連接詞）",
           "en": "because",
           "ex": "Ich bin beeindruckt, weil Sie das Gespräch auf Augenhöhe geführt haben.",
           "exZh": "我印象深刻，因為您以平等的態度進行了這次談話。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0024",
@@ -844,24 +936,28 @@
           "en": "about, over",
           "ex": "Über einen Terminvorschlag freue ich mich.",
           "exZh": "我很期待您提出面談時間的建議。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "為了、對於（介系詞 + Akkusativ；sich bewerben für、sich bedanken für）",
           "en": "for",
           "ex": "Betreff: Bewerbung für die Ausbildung.",
           "exZh": "主旨：應徵這個培訓職位。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "從、由（基本介系詞）",
           "en": "from / of",
           "ex": "Die Zustimmung von meinem Chef liegt bereits vor.",
           "exZh": "我主管的同意已經提供了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0025",
@@ -880,24 +976,28 @@
           "en": "for that",
           "ex": "Ich möchte mich dafür bedanken, dass ich mich so gut weiterentwickeln konnte.",
           "exZh": "我想為此再次感謝，讓我能有這麼好的成長機會。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "因此、由此（同 deshalb）",
           "en": "therefore",
           "ex": "Daher muss ich mich schnell nach einer neuen Stelle umsehen.",
           "exZh": "因此我必須趕快找新工作。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "關於此事、為此（固定搭配「Fragen dazu haben」「sich entschließen zu → dazu entschlossen」）",
           "en": "regarding that",
           "ex": "Sollten Sie Fragen dazu haben, stehe ich jederzeit zur Verfügung.",
           "exZh": "如果您對此還有問題，歡迎隨時與我聯繫。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0026",
@@ -916,24 +1016,28 @@
           "en": "always / still",
           "ex": "Jetzt sind zwei Monate vergangen und ich warte immer noch auf eine Nachricht.",
           "exZh": "現在已經過了兩個月，我還是一直在等消息。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "一…就、一旦（從屬連接詞，動詞放句尾）",
           "en": "as soon as",
           "ex": "Sobald ich Ihre Antwort erhalte, melde ich mich sofort bei Ihnen.",
           "exZh": "一收到您的回覆，我就立刻與您聯絡。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "因此、由此（同 deshalb）",
           "en": "therefore",
           "ex": "Daher muss ich mich schnell nach einer neuen Stelle umsehen.",
           "exZh": "因此我必須趕快找新工作。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0027",
@@ -952,24 +1056,28 @@
           "en": "therefore",
           "ex": "Daher muss ich mich schnell nach einer neuen Stelle umsehen.",
           "exZh": "因此我必須趕快找新工作。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "既然、由於（從屬連接詞）",
           "en": "since",
           "ex": "Da ich an der Stelle außerordentlich interessiert bin, würde ich mich sehr freuen.",
           "exZh": "既然我對職位非常有興趣，我會很開心受邀。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "一…就、一旦（從屬連接詞，動詞放句尾）",
           "en": "as soon as",
           "ex": "Sobald ich Ihre Antwort erhalte, melde ich mich sofort bei Ihnen.",
           "exZh": "一收到您的回覆，我就立刻與您聯絡。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0028",
@@ -988,24 +1096,28 @@
           "en": "due to",
           "ex": "Eine Tätigkeit bei Ihnen würde mir mehr zusagen, allein schon aufgrund der guten Erreichbarkeit.",
           "exZh": "在您這裡工作會更吸引我，光是因為交通方便就已經是理由。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "與…、對…（介系詞 + Dativ；sich beschäftigen mit）",
           "en": "with",
           "ex": "Ich beschäftige mich seit Jahren mit Elektronik.",
           "exZh": "我多年來一直在研究電子學。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "（引導內容子句）（從屬連接詞）",
           "en": "that",
           "ex": "Ich möchte betonen, dass ich es sehr bedaure, auszuscheiden.",
           "exZh": "我想再次強調，我很遺憾要離開公司。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0029",
@@ -1024,24 +1136,28 @@
           "en": "still",
           "ex": "Sollten noch Unterlagen fehlen, lassen Sie mich das bitte wissen.",
           "exZh": "如果還缺少文件，請讓我知道。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "一…就、一旦（從屬連接詞，動詞放句尾）",
           "en": "as soon as",
           "ex": "Sobald ich Ihre Antwort erhalte, melde ich mich sofort bei Ihnen.",
           "exZh": "一收到您的回覆，我就立刻與您聯絡。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "因此、由此（同 deshalb）",
           "en": "therefore",
           "ex": "Daher muss ich mich schnell nach einer neuen Stelle umsehen.",
           "exZh": "因此我必須趕快找新工作。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0030",
@@ -1060,25 +1176,29 @@
           "en": "whether",
           "ex": "Ich würde gerne wissen, ob Sie damit einverstanden sind.",
           "exZh": "我想知道您是否同意這件事。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "（引導內容子句）（從屬連接詞）",
           "en": "that",
           "ex": "Ich möchte betonen, dass ich es sehr bedaure, auszuscheiden.",
           "exZh": "我想再次強調，我很遺憾要離開公司。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "一…就、一旦（從屬連接詞，動詞放句尾）",
           "en": "as soon as",
           "ex": "Sobald ich Ihre Antwort erhalte, melde ich mich sofort bei Ihnen.",
           "exZh": "一收到您的回覆，我就立刻與您聯絡。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         }
       ],
       "hint": "是否",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0031",
@@ -1097,25 +1217,29 @@
           "en": "when",
           "ex": "Es wäre hilfreich zu wissen, wann ich mit einer Antwort rechnen kann.",
           "exZh": "如果能知道我最快何時能收到回覆會很有幫助。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "（引導內容子句）（從屬連接詞）",
           "en": "that",
           "ex": "Ich möchte betonen, dass ich es sehr bedaure, auszuscheiden.",
           "exZh": "我想再次強調，我很遺憾要離開公司。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "在…之後（從屬連接詞）",
           "en": "after",
           "ex": "Nachdem mehr als ein Monat vergangen ist, wollte ich freundlich nachfragen.",
           "exZh": "在超過一個月過去之後，我想禮貌地詢問一下。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
       "hint": "何時",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0032",
@@ -1134,24 +1258,28 @@
           "en": "immediately",
           "ex": "Den Eingang meiner Unterlagen hatte man mir auch sofort bestätigt.",
           "exZh": "我的文件送達後也立刻得到了確認。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "至今、到目前為止（表「從過去到現在為止」尚未發生/未改變的狀態）",
           "en": "so far",
           "ex": "Eine weitere Rückmeldung habe ich bisher nicht bekommen.",
           "exZh": "到目前為止我還沒收到進一步的回覆。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "自那時起（回指一個已發生的時間點（如某次面談/事件））",
           "en": "since then",
           "ex": "Leider habe ich seitdem nichts mehr von Ihrem Unternehmen gehört.",
           "exZh": "很遺憾自那之後我就沒再收到您公司的消息。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0033",
@@ -1170,24 +1298,28 @@
           "en": "due to",
           "ex": "Eine Tätigkeit bei Ihnen würde mir mehr zusagen, allein schon aufgrund der guten Erreichbarkeit.",
           "exZh": "在您這裡工作會更吸引我，光是因為交通方便就已經是理由。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "趁…的機會、因…之故（介系詞+屬格）",
           "en": "on the occasion of",
           "ex": "Anlässlich meiner Kündigung möchte ich mich für die gute Zusammenarbeit bedanken.",
           "exZh": "藉著離職的機會，我想感謝這段良好的合作。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "在…之後（從屬連接詞）",
           "en": "after",
           "ex": "Nachdem mehr als ein Monat vergangen ist, wollte ich freundlich nachfragen.",
           "exZh": "在超過一個月過去之後，我想禮貌地詢問一下。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0034",
@@ -1206,24 +1338,28 @@
           "en": "immediately",
           "ex": "Den Eingang meiner Unterlagen hatte man mir auch sofort bestätigt.",
           "exZh": "我的文件送達後也立刻得到了確認。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "直到（表時間終點「直到某個時間點為止」）",
           "en": "until",
           "ex": "Leider wurde mir das Zeugnis bis heute noch nicht zugestellt.",
           "exZh": "很遺憾證明文件直到今天還沒送達給我。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "自那時起（回指一個已發生的時間點（如某次面談/事件））",
           "en": "since then",
           "ex": "Leider habe ich seitdem nichts mehr von Ihrem Unternehmen gehört.",
           "exZh": "很遺憾自那之後我就沒再收到您公司的消息。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0035",
@@ -1242,24 +1378,28 @@
           "en": "since then",
           "ex": "Leider habe ich seitdem nichts mehr von Ihrem Unternehmen gehört.",
           "exZh": "很遺憾自那之後我就沒再收到您公司的消息。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "直到（表時間終點「直到某個時間點為止」）",
           "en": "until",
           "ex": "Leider wurde mir das Zeugnis bis heute noch nicht zugestellt.",
           "exZh": "很遺憾證明文件直到今天還沒送達給我。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "在…之間（表數值/時間範圍之間）",
           "en": "between",
           "ex": "Das Studium würde zwischen acht und zehn Stunden in Anspruch nehmen.",
           "exZh": "這個學程每週會佔用八到十小時之間的時間。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0036",
@@ -1278,25 +1418,29 @@
           "en": "until",
           "ex": "Leider wurde mir das Zeugnis bis heute noch nicht zugestellt.",
           "exZh": "很遺憾證明文件直到今天還沒送達給我。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "在…之間（表數值/時間範圍之間）",
           "en": "between",
           "ex": "Das Studium würde zwischen acht und zehn Stunden in Anspruch nehmen.",
           "exZh": "這個學程每週會佔用八到十小時之間的時間。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "在…之前（表時間上「在…之前」）",
           "en": "before / ago",
           "ex": "Vor drei Monaten habe ich meinen Arbeitsvertrag gekündigt.",
           "exZh": "三個月前我終止了我的工作合約。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
       "hint": "固定說法：直到今天",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0037",
@@ -1315,25 +1459,29 @@
           "en": "when",
           "ex": "Es wäre hilfreich zu wissen, wann ich mit einer Antwort rechnen kann.",
           "exZh": "如果能知道我最快何時能收到回覆會很有幫助。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "直到（表時間終點「直到某個時間點為止」）",
           "en": "until",
           "ex": "Leider wurde mir das Zeugnis bis heute noch nicht zugestellt.",
           "exZh": "很遺憾證明文件直到今天還沒送達給我。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "因此、由此（同 deshalb）",
           "en": "therefore",
           "ex": "Daher muss ich mich schnell nach einer neuen Stelle umsehen.",
           "exZh": "因此我必須趕快找新工作。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
       "hint": "問時間點",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0038",
@@ -1352,24 +1500,28 @@
           "en": "therefore",
           "ex": "Daher muss ich mich schnell nach einer neuen Stelle umsehen.",
           "exZh": "因此我必須趕快找新工作。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "是否（從屬連接詞）",
           "en": "whether",
           "ex": "Ich würde gerne wissen, ob Sie damit einverstanden sind.",
           "exZh": "我想知道您是否同意這件事。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "在…之間（表數值/時間範圍之間）",
           "en": "between",
           "ex": "Das Studium würde zwischen acht und zehn Stunden in Anspruch nehmen.",
           "exZh": "這個學程每週會佔用八到十小時之間的時間。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0039",
@@ -1388,24 +1540,28 @@
           "en": "as",
           "ex": "Als Tourismuskaufmann mit chilenischen Wurzeln passe ich sehr gut in Ihr Profil.",
           "exZh": "作為一個有智利血統的旅遊業務人員，我非常符合您的要求條件。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "如果、假如（從屬連接詞）",
           "en": "if",
           "ex": "Ich würde mich sehr freuen, wenn ich Ihr Unternehmen unterstützen könnte.",
           "exZh": "如果未來能支援您的公司，我會非常開心。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "在這過程中、然而（關係副詞）",
           "en": "whereby / in which case",
           "ex": "Ich arbeite seit drei Jahren im Vertrieb, wobei ich auch Erfahrung im Kundenservice habe.",
           "exZh": "我在銷售部門工作三年了，同時我也有客服經驗。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0040",
@@ -1424,24 +1580,28 @@
           "en": "already",
           "ex": "Wie ich Ihnen bereits mitgeteilt habe, muss ich meine Arbeitsstelle aufgeben.",
           "exZh": "如我已經告知您的，我必須放棄這個職位。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "例外地、破例",
           "en": "as an exception",
           "ex": "Kann ich Ihnen meine Bewerbung ausnahmsweise per E-Mail zukommen lassen?",
           "exZh": "在這個情況下，我可以例外地用電子郵件寄送我的申請嗎？",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "有時候、暫時",
           "en": "at times / temporarily",
           "ex": "Telefonisch bin ich zeitweise nicht erreichbar.",
           "exZh": "我電話有時候會聯絡不到。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0041",
@@ -1460,24 +1620,28 @@
           "en": "if",
           "ex": "Ich würde mich sehr freuen, wenn ich Ihr Unternehmen unterstützen könnte.",
           "exZh": "如果未來能支援您的公司，我會非常開心。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "（引導內容子句）（從屬連接詞）",
           "en": "that",
           "ex": "Ich möchte betonen, dass ich es sehr bedaure, auszuscheiden.",
           "exZh": "我想再次強調，我很遺憾要離開公司。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "在這過程中、然而（關係副詞）",
           "en": "whereby / in which case",
           "ex": "Ich arbeite seit drei Jahren im Vertrieb, wobei ich auch Erfahrung im Kundenservice habe.",
           "exZh": "我在銷售部門工作三年了，同時我也有客服經驗。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0042",
@@ -1496,24 +1660,28 @@
           "en": "as an exception",
           "ex": "Kann ich Ihnen meine Bewerbung ausnahmsweise per E-Mail zukommen lassen?",
           "exZh": "在這個情況下，我可以例外地用電子郵件寄送我的申請嗎？",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "已經（與 schon 同義但更書面正式）",
           "en": "already",
           "ex": "Wie ich Ihnen bereits mitgeteilt habe, muss ich meine Arbeitsstelle aufgeben.",
           "exZh": "如我已經告知您的，我必須放棄這個職位。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "有時候、暫時",
           "en": "at times / temporarily",
           "ex": "Telefonisch bin ich zeitweise nicht erreichbar.",
           "exZh": "我電話有時候會聯絡不到。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0043",
@@ -1532,24 +1700,28 @@
           "en": "that",
           "ex": "Ich möchte betonen, dass ich es sehr bedaure, auszuscheiden.",
           "exZh": "我想再次強調，我很遺憾要離開公司。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "如果、假如（從屬連接詞）",
           "en": "if",
           "ex": "Ich würde mich sehr freuen, wenn ich Ihr Unternehmen unterstützen könnte.",
           "exZh": "如果未來能支援您的公司，我會非常開心。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "在這過程中、然而（關係副詞）",
           "en": "whereby / in which case",
           "ex": "Ich arbeite seit drei Jahren im Vertrieb, wobei ich auch Erfahrung im Kundenservice habe.",
           "exZh": "我在銷售部門工作三年了，同時我也有客服經驗。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0044",
@@ -1568,24 +1740,28 @@
           "en": "between",
           "ex": "Das Studium würde zwischen acht und zehn Stunden in Anspruch nehmen.",
           "exZh": "這個學程每週會佔用八到十小時之間的時間。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "從、由（基本介系詞）",
           "en": "from / of",
           "ex": "Die Zustimmung von meinem Chef liegt bereits vor.",
           "exZh": "我主管的同意已經提供了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "有時候、暫時",
           "en": "at times / temporarily",
           "ex": "Telefonisch bin ich zeitweise nicht erreichbar.",
           "exZh": "我電話有時候會聯絡不到。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0045",
@@ -1604,24 +1780,28 @@
           "en": "in doing so",
           "ex": "Ich habe mich vorgestellt und Ihnen dabei auch die Unterlagen gegeben.",
           "exZh": "我自我介紹的同時也把文件交給了您。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "在這期間（同inzwischen）（與 inzwischen 幾乎同義）",
           "en": "meanwhile / by now",
           "ex": "Mittlerweile habe ich auch andere Angebote erhalten.",
           "exZh": "在這期間我也收到了其他的機會。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "是否（從屬連接詞）",
           "en": "whether",
           "ex": "Ich würde gerne wissen, ob Sie damit einverstanden sind.",
           "exZh": "我想知道您是否同意這件事。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0046",
@@ -1640,25 +1820,29 @@
           "en": "about which",
           "ex": "Sie haben mir das angeboten, worüber ich mich sehr gefreut habe.",
           "exZh": "您提供了這個機會，這讓我很開心（已發生的事）。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "關於那件事（尚未發生）（wo-複合詞）",
           "en": "for which / on which",
           "ex": "Ich habe mich vorbereitet, worauf ich mich schon lange gefreut hatte.",
           "exZh": "我做了準備，這是我期待已久的事（尚未發生前的期待）。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "正如、如同（引導補充說明子句）",
           "en": "as",
           "ex": "Man war sehr zufrieden, wie Sie dem Zeugnis entnehmen können.",
           "exZh": "大家很滿意，這點您可以從證明中看出。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
       "hint": "已發生的事",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0047",
@@ -1677,24 +1861,28 @@
           "en": "therefore",
           "ex": "Nur einmal im Monat gibt es freitags einen Präsenztermin, deshalb müsste ich früher Feierabend machen.",
           "exZh": "每月只有一次週五實體課程，所以那天得提早下班。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "既然、由於（從屬連接詞）",
           "en": "since",
           "ex": "Da ich an der Stelle außerordentlich interessiert bin, würde ich mich sehr freuen.",
           "exZh": "既然我對職位非常有興趣，我會很開心受邀。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "是否（從屬連接詞）",
           "en": "whether",
           "ex": "Ich würde gerne wissen, ob Sie damit einverstanden sind.",
           "exZh": "我想知道您是否同意這件事。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0048",
@@ -1713,24 +1901,28 @@
           "en": "as",
           "ex": "Man war sehr zufrieden, wie Sie dem Zeugnis entnehmen können.",
           "exZh": "大家很滿意，這點您可以從證明中看出。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "關於那件事（尚未發生）（wo-複合詞）",
           "en": "for which / on which",
           "ex": "Ich habe mich vorbereitet, worauf ich mich schon lange gefreut hatte.",
           "exZh": "我做了準備，這是我期待已久的事（尚未發生前的期待）。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "是否（從屬連接詞）",
           "en": "whether",
           "ex": "Ich würde gerne wissen, ob Sie damit einverstanden sind.",
           "exZh": "我想知道您是否同意這件事。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0049",
@@ -1749,24 +1941,28 @@
           "en": "since",
           "ex": "Da ich an der Stelle außerordentlich interessiert bin, würde ich mich sehr freuen.",
           "exZh": "既然我對職位非常有興趣，我會很開心受邀。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "因此（主句副詞）",
           "en": "therefore",
           "ex": "Nur einmal im Monat gibt es freitags einen Präsenztermin, deshalb müsste ich früher Feierabend machen.",
           "exZh": "每月只有一次週五實體課程，所以那天得提早下班。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "自那時起（回指一個已發生的時間點（如某次面談/事件））",
           "en": "since then",
           "ex": "Leider habe ich seitdem nichts mehr von Ihrem Unternehmen gehört.",
           "exZh": "很遺憾自那之後我就沒再收到您公司的消息。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0050",
@@ -1785,24 +1981,28 @@
           "en": "thereafter / to that",
           "ex": "Kurz darauf hatte ich eine Bestätigung erhalten.",
           "exZh": "不久之後我就收到了確認。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "至今、到目前為止（表「從過去到現在為止」尚未發生/未改變的狀態）",
           "en": "so far",
           "ex": "Eine weitere Rückmeldung habe ich bisher nicht bekommen.",
           "exZh": "到目前為止我還沒收到進一步的回覆。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "自從（表時間起點）",
           "en": "since",
           "ex": "Seit unserem Gespräch im Juni habe ich nichts mehr von Ihnen gehört.",
           "exZh": "自從六月那次談話之後我就沒有您的消息了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0051",
@@ -1821,24 +2021,28 @@
           "en": "so far",
           "ex": "Eine weitere Rückmeldung habe ich bisher nicht bekommen.",
           "exZh": "到目前為止我還沒收到進一步的回覆。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "自從（表時間起點）",
           "en": "since",
           "ex": "Seit unserem Gespräch im Juni habe ich nichts mehr von Ihnen gehört.",
           "exZh": "自從六月那次談話之後我就沒有您的消息了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "一…就、一旦（從屬連接詞，動詞放句尾）",
           "en": "as soon as",
           "ex": "Sobald ich Ihre Antwort erhalte, melde ich mich sofort bei Ihnen.",
           "exZh": "一收到您的回覆，我就立刻與您聯絡。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0052",
@@ -1857,25 +2061,29 @@
           "en": "when",
           "ex": "Es wäre hilfreich zu wissen, wann ich mit einer Antwort rechnen kann.",
           "exZh": "如果能知道我最快何時能收到回覆會很有幫助。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "如果、假如（從屬連接詞）",
           "en": "if",
           "ex": "Ich würde mich sehr freuen, wenn ich Ihr Unternehmen unterstützen könnte.",
           "exZh": "如果未來能支援您的公司，我會非常開心。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "（引導內容子句）（從屬連接詞）",
           "en": "that",
           "ex": "Ich möchte betonen, dass ich es sehr bedaure, auszuscheiden.",
           "exZh": "我想再次強調，我很遺憾要離開公司。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
       "hint": "何時",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0053",
@@ -1894,25 +2102,29 @@
           "en": "whether",
           "ex": "Ich würde gerne wissen, ob Sie damit einverstanden sind.",
           "exZh": "我想知道您是否同意這件事。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "（引導內容子句）（從屬連接詞）",
           "en": "that",
           "ex": "Ich möchte betonen, dass ich es sehr bedaure, auszuscheiden.",
           "exZh": "我想再次強調，我很遺憾要離開公司。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "如果、假如（從屬連接詞）",
           "en": "if",
           "ex": "Ich würde mich sehr freuen, wenn ich Ihr Unternehmen unterstützen könnte.",
           "exZh": "如果未來能支援您的公司，我會非常開心。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
       "hint": "是否",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0054",
@@ -1931,24 +2143,28 @@
           "en": "into, in",
           "ex": "Besonders interessant waren die Einblicke in die Pläne.",
           "exZh": "特別有趣的是對計畫的深入了解。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "為了、對於（介系詞 + Akkusativ；sich bewerben für、sich bedanken für）",
           "en": "for",
           "ex": "Betreff: Bewerbung für die Ausbildung.",
           "exZh": "主旨：應徵這個培訓職位。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "在…之間（表數值/時間範圍之間）",
           "en": "between",
           "ex": "Das Studium würde zwischen acht und zehn Stunden in Anspruch nehmen.",
           "exZh": "這個學程每週會佔用八到十小時之間的時間。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0055",
@@ -1967,24 +2183,28 @@
           "en": "still",
           "ex": "Sollten noch Unterlagen fehlen, lassen Sie mich das bitte wissen.",
           "exZh": "如果還缺少文件，請讓我知道。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "已經（表動作已發生/狀態已達成）",
           "en": "already",
           "ex": "Falls Sie schon wissen, wann die Gespräche stattfinden, wäre ich dankbar.",
           "exZh": "如果您已經知道面談時間，我會很感激。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "在那期間（da-複合副詞）",
           "en": "in between",
           "ex": "Natürlich können Sie mich dazwischen aber immer per E-Mail erreichen.",
           "exZh": "當然這段期間您還是可以隨時用email聯絡我。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0056",
@@ -2003,24 +2223,28 @@
           "en": "about that",
           "ex": "Ich wollte Sie nur kurz darüber informieren.",
           "exZh": "我想簡短地通知您這件事。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "在那期間（da-複合副詞）",
           "en": "in between",
           "ex": "Natürlich können Sie mich dazwischen aber immer per E-Mail erreichen.",
           "exZh": "當然這段期間您還是可以隨時用email聯絡我。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "因此、由此（同 deshalb）",
           "en": "therefore",
           "ex": "Daher muss ich mich schnell nach einer neuen Stelle umsehen.",
           "exZh": "因此我必須趕快找新工作。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0057",
@@ -2039,24 +2263,28 @@
           "en": "also",
           "ex": "Danke, dass Sie mir die Chance gegeben haben, mich auch persönlich vorzustellen.",
           "exZh": "謝謝您給我機會，也能親自向您自我介紹。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "非常（程度副詞）",
           "en": "very",
           "ex": "Ich war sehr beeindruckt von dem Gespräch.",
           "exZh": "我對這次談話印象非常深刻。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "不（基本否定詞）",
           "en": "not",
           "ex": "Die Stelle ist nicht weit von meiner Wohnung entfernt.",
           "exZh": "這個職位離我家不遠。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0058",
@@ -2075,24 +2303,28 @@
           "en": "by that",
           "ex": "Unser Gespräch hat mir gute Einblicke gegeben, davon war ich sehr beeindruckt.",
           "exZh": "我們的談話讓我有很好的了解，這讓我印象深刻。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "關於這件事（固定搭配：sprechen über／informieren über／sich freuen über）",
           "en": "about that",
           "ex": "Ich wollte Sie nur kurz darüber informieren.",
           "exZh": "我想簡短地通知您這件事。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "為此、對此（固定搭配「sich bedanken für → dafür bedanken」＝為此事道謝）",
           "en": "for that",
           "ex": "Ich möchte mich dafür bedanken, dass ich mich so gut weiterentwickeln konnte.",
           "exZh": "我想為此再次感謝，讓我能有這麼好的成長機會。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0059",
@@ -2111,24 +2343,28 @@
           "en": "especially",
           "ex": "Besonders gut hat mir gefallen, dass Sie den Mitarbeitenden genug Zeit geben.",
           "exZh": "特別讓我喜歡的是您給員工足夠的時間。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "現在",
           "en": "now",
           "ex": "Aber jetzt bin ich mir sicher, dass ich gut in Ihr Team passen würde.",
           "exZh": "但現在我確定我會非常適合您的團隊。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "目前、此刻（表「現在這個時間點」的狀態描述）",
           "en": "currently",
           "ex": "Ich bin zurzeit noch in einem ungekündigten Arbeitsverhältnis.",
           "exZh": "我目前仍處於未終止的僱用關係中。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0060",
@@ -2147,24 +2383,28 @@
           "en": "after that / about that",
           "ex": "Ein wenig verunsichert hat mich Ihre Frage danach, wie ich mir das vorstelle.",
           "exZh": "您問及這件事讓我有點不確定該如何回答。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "因此（被那件事）（da-複合詞）",
           "en": "by that",
           "ex": "Unser Gespräch hat mir gute Einblicke gegeben, davon war ich sehr beeindruckt.",
           "exZh": "我們的談話讓我有很好的了解，這讓我印象深刻。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "目前、此刻（表「現在這個時間點」的狀態描述）",
           "en": "currently",
           "ex": "Ich bin zurzeit noch in einem ungekündigten Arbeitsverhältnis.",
           "exZh": "我目前仍處於未終止的僱用關係中。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0061",
@@ -2183,24 +2423,28 @@
           "en": "now",
           "ex": "Aber jetzt bin ich mir sicher, dass ich gut in Ihr Team passen würde.",
           "exZh": "但現在我確定我會非常適合您的團隊。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "不（基本否定詞）",
           "en": "not",
           "ex": "Die Stelle ist nicht weit von meiner Wohnung entfernt.",
           "exZh": "這個職位離我家不遠。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "特別、尤其",
           "en": "especially",
           "ex": "Besonders gut hat mir gefallen, dass Sie den Mitarbeitenden genug Zeit geben.",
           "exZh": "特別讓我喜歡的是您給員工足夠的時間。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0062",
@@ -2219,24 +2463,28 @@
           "en": "still / continuing to",
           "ex": "Ich bin weiterhin sehr an der Stelle interessiert.",
           "exZh": "我依然對這個職位非常有興趣。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "不（基本否定詞）",
           "en": "not",
           "ex": "Die Stelle ist nicht weit von meiner Wohnung entfernt.",
           "exZh": "這個職位離我家不遠。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "關於那（之後/about that，依語境）（時間副詞「之後」）",
           "en": "after that / about that",
           "ex": "Ein wenig verunsichert hat mich Ihre Frage danach, wie ich mir das vorstelle.",
           "exZh": "您問及這件事讓我有點不確定該如何回答。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0063",
@@ -2255,24 +2503,28 @@
           "en": "once again",
           "ex": "Nochmals vielen Dank für die angenehme Atmosphäre.",
           "exZh": "再次感謝您在面談中營造的愉快氣氛。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "因為（最常見因果從屬連接詞）",
           "en": "because",
           "ex": "Ich bin beeindruckt, weil Sie das Gespräch auf Augenhöhe geführt haben.",
           "exZh": "我印象深刻，因為您以平等的態度進行了這次談話。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "如果、假如（從屬連接詞）",
           "en": "if",
           "ex": "Ich würde mich sehr freuen, wenn ich Ihr Unternehmen unterstützen könnte.",
           "exZh": "如果未來能支援您的公司，我會非常開心。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0064",
@@ -2291,24 +2543,28 @@
           "en": "that",
           "ex": "Ich möchte betonen, dass ich es sehr bedaure, auszuscheiden.",
           "exZh": "我想再次強調，我很遺憾要離開公司。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "是否（從屬連接詞）",
           "en": "whether",
           "ex": "Ich würde gerne wissen, ob Sie damit einverstanden sind.",
           "exZh": "我想知道您是否同意這件事。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "因為（並列連接詞）（並列連接詞）",
           "en": "because (coordinating)",
           "ex": "Eine rasche Antwort wäre wichtig, denn das Pflegezentrum schließt Ende des Jahres.",
           "exZh": "快速回覆很重要，因為照護中心年底就要關閉了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0065",
@@ -2327,24 +2583,28 @@
           "en": "above all",
           "ex": "Ihre Ausführungen, vor allem zur Unternehmenskultur, haben mich überzeugt.",
           "exZh": "您的說明，尤其是關於企業文化的部分，讓我很信服。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "非常（程度副詞）",
           "en": "very",
           "ex": "Ich war sehr beeindruckt von dem Gespräch.",
           "exZh": "我對這次談話印象非常深刻。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "因為（最常見因果從屬連接詞）",
           "en": "because",
           "ex": "Ich bin beeindruckt, weil Sie das Gespräch auf Augenhöhe geführt haben.",
           "exZh": "我印象深刻，因為您以平等的態度進行了這次談話。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0066",
@@ -2363,25 +2623,29 @@
           "en": "when",
           "ex": "Es wäre hilfreich zu wissen, wann ich mit einer Antwort rechnen kann.",
           "exZh": "如果能知道我最快何時能收到回覆會很有幫助。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "因為（最常見因果從屬連接詞）",
           "en": "because",
           "ex": "Ich bin beeindruckt, weil Sie das Gespräch auf Augenhöhe geführt haben.",
           "exZh": "我印象深刻，因為您以平等的態度進行了這次談話。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "因為（並列連接詞）（並列連接詞）",
           "en": "because (coordinating)",
           "ex": "Eine rasche Antwort wäre wichtig, denn das Pflegezentrum schließt Ende des Jahres.",
           "exZh": "快速回覆很重要，因為照護中心年底就要關閉了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
       "hint": "何時",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0067",
@@ -2400,24 +2664,28 @@
           "en": "if",
           "ex": "Ich würde mich sehr freuen, wenn ich Ihr Unternehmen unterstützen könnte.",
           "exZh": "如果未來能支援您的公司，我會非常開心。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "（引導內容子句）（從屬連接詞）",
           "en": "that",
           "ex": "Ich möchte betonen, dass ich es sehr bedaure, auszuscheiden.",
           "exZh": "我想再次強調，我很遺憾要離開公司。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "因為（並列連接詞）（並列連接詞）",
           "en": "because (coordinating)",
           "ex": "Eine rasche Antwort wäre wichtig, denn das Pflegezentrum schließt Ende des Jahres.",
           "exZh": "快速回覆很重要，因為照護中心年底就要關閉了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0068",
@@ -2436,24 +2704,28 @@
           "en": "until",
           "ex": "Leider wurde mir das Zeugnis bis heute noch nicht zugestellt.",
           "exZh": "很遺憾證明文件直到今天還沒送達給我。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "在…、參加…（an + D./A.；Teilnahme an + D.）",
           "en": "at, in",
           "ex": "Könnten Sie meine Teilnahme an den IT-Seminaren erwähnen?",
           "exZh": "您能否提及我參加IT研習課程的事？",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "但是（已列於②）",
           "en": "but",
           "ex": "Bevor ich offiziell kündige, habe ich aber noch eine Frage.",
           "exZh": "在我正式辭職之前，我還有一個問題。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0069",
@@ -2472,24 +2744,28 @@
           "en": "but",
           "ex": "Bevor ich offiziell kündige, habe ich aber noch eine Frage.",
           "exZh": "在我正式辭職之前，我還有一個問題。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "儘管、雖然（從屬連接詞）",
           "en": "although",
           "ex": "Obwohl ich das Unternehmen verlasse, behalte ich die Zusammenarbeit in guter Erinnerung.",
           "exZh": "雖然我要離開公司，我仍會記得這段良好的合作。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "因此、為此（與 deshalb 幾乎同義可互換）",
           "en": "therefore",
           "ex": "Ich werde Ende des Jahres umziehen, deswegen bitte ich um eine schnelle Bearbeitung.",
           "exZh": "我年底要搬家，因此請求盡快處理。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0070",
@@ -2508,24 +2784,28 @@
           "en": "at, in",
           "ex": "Könnten Sie meine Teilnahme an den IT-Seminaren erwähnen?",
           "exZh": "您能否提及我參加IT研習課程的事？",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "為了、對於（介系詞 + Akkusativ；sich bewerben für、sich bedanken für）",
           "en": "for",
           "ex": "Betreff: Bewerbung für die Ausbildung.",
           "exZh": "主旨：應徵這個培訓職位。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "直到（表時間終點「直到某個時間點為止」）",
           "en": "until",
           "ex": "Leider wurde mir das Zeugnis bis heute noch nicht zugestellt.",
           "exZh": "很遺憾證明文件直到今天還沒送達給我。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0071",
@@ -2544,24 +2824,28 @@
           "en": "for that",
           "ex": "Ich möchte mich dafür bedanken, dass ich mich so gut weiterentwickeln konnte.",
           "exZh": "我想為此再次感謝，讓我能有這麼好的成長機會。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "關於這件事（固定搭配：sprechen über／informieren über／sich freuen über）",
           "en": "about that",
           "ex": "Ich wollte Sie nur kurz darüber informieren.",
           "exZh": "我想簡短地通知您這件事。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "關於此事、為此（固定搭配「Fragen dazu haben」「sich entschließen zu → dazu entschlossen」）",
           "en": "regarding that",
           "ex": "Sollten Sie Fragen dazu haben, stehe ich jederzeit zur Verfügung.",
           "exZh": "如果您對此還有問題，歡迎隨時與我聯繫。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0072",
@@ -2580,24 +2864,28 @@
           "en": "since",
           "ex": "Da ich an der Stelle außerordentlich interessiert bin, würde ich mich sehr freuen.",
           "exZh": "既然我對職位非常有興趣，我會很開心受邀。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "儘管、雖然（從屬連接詞）",
           "en": "although",
           "ex": "Obwohl ich das Unternehmen verlasse, behalte ich die Zusammenarbeit in guter Erinnerung.",
           "exZh": "雖然我要離開公司，我仍會記得這段良好的合作。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "因此、為此（與 deshalb 幾乎同義可互換）",
           "en": "therefore",
           "ex": "Ich werde Ende des Jahres umziehen, deswegen bitte ich um eine schnelle Bearbeitung.",
           "exZh": "我年底要搬家，因此請求盡快處理。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0073",
@@ -2616,24 +2904,28 @@
           "en": "already",
           "ex": "Wie ich Ihnen bereits mitgeteilt habe, muss ich meine Arbeitsstelle aufgeben.",
           "exZh": "如我已經告知您的，我必須放棄這個職位。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "一…就、一旦（從屬連接詞，動詞放句尾）",
           "en": "as soon as",
           "ex": "Sobald ich Ihre Antwort erhalte, melde ich mich sofort bei Ihnen.",
           "exZh": "一收到您的回覆，我就立刻與您聯絡。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "在…之前（從屬連接詞）",
           "en": "before",
           "ex": "Bevor ich offiziell kündige, habe ich noch eine Frage.",
           "exZh": "在我正式辭職之前，我還有一個問題。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0074",
@@ -2652,24 +2944,28 @@
           "en": "before",
           "ex": "Bevor ich offiziell kündige, habe ich noch eine Frage.",
           "exZh": "在我正式辭職之前，我還有一個問題。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "（引導內容子句）（從屬連接詞）",
           "en": "that",
           "ex": "Ich möchte betonen, dass ich es sehr bedaure, auszuscheiden.",
           "exZh": "我想再次強調，我很遺憾要離開公司。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "是否（從屬連接詞）",
           "en": "whether",
           "ex": "Ich würde gerne wissen, ob Sie damit einverstanden sind.",
           "exZh": "我想知道您是否同意這件事。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0075",
@@ -2688,24 +2984,28 @@
           "en": "regarding that",
           "ex": "Sollten Sie Fragen dazu haben, stehe ich jederzeit zur Verfügung.",
           "exZh": "如果您對此還有問題，歡迎隨時與我聯繫。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "關於這件事（固定搭配：sprechen über／informieren über／sich freuen über）",
           "en": "about that",
           "ex": "Ich wollte Sie nur kurz darüber informieren.",
           "exZh": "我想簡短地通知您這件事。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "同時、在那過程中（回指「在做前述動作的同時」）",
           "en": "in doing so",
           "ex": "Ich habe mich vorgestellt und Ihnen dabei auch die Unterlagen gegeben.",
           "exZh": "我自我介紹的同時也把文件交給了您。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0076",
@@ -2724,24 +3024,28 @@
           "en": "outside of",
           "ex": "Ich könnte außerhalb meiner Arbeitszeiten teilnehmen.",
           "exZh": "我可以在工作時間之外參加。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "在…之間（表數值/時間範圍之間）",
           "en": "between",
           "ex": "Das Studium würde zwischen acht und zehn Stunden in Anspruch nehmen.",
           "exZh": "這個學程每週會佔用八到十小時之間的時間。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "儘管如此（主句副詞）",
           "en": "nevertheless",
           "ex": "Das Gespräch war sehr kurz, trotzdem hat es mich überzeugt.",
           "exZh": "面談時間很短，儘管如此還是說服了我。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0077",
@@ -2760,24 +3064,28 @@
           "en": "between",
           "ex": "Das Studium würde zwischen acht und zehn Stunden in Anspruch nehmen.",
           "exZh": "這個學程每週會佔用八到十小時之間的時間。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "從、由（基本介系詞）",
           "en": "from / of",
           "ex": "Die Zustimmung von meinem Chef liegt bereits vor.",
           "exZh": "我主管的同意已經提供了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "為了、關於（bitten um + A.）",
           "en": "for, around",
           "ex": "Ich bitte Sie hiermit um die schriftliche Erlaubnis.",
           "exZh": "我在此向您請求書面許可。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0078",
@@ -2796,24 +3104,28 @@
           "en": "therefore",
           "ex": "Nur einmal im Monat gibt es freitags einen Präsenztermin, deshalb müsste ich früher Feierabend machen.",
           "exZh": "每月只有一次週五實體課程，所以那天得提早下班。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "儘管如此（主句副詞）",
           "en": "nevertheless",
           "ex": "Das Gespräch war sehr kurz, trotzdem hat es mich überzeugt.",
           "exZh": "面談時間很短，儘管如此還是說服了我。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "這段期間（主句副詞）",
           "en": "in the meantime",
           "ex": "Zwischenzeitlich werde ich telefonisch nicht gut erreichbar sein.",
           "exZh": "這段期間我電話不太容易聯絡到。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0079",
@@ -2832,24 +3144,28 @@
           "en": "about that",
           "ex": "Ich wollte Sie nur kurz darüber informieren.",
           "exZh": "我想簡短地通知您這件事。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "為此、對此（固定搭配「sich bedanken für → dafür bedanken」＝為此事道謝）",
           "en": "for that",
           "ex": "Ich möchte mich dafür bedanken, dass ich mich so gut weiterentwickeln konnte.",
           "exZh": "我想為此再次感謝，讓我能有這麼好的成長機會。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "同時、在那過程中（回指「在做前述動作的同時」）",
           "en": "in doing so",
           "ex": "Ich habe mich vorgestellt und Ihnen dabei auch die Unterlagen gegeben.",
           "exZh": "我自我介紹的同時也把文件交給了您。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0080",
@@ -2868,24 +3184,28 @@
           "en": "for, around",
           "ex": "Ich bitte Sie hiermit um die schriftliche Erlaubnis.",
           "exZh": "我在此向您請求書面許可。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "為了、對於（介系詞 + Akkusativ；sich bewerben für、sich bedanken für）",
           "en": "for",
           "ex": "Betreff: Bewerbung für die Ausbildung.",
           "exZh": "主旨：應徵這個培訓職位。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "從、由（基本介系詞）",
           "en": "from / of",
           "ex": "Die Zustimmung von meinem Chef liegt bereits vor.",
           "exZh": "我主管的同意已經提供了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0081",
@@ -2904,24 +3224,28 @@
           "en": "regarding that",
           "ex": "Sollten Sie Fragen dazu haben, stehe ich jederzeit zur Verfügung.",
           "exZh": "如果您對此還有問題，歡迎隨時與我聯繫。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "為此、對此（固定搭配「sich bedanken für → dafür bedanken」＝為此事道謝）",
           "en": "for that",
           "ex": "Ich möchte mich dafür bedanken, dass ich mich so gut weiterentwickeln konnte.",
           "exZh": "我想為此再次感謝，讓我能有這麼好的成長機會。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "同時、在那過程中（回指「在做前述動作的同時」）",
           "en": "in doing so",
           "ex": "Ich habe mich vorgestellt und Ihnen dabei auch die Unterlagen gegeben.",
           "exZh": "我自我介紹的同時也把文件交給了您。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0082",
@@ -2940,24 +3264,28 @@
           "en": "however",
           "ex": "Eine Tätigkeit bei Ihnen würde mir jedoch mehr zusagen.",
           "exZh": "然而在您這裡工作會更吸引我。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "儘管、雖然（從屬連接詞）",
           "en": "although",
           "ex": "Obwohl ich das Unternehmen verlasse, behalte ich die Zusammenarbeit in guter Erinnerung.",
           "exZh": "雖然我要離開公司，我仍會記得這段良好的合作。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "因為（最常見因果從屬連接詞）",
           "en": "because",
           "ex": "Ich bin beeindruckt, weil Sie das Gespräch auf Augenhöhe geführt haben.",
           "exZh": "我印象深刻，因為您以平等的態度進行了這次談話。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0083",
@@ -2976,24 +3304,28 @@
           "en": "on the occasion of",
           "ex": "Anlässlich meiner Kündigung möchte ich mich für die gute Zusammenarbeit bedanken.",
           "exZh": "藉著離職的機會，我想感謝這段良好的合作。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "儘管、雖然（從屬連接詞）",
           "en": "although",
           "ex": "Obwohl ich das Unternehmen verlasse, behalte ich die Zusammenarbeit in guter Erinnerung.",
           "exZh": "雖然我要離開公司，我仍會記得這段良好的合作。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "因此（主句副詞）",
           "en": "therefore",
           "ex": "Nur einmal im Monat gibt es freitags einen Präsenztermin, deshalb müsste ich früher Feierabend machen.",
           "exZh": "每月只有一次週五實體課程，所以那天得提早下班。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0084",
@@ -3012,24 +3344,28 @@
           "en": "where",
           "ex": "Das Unternehmen, wo ich mein Praktikum gemacht habe, liegt in Goslar.",
           "exZh": "我實習的那家公司位於Goslar。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "正如、如同（引導補充說明子句）",
           "en": "as",
           "ex": "Man war sehr zufrieden, wie Sie dem Zeugnis entnehmen können.",
           "exZh": "大家很滿意，這點您可以從證明中看出。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "透過…的方式（從屬連接詞）",
           "en": "by (doing)",
           "ex": "Mein Praktikum habe ich absolviert, indem ich zwei Wochen lang die Techniker begleiten durfte.",
           "exZh": "我完成實習的方式，是跟著技師工作了兩週。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0085",
@@ -3048,24 +3384,28 @@
           "en": "because",
           "ex": "Ich bin beeindruckt, weil Sie das Gespräch auf Augenhöhe geführt haben.",
           "exZh": "我印象深刻，因為您以平等的態度進行了這次談話。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "因為（並列連接詞）（並列連接詞）",
           "en": "because (coordinating)",
           "ex": "Eine rasche Antwort wäre wichtig, denn das Pflegezentrum schließt Ende des Jahres.",
           "exZh": "快速回覆很重要，因為照護中心年底就要關閉了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "因此（主句副詞）",
           "en": "therefore",
           "ex": "Nur einmal im Monat gibt es freitags einen Präsenztermin, deshalb müsste ich früher Feierabend machen.",
           "exZh": "每月只有一次週五實體課程，所以那天得提早下班。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0086",
@@ -3084,24 +3424,28 @@
           "en": "since",
           "ex": "Seit unserem Gespräch im Juni habe ich nichts mehr von Ihnen gehört.",
           "exZh": "自從六月那次談話之後我就沒有您的消息了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "直到（表時間終點「直到某個時間點為止」）",
           "en": "until",
           "ex": "Leider wurde mir das Zeugnis bis heute noch nicht zugestellt.",
           "exZh": "很遺憾證明文件直到今天還沒送達給我。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "在…之間（表數值/時間範圍之間）",
           "en": "between",
           "ex": "Das Studium würde zwischen acht und zehn Stunden in Anspruch nehmen.",
           "exZh": "這個學程每週會佔用八到十小時之間的時間。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0087",
@@ -3120,24 +3464,28 @@
           "en": "with",
           "ex": "Ich beschäftige mich seit Jahren mit Elektronik.",
           "exZh": "我多年來一直在研究電子學。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "為了、對於（介系詞 + Akkusativ；sich bewerben für、sich bedanken für）",
           "en": "for",
           "ex": "Betreff: Bewerbung für die Ausbildung.",
           "exZh": "主旨：應徵這個培訓職位。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "在…、參加…（an + D./A.；Teilnahme an + D.）",
           "en": "at, in",
           "ex": "Könnten Sie meine Teilnahme an den IT-Seminaren erwähnen?",
           "exZh": "您能否提及我參加IT研習課程的事？",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0088",
@@ -3156,24 +3504,28 @@
           "en": "whereby / in which case",
           "ex": "Ich arbeite seit drei Jahren im Vertrieb, wobei ich auch Erfahrung im Kundenservice habe.",
           "exZh": "我在銷售部門工作三年了，同時我也有客服經驗。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "透過…的方式（從屬連接詞）",
           "en": "by (doing)",
           "ex": "Mein Praktikum habe ich absolviert, indem ich zwei Wochen lang die Techniker begleiten durfte.",
           "exZh": "我完成實習的方式，是跟著技師工作了兩週。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "因此、由此（同 deshalb）",
           "en": "therefore",
           "ex": "Daher muss ich mich schnell nach einer neuen Stelle umsehen.",
           "exZh": "因此我必須趕快找新工作。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0089",
@@ -3192,24 +3544,28 @@
           "en": "at times / temporarily",
           "ex": "Telefonisch bin ich zeitweise nicht erreichbar.",
           "exZh": "我電話有時候會聯絡不到。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "在…之前（從屬連接詞）",
           "en": "before",
           "ex": "Bevor ich offiziell kündige, habe ich noch eine Frage.",
           "exZh": "在我正式辭職之前，我還有一個問題。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "在這過程中、然而（關係副詞）",
           "en": "whereby / in which case",
           "ex": "Ich arbeite seit drei Jahren im Vertrieb, wobei ich auch Erfahrung im Kundenservice habe.",
           "exZh": "我在銷售部門工作三年了，同時我也有客服經驗。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0090",
@@ -3228,24 +3584,28 @@
           "en": "currently",
           "ex": "Ich bin zurzeit noch in einem ungekündigten Arbeitsverhältnis.",
           "exZh": "我目前仍處於未終止的僱用關係中。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "自那時起（回指一個已發生的時間點（如某次面談/事件））",
           "en": "since then",
           "ex": "Leider habe ich seitdem nichts mehr von Ihrem Unternehmen gehört.",
           "exZh": "很遺憾自那之後我就沒再收到您公司的消息。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "一…就、一旦（從屬連接詞，動詞放句尾）",
           "en": "as soon as",
           "ex": "Sobald ich Ihre Antwort erhalte, melde ich mich sofort bei Ihnen.",
           "exZh": "一收到您的回覆，我就立刻與您聯絡。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0091",
@@ -3264,24 +3624,28 @@
           "en": "so that",
           "ex": "Ich schreibe Ihnen, damit Sie über meine Pläne informiert sind.",
           "exZh": "我寫信給您，是為了讓您知道我的計畫。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "儘管、雖然（從屬連接詞）",
           "en": "although",
           "ex": "Obwohl ich das Unternehmen verlasse, behalte ich die Zusammenarbeit in guter Erinnerung.",
           "exZh": "雖然我要離開公司，我仍會記得這段良好的合作。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "儘管如此（主句副詞）",
           "en": "nevertheless",
           "ex": "Das Gespräch war sehr kurz, trotzdem hat es mich überzeugt.",
           "exZh": "面談時間很短，儘管如此還是說服了我。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0092",
@@ -3300,24 +3664,28 @@
           "en": "multiple times",
           "ex": "Ich habe mehrfach versucht, Sie zu erreichen.",
           "exZh": "我已經多次嘗試聯絡您。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "一…就、一旦（從屬連接詞，動詞放句尾）",
           "en": "as soon as",
           "ex": "Sobald ich Ihre Antwort erhalte, melde ich mich sofort bei Ihnen.",
           "exZh": "一收到您的回覆，我就立刻與您聯絡。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "為了（讓）、以便（作從屬連接詞時表「目的」）",
           "en": "so that",
           "ex": "Ich schreibe Ihnen, damit Sie über meine Pläne informiert sind.",
           "exZh": "我寫信給您，是為了讓您知道我的計畫。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0093",
@@ -3336,24 +3704,28 @@
           "en": "likewise",
           "ex": "Das Formular habe ich ebenfalls ausgefüllt.",
           "exZh": "這份表格我也同樣填寫好了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "例外地、破例",
           "en": "as an exception",
           "ex": "Kann ich Ihnen meine Bewerbung ausnahmsweise per E-Mail zukommen lassen?",
           "exZh": "在這個情況下，我可以例外地用電子郵件寄送我的申請嗎？",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "有時候、暫時",
           "en": "at times / temporarily",
           "ex": "Telefonisch bin ich zeitweise nicht erreichbar.",
           "exZh": "我電話有時候會聯絡不到。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0094",
@@ -3372,24 +3744,28 @@
           "en": "from / of",
           "ex": "Die Zustimmung von meinem Chef liegt bereits vor.",
           "exZh": "我主管的同意已經提供了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "為了、關於（bitten um + A.）",
           "en": "for, around",
           "ex": "Ich bitte Sie hiermit um die schriftliche Erlaubnis.",
           "exZh": "我在此向您請求書面許可。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "在…、參加…（an + D./A.；Teilnahme an + D.）",
           "en": "at, in",
           "ex": "Könnten Sie meine Teilnahme an den IT-Seminaren erwähnen?",
           "exZh": "您能否提及我參加IT研習課程的事？",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0095",
@@ -3406,20 +3782,24 @@
       "gloss": [
         {
           "zh": "obwohl + 動詞在句尾；主句倒裝",
-          "en": "although I leave the company, I will remember the cooperation fondly"
+          "en": "although I leave the company, I will remember the cooperation fondly",
+          "src": "notes"
         },
         {
           "zh": "trotzdem 是副詞，不能引導動詞放句尾的從句",
           "note": "這個選項有誤",
-          "en": "(incorrect)"
+          "en": "(incorrect)",
+          "src": "wrong"
         },
         {
           "zh": "從句放在前面時，主句動詞要排在第一位（behalte ich），不能再放主詞",
           "note": "這個選項有誤",
-          "en": "(incorrect)"
+          "en": "(incorrect)",
+          "src": "wrong"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0096",
@@ -3436,20 +3816,24 @@
       "gloss": [
         {
           "zh": "damit 表示目的，動詞在句尾",
-          "en": "I am writing to you so that you are informed about my plans"
+          "en": "I am writing to you so that you are informed about my plans",
+          "src": "notes"
         },
         {
           "zh": "deshalb 是「因此」，語意不符，而且動詞要在第二位",
           "note": "這個選項有誤",
-          "en": "(incorrect)"
+          "en": "(incorrect)",
+          "src": "wrong"
         },
         {
           "zh": "denn 是「因為」，語意不符，而且動詞要在第二位",
           "note": "這個選項有誤",
-          "en": "(incorrect)"
+          "en": "(incorrect)",
+          "src": "wrong"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0097",
@@ -3466,20 +3850,24 @@
       "gloss": [
         {
           "zh": "wann 引導間接問句，動詞在句尾",
-          "en": "It would be helpful to know when I can expect a reply"
+          "en": "It would be helpful to know when I can expect a reply",
+          "src": "notes"
         },
         {
           "zh": "ob 是「是否」，中文問的是「何時」",
           "note": "這個選項有誤",
-          "en": "(incorrect)"
+          "en": "(incorrect)",
+          "src": "wrong"
         },
         {
           "zh": "間接問句的動詞要放句尾（rechnen kann），不能照直接問句排",
           "note": "這個選項有誤",
-          "en": "(incorrect)"
+          "en": "(incorrect)",
+          "src": "wrong"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0098",
@@ -3496,20 +3884,24 @@
       "gloss": [
         {
           "zh": "vor + D. = 多久以前",
-          "en": "Three months ago I terminated my employment contract"
+          "en": "Three months ago I terminated my employment contract",
+          "src": "notes"
         },
         {
           "zh": "bevor 是從屬連接詞，後面要接子句，不能接 drei Monaten",
           "note": "這個選項有誤",
-          "en": "(incorrect)"
+          "en": "(incorrect)",
+          "src": "wrong"
         },
         {
           "zh": "seit 表示持續到現在，不能搭配「終止了」這個一次性動作的完成式",
           "note": "這個選項有誤",
-          "en": "(incorrect)"
+          "en": "(incorrect)",
+          "src": "wrong"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0099",
@@ -3526,20 +3918,24 @@
       "gloss": [
         {
           "zh": "bedanken für → dafür + dass 子句",
-          "en": "I would like to thank you for allowing me to develop so well"
+          "en": "I would like to thank you for allowing me to develop so well",
+          "src": "notes"
         },
         {
           "zh": "sich bedanken 搭配 für，不是 über",
           "note": "這個選項有誤",
-          "en": "(incorrect)"
+          "en": "(incorrect)",
+          "src": "wrong"
         },
         {
           "zh": "dass 子句是從句，助動詞 konnte 要放句尾",
           "note": "這個選項有誤",
-          "en": "(incorrect)"
+          "en": "(incorrect)",
+          "src": "wrong"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sb-konn-0100",
@@ -3556,20 +3952,24 @@
       "gloss": [
         {
           "zh": "wobei 引導補充說明，動詞在句尾",
-          "en": "I have worked in sales for three years, and I also have customer-service experience"
+          "en": "I have worked in sales for three years, and I also have customer-service experience",
+          "src": "notes"
         },
         {
           "zh": "wobei 引導從句，動詞要放句尾",
           "note": "這個選項有誤",
-          "en": "(incorrect)"
+          "en": "(incorrect)",
+          "src": "wrong"
         },
         {
           "zh": "indem 表示手段（透過…），不是補充說明",
           "note": "這個選項有誤",
-          "en": "(incorrect)"
+          "en": "(incorrect)",
+          "src": "wrong"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     }
   ]
 }

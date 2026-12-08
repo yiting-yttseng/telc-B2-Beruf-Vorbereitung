@@ -1,7 +1,7 @@
 /* 德文 B2 題庫 service worker：讓 app 第一次載入後可以離線使用。
    策略：同網域的檔案一律「先用快取、背景更新」（stale-while-revalidate），
    所以更新題庫或 index.html 後，下次開啟 app 就會看到新版。 */
-const CACHE = "b2quiz-v4";
+const CACHE = "b2quiz-v5";
 const SHELL = ["./", "index.html", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png",
   "icons/icon-maskable-512.png", "icons/apple-touch-icon.png", "icons/favicon-32.png", "tools/legacy-map.json"];
 

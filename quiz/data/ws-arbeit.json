@@ -19,25 +19,29 @@
           "ex": "Im Schichtdienst muss man belastbar sein, da auch in Notsituationen ruhiges Handeln gefragt ist.",
           "en": "resilient, able to cope with stress",
           "exZh": "輪班工作必須抗壓，因為緊急情況下也需要冷靜行動。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "有企圖心的",
           "ex": "Wer im Vertrieb ehrgeizig ist, übertrifft konsequent die gesteckten Quartalsziele.",
           "en": "ambitious",
           "exZh": "在業務部門有企圖心的人，會持續超越設定的季度目標。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "真誠的",
           "ex": "Wer im Kundengespräch authentisch wirkt, schafft dauerhaftes Vertrauen.",
           "en": "authentic",
           "exZh": "在客戶談話中顯得真誠的人，能建立長久的信任。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
       "legacy": "A9",
-      "sub": "soft-skills"
+      "sub": "soft-skills",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0002",
@@ -56,25 +60,29 @@
           "ex": "Wer in der Projektarbeit diszipliniert vorgeht, hält Deadlines zuverlässig ein.",
           "en": "disciplined",
           "exZh": "在專案工作中自律的人，會可靠地遵守期限。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "有同理心的",
           "ex": "In der psychosozialen Beratung muss man empathisch sein, um Klienten in schwierigen Situationen begleiten zu können.",
           "en": "empathetic",
           "exZh": "在心理社會諮詢中，必須有同理心，才能陪伴處於困境的當事人。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "熱情的",
           "ex": "Ein Verkäufer, der begeistert von seinem Produkt ist, überzeugt Kunden viel leichter.",
           "en": "enthusiastic",
           "exZh": "對自己產品充滿熱情的銷售員，更容易說服客戶。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
       "legacy": "A10",
-      "sub": "soft-skills"
+      "sub": "soft-skills",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0003",
@@ -93,25 +101,29 @@
           "ex": "In der psychosozialen Beratung muss man empathisch sein, um Klienten in schwierigen Situationen begleiten zu können.",
           "en": "empathetic",
           "exZh": "在心理社會諮詢中，必須有同理心，才能陪伴處於困境的當事人。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "有執行魄力的",
           "ex": "Eine Führungskraft muss durchsetzungsfähig sein, um notwendige Entscheidungen auch gegen Widerstand umzusetzen.",
           "en": "assertive",
           "exZh": "領導者必須有魄力，才能在遇到阻力時仍執行必要的決定。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "有創意的",
           "ex": "Im Produktdesign muss man einfallsreich sein, um Nutzerbedürfnisse auf unerwartete Weise zu erfüllen.",
           "en": "inventive, creative",
           "exZh": "產品設計必須有創意，才能以出人意料的方式滿足使用者需求。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
       "legacy": "A11",
-      "sub": "soft-skills"
+      "sub": "soft-skills",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0004",
@@ -130,25 +142,29 @@
           "ex": "Bei der Medikamentendosierung muss man sehr genau arbeiten, da Fehler lebensbedrohlich sein können.",
           "en": "precise, exact",
           "exZh": "配藥劑量時必須非常精確，因為錯誤可能危及生命。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "靈活彈性的",
           "ex": "In der Eventbranche muss man flexibel sein, weil kurzfristige Programmänderungen jederzeit möglich sind.",
           "en": "flexible",
           "exZh": "活動產業必須靈活，因為節目隨時可能臨時更改。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "有企圖心的",
           "ex": "Wer im Vertrieb ehrgeizig ist, übertrifft konsequent die gesteckten Quartalsziele.",
           "en": "ambitious",
           "exZh": "在業務部門有企圖心的人，會持續超越設定的季度目標。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
       "legacy": "A12",
-      "sub": "soft-skills"
+      "sub": "soft-skills",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0005",
@@ -167,25 +183,29 @@
           "ex": "Sie ist eine zuverlässige Kollegin.",
           "en": "reliable",
           "exZh": "她是一位可靠的同事。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "有目標、堅定",
           "ex": "Zielstrebige Nachwuchsführungskräfte arbeiten auch nach Rückschlägen konsequent an ihrer beruflichen Entwicklung.",
           "en": "determined, driven",
           "exZh": "有目標的儲備幹部即使遭遇挫折，也會持續努力發展自己的職涯。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "要求高的、有挑戰性",
           "ex": "Die Stelle im Qualitätsmanagement ist anspruchsvoll, weil sie fundiertes Fachwissen und höchste Genauigkeit gleichzeitig erfordert.",
           "en": "demanding",
           "exZh": "品質管理的職位要求很高，因為它同時需要紮實的專業知識與極高的精確度。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
       "legacy": "A26",
-      "sub": "soft-skills"
+      "sub": "soft-skills",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0006",
@@ -204,25 +224,29 @@
           "ex": "Im Vertrieb muss man zielorientiert arbeiten, um Verkaufsziele systematisch zu erreichen.",
           "en": "goal-oriented",
           "exZh": "在業務部門必須以目標為導向工作，才能有系統地達成銷售目標。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "專注",
           "ex": "Bei der Qualitätskontrolle am Fließband muss man konzentriert arbeiten, um Fehler frühzeitig zu erkennen.",
           "en": "focused",
           "exZh": "在生產線做品質管制時必須專注，才能及早發現錯誤。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "獨立自主",
           "ex": "Im Homeoffice muss man selbstständig arbeiten, da externe Kontrolle weitgehend wegfällt.",
           "en": "independent",
           "exZh": "在家工作必須自主，因為幾乎沒有外部監督。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
       "legacy": "A27",
-      "sub": "soft-skills"
+      "sub": "soft-skills",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0007",
@@ -241,25 +265,29 @@
           "ex": "Im Homeoffice muss man selbstständig arbeiten, da externe Kontrolle weitgehend wegfällt.",
           "en": "independent",
           "exZh": "在家工作必須自主，因為幾乎沒有外部監督。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "稱職、有專業能力",
           "ex": "Auf dem modernen Arbeitsmarkt reicht es nicht, fachlich kompetent zu sein – soziale Fähigkeiten sind ebenso gefragt.",
           "en": "competent",
           "exZh": "在現代勞動市場，只有專業能力是不夠的，社交能力同樣受到重視。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "費力的、累人的",
           "ex": "Nachtschichten im Krankenhaus sind körperlich und geistig anstrengend, weil das Personal trotz Müdigkeit höchste Aufmerksamkeit aufrechterhalten muss.",
           "en": "exhausting, strenuous",
           "exZh": "醫院的夜班在身體和精神上都很累人，因為人員即使疲倦也必須保持高度注意力。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
       "legacy": "A28",
-      "sub": "soft-skills"
+      "sub": "soft-skills",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0008",
@@ -278,25 +306,29 @@
           "ex": "Die Stelle im Qualitätsmanagement ist anspruchsvoll, weil sie fundiertes Fachwissen und höchste Genauigkeit gleichzeitig erfordert.",
           "en": "demanding",
           "exZh": "品質管理的職位要求很高，因為它同時需要紮實的專業知識與極高的精確度。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "費力的、累人的",
           "ex": "Nachtschichten im Krankenhaus sind körperlich und geistig anstrengend, weil das Personal trotz Müdigkeit höchste Aufmerksamkeit aufrechterhalten muss.",
           "en": "exhausting, strenuous",
           "exZh": "醫院的夜班在身體和精神上都很累人，因為人員即使疲倦也必須保持高度注意力。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "有目標、堅定",
           "ex": "Zielstrebige Nachwuchsführungskräfte arbeiten auch nach Rückschlägen konsequent an ihrer beruflichen Entwicklung.",
           "en": "determined, driven",
           "exZh": "有目標的儲備幹部即使遭遇挫折，也會持續努力發展自己的職涯。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
       "legacy": "A29",
-      "sub": "anforderungen"
+      "sub": "anforderungen",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0009",
@@ -315,25 +347,29 @@
           "ex": "In der technischen Dokumentation muss man präzise formulieren, damit Anleitungen weltweit korrekt angewendet werden.",
           "en": "precise",
           "exZh": "在技術文件中必須措辭精準，說明書才能在全球被正確使用。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "可靠（人或系統）",
           "ex": "In der IT-Administration muss man verlässlich sein, damit Systemausfälle innerhalb definierter Reaktionszeiten behoben werden.",
           "en": "reliable",
           "exZh": "在資訊系統管理中必須可靠，系統故障才能在規定的反應時間內排除。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "有目標、堅定",
           "ex": "Zielstrebige Nachwuchsführungskräfte arbeiten auch nach Rückschlägen konsequent an ihrer beruflichen Entwicklung.",
           "en": "determined, driven",
           "exZh": "有目標的儲備幹部即使遭遇挫折，也會持續努力發展自己的職涯。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
       "legacy": "A30",
-      "sub": "soft-skills"
+      "sub": "soft-skills",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0010",
@@ -354,24 +390,28 @@
           "en": "mindful / attentive",
           "ex": "In sozialen Berufen muss man achtsam sein, um die Bedürfnisse anderer frühzeitig zu erkennen.",
           "exZh": "在社會性職業中，必須保持正念，以便提早察覺他人的需求。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "einfallsreich（有創意）",
           "en": "resourceful / imaginative",
           "ex": "Im Produktdesign muss man einfallsreich sein, um Nutzerbedürfnisse auf unerwartete Weise zu erfüllen.",
           "exZh": "在產品設計中，必須有創意，才能以出乎意料的方式滿足用戶需求。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "genau（精確）",
           "en": "precise / accurate",
           "ex": "Bei der Medikamentendosierung muss man sehr genau arbeiten, da Fehler lebensbedrohlich sein können.",
           "exZh": "在藥品劑量方面，必須非常精確地工作，因為錯誤可能危及生命。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0011",
@@ -392,24 +432,28 @@
           "en": "open-minded",
           "ex": "Wer agil entwickelt, muss aufgeschlossen gegenüber neuen Arbeitsmethoden sein.",
           "exZh": "從事敏捷開發的人，必須對新工作方式保持開明的態度。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "ehrgeizig（有企圖心）",
           "en": "ambitious",
           "ex": "Wer im Vertrieb ehrgeizig ist, übertrifft konsequent die gesteckten Quartalsziele.",
           "exZh": "在銷售工作中有企圖心的人，能持續超越設定的季度目標。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "einfallsreich（有創意）",
           "en": "resourceful / imaginative",
           "ex": "Im Produktdesign muss man einfallsreich sein, um Nutzerbedürfnisse auf unerwartete Weise zu erfüllen.",
           "exZh": "在產品設計中，必須有創意，才能以出乎意料的方式滿足用戶需求。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0012",
@@ -430,24 +474,28 @@
           "en": "persevering / enduring",
           "ex": "In der Grundlagenforschung muss man ausdauernd sein, weil Experimente monatelang wiederholt werden.",
           "exZh": "在基礎研究中，必須有毅力，因為實驗往往需要反覆進行數月。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "durchsetzungsfähig（執行魄力）",
           "en": "assertive",
           "ex": "Eine Führungskraft muss durchsetzungsfähig sein, um notwendige Entscheidungen auch gegen Widerstand umzusetzen.",
           "exZh": "領導者必須具有執行魄力，才能克服阻力推行必要的決策。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "selbstständig（獨立自主）",
           "en": "independent",
           "ex": "Im Homeoffice muss man selbstständig arbeiten, da externe Kontrolle weitgehend wegfällt.",
           "exZh": "在居家辦公中，必須獨立工作，因為外部監督大幅減少。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0013",
@@ -468,24 +516,28 @@
           "en": "authentic",
           "ex": "Authentizität im Kundengespräch schafft Vertrauen und erhöht die Abschlussquote nachhaltig.",
           "exZh": "在客戶對話中的真誠，能建立信任並持續提升成交率。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "Einfallsreichtum（有創意）",
           "en": "resourceful / imaginative",
           "ex": "Einfallsreichtum im Produktdesign führt zu Lösungen, die Nutzerbedürfnisse auf überraschend einfache Weise erfüllen.",
           "exZh": "產品設計中的創意能帶來以出乎意料的簡單方式滿足用戶需求的解決方案。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "Lernbereitschaft（學習意願強）",
           "en": "eager to learn",
           "ex": "Lernbereitschaft ist in der IT-Branche unverzichtbar, da sich Technologien und Frameworks in kurzen Zyklen weiterentwickeln.",
           "exZh": "在IT行業中，學習意願是不可缺少的，因為技術和框架在短周期內不斷發展。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0014",
@@ -506,24 +558,28 @@
           "en": "disciplined",
           "ex": "Disziplin beim Einhalten von Deadlines ist in der Projektarbeit eine Grundvoraussetzung für reibungslose Abläufe.",
           "exZh": "在遵守截止期限方面的自律，是專案工作順利進行的基本前提。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "Flexibilität（靈活彈性）",
           "en": "flexible",
           "ex": "Flexibilität ist in der Eventbranche unverzichtbar, da kurzfristige Programmänderungen jederzeit möglich sind.",
           "exZh": "在活動產業中，靈活性是不可缺少的，因為隨時可能出現臨時節目變更。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "Durchsetzungsvermögen（執行魄力）",
           "en": "assertive",
           "ex": "Durchsetzungsvermögen ist gefragt, wenn es darum geht, unpopuläre, aber notwendige Entscheidungen im Team umzusetzen.",
           "exZh": "當需要在團隊中推行不受歡迎但必要的決策時，執行魄力是不可或缺的。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0015",
@@ -544,24 +600,28 @@
           "en": "efficient",
           "ex": "Wer in der Lagerverwaltung effizient arbeitet, kann Lieferzeiten deutlich verkürzen.",
           "exZh": "在倉庫管理中工作有效率的人，能顯著縮短交貨時間。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "kritikfähig（能接受批評）",
           "en": "open to criticism",
           "ex": "Im agilen Arbeitsumfeld muss man kritikfähig sein, da Feedback-Runden regelmäßig stattfinden.",
           "exZh": "在敏捷工作環境中，必須能接受批評，因為反饋環節定期舉行。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "authentisch（真誠）",
           "en": "authentic",
           "ex": "Wer im Kundengespräch authentisch wirkt, schafft dauerhaftes Vertrauen.",
           "exZh": "在客戶對話中表現真誠的人，能建立持久的信任。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0016",
@@ -582,24 +642,28 @@
           "en": "ambitious",
           "ex": "Ehrgeiz in der Vertriebsabteilung treibt Mitarbeitende an, Quartalsziele konsequent zu übertreffen.",
           "exZh": "銷售部門的企圖心驅使員工持續超越季度目標。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "Genauigkeit（精確）",
           "en": "precise / accurate",
           "ex": "Genauigkeit bei der Medikamentendosierung ist in der Apotheke eine absolute Sicherheitsanforderung.",
           "exZh": "藥品劑量方面的精確性是藥局的絕對安全要求。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "Freundlichkeit（友善親切）",
           "en": "friendly",
           "ex": "Freundlichkeit im Umgang mit Reklamationen verhindert, dass unzufriedene Kunden das Unternehmen verlassen.",
           "exZh": "在處理投訴時保持友善，能防止不滿意的客戶離開公司。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0017",
@@ -620,24 +684,28 @@
           "en": "self-motivated",
           "ex": "In wenig strukturierten Umgebungen muss man eigeninitiativ handeln, ohne auf Anweisungen zu warten.",
           "exZh": "在結構不清晰的環境中，必須主動行動，而不是等待指示。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "teamfähig（團隊合作）",
           "en": "team-oriented",
           "ex": "In der Softwareentwicklung muss man teamfähig sein, da Code-Reviews und gemeinsame Sprints zum Alltag gehören.",
           "exZh": "在軟體開發中，必須能夠團隊合作，因為代碼審查和共同衝刺是日常工作的一部分。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "konzentriert（專注）",
           "en": "focused",
           "ex": "Bei der Qualitätskontrolle am Fließband muss man konzentriert arbeiten, um Fehler frühzeitig zu erkennen.",
           "exZh": "在流水線質量控制中，必須專注地工作，以便及早發現錯誤。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0018",
@@ -658,24 +726,28 @@
           "en": "empathetic",
           "ex": "Empathie ist in der psychosozialen Beratung unabdingbar, um Klienten in schwierigen Lebenssituationen angemessen begleiten zu können.",
           "exZh": "在心理社會諮詢中，同理心是不可缺少的，以便在困難的生活處境中適當地陪伴客戶。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "Lernbereitschaft（學習意願強）",
           "en": "eager to learn",
           "ex": "Lernbereitschaft ist in der IT-Branche unverzichtbar, da sich Technologien und Frameworks in kurzen Zyklen weiterentwickeln.",
           "exZh": "在IT行業中，學習意願是不可缺少的，因為技術和框架在短周期內不斷發展。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "Authentizität（真誠）",
           "en": "authentic",
           "ex": "Authentizität im Kundengespräch schafft Vertrauen und erhöht die Abschlussquote nachhaltig.",
           "exZh": "在客戶對話中的真誠，能建立信任並持續提升成交率。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0019",
@@ -696,24 +768,28 @@
           "en": "committed / dedicated",
           "ex": "Wer auch außerhalb der Arbeitszeit engagiert ist, zeigt Verantwortungsbewusstsein über den eigenen Bereich hinaus.",
           "exZh": "工作時間以外也投入的人，展現了超出自身職責範圍的責任感。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "präzise（精準）",
           "en": "precise",
           "ex": "In der technischen Dokumentation muss man präzise formulieren, damit Anleitungen weltweit korrekt angewendet werden.",
           "exZh": "在技術文件中，必須精準地表達，才能讓說明書在全球範圍內被正確應用。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "belastbar（抗壓）",
           "en": "resilient / stress-resistant",
           "ex": "Im Schichtdienst muss man belastbar sein, da auch in Notsituationen ruhiges Handeln gefragt ist.",
           "exZh": "在輪班工作中，必須抗壓，因為在緊急情況下也需要冷靜行動。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0020",
@@ -734,24 +810,28 @@
           "en": "friendly",
           "ex": "Bei Reklamationen muss man freundlich bleiben, damit unzufriedene Kunden das Unternehmen nicht verlassen.",
           "exZh": "在處理投訴時必須保持友善，以防止不滿意的客戶離開公司。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "aufgeschlossen（開明）",
           "en": "open-minded",
           "ex": "Wer agil entwickelt, muss aufgeschlossen gegenüber neuen Arbeitsmethoden sein.",
           "exZh": "從事敏捷開發的人，必須對新工作方式保持開明的態度。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "ausdauernd（有毅力）",
           "en": "persevering / enduring",
           "ex": "In der Grundlagenforschung muss man ausdauernd sein, weil Experimente monatelang wiederholt werden.",
           "exZh": "在基礎研究中，必須有毅力，因為實驗往往需要反覆進行數月。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0021",
@@ -772,24 +852,28 @@
           "en": "patient",
           "ex": "In der Ausbildungsbetreuung muss man geduldig sein, damit Auszubildende komplexe Abläufe verstehen.",
           "exZh": "在培訓輔導中，必須有耐心，才能讓學員理解複雜的流程。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "überzeugend（有說服力）",
           "en": "persuasive",
           "ex": "Wer überzeugend argumentiert, kann neue Strategien intern verankern und Widerstände im Team überwinden.",
           "exZh": "能夠令人信服地論證的人，能在內部推行新策略並克服團隊阻力。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "verlässlich（可靠）",
           "en": "reliable",
           "ex": "In der IT-Administration muss man verlässlich sein, damit Systemausfälle innerhalb definierter Reaktionszeiten behoben werden.",
           "exZh": "在IT管理中，必須可靠，才能在規定的響應時間內修復系統故障。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0022",
@@ -810,24 +894,28 @@
           "en": "precise / accurate",
           "ex": "Genauigkeit bei der Medikamentendosierung ist in der Apotheke eine absolute Sicherheitsanforderung.",
           "exZh": "藥品劑量方面的精確性是藥局的絕對安全要求。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "Flexibilität（靈活彈性）",
           "en": "flexible",
           "ex": "Flexibilität ist in der Eventbranche unverzichtbar, da kurzfristige Programmänderungen jederzeit möglich sind.",
           "exZh": "在活動產業中，靈活性是不可缺少的，因為隨時可能出現臨時節目變更。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "Geduld（有耐心）",
           "en": "patient",
           "ex": "Geduld ist in der Ausbildungsbetreuung essenziell, damit Auszubildende komplexe Abläufe Schritt für Schritt verstehen können.",
           "exZh": "在培訓輔導中，耐心是至關重要的，以便學員能夠一步一步理解複雜的流程。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0023",
@@ -848,24 +936,28 @@
           "en": "conscientious",
           "ex": "In der Buchführung muss man gewissenhaft arbeiten, damit Jahresabschlüsse fehlerfrei eingereicht werden.",
           "exZh": "在記帳工作中，必須嚴謹地工作，才能無誤提交年度財務報告。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "kritikfähig（能接受批評）",
           "en": "open to criticism",
           "ex": "Im agilen Arbeitsumfeld muss man kritikfähig sein, da Feedback-Runden regelmäßig stattfinden.",
           "exZh": "在敏捷工作環境中，必須能接受批評，因為反饋環節定期舉行。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "überzeugend（有說服力）",
           "en": "persuasive",
           "ex": "Wer überzeugend argumentiert, kann neue Strategien intern verankern und Widerstände im Team überwinden.",
           "exZh": "能夠令人信服地論證的人，能在內部推行新策略並克服團隊阻力。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0024",
@@ -886,24 +978,28 @@
           "en": "manually skilled",
           "ex": "In der Zahntechnik muss man handwerklich geschickt sein, da Zahnersatz millimetergenau gefertigt wird.",
           "exZh": "在牙科技術中，必須手工靈巧，因為義齒必須精確到毫米製作。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "stressresistent（耐壓）",
           "en": "stress-resistant",
           "ex": "Im Notarztdienst muss man stressresistent sein, da unter Zeitdruck lebenserhaltende Entscheidungen getroffen werden.",
           "exZh": "在急救醫療中，必須能耐壓，因為必須在時間壓力下做出維持生命的決策。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "freundlich（友善親切）",
           "en": "friendly",
           "ex": "Bei Reklamationen muss man freundlich bleiben, damit unzufriedene Kunden das Unternehmen nicht verlassen.",
           "exZh": "在處理投訴時必須保持友善，以防止不滿意的客戶離開公司。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0025",
@@ -924,24 +1020,28 @@
           "en": "helpful",
           "ex": "Wenn Kollegen hilfsbereit sind, werden neue Mitarbeitende schneller eingearbeitet.",
           "exZh": "當同事樂於助人時，新員工能更快地融入工作。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "verlässlich（可靠）",
           "en": "reliable",
           "ex": "In der IT-Administration muss man verlässlich sein, damit Systemausfälle innerhalb definierter Reaktionszeiten behoben werden.",
           "exZh": "在IT管理中，必須可靠，才能在規定的響應時間內修復系統故障。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "zielorientiert（目標導向）",
           "en": "goal-oriented",
           "ex": "Im Vertrieb muss man zielorientiert arbeiten, um Verkaufsziele systematisch zu erreichen.",
           "exZh": "在銷售工作中，必須以目標為導向地工作，才能系統性地實現銷售目標。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0026",
@@ -962,24 +1062,28 @@
           "en": "strong communicator",
           "ex": "Im Vertrieb muss man kommunikationsstark sein, um Kundenbedürfnisse präzise zu erfragen.",
           "exZh": "在銷售工作中，必須有強大的溝通能力，才能準確詢問客戶需求。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "zuverlässig（可靠守信）",
           "en": "reliable / dependable",
           "ex": "Im Außendienst muss man zuverlässig sein, vereinbarte Termine einhalten und zeitnah Rückmeldungen geben.",
           "exZh": "在外勤工作中，必須可靠，遵守約定的時間並及時提供反饋。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "zeitmanagementstark（時間管理）",
           "en": "good at time management",
           "ex": "Wer zeitmanagementstark ist, kann mehrere Kundenprojekte parallel betreuen, ohne Fristen zu vernachlässigen.",
           "exZh": "擅長時間管理的人，能同時處理多個客戶項目，而不會忽略截止日期。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0027",
@@ -1000,24 +1104,28 @@
           "en": "focused",
           "ex": "Konzentrationsfähigkeit ist bei der Qualitätskontrolle am Fließband entscheidend, um Fehler frühzeitig zu erkennen.",
           "exZh": "在流水線質量控制中，專注力是至關重要的，以便及早發現錯誤。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "Kompetenz（稱職）",
           "en": "competent",
           "ex": "Fachliche Kompetenz allein reicht im modernen Arbeitsmarkt nicht aus – soziale Fähigkeiten sind ebenso gefragt.",
           "exZh": "在現代就業市場中，僅有專業能力是不夠的——社交技能同樣受到重視。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "Pünktlichkeit（守時）",
           "en": "punctual",
           "ex": "Pünktlichkeit in der Logistik ist betriebskritisch, da Verspätungen in der Lieferkette zu Produktionsstillständen führen können.",
           "exZh": "物流中的準時性對業務至關重要，因為供應鏈中的延誤可能導致生產停頓。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0028",
@@ -1038,24 +1146,28 @@
           "en": "creative",
           "ex": "In der Werbebranche muss man kreativ sein, um Kampagnen zu entwickeln, die im Gedächtnis bleiben.",
           "exZh": "在廣告行業中，必須有創意，才能開發令人難忘的活動。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "aufgeschlossen（開明）",
           "en": "open-minded",
           "ex": "Wer agil entwickelt, muss aufgeschlossen gegenüber neuen Arbeitsmethoden sein.",
           "exZh": "從事敏捷開發的人，必須對新工作方式保持開明的態度。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "begeistert（熱情）",
           "en": "enthusiastic",
           "ex": "Ein Verkäufer, der begeistert von seinem Produkt ist, überzeugt Kunden viel leichter.",
           "exZh": "對自己產品充滿熱情的銷售員，能更輕鬆地說服客戶。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0029",
@@ -1076,24 +1188,28 @@
           "en": "open to criticism",
           "ex": "Im agilen Arbeitsumfeld muss man kritikfähig sein, da Feedback-Runden regelmäßig stattfinden.",
           "exZh": "在敏捷工作環境中，必須能接受批評，因為反饋環節定期舉行。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "achtsam（正念專注）",
           "en": "mindful / attentive",
           "ex": "In sozialen Berufen muss man achtsam sein, um die Bedürfnisse anderer frühzeitig zu erkennen.",
           "exZh": "在社會性職業中，必須保持正念，以便提早察覺他人的需求。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "kommunikationsstark（溝通能力強）",
           "en": "strong communicator",
           "ex": "Im Vertrieb muss man kommunikationsstark sein, um Kundenbedürfnisse präzise zu erfragen.",
           "exZh": "在銷售工作中，必須有強大的溝通能力，才能準確詢問客戶需求。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0030",
@@ -1114,24 +1230,28 @@
           "en": "customer-oriented",
           "ex": "Kundenorientierung bedeutet, Serviceprozesse so zu gestalten, dass Anliegen schnell und zur Zufriedenheit der Kunden gelöst werden.",
           "exZh": "客戶導向意味著設計服務流程，使客戶的需求能夠快速並令其滿意地得到解決。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "Gewissenhaftigkeit（嚴謹負責）",
           "en": "conscientious",
           "ex": "Gewissenhaftigkeit in der Buchführung stellt sicher, dass Jahresabschlüsse fehlerfrei und fristgerecht eingereicht werden.",
           "exZh": "記帳工作中的嚴謹性確保年度財務報告能夠無誤且按時提交。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "Präzision（精準）",
           "en": "precise",
           "ex": "Präzision in der technischen Dokumentation stellt sicher, dass Montageanleitungen weltweit korrekt angewendet werden können.",
           "exZh": "技術文件中的精準性確保裝配說明能夠在全球範圍內被正確應用。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0031",
@@ -1152,24 +1272,28 @@
           "en": "eager to learn",
           "ex": "In der IT-Branche muss man lernbereit sein, weil sich Technologien ständig weiterentwickeln.",
           "exZh": "在IT行業中，必須有學習意願，因為技術不斷發展。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "begeistert（熱情）",
           "en": "enthusiastic",
           "ex": "Ein Verkäufer, der begeistert von seinem Produkt ist, überzeugt Kunden viel leichter.",
           "exZh": "對自己產品充滿熱情的銷售員，能更輕鬆地說服客戶。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "kommunikationsstark（溝通能力強）",
           "en": "strong communicator",
           "ex": "Im Vertrieb muss man kommunikationsstark sein, um Kundenbedürfnisse präzise zu erfragen.",
           "exZh": "在銷售工作中，必須有強大的溝通能力，才能準確詢問客戶需求。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0032",
@@ -1190,24 +1314,28 @@
           "en": "media literate",
           "ex": "Wer medienkompetent ist, kann digitale Quellen kritisch bewerten und Informationen zielgruppengerecht aufbereiten.",
           "exZh": "具有媒體素養的人能批判性地評估數字來源，並針對目標群體整理信息。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "zielstrebig（有目標、堅定）",
           "en": "determined / driven",
           "ex": "Zielstrebige Nachwuchsführungskräfte arbeiten auch nach Rückschlägen konsequent an ihrer beruflichen Entwicklung.",
           "exZh": "有目標的年輕領導者即使遭遇挫折，也能堅持不懈地推進自己的職業發展。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "authentisch（真誠）",
           "en": "authentic",
           "ex": "Wer im Kundengespräch authentisch wirkt, schafft dauerhaftes Vertrauen.",
           "exZh": "在客戶對話中表現真誠的人，能建立持久的信任。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0033",
@@ -1228,24 +1356,28 @@
           "en": "organized",
           "ex": "Im Eventmanagement muss man gut organisiert sein, um Dienstleister, Termine und Budget gleichzeitig zu koordinieren.",
           "exZh": "在活動管理中，必須有良好的組織能力，才能同時協調服務商、日程和預算。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "flexibel（靈活彈性）",
           "en": "flexible",
           "ex": "In der Eventbranche muss man flexibel sein, weil kurzfristige Programmänderungen jederzeit möglich sind.",
           "exZh": "在活動產業中，必須靈活，因為隨時可能出現臨時節目變更。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "engagiert（投入）",
           "en": "committed / dedicated",
           "ex": "Wer auch außerhalb der Arbeitszeit engagiert ist, zeigt Verantwortungsbewusstsein über den eigenen Bereich hinaus.",
           "exZh": "工作時間以外也投入的人，展現了超出自身職責範圍的責任感。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0034",
@@ -1266,24 +1398,28 @@
           "en": "pragmatic",
           "ex": "Wenn theoretische Lösungen nicht umsetzbar sind, muss man pragmatisch handeln und schnelle Alternativen finden.",
           "exZh": "當理論解決方案無法實施時，必須務實行動，迅速找到替代方案。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "strukturiert（有條理）",
           "en": "structured",
           "ex": "In der Buchhaltung muss man strukturiert vorgehen, um Transaktionen nachvollziehbar zu dokumentieren.",
           "exZh": "在記帳工作中，必須有條理地處理，才能使交易記錄可追溯。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "handwerklich geschickt（手工靈巧）",
           "en": "manually skilled",
           "ex": "In der Zahntechnik muss man handwerklich geschickt sein, da Zahnersatz millimetergenau gefertigt wird.",
           "exZh": "在牙科技術中，必須手工靈巧，因為義齒必須精確到毫米製作。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0035",
@@ -1304,24 +1440,28 @@
           "en": "punctual",
           "ex": "In der Logistik muss man pünktlich liefern, da Verzögerungen die gesamte Lieferkette beeinträchtigen.",
           "exZh": "在物流中，必須準時交貨，因為延誤會影響整個供應鏈。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "hilfsbereit（樂於助人）",
           "en": "helpful",
           "ex": "Wenn Kollegen hilfsbereit sind, werden neue Mitarbeitende schneller eingearbeitet.",
           "exZh": "當同事樂於助人時，新員工能更快地融入工作。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "lernbereit（學習意願強）",
           "en": "eager to learn",
           "ex": "In der IT-Branche muss man lernbereit sein, weil sich Technologien ständig weiterentwickeln.",
           "exZh": "在IT行業中，必須有學習意願，因為技術不斷發展。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0036",
@@ -1342,24 +1482,28 @@
           "en": "self-confident",
           "ex": "Beim Präsentieren vor dem Vorstand muss man selbstbewusst auftreten, um die eigene Arbeit überzeugend zu vertreten.",
           "exZh": "在董事會前演講時，必須自信地表現，才能令人信服地呈現自己的工作。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "flexibel（靈活彈性）",
           "en": "flexible",
           "ex": "In der Eventbranche muss man flexibel sein, weil kurzfristige Programmänderungen jederzeit möglich sind.",
           "exZh": "在活動產業中，必須靈活，因為隨時可能出現臨時節目變更。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "pünktlich（守時）",
           "en": "punctual",
           "ex": "In der Logistik muss man pünktlich liefern, da Verzögerungen die gesamte Lieferkette beeinträchtigen.",
           "exZh": "在物流中，必須準時交貨，因為延誤會影響整個供應鏈。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0037",
@@ -1380,24 +1524,28 @@
           "en": "socially competent",
           "ex": "In interkulturellen Teams muss man sozial kompetent sein, um effektiv zu kommunizieren und Konflikte zu deeskalieren.",
           "exZh": "在跨文化團隊中，必須具有社交能力，才能有效溝通並化解衝突。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "verlässlich（可靠）",
           "en": "reliable",
           "ex": "In der IT-Administration muss man verlässlich sein, damit Systemausfälle innerhalb definierter Reaktionszeiten behoben werden.",
           "exZh": "在IT管理中，必須可靠，才能在規定的響應時間內修復系統故障。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "zielorientiert（目標導向）",
           "en": "goal-oriented",
           "ex": "Im Vertrieb muss man zielorientiert arbeiten, um Verkaufsziele systematisch zu erreichen.",
           "exZh": "在銷售工作中，必須以目標為導向地工作，才能系統性地實現銷售目標。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0038",
@@ -1418,24 +1566,28 @@
           "en": "stress-resistant",
           "ex": "Im Notarztdienst muss man stressresistent sein, da unter Zeitdruck lebenserhaltende Entscheidungen getroffen werden.",
           "exZh": "在急救醫療中，必須能耐壓，因為必須在時間壓力下做出維持生命的決策。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "pragmatisch（務實）",
           "en": "pragmatic",
           "ex": "Wenn theoretische Lösungen nicht umsetzbar sind, muss man pragmatisch handeln und schnelle Alternativen finden.",
           "exZh": "當理論解決方案無法實施時，必須務實行動，迅速找到替代方案。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "organisiert（組織有序）",
           "en": "organized",
           "ex": "Im Eventmanagement muss man gut organisiert sein, um Dienstleister, Termine und Budget gleichzeitig zu koordinieren.",
           "exZh": "在活動管理中，必須有良好的組織能力，才能同時協調服務商、日程和預算。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0039",
@@ -1456,24 +1608,28 @@
           "en": "structured",
           "ex": "In der Buchhaltung muss man strukturiert vorgehen, um Transaktionen nachvollziehbar zu dokumentieren.",
           "exZh": "在記帳工作中，必須有條理地處理，才能使交易記錄可追溯。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "selbstbewusst（有自信）",
           "en": "self-confident",
           "ex": "Beim Präsentieren vor dem Vorstand muss man selbstbewusst auftreten, um die eigene Arbeit überzeugend zu vertreten.",
           "exZh": "在董事會前演講時，必須自信地表現，才能令人信服地呈現自己的工作。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "kritikfähig（能接受批評）",
           "en": "open to criticism",
           "ex": "Im agilen Arbeitsumfeld muss man kritikfähig sein, da Feedback-Runden regelmäßig stattfinden.",
           "exZh": "在敏捷工作環境中，必須能接受批評，因為反饋環節定期舉行。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0040",
@@ -1494,24 +1650,28 @@
           "en": "team-oriented",
           "ex": "In der Softwareentwicklung muss man teamfähig sein, da Code-Reviews und gemeinsame Sprints zum Alltag gehören.",
           "exZh": "在軟體開發中，必須能夠團隊合作，因為代碼審查和共同衝刺是日常工作的一部分。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "kompetent（稱職）",
           "en": "competent",
           "ex": "Auf dem modernen Arbeitsmarkt reicht es nicht, fachlich kompetent zu sein – soziale Fähigkeiten sind ebenso gefragt.",
           "exZh": "在現代就業市場中，僅有專業稱職是不夠的——社交技能同樣受到重視。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "führungsstark（有領導力）",
           "en": "strong leader",
           "ex": "Eine führungsstarke Person koordiniert heterogene Teams so, dass jeder seine Stärken einbringen kann.",
           "exZh": "一個有領導力的人能協調多元化的團隊，讓每個人都能發揮自己的優勢。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0041",
@@ -1532,24 +1692,28 @@
           "en": "skilled negotiator",
           "ex": "Im Einkauf muss man verhandlungsstark sein, um mit Lieferanten günstige Konditionen auszuhandeln.",
           "exZh": "在採購工作中，必須有談判能力，才能與供應商協商有利的條件。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "zuverlässig（可靠守信）",
           "en": "reliable / dependable",
           "ex": "Im Außendienst muss man zuverlässig sein, vereinbarte Termine einhalten und zeitnah Rückmeldungen geben.",
           "exZh": "在外勤工作中，必須可靠，遵守約定的時間並及時提供反饋。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "belastbar（抗壓）",
           "en": "resilient / stress-resistant",
           "ex": "Im Schichtdienst muss man belastbar sein, da auch in Notsituationen ruhiges Handeln gefragt ist.",
           "exZh": "在輪班工作中，必須抗壓，因為在緊急情況下也需要冷靜行動。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0042",
@@ -1570,24 +1734,28 @@
           "en": "reliable",
           "ex": "Verlässlichkeit in der IT-Administration bedeutet, dass Systemausfälle innerhalb definierter Reaktionszeiten behoben werden.",
           "exZh": "IT管理中的可靠性意味著系統故障必須在規定的響應時間內得到修復。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "Selbstbewusstsein（有自信）",
           "en": "self-confident",
           "ex": "Selbstbewusstsein ist beim Präsentieren von Projektergebnissen vor dem Vorstand entscheidend, um die eigene Arbeit überzeugend zu vertreten.",
           "exZh": "在向董事會展示項目成果時，自信心是至關重要的，以便令人信服地呈現自己的工作。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "Aufgeschlossenheit（開明）",
           "en": "open-minded",
           "ex": "Aufgeschlossenheit gegenüber neuen Arbeitsmethoden ist in der agilen Softwareentwicklung unerlässlich.",
           "exZh": "對新工作方式保持開明的態度，在敏捷軟體開發中是不可缺少的。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0043",
@@ -1608,24 +1776,28 @@
           "en": "persuasive",
           "ex": "Wer überzeugend argumentiert, kann neue Strategien intern verankern und Widerstände im Team überwinden.",
           "exZh": "能夠令人信服地論證的人，能在內部推行新策略並克服團隊阻力。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "organisiert（組織有序）",
           "en": "organized",
           "ex": "Im Eventmanagement muss man gut organisiert sein, um Dienstleister, Termine und Budget gleichzeitig zu koordinieren.",
           "exZh": "在活動管理中，必須有良好的組織能力，才能同時協調服務商、日程和預算。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "achtsam（正念專注）",
           "en": "mindful / attentive",
           "ex": "In sozialen Berufen muss man achtsam sein, um die Bedürfnisse anderer frühzeitig zu erkennen.",
           "exZh": "在社會性職業中，必須保持正念，以便提早察覺他人的需求。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0044",
@@ -1646,24 +1818,28 @@
           "en": "good at time management",
           "ex": "Wer zeitmanagementstark ist, kann mehrere Kundenprojekte parallel betreuen, ohne Fristen zu vernachlässigen.",
           "exZh": "擅長時間管理的人，能同時處理多個客戶項目，而不會忽略截止日期。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "empathisch（有同理心）",
           "en": "empathetic",
           "ex": "In der psychosozialen Beratung muss man empathisch sein, um Klienten in schwierigen Situationen begleiten zu können.",
           "exZh": "在心理社會諮詢中，必須有同理心，才能陪伴處於困難情況下的客戶。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "medienkompetent（媒體素養）",
           "en": "media literate",
           "ex": "Wer medienkompetent ist, kann digitale Quellen kritisch bewerten und Informationen zielgruppengerecht aufbereiten.",
           "exZh": "具有媒體素養的人能批判性地評估數字來源，並針對目標群體整理信息。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0045",
@@ -1684,24 +1860,28 @@
           "en": "goal-oriented",
           "ex": "Zielorientierung ist im Vertrieb entscheidend, weil nur wer klare Prioritäten setzt, seine Verkaufsziele systematisch erreichen kann.",
           "exZh": "在銷售工作中，目標導向是至關重要的，因為只有設定明確優先順序的人才能系統性地實現銷售目標。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "Lernbereitschaft（學習意願強）",
           "en": "eager to learn",
           "ex": "Lernbereitschaft ist in der IT-Branche unverzichtbar, da sich Technologien und Frameworks in kurzen Zyklen weiterentwickeln.",
           "exZh": "在IT行業中，學習意願是不可缺少的，因為技術和框架在短周期內不斷發展。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "Zeitmanagement（時間管理）",
           "en": "good at time management",
           "ex": "Effektives Zeitmanagement ermöglicht es, mehrere Kundenprojekte parallel zu betreuen, ohne dabei Qualität oder Fristen zu vernachlässigen.",
           "exZh": "有效的時間管理使同時處理多個客戶項目成為可能，而不會忽略質量或截止日期。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0046",
@@ -1722,24 +1902,28 @@
           "en": "exciting / thrilling",
           "ex": "Die Arbeit als Notärztin ist aufregend, weil jeder Einsatz eine andere Diagnose und eine sofortige Entscheidung verlangt.",
           "exZh": "急救醫生的工作令人興奮，因為每次出診都需要不同的診斷和即時的決策。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "bedauerlich（令人遺憾的）",
           "en": "regrettable / unfortunate",
           "ex": "Es ist bedauerlich, dass das Forschungsbudget gekürzt wurde, obwohl das Projekt kurz vor einem Durchbruch stand.",
           "exZh": "令人遺憾的是，儘管該項目即將取得突破，研究預算卻被削減了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "modern（現代化的）",
           "en": "modern / up-to-date",
           "ex": "Das Labor ist mit moderner Messtechnik ausgestattet, sodass präzise Materialdaten in Echtzeit erfasst werden können.",
           "exZh": "實驗室配備了現代化的測量技術，因此可以實時採集精確的材料數據。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0047",
@@ -1760,24 +1944,28 @@
           "en": "costly / elaborate",
           "ex": "Die Zertifizierung nach ISO-Norm ist aufwendig, weil sie umfangreiche Dokumentation, interne Audits und externe Prüfungen umfasst.",
           "exZh": "按照ISO標準進行認證耗時費力，因為它包括大量文件記錄、內部審計和外部檢查。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "bedauerlich（令人遺憾的）",
           "en": "regrettable / unfortunate",
           "ex": "Es ist bedauerlich, dass das Forschungsbudget gekürzt wurde, obwohl das Projekt kurz vor einem Durchbruch stand.",
           "exZh": "令人遺憾的是，儘管該項目即將取得突破，研究預算卻被削減了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sicher（安全穩定的）",
           "en": "safe / secure / stable",
           "ex": "Eine Stelle im öffentlichen Dienst gilt als sicher, weil Kündigungen dort an strenge gesetzliche Voraussetzungen geknüpft sind.",
           "exZh": "公共服務部門的職位被認為是穩定的，因為解僱與嚴格的法律前提條件相關聯。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0048",
@@ -1798,24 +1986,28 @@
           "en": "regrettable / unfortunate",
           "ex": "Es ist bedauerlich, dass das Forschungsbudget gekürzt wurde, obwohl das Projekt kurz vor einem Durchbruch stand.",
           "exZh": "令人遺憾的是，儘管該項目即將取得突破，研究預算卻被削減了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "zukunftsfähig（有未來性的）",
           "en": "future-proof / viable",
           "ex": "Nur zukunftsfähige Geschäftsmodelle überleben in einem Markt, der von Digitalisierung und ökologischem Wandel gleichzeitig geprägt wird.",
           "exZh": "在一個同時被數字化和生態轉型所塑造的市場中，只有具備未來性的商業模式才能存活。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "zufrieden（滿意的）",
           "en": "satisfied / content",
           "ex": "Mitarbeitende sind zufrieden, wenn ihre Leistungen regelmäßig anerkannt und Weiterentwicklungsmöglichkeiten aktiv angeboten werden.",
           "exZh": "當員工的績效受到定期認可並積極提供進步機會時，他們會感到滿意。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0049",
@@ -1836,24 +2028,28 @@
           "en": "limited / restricted",
           "ex": "Da das Forschungsbudget begrenzt ist, müssen Laborressourcen sorgfältig geplant und priorisiert werden.",
           "exZh": "由於研究預算有限，必須仔細規劃和確定實驗室資源的優先順序。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "optimal（最佳的）",
           "en": "optimal",
           "ex": "Simulationsparameter müssen optimal gewählt werden, damit das Modell das reale Materialverhalten möglichst genau abbildet.",
           "exZh": "模擬參數必須選擇最優，以便模型能盡可能精確地反映真實的材料行為。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "gefährlich（危險的）",
           "en": "dangerous / hazardous",
           "ex": "Der Umgang mit chemischen Reagenzien im Labor ist gefährlich, weshalb Schutzkleidung und strikte Sicherheitsprotokolle vorgeschrieben sind.",
           "exZh": "實驗室中處理化學試劑是危險的，因此規定必須穿著防護服並遵守嚴格的安全規程。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0050",
@@ -1874,24 +2070,28 @@
           "en": "dangerous / hazardous",
           "ex": "Der Umgang mit chemischen Reagenzien im Labor ist gefährlich, weshalb Schutzkleidung und strikte Sicherheitsprotokolle vorgeschrieben sind.",
           "exZh": "實驗室中處理化學試劑是危險的，因此規定必須穿著防護服並遵守嚴格的安全規程。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "aufregend（令人興奮的）",
           "en": "exciting / thrilling",
           "ex": "Die Arbeit als Notärztin ist aufregend, weil jeder Einsatz eine andere Diagnose und eine sofortige Entscheidung verlangt.",
           "exZh": "急救醫生的工作令人興奮，因為每次出診都需要不同的診斷和即時的決策。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "herausfordernd（有挑戰性的）",
           "en": "challenging",
           "ex": "Die Entwicklung bioabbaubarer Verpackungsmaterialien ist herausfordernd, weil mechanische Stabilität und ökologische Verträglichkeit selten gleichzeitig optimiert werden können.",
           "exZh": "開發可生物降解的包裝材料具有挑戰性，因為機械穩定性和生態相容性很難同時得到優化。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0051",
@@ -1912,24 +2112,28 @@
           "en": "challenging",
           "ex": "Die Entwicklung bioabbaubarer Verpackungsmaterialien ist herausfordernd, weil mechanische Stabilität und ökologische Verträglichkeit selten gleichzeitig optimiert werden können.",
           "exZh": "開發可生物降解的包裝材料具有挑戰性，因為機械穩定性和生態相容性很難同時得到優化。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "ungewöhnlich（不尋常的）",
           "en": "unusual / uncommon",
           "ex": "Der Befund ist ungewöhnlich, weil das Messsignal bei dieser Temperatur normalerweise nicht auftritt und auf eine bisher unbekannte Phasenumwandlung hinweisen könnte.",
           "exZh": "這個發現很不尋常，因為這種測量信號在這個溫度下通常不會出現，可能指向一個迄今未知的相變。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "modern（現代化的）",
           "en": "modern / up-to-date",
           "ex": "Das Labor ist mit moderner Messtechnik ausgestattet, sodass präzise Materialdaten in Echtzeit erfasst werden können.",
           "exZh": "實驗室配備了現代化的測量技術，因此可以實時採集精確的材料數據。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0052",
@@ -1950,24 +2154,28 @@
           "en": "interesting",
           "ex": "Die Materialforschung ist interessant, weil sie erklärt, warum sich Stoffe unter extremen Bedingungen wie Hitze oder Druck unterschiedlich verhalten.",
           "exZh": "材料研究很有趣，因為它解釋了為什麼物質在高溫或高壓等極端條件下會有不同的表現。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "modern（現代化的）",
           "en": "modern / up-to-date",
           "ex": "Das Labor ist mit moderner Messtechnik ausgestattet, sodass präzise Materialdaten in Echtzeit erfasst werden können.",
           "exZh": "實驗室配備了現代化的測量技術，因此可以實時採集精確的材料數據。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "begrenzt（有限的）",
           "en": "limited / restricted",
           "ex": "Da das Forschungsbudget begrenzt ist, müssen Laborressourcen sorgfältig geplant und priorisiert werden.",
           "exZh": "由於研究預算有限，必須仔細規劃和確定實驗室資源的優先順序。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0053",
@@ -1988,24 +2196,28 @@
           "en": "international",
           "ex": "Das Unternehmen ist international aufgestellt, weshalb Mitarbeitende regelmäßig mit Partnern aus Asien, Amerika und Europa zusammenarbeiten.",
           "exZh": "該公司具有國際化佈局，因此員工定期與來自亞洲、美洲和歐洲的合作夥伴共事。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "aufregend（令人興奮的）",
           "en": "exciting / thrilling",
           "ex": "Die Arbeit als Notärztin ist aufregend, weil jeder Einsatz eine andere Diagnose und eine sofortige Entscheidung verlangt.",
           "exZh": "急救醫生的工作令人興奮，因為每次出診都需要不同的診斷和即時的決策。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "anspruchsvoll（要求高的）",
           "en": "demanding",
           "ex": "Die Stelle im Qualitätsmanagement ist anspruchsvoll, weil sie fundiertes Fachwissen und höchste Genauigkeit gleichzeitig erfordert.",
           "exZh": "品質管理職位要求很高，因為它同時需要紮實的專業知識和最高的精確度。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0054",
@@ -2026,24 +2238,28 @@
           "en": "complex",
           "ex": "Finite-Elemente-Simulationen sind komplex, weil sie die Wechselwirkung zwischen Materialeigenschaften, Geometrie und Randbedingungen gleichzeitig berücksichtigen müssen.",
           "exZh": "有限元素模擬很複雜，因為它必須同時考慮材料屬性、幾何形狀和邊界條件之間的相互作用。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sicher（安全穩定的）",
           "en": "safe / secure / stable",
           "ex": "Eine Stelle im öffentlichen Dienst gilt als sicher, weil Kündigungen dort an strenge gesetzliche Voraussetzungen geknüpft sind.",
           "exZh": "公共服務部門的職位被認為是穩定的，因為解僱與嚴格的法律前提條件相關聯。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "mobil（具流動性的）",
           "en": "mobile / flexible location",
           "ex": "Außendienstmitarbeitende müssen mobil sein, da sie täglich verschiedene Kundenstandorte in unterschiedlichen Städten anfahren.",
           "exZh": "外勤員工必須具有流動性，因為他們每天需要前往不同城市的各個客戶地點。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0055",
@@ -2064,24 +2280,28 @@
           "en": "mobile / flexible location",
           "ex": "Außendienstmitarbeitende müssen mobil sein, da sie täglich verschiedene Kundenstandorte in unterschiedlichen Städten anfahren.",
           "exZh": "外勤員工必須具有流動性，因為他們每天需要前往不同城市的各個客戶地點。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "zufrieden（滿意的）",
           "en": "satisfied / content",
           "ex": "Mitarbeitende sind zufrieden, wenn ihre Leistungen regelmäßig anerkannt und Weiterentwicklungsmöglichkeiten aktiv angeboten werden.",
           "exZh": "當員工的績效受到定期認可並積極提供進步機會時，他們會感到滿意。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "herausfordernd（有挑戰性的）",
           "en": "challenging",
           "ex": "Die Entwicklung bioabbaubarer Verpackungsmaterialien ist herausfordernd, weil mechanische Stabilität und ökologische Verträglichkeit selten gleichzeitig optimiert werden können.",
           "exZh": "開發可生物降解的包裝材料具有挑戰性，因為機械穩定性和生態相容性很難同時得到優化。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0056",
@@ -2102,24 +2322,28 @@
           "en": "optimal",
           "ex": "Simulationsparameter müssen optimal gewählt werden, damit das Modell das reale Materialverhalten möglichst genau abbildet.",
           "exZh": "模擬參數必須選擇最優，以便模型能盡可能精確地反映真實的材料行為。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sicher（安全穩定的）",
           "en": "safe / secure / stable",
           "ex": "Eine Stelle im öffentlichen Dienst gilt als sicher, weil Kündigungen dort an strenge gesetzliche Voraussetzungen geknüpft sind.",
           "exZh": "公共服務部門的職位被認為是穩定的，因為解僱與嚴格的法律前提條件相關聯。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "begrenzt（有限的）",
           "en": "limited / restricted",
           "ex": "Da das Forschungsbudget begrenzt ist, müssen Laborressourcen sorgfältig geplant und priorisiert werden.",
           "exZh": "由於研究預算有限，必須仔細規劃和確定實驗室資源的優先順序。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0057",
@@ -2140,24 +2364,28 @@
           "en": "safe / secure / stable",
           "ex": "Eine Stelle im öffentlichen Dienst gilt als sicher, weil Kündigungen dort an strenge gesetzliche Voraussetzungen geknüpft sind.",
           "exZh": "公共服務部門的職位被認為是穩定的，因為解僱與嚴格的法律前提條件相關聯。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "zukunftsfähig（有未來性的）",
           "en": "future-proof / viable",
           "ex": "Nur zukunftsfähige Geschäftsmodelle überleben in einem Markt, der von Digitalisierung und ökologischem Wandel gleichzeitig geprägt wird.",
           "exZh": "在一個同時被數字化和生態轉型所塑造的市場中，只有具備未來性的商業模式才能存活。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "optimal（最佳的）",
           "en": "optimal",
           "ex": "Simulationsparameter müssen optimal gewählt werden, damit das Modell das reale Materialverhalten möglichst genau abbildet.",
           "exZh": "模擬參數必須選擇最優，以便模型能盡可能精確地反映真實的材料行為。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0058",
@@ -2178,24 +2406,28 @@
           "en": "unusual / uncommon",
           "ex": "Der Befund ist ungewöhnlich, weil das Messsignal bei dieser Temperatur normalerweise nicht auftritt und auf eine bisher unbekannte Phasenumwandlung hinweisen könnte.",
           "exZh": "這個發現很不尋常，因為這種測量信號在這個溫度下通常不會出現，可能指向一個迄今未知的相變。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "bedauerlich（令人遺憾的）",
           "en": "regrettable / unfortunate",
           "ex": "Es ist bedauerlich, dass das Forschungsbudget gekürzt wurde, obwohl das Projekt kurz vor einem Durchbruch stand.",
           "exZh": "令人遺憾的是，儘管該項目即將取得突破，研究預算卻被削減了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sicher（安全穩定的）",
           "en": "safe / secure / stable",
           "ex": "Eine Stelle im öffentlichen Dienst gilt als sicher, weil Kündigungen dort an strenge gesetzliche Voraussetzungen geknüpft sind.",
           "exZh": "公共服務部門的職位被認為是穩定的，因為解僱與嚴格的法律前提條件相關聯。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0059",
@@ -2216,24 +2448,28 @@
           "en": "comprehensible / clear",
           "ex": "Wissenschaftliche Ergebnisse müssen auch für Laien verständlich präsentiert werden, damit Forschungsförderer den gesellschaftlichen Nutzen eines Projekts nachvollziehen können.",
           "exZh": "科學成果必須以外行也能理解的方式呈現，以便研究資助者能夠理解一個項目的社會效益。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "gefährlich（危險的）",
           "en": "dangerous / hazardous",
           "ex": "Der Umgang mit chemischen Reagenzien im Labor ist gefährlich, weshalb Schutzkleidung und strikte Sicherheitsprotokolle vorgeschrieben sind.",
           "exZh": "實驗室中處理化學試劑是危險的，因此規定必須穿著防護服並遵守嚴格的安全規程。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "mobil（具流動性的）",
           "en": "mobile / flexible location",
           "ex": "Außendienstmitarbeitende müssen mobil sein, da sie täglich verschiedene Kundenstandorte in unterschiedlichen Städten anfahren.",
           "exZh": "外勤員工必須具有流動性，因為他們每天需要前往不同城市的各個客戶地點。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0060",
@@ -2254,24 +2490,28 @@
           "en": "satisfied / content",
           "ex": "Mitarbeitende sind zufrieden, wenn ihre Leistungen regelmäßig anerkannt und Weiterentwicklungsmöglichkeiten aktiv angeboten werden.",
           "exZh": "當員工的績效受到定期認可並積極提供進步機會時，他們會感到滿意。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "komplex（複雜的）",
           "en": "complex",
           "ex": "Finite-Elemente-Simulationen sind komplex, weil sie die Wechselwirkung zwischen Materialeigenschaften, Geometrie und Randbedingungen gleichzeitig berücksichtigen müssen.",
           "exZh": "有限元素模擬很複雜，因為它必須同時考慮材料屬性、幾何形狀和邊界條件之間的相互作用。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "international（國際化的）",
           "en": "international",
           "ex": "Das Unternehmen ist international aufgestellt, weshalb Mitarbeitende regelmäßig mit Partnern aus Asien, Amerika und Europa zusammenarbeiten.",
           "exZh": "該公司具有國際化佈局，因此員工定期與來自亞洲、美洲和歐洲的合作夥伴共事。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0061",
@@ -2292,24 +2532,28 @@
           "en": "enthusiastic",
           "ex": "Die Teilnehmenden sind begeistert, weil das Seminar praxisnahe Methoden vermittelt, die sie sofort anwenden können.",
           "exZh": "參與者充滿熱情，因為這個研討會傳授了他們可以立即應用的實用方法。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "erstaunt（驚嘆）",
           "en": "astonished / amazed",
           "ex": "Die Forschenden waren erstaunt, dass das neue Material unter Druck seine Eigenschaften vollständig veränderte.",
           "exZh": "研究人員驚嘆不已，這種新材料在壓力下完全改變了其特性。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "empört（義憤）",
           "en": "outraged / indignant",
           "ex": "Sie war empört, als sie erfuhr, dass die Ergebnisse ihrer Studie ohne Genehmigung veröffentlicht worden waren.",
           "exZh": "當她得知自己的研究結果未經授權就被發表時，她感到義憤填膺。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0062",
@@ -2330,24 +2574,28 @@
           "en": "euphoric",
           "ex": "Nach der erfolgreichen Verteidigung war sie euphorisch und konnte kaum glauben, dass sie bestanden hatte.",
           "exZh": "成功答辯後，她欣喜若狂，幾乎不敢相信自己通過了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "überheblich（自以為是）",
           "en": "conceited / haughty",
           "ex": "Sie wirkte überheblich, weil sie Feedback von jüngeren Kollegen grundsätzlich ablehnte.",
           "exZh": "她顯得自以為是，因為她原則上拒絕接受年輕同事的反饋。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "empört（義憤）",
           "en": "outraged / indignant",
           "ex": "Sie war empört, als sie erfuhr, dass die Ergebnisse ihrer Studie ohne Genehmigung veröffentlicht worden waren.",
           "exZh": "當她得知自己的研究結果未經授權就被發表時，她感到義憤填膺。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0063",
@@ -2368,24 +2616,28 @@
           "en": "happy / joyful",
           "ex": "Sie ist glücklich über die neue Stelle, weil sie endlich in ihrem Fachgebiet arbeiten kann.",
           "exZh": "她對新職位感到幸福，因為她終於可以在自己的專業領域工作了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "besorgt（擔憂）",
           "en": "worried / concerned",
           "ex": "Die Betreuerin war besorgt, weil der Fortschritt der Doktorarbeit in den letzten Monaten stockte.",
           "exZh": "指導老師很擔憂，因為博士論文在過去幾個月進展遲緩。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "verblüfft（目瞪口呆）",
           "en": "baffled / astounded",
           "ex": "Er war verblüfft, als der Algorithmus in wenigen Sekunden eine Lösung fand, für die manuell Stunden nötig gewesen wären.",
           "exZh": "當算法在幾秒內找到了手動需要數小時才能完成的解決方案時，他目瞪口呆。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0064",
@@ -2406,24 +2658,28 @@
           "en": "delighted / charmed",
           "ex": "Die Besucherin war entzückt von der Ausstellung, weil jedes Exponat eine eigene Geschichte erzählte.",
           "exZh": "這位參觀者被展覽迷住了，因為每件展品都述說著自己獨特的故事。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "empört（義憤）",
           "en": "outraged / indignant",
           "ex": "Sie war empört, als sie erfuhr, dass die Ergebnisse ihrer Studie ohne Genehmigung veröffentlicht worden waren.",
           "exZh": "當她得知自己的研究結果未經授權就被發表時，她感到義憤填膺。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "besorgt（擔憂）",
           "en": "worried / concerned",
           "ex": "Die Betreuerin war besorgt, weil der Fortschritt der Doktorarbeit in den letzten Monaten stockte.",
           "exZh": "指導老師很擔憂，因為博士論文在過去幾個月進展遲緩。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0065",
@@ -2444,24 +2700,28 @@
           "en": "annoyed / upset",
           "ex": "Der Kunde ist verärgert, weil seine Reklamation trotz mehrfacher Nachfrage noch immer nicht bearbeitet wurde.",
           "exZh": "這位客戶感到惱怒，因為他的投訴儘管多次詢問仍未得到處理。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "verblüfft（目瞪口呆）",
           "en": "baffled / astounded",
           "ex": "Er war verblüfft, als der Algorithmus in wenigen Sekunden eine Lösung fand, für die manuell Stunden nötig gewesen wären.",
           "exZh": "當算法在幾秒內找到了手動需要數小時才能完成的解決方案時，他目瞪口呆。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "besorgt（擔憂）",
           "en": "worried / concerned",
           "ex": "Die Betreuerin war besorgt, weil der Fortschritt der Doktorarbeit in den letzten Monaten stockte.",
           "exZh": "指導老師很擔憂，因為博士論文在過去幾個月進展遲緩。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0066",
@@ -2482,24 +2742,28 @@
           "en": "furious / angry",
           "ex": "Er war wütend, weil sein Beitrag in der Präsentation ohne Absprache übergangen worden war.",
           "exZh": "他很憤怒，因為他的貢獻在演講中未經商量就被略過了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "euphorisch（欣喜若狂）",
           "en": "euphoric",
           "ex": "Nach der erfolgreichen Verteidigung war sie euphorisch und konnte kaum glauben, dass sie bestanden hatte.",
           "exZh": "成功答辯後，她欣喜若狂，幾乎不敢相信自己通過了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "überrascht（驚訝）",
           "en": "surprised",
           "ex": "Das Team war überrascht, als die Simulation auf Anhieb die experimentellen Daten exakt reproduzierte.",
           "exZh": "當模擬一次就精確地再現了實驗數據時，團隊感到驚訝。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0067",
@@ -2520,24 +2784,28 @@
           "en": "irritated / fed up",
           "ex": "Die Mitarbeitenden sind genervt, weil dieselben Fehler im Prozess immer wieder auftreten und niemand Maßnahmen ergreift.",
           "exZh": "員工們感到不耐煩，因為流程中的相同錯誤一再出現，卻沒有人採取措施。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "glücklich（快樂幸福）",
           "en": "happy / joyful",
           "ex": "Sie ist glücklich über die neue Stelle, weil sie endlich in ihrem Fachgebiet arbeiten kann.",
           "exZh": "她對新職位感到幸福，因為她終於可以在自己的專業領域工作了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "schüchtern（害羞）",
           "en": "shy / timid",
           "ex": "Am ersten Tag im neuen Job war er schüchtern, aber nach ein paar Wochen öffnete er sich und trug aktiv zu Diskussionen bei.",
           "exZh": "在新工作的第一天，他很害羞，但幾週後他逐漸敞開心扉，積極參與討論。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0068",
@@ -2558,24 +2826,28 @@
           "en": "outraged / indignant",
           "ex": "Sie war empört, als sie erfuhr, dass die Ergebnisse ihrer Studie ohne Genehmigung veröffentlicht worden waren.",
           "exZh": "當她得知自己的研究結果未經授權就被發表時，她感到義憤填膺。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "begeistert（熱情興奮）",
           "en": "enthusiastic",
           "ex": "Die Teilnehmenden sind begeistert, weil das Seminar praxisnahe Methoden vermittelt, die sie sofort anwenden können.",
           "exZh": "參與者充滿熱情，因為這個研討會傳授了他們可以立即應用的實用方法。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "selbstbewusst（自信）",
           "en": "self-confident",
           "ex": "In der Präsentation trat er selbstbewusst auf und verteidigte seine Ergebnisse überzeugend gegen kritische Fragen.",
           "exZh": "在演講中，他自信地表現，並有說服力地回答了批評性問題，為自己的結果辯護。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0069",
@@ -2596,24 +2868,28 @@
           "en": "reserved / restrained",
           "ex": "In Gruppenarbeiten verhält er sich zurückhaltend, meldet sich aber mit fundierten Beiträgen zu Wort, wenn er gefragt wird.",
           "exZh": "在小組作業中，他表現得比較內斂，但當被問及時，他會提出有深度的見解。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "selbstbewusst（自信）",
           "en": "self-confident",
           "ex": "In der Präsentation trat er selbstbewusst auf und verteidigte seine Ergebnisse überzeugend gegen kritische Fragen.",
           "exZh": "在演講中，他自信地表現，並有說服力地回答了批評性問題，為自己的結果辯護。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "traurig（悲傷）",
           "en": "sad",
           "ex": "Sie war traurig, als ihr langjähriger Kollege das Institut verließ, da sie ihn als Mentor sehr geschätzt hatte.",
           "exZh": "當她多年的同事離開研究所時，她感到悲傷，因為她非常珍視他作為導師的角色。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0070",
@@ -2634,24 +2910,28 @@
           "en": "modest / humble",
           "ex": "Obwohl sie die beste Note erhalten hatte, blieb sie bescheiden und betonte die Teamleistung.",
           "exZh": "儘管她獲得了最高分，她依然保持謙遜，強調的是團隊的成就。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "eingebildet（自命不凡）",
           "en": "conceited / vain",
           "ex": "Manche Kollegen hielten ihn für eingebildet, weil er seine Erfolge ständig in Gesprächen erwähnte.",
           "exZh": "一些同事認為他自命不凡，因為他在交談中總是不斷提及自己的成就。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "genervt（不耐煩）",
           "en": "irritated / fed up",
           "ex": "Die Mitarbeitenden sind genervt, weil dieselben Fehler im Prozess immer wieder auftreten und niemand Maßnahmen ergreift.",
           "exZh": "員工們感到不耐煩，因為流程中的相同錯誤一再出現，卻沒有人採取措施。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0071",
@@ -2672,24 +2952,28 @@
           "en": "shy / timid",
           "ex": "Am ersten Tag im neuen Job war er schüchtern, aber nach ein paar Wochen öffnete er sich und trug aktiv zu Diskussionen bei.",
           "exZh": "在新工作的第一天，他很害羞，但幾週後他逐漸敞開心扉，積極參與討論。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "eingebildet（自命不凡）",
           "en": "conceited / vain",
           "ex": "Manche Kollegen hielten ihn für eingebildet, weil er seine Erfolge ständig in Gesprächen erwähnte.",
           "exZh": "一些同事認為他自命不凡，因為他在交談中總是不斷提及自己的成就。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "verwundert（困惑驚奇）",
           "en": "puzzled / bewildered",
           "ex": "Sie war verwundert, dass ihre These so kontrovers aufgenommen wurde, obwohl sie auf soliden Daten basierte.",
           "exZh": "她感到困惑，她的論點儘管建立在可靠數據上卻引起了這麼大的爭議。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0072",
@@ -2710,24 +2994,28 @@
           "en": "relaxed / calm",
           "ex": "Obwohl der Abgabetermin nahte, blieb sie entspannt, weil sie die Arbeit frühzeitig abgeschlossen hatte.",
           "exZh": "儘管截止日期臨近，她依然保持放鬆，因為她提前完成了工作。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "frustriert（沮喪挫折）",
           "en": "frustrated",
           "ex": "Er war frustriert, weil die Simulationsergebnisse trotz wochenlanger Optimierung nicht mit den Messdaten übereinstimmten.",
           "exZh": "他感到沮喪，因為儘管優化了數週，模擬結果仍然與測量數據不符。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "verblüfft（目瞪口呆）",
           "en": "baffled / astounded",
           "ex": "Er war verblüfft, als der Algorithmus in wenigen Sekunden eine Lösung fand, für die manuell Stunden nötig gewesen wären.",
           "exZh": "當算法在幾秒內找到了手動需要數小時才能完成的解決方案時，他目瞪口呆。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0073",
@@ -2748,24 +3036,28 @@
           "en": "surprised",
           "ex": "Das Team war überrascht, als die Simulation auf Anhieb die experimentellen Daten exakt reproduzierte.",
           "exZh": "當模擬一次就精確地再現了實驗數據時，團隊感到驚訝。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "besorgt（擔憂）",
           "en": "worried / concerned",
           "ex": "Die Betreuerin war besorgt, weil der Fortschritt der Doktorarbeit in den letzten Monaten stockte.",
           "exZh": "指導老師很擔憂，因為博士論文在過去幾個月進展遲緩。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "überheblich（自以為是）",
           "en": "conceited / haughty",
           "ex": "Sie wirkte überheblich, weil sie Feedback von jüngeren Kollegen grundsätzlich ablehnte.",
           "exZh": "她顯得自以為是，因為她原則上拒絕接受年輕同事的反饋。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0074",
@@ -2786,24 +3078,28 @@
           "en": "puzzled / bewildered",
           "ex": "Sie war verwundert, dass ihre These so kontrovers aufgenommen wurde, obwohl sie auf soliden Daten basierte.",
           "exZh": "她感到困惑，她的論點儘管建立在可靠數據上卻引起了這麼大的爭議。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "bescheiden（謙遜）",
           "en": "modest / humble",
           "ex": "Obwohl sie die beste Note erhalten hatte, blieb sie bescheiden und betonte die Teamleistung.",
           "exZh": "儘管她獲得了最高分，她依然保持謙遜，強調的是團隊的成就。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "euphorisch（欣喜若狂）",
           "en": "euphoric",
           "ex": "Nach der erfolgreichen Verteidigung war sie euphorisch und konnte kaum glauben, dass sie bestanden hatte.",
           "exZh": "成功答辯後，她欣喜若狂，幾乎不敢相信自己通過了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0075",
@@ -2824,24 +3120,28 @@
           "en": "astonished / amazed",
           "ex": "Die Forschenden waren erstaunt, dass das neue Material unter Druck seine Eigenschaften vollständig veränderte.",
           "exZh": "研究人員驚嘆不已，這種新材料在壓力下完全改變了其特性。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "eingebildet（自命不凡）",
           "en": "conceited / vain",
           "ex": "Manche Kollegen hielten ihn für eingebildet, weil er seine Erfolge ständig in Gesprächen erwähnte.",
           "exZh": "一些同事認為他自命不凡，因為他在交談中總是不斷提及自己的成就。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "genervt（不耐煩）",
           "en": "irritated / fed up",
           "ex": "Die Mitarbeitenden sind genervt, weil dieselben Fehler im Prozess immer wieder auftreten und niemand Maßnahmen ergreift.",
           "exZh": "員工們感到不耐煩，因為流程中的相同錯誤一再出現，卻沒有人採取措施。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0076",
@@ -2862,24 +3162,28 @@
           "en": "baffled / astounded",
           "ex": "Er war verblüfft, als der Algorithmus in wenigen Sekunden eine Lösung fand, für die manuell Stunden nötig gewesen wären.",
           "exZh": "當算法在幾秒內找到了手動需要數小時才能完成的解決方案時，他目瞪口呆。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "schüchtern（害羞）",
           "en": "shy / timid",
           "ex": "Am ersten Tag im neuen Job war er schüchtern, aber nach ein paar Wochen öffnete er sich und trug aktiv zu Diskussionen bei.",
           "exZh": "在新工作的第一天，他很害羞，但幾週後他逐漸敞開心扉，積極參與討論。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "frustriert（沮喪挫折）",
           "en": "frustrated",
           "ex": "Er war frustriert, weil die Simulationsergebnisse trotz wochenlanger Optimierung nicht mit den Messdaten übereinstimmten.",
           "exZh": "他感到沮喪，因為儘管優化了數週，模擬結果仍然與測量數據不符。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0077",
@@ -2900,24 +3204,28 @@
           "en": "depressed / oppressed",
           "ex": "Nach dem Scheitern des Projekts war das Team bedrückt, aber der Teamleiter motivierte alle zur Analyse der Fehler.",
           "exZh": "項目失敗後，團隊感到壓抑，但團隊領導者激勵所有人去分析錯誤。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "entzückt（欣喜著迷）",
           "en": "delighted / charmed",
           "ex": "Die Besucherin war entzückt von der Ausstellung, weil jedes Exponat eine eigene Geschichte erzählte.",
           "exZh": "這位參觀者被展覽迷住了，因為每件展品都述說著自己獨特的故事。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "bescheiden（謙遜）",
           "en": "modest / humble",
           "ex": "Obwohl sie die beste Note erhalten hatte, blieb sie bescheiden und betonte die Teamleistung.",
           "exZh": "儘管她獲得了最高分，她依然保持謙遜，強調的是團隊的成就。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0078",
@@ -2938,24 +3246,28 @@
           "en": "worried / concerned",
           "ex": "Die Betreuerin war besorgt, weil der Fortschritt der Doktorarbeit in den letzten Monaten stockte.",
           "exZh": "指導老師很擔憂，因為博士論文在過去幾個月進展遲緩。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "bescheiden（謙遜）",
           "en": "modest / humble",
           "ex": "Obwohl sie die beste Note erhalten hatte, blieb sie bescheiden und betonte die Teamleistung.",
           "exZh": "儘管她獲得了最高分，她依然保持謙遜，強調的是團隊的成就。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "verblüfft（目瞪口呆）",
           "en": "baffled / astounded",
           "ex": "Er war verblüfft, als der Algorithmus in wenigen Sekunden eine Lösung fand, für die manuell Stunden nötig gewesen wären.",
           "exZh": "當算法在幾秒內找到了手動需要數小時才能完成的解決方案時，他目瞪口呆。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0079",
@@ -2976,24 +3288,28 @@
           "en": "sad",
           "ex": "Sie war traurig, als ihr langjähriger Kollege das Institut verließ, da sie ihn als Mentor sehr geschätzt hatte.",
           "exZh": "當她多年的同事離開研究所時，她感到悲傷，因為她非常珍視他作為導師的角色。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "bescheiden（謙遜）",
           "en": "modest / humble",
           "ex": "Obwohl sie die beste Note erhalten hatte, blieb sie bescheiden und betonte die Teamleistung.",
           "exZh": "儘管她獲得了最高分，她依然保持謙遜，強調的是團隊的成就。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "eingebildet（自命不凡）",
           "en": "conceited / vain",
           "ex": "Manche Kollegen hielten ihn für eingebildet, weil er seine Erfolge ständig in Gesprächen erwähnte.",
           "exZh": "一些同事認為他自命不凡，因為他在交談中總是不斷提及自己的成就。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0080",
@@ -3014,24 +3330,28 @@
           "en": "frustrated",
           "ex": "Er war frustriert, weil die Simulationsergebnisse trotz wochenlanger Optimierung nicht mit den Messdaten übereinstimmten.",
           "exZh": "他感到沮喪，因為儘管優化了數週，模擬結果仍然與測量數據不符。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "bescheiden（謙遜）",
           "en": "modest / humble",
           "ex": "Obwohl sie die beste Note erhalten hatte, blieb sie bescheiden und betonte die Teamleistung.",
           "exZh": "儘管她獲得了最高分，她依然保持謙遜，強調的是團隊的成就。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "entzückt（欣喜著迷）",
           "en": "delighted / charmed",
           "ex": "Die Besucherin war entzückt von der Ausstellung, weil jedes Exponat eine eigene Geschichte erzählte.",
           "exZh": "這位參觀者被展覽迷住了，因為每件展品都述說著自己獨特的故事。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0081",
@@ -3052,24 +3372,28 @@
           "en": "arrogant",
           "ex": "Arroganz im Umgang mit Kollegen schadet langfristig dem Teamklima und der eigenen Karriere.",
           "exZh": "在與同事相處中的傲慢長期來看會損害團隊氛圍和個人職業發展。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "Glück / Glücksgefühl（快樂幸福）",
           "en": "happy / joyful",
           "ex": "Das Glücksgefühl nach einem erfolgreichen Projektabschluss motiviert das Team für die nächste Aufgabe.",
           "exZh": "成功完成項目後的幸福感激勵了團隊去面對下一個任務。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "Wut（憤怒）",
           "en": "furious / angry",
           "ex": "Die Wut über die fehlende Anerkennung seiner Arbeit trieb ihn dazu, das Gespräch mit dem Vorgesetzten zu suchen.",
           "exZh": "對自己工作得不到認可的憤怒，促使他主動去找主管談話。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0082",
@@ -3090,24 +3414,28 @@
           "en": "conceited / haughty",
           "ex": "Sie wirkte überheblich, weil sie Feedback von jüngeren Kollegen grundsätzlich ablehnte.",
           "exZh": "她顯得自以為是，因為她原則上拒絕接受年輕同事的反饋。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "entzückt（欣喜著迷）",
           "en": "delighted / charmed",
           "ex": "Die Besucherin war entzückt von der Ausstellung, weil jedes Exponat eine eigene Geschichte erzählte.",
           "exZh": "這位參觀者被展覽迷住了，因為每件展品都述說著自己獨特的故事。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "traurig（悲傷）",
           "en": "sad",
           "ex": "Sie war traurig, als ihr langjähriger Kollege das Institut verließ, da sie ihn als Mentor sehr geschätzt hatte.",
           "exZh": "當她多年的同事離開研究所時，她感到悲傷，因為她非常珍視他作為導師的角色。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0083",
@@ -3128,24 +3456,28 @@
           "en": "self-confident",
           "ex": "In der Präsentation trat er selbstbewusst auf und verteidigte seine Ergebnisse überzeugend gegen kritische Fragen.",
           "exZh": "在演講中，他自信地表現，並有說服力地回答了批評性問題，為自己的結果辯護。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "verwundert（困惑驚奇）",
           "en": "puzzled / bewildered",
           "ex": "Sie war verwundert, dass ihre These so kontrovers aufgenommen wurde, obwohl sie auf soliden Daten basierte.",
           "exZh": "她感到困惑，她的論點儘管建立在可靠數據上卻引起了這麼大的爭議。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "empört（義憤）",
           "en": "outraged / indignant",
           "ex": "Sie war empört, als sie erfuhr, dass die Ergebnisse ihrer Studie ohne Genehmigung veröffentlicht worden waren.",
           "exZh": "當她得知自己的研究結果未經授權就被發表時，她感到義憤填膺。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-arbeit-0084",
@@ -3166,24 +3498,28 @@
           "en": "conceited / vain",
           "ex": "Manche Kollegen hielten ihn für eingebildet, weil er seine Erfolge ständig in Gesprächen erwähnte.",
           "exZh": "一些同事認為他自命不凡，因為他在交談中總是不斷提及自己的成就。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "schüchtern（害羞）",
           "en": "shy / timid",
           "ex": "Am ersten Tag im neuen Job war er schüchtern, aber nach ein paar Wochen öffnete er sich und trug aktiv zu Diskussionen bei.",
           "exZh": "在新工作的第一天，他很害羞，但幾週後他逐漸敞開心扉，積極參與討論。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "glücklich（快樂幸福）",
           "en": "happy / joyful",
           "ex": "Sie ist glücklich über die neue Stelle, weil sie endlich in ihrem Fachgebiet arbeiten kann.",
           "exZh": "她對新職位感到幸福，因為她終於可以在自己的專業領域工作了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     }
   ]
 }

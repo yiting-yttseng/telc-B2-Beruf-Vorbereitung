@@ -19,24 +19,28 @@
           "ex": "Das Gehalt hängt von der Berufserfahrung ab.",
           "en": "from, of",
           "exZh": "薪資取決於工作經驗。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "arbeiten an + D. 從事某任務",
           "ex": "Das Team arbeitet gerade an einem neuen Konzept.",
           "en": "at, on",
           "exZh": "團隊目前正在做一個新概念。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "ankommen auf + A. 取決於、關鍵在於",
           "ex": "Bei der Bewerbung kommt es auf die Berufserfahrung an.",
           "en": "on, for",
           "exZh": "應徵時關鍵在於工作經驗。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "legacy": "B8"
+      "legacy": "B8",
+      "srcq": true
     },
     {
       "id": "ws-praep-0002",
@@ -55,24 +59,28 @@
           "ex": "Bei der Bewerbung kommt es auf die Berufserfahrung an.",
           "en": "on, for",
           "exZh": "應徵時關鍵在於工作經驗。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "abhängen von + D. 取決於",
           "ex": "Das Gehalt hängt von der Berufserfahrung ab.",
           "en": "from, of",
           "exZh": "薪資取決於工作經驗。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "anrufen bei + D. 打電話給某機構",
           "ex": "Er ruft bei der Personalabteilung an, um einen Termin zu vereinbaren.",
           "en": "at, with",
           "exZh": "他打電話給人事部約時間。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "legacy": "B9"
+      "legacy": "B9",
+      "srcq": true
     },
     {
       "id": "ws-praep-0003",
@@ -91,24 +99,28 @@
           "ex": "Bei der Bewerbung kommt es auf die Berufserfahrung an.",
           "en": "on, for",
           "exZh": "應徵時關鍵在於工作經驗。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "arbeiten an + D. 從事某任務",
           "ex": "Das Team arbeitet gerade an einem neuen Konzept.",
           "en": "at, on",
           "exZh": "團隊目前正在做一個新概念。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "abhängen von + D. 取決於",
           "ex": "Das Gehalt hängt von der Berufserfahrung ab.",
           "en": "from, of",
           "exZh": "薪資取決於工作經驗。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "legacy": "B10"
+      "legacy": "B10",
+      "srcq": true
     },
     {
       "id": "ws-praep-0004",
@@ -127,24 +139,28 @@
           "ex": "Er ärgert sich über die ständigen Unterbrechungen im Büro.",
           "en": "about, over",
           "exZh": "他對辦公室裡不斷被打斷感到生氣。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "ankommen auf + A. 取決於、關鍵在於",
           "ex": "Bei der Bewerbung kommt es auf die Berufserfahrung an.",
           "en": "on, for",
           "exZh": "應徵時關鍵在於工作經驗。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich ängstigen vor + D. 害怕",
           "ex": "Viele Bewerber ängstigen sich vor dem Vorstellungsgespräch.",
           "en": "before, of (fear of)",
           "exZh": "許多應徵者害怕面試。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "legacy": "B11"
+      "legacy": "B11",
+      "srcq": true
     },
     {
       "id": "ws-praep-0005",
@@ -163,24 +179,28 @@
           "ex": "Wir gehen davon aus, dass der Vertrag nächste Woche unterzeichnet wird.",
           "en": "of it, from that",
           "exZh": "我們假設合約下週會簽署。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "achten auf + A.（darauf = auf + dass-Satz）",
           "ex": "Im Büro sollte man auf eine klare Kommunikation achten.",
           "en": "on it, on that",
           "exZh": "在辦公室裡應該注意清楚的溝通。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "wrong"
         },
         {
           "zh": "ausgeben für + A.（dafür = für + …）",
           "ex": "Das Unternehmen gibt viel für die Weiterbildung der Mitarbeiter aus.",
           "en": "for it, for that",
           "exZh": "公司在員工進修上花很多錢。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "wrong"
         }
       ],
-      "legacy": "B12"
+      "legacy": "B12",
+      "srcq": true
     },
     {
       "id": "ws-praep-0006",
@@ -199,20 +219,24 @@
           "ex": "Sie entschuldigt sich beim Vorgesetzten für die Verspätung.",
           "en": "to (apologize to)",
           "exZh": "她為遲到向主管道歉。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "介係詞不對；道歉的對象用 bei",
           "note": "正確：sich bei jdm. entschuldigen",
-          "en": "(incorrect preposition)"
+          "en": "(incorrect preposition)",
+          "src": "notes"
         },
         {
           "zh": "介係詞不對；道歉的對象用 bei",
           "note": "正確：sich bei jdm. entschuldigen",
-          "en": "(incorrect preposition)"
+          "en": "(incorrect preposition)",
+          "src": "notes"
         }
       ],
-      "legacy": "B20"
+      "legacy": "B20",
+      "srcq": true
     },
     {
       "id": "ws-praep-0007",
@@ -231,22 +255,26 @@
           "ex": "Er erkundigt sich bei der Personalabteilung nach dem Verfahren.",
           "en": "about (erkundigen nach = to inquire about)",
           "exZh": "他向人事部詢問流程。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "介係詞不對；sich informieren über + A. 才用 über",
           "ex": "Vor dem Vorstellungsgespräch sollte man sich über das Unternehmen informieren.",
           "en": "about (informieren über)",
           "exZh": "面試前應該先了解這家公司。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "介係詞不對；詢問某事用 nach",
           "note": "正確：sich nach etwas erkundigen",
-          "en": "(incorrect preposition)"
+          "en": "(incorrect preposition)",
+          "src": "notes"
         }
       ],
-      "legacy": "B21"
+      "legacy": "B21",
+      "srcq": true
     },
     {
       "id": "ws-praep-0008",
@@ -265,20 +293,24 @@
           "ex": "Sie stellt einen Antrag auf Verlängerung der Aufenthaltserlaubnis.",
           "en": "for (Antrag auf = application for)",
           "exZh": "她申請延長居留許可。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "介係詞不對；Antrag 搭配 auf",
           "note": "正確：einen Antrag stellen auf",
-          "en": "(incorrect form)"
+          "en": "(incorrect form)",
+          "src": "notes"
         },
         {
           "zh": "介係詞不對；Antrag 搭配 auf",
           "note": "正確：einen Antrag stellen auf",
-          "en": "(incorrect form)"
+          "en": "(incorrect form)",
+          "src": "notes"
         }
       ],
-      "legacy": "B23"
+      "legacy": "B23",
+      "srcq": true
     },
     {
       "id": "ws-praep-0009",
@@ -297,20 +329,24 @@
           "ex": "Der Berater rät von einer Kündigung ab.",
           "en": "from (abraten von = to advise against)",
           "exZh": "顧問建議不要離職。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "介係詞不對；abraten 搭配 von（warnen 才搭配 vor）",
           "note": "正確：abraten von",
-          "en": "(incorrect form)"
+          "en": "(incorrect form)",
+          "src": "notes"
         },
         {
           "zh": "介係詞不對；abraten 搭配 von",
           "note": "正確：abraten von",
-          "en": "(incorrect form)"
+          "en": "(incorrect form)",
+          "src": "notes"
         }
       ],
-      "legacy": "B24"
+      "legacy": "B24",
+      "srcq": true
     },
     {
       "id": "ws-praep-0010",
@@ -329,20 +365,24 @@
           "ex": "Ich muss mich noch mit dem Kollegen abstimmen.",
           "en": "with (sich abstimmen mit = to coordinate with)",
           "exZh": "我還得和同事協調一下。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "介係詞不對；abstimmen 搭配 mit",
           "note": "正確：sich abstimmen mit",
-          "en": "(incorrect form)"
+          "en": "(incorrect form)",
+          "src": "notes"
         },
         {
           "zh": "介係詞不對；abstimmen 搭配 mit",
           "note": "正確：sich abstimmen mit",
-          "en": "(incorrect form)"
+          "en": "(incorrect form)",
+          "src": "notes"
         }
       ],
-      "legacy": "B25"
+      "legacy": "B25",
+      "srcq": true
     },
     {
       "id": "ws-praep-0011",
@@ -361,20 +401,24 @@
           "ex": "Die neue Regelung wirkt sich auf die Arbeitsbedingungen aus.",
           "en": "on (sich auswirken auf = to affect)",
           "exZh": "新規定會影響工作條件。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "介係詞不對；auswirken 搭配 auf",
           "note": "正確：sich auswirken auf",
-          "en": "(incorrect form)"
+          "en": "(incorrect form)",
+          "src": "notes"
         },
         {
           "zh": "介係詞不對；auswirken 搭配 auf",
           "note": "正確：sich auswirken auf",
-          "en": "(incorrect form)"
+          "en": "(incorrect form)",
+          "src": "notes"
         }
       ],
-      "legacy": "B26"
+      "legacy": "B26",
+      "srcq": true
     },
     {
       "id": "ws-praep-0012",
@@ -393,20 +437,24 @@
           "ex": "Er bewirbt sich um die Stelle als Projektmanager.",
           "en": "for (sich bewerben um = to apply for)",
           "exZh": "他申請了專案經理的職位。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "介係詞不對；bewerben 搭配 um（申請的公司才用 bei）",
           "note": "正確：sich um eine Stelle bewerben",
-          "en": "(incorrect form)"
+          "en": "(incorrect form)",
+          "src": "notes"
         },
         {
           "zh": "介係詞不對；bewerben 搭配 um",
           "note": "正確：sich um eine Stelle bewerben",
-          "en": "(incorrect form)"
+          "en": "(incorrect form)",
+          "src": "notes"
         }
       ],
-      "legacy": "B27"
+      "legacy": "B27",
+      "srcq": true
     },
     {
       "id": "ws-praep-0013",
@@ -425,22 +473,26 @@
           "ex": "Die Mitarbeiterin beschwert sich über den Lärm im Großraumbüro.",
           "en": "about (sich beschweren über = to complain about)",
           "exZh": "這位員工投訴開放式辦公室的噪音問題。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich beteiligen an + D. 參與（某事）",
           "ex": "Alle Abteilungen beteiligen sich an der Jahresplanung.",
           "en": "in (sich beteiligen an = to participate in)",
           "exZh": "所有部門都參與了年度規劃。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "介係詞不對；beschweren 搭配 über",
           "note": "正確：sich über etwas beschweren",
-          "en": "(incorrect form)"
+          "en": "(incorrect form)",
+          "src": "notes"
         }
       ],
-      "legacy": "B28"
+      "legacy": "B28",
+      "srcq": true
     },
     {
       "id": "ws-praep-0014",
@@ -459,20 +511,24 @@
           "ex": "Alle Abteilungen beteiligen sich an der Jahresplanung.",
           "en": "in (sich beteiligen an = to participate in)",
           "exZh": "所有部門都參與了年度規劃。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "介係詞不對；beteiligen 搭配 an",
           "note": "正確：sich an etwas beteiligen",
-          "en": "(incorrect form)"
+          "en": "(incorrect form)",
+          "src": "notes"
         },
         {
           "zh": "介係詞不對；beteiligen 搭配 an",
           "note": "正確：sich an etwas beteiligen",
-          "en": "(incorrect form)"
+          "en": "(incorrect form)",
+          "src": "notes"
         }
       ],
-      "legacy": "B29"
+      "legacy": "B29",
+      "srcq": true
     },
     {
       "id": "ws-praep-0015",
@@ -491,20 +547,24 @@
           "ex": "Er dankt seinem Mentor für die wertvolle Unterstützung.",
           "en": "for (danken für = to thank for)",
           "exZh": "他感謝導師提供的寶貴支持。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "介係詞不對；danken 搭配 für",
           "note": "正確：jdm. für etwas danken",
-          "en": "(incorrect form)"
+          "en": "(incorrect form)",
+          "src": "notes"
         },
         {
           "zh": "介係詞不對；danken 搭配 für（sich freuen 才搭配 über）",
           "note": "正確：jdm. für etwas danken",
-          "en": "(incorrect form)"
+          "en": "(incorrect form)",
+          "src": "notes"
         }
       ],
-      "legacy": "B30"
+      "legacy": "B30",
+      "srcq": true
     },
     {
       "id": "ws-praep-0016",
@@ -523,20 +583,24 @@
           "ex": "Das Team bemüht sich um eine bessere Arbeitsatmosphäre.",
           "en": "for (sich bemühen um = to strive for)",
           "exZh": "團隊努力爭取更好的工作氛圍。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "介係詞不對；bemühen 搭配 um",
           "note": "正確：sich um etwas bemühen",
-          "en": "(incorrect form)"
+          "en": "(incorrect form)",
+          "src": "notes"
         },
         {
           "zh": "介係詞不對；bemühen 搭配 um",
           "note": "正確：sich um etwas bemühen",
-          "en": "(incorrect form)"
+          "en": "(incorrect form)",
+          "src": "notes"
         }
       ],
-      "legacy": "B36"
+      "legacy": "B36",
+      "srcq": true
     },
     {
       "id": "ws-praep-0017",
@@ -555,20 +619,24 @@
           "ex": "Jeder Mitarbeiter kann zum Erfolg des Teams beitragen.",
           "en": "to (beitragen zu = to contribute to)",
           "exZh": "每位員工都能為團隊的成功做出貢獻。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "介係詞不對；beitragen 搭配 zu（am = an dem）",
           "note": "正確：zum Erfolg beitragen",
-          "en": "(incorrect form)"
+          "en": "(incorrect form)",
+          "src": "notes"
         },
         {
           "zh": "介係詞不對；beitragen 搭配 zu（vom = von dem）",
           "note": "正確：zum Erfolg beitragen",
-          "en": "(incorrect form)"
+          "en": "(incorrect form)",
+          "src": "notes"
         }
       ],
-      "legacy": "B37"
+      "legacy": "B37",
+      "srcq": true
     },
     {
       "id": "ws-praep-0018",
@@ -587,22 +655,26 @@
           "ex": "Die Abteilung befasst sich mit der Entwicklung nachhaltiger Produkte.",
           "en": "with (sich befassen mit = to deal with)",
           "exZh": "該部門從事永續產品的開發工作。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "介係詞不對；befassen 搭配 mit",
           "note": "正確：sich mit etwas befassen",
-          "en": "(incorrect form)"
+          "en": "(incorrect form)",
+          "src": "notes"
         },
         {
           "zh": "介係詞不對；befassen 搭配 mit（sich informieren über 才用 über）",
           "ex": "Vor dem Vorstellungsgespräch sollte man sich über das Unternehmen informieren.",
           "en": "about (informieren über)",
           "exZh": "面試前應該先了解這家公司。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "legacy": "B38"
+      "legacy": "B38",
+      "srcq": true
     },
     {
       "id": "ws-praep-0019",
@@ -621,24 +693,28 @@
           "en": "depend on / dependency / dependent",
           "ex": "Er ist abhängig von der Entscheidung seines Vorgesetzten.",
           "exZh": "他的行動取決於上司的決定。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "der Beitrag zu + D：貢獻（於某事）",
           "en": "contribute to / contribution",
           "ex": "Ihr Beitrag zum Projekt war entscheidend für das Ergebnis.",
           "exZh": "她對專案的貢獻對最終結果至關重要。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "warnen vor + D：警告（注意某事）",
           "en": "warn of / warning",
           "ex": "Der Vorgesetzte warnt vor den Risiken des neuen Projekts.",
           "exZh": "上司對新專案的風險提出警告。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0020",
@@ -657,24 +733,28 @@
           "en": "keep from / prevent",
           "ex": "Die vielen Meetings halten ihn von der eigentlichen Arbeit ab.",
           "exZh": "大量的會議阻礙了他做真正的工作。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Suche nach + D：尋找（某物/某人）",
           "en": "search for / look for",
           "ex": "Die Suche nach einer geeigneten Stelle dauert manchmal Monate.",
           "exZh": "尋找合適職位有時需要幾個月的時間。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "behindern bei + D：阻礙（某人做某事）",
           "en": "hinder at / obstacle / impaired",
           "ex": "Die technischen Probleme behindern uns bei der Arbeit.",
           "exZh": "技術問題阻礙了我們的工作。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0021",
@@ -693,24 +773,28 @@
           "en": "deregister / sign off",
           "ex": "Die Abmeldung von der Veranstaltung muss rechtzeitig erfolgen.",
           "exZh": "從活動中取消登記必須及時辦理。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "beharren auf + D：堅持（某立場）",
           "en": "insist on / persist in",
           "ex": "Er beharrt auf seiner Forderung nach einer Gehaltserhöhung.",
           "exZh": "他堅持要求加薪。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich befinden in + D：位於；處於（某狀態）",
           "en": "be located in / be in a state",
           "ex": "Das Unternehmen befindet sich in einer Wachstumsphase.",
           "exZh": "公司正處於成長階段。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0022",
@@ -729,24 +813,28 @@
           "en": "coordinate with / vote",
           "ex": "Die Abstimmung mit der Personalabteilung dauert manchmal länger.",
           "exZh": "與人資部門的協調有時需要較長時間。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich eignen zu + D：適合擔任某職（書面）",
           "en": "be suited to / suitable for",
           "ex": "Sie eignet sich gut zur Teamleiterin.",
           "exZh": "她很適合擔任團隊負責人。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "beliebt bei + D：受…歡迎；在…中有人緣",
           "en": "popularity / popular with",
           "ex": "Sie ist sehr beliebt bei ihren Kollegen wegen ihrer Hilfsbereitschaft.",
           "exZh": "她因樂於助人而在同事中很受歡迎。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0023",
@@ -765,24 +853,28 @@
           "en": "process / handle via",
           "ex": "Die Zahlung wird über das interne Buchhaltungssystem abgewickelt.",
           "exZh": "付款透過內部會計系統處理。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "der Tausch gegen + A：用…換取某物",
           "en": "exchange for / swap with",
           "ex": "Der Tausch gegen Überstunden ist im Betrieb geregelt.",
           "exZh": "以加班換假的做法在公司有明確規定。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich eignen für + A：適合某用途",
           "en": "be suited to / suitable for",
           "ex": "Er eignet sich gut für diese anspruchsvolle Stelle.",
           "exZh": "他很適合這個要求較高的職位。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0024",
@@ -801,24 +893,28 @@
           "en": "alternative (to)",
           "ex": "Als Alternative zu Überstunden kann man die Aufgaben besser priorisieren.",
           "exZh": "作為加班的替代方案，可以更好地排列任務優先順序。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Frage nach + D：詢問（某事）",
           "en": "ask about / question about",
           "ex": "Die Frage nach dem Gehalt kommt oft am Ende des Gesprächs.",
           "exZh": "關於薪資的問題通常在面試末尾提出。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich befinden in + D：位於；處於（某狀態）",
           "en": "be located in / be in a state",
           "ex": "Das Unternehmen befindet sich in einer Wachstumsphase.",
           "exZh": "公司正處於成長階段。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0025",
@@ -837,24 +933,28 @@
           "en": "change / modify",
           "ex": "Er möchte an seiner Arbeitsweise etwas ändern.",
           "exZh": "他想改變自己的工作方式。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "bestehen aus + D：由…組成",
           "en": "consist of",
           "ex": "Das Team besteht aus fünf erfahrenen Fachkräften.",
           "exZh": "團隊由五名有經驗的專業人員組成。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich erkundigen bei + D：向某人詢問",
           "en": "inquire at / inquire about",
           "ex": "Er erkundigt sich bei der Personalabteilung nach dem Verfahren.",
           "exZh": "他向人資部門詢問相關程序。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0026",
@@ -873,24 +973,28 @@
           "en": "start with",
           "ex": "Wir fangen heute mit der Einarbeitung der neuen Mitarbeiterin an.",
           "exZh": "我們今天開始對新員工進行入職培訓。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Erholung von + D：從…中恢復；休息",
           "en": "recover from / recovery / recovered",
           "ex": "Die Erholung vom Stress ist für die Arbeitsleistung entscheidend.",
           "exZh": "從壓力中恢復對工作表現至關重要。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "erfahren in + D：在某領域的經驗；有經驗的",
           "en": "experience in / experienced in",
           "ex": "Sie ist sehr erfahren in der internationalen Vertragsverhandlung.",
           "exZh": "她在國際合約談判方面非常有經驗。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0027",
@@ -909,24 +1013,28 @@
           "en": "be afraid of / fear",
           "ex": "Die Angst vor Fehlern kann die Arbeitsleistung beeinträchtigen.",
           "exZh": "對犯錯的恐懼可能會影響工作表現。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "unterscheiden nach + D：依據某標準區分",
           "en": "differentiate by / differ from",
           "ex": "Die Stellen werden nach Qualifikation und Erfahrung unterschieden.",
           "exZh": "職位依資格和經驗加以區分。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "erfolgreich in + D：在某領域的成功；成功的",
           "en": "success in / successful in",
           "ex": "Das Team ist sehr erfolgreich in der Entwicklung neuer Produkte.",
           "exZh": "團隊在新產品開發方面非常成功。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0028",
@@ -945,24 +1053,28 @@
           "en": "adapt to / adaptation / adapted",
           "ex": "Das Programm ist gut an die Bedürfnisse des Teams angepasst.",
           "exZh": "這個程式很好地適應了團隊的需求。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich bewerben um + A：申請某職位",
           "en": "apply for (position) / apply at (company)",
           "ex": "Er bewirbt sich um die Stelle als Projektmanager.",
           "exZh": "他申請了專案經理的職位。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "der Tausch gegen + A：用…換取某物",
           "en": "exchange for / swap with",
           "ex": "Der Tausch gegen Überstunden ist im Betrieb geregelt.",
           "exZh": "以加班換假的做法在公司有明確規定。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0029",
@@ -981,24 +1093,28 @@
           "en": "answer / reply",
           "ex": "Er antwortet sofort auf jede E-Mail seiner Kunden.",
           "exZh": "他立即回覆每位客戶的電子郵件。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "bitten um + A：請求（某物/某事）",
           "en": "ask for / request",
           "ex": "Er bittet seinen Vorgesetzten um ein Feedbackgespräch.",
           "exZh": "他請求上司給予一次反饋面談。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Empörung über + A：對…感到義憤；憤慨",
           "en": "indignation / outraged at",
           "ex": "Die Empörung über die ungerechtfertigte Kündigung war groß.",
           "exZh": "對不公正解雇的憤慨情緒非常強烈。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0030",
@@ -1017,24 +1133,28 @@
           "en": "presence / present at",
           "ex": "Alle Mitarbeiter müssen bei der Jahreshauptversammlung anwesend sein.",
           "exZh": "所有員工必須出席年度大會。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "ändern an + D：改變；修改（某事的一部分）",
           "en": "change / modify",
           "ex": "Er möchte an seiner Arbeitsweise etwas ändern.",
           "exZh": "他想改變自己的工作方式。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich fürchten vor + D：害怕；恐懼",
           "en": "be afraid of / fear",
           "ex": "Er fürchtet sich vor einem negativen Ergebnis der Prüfung.",
           "exZh": "他害怕考核結果不理想。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0031",
@@ -1053,24 +1173,28 @@
           "en": "work on (task) / work at (place)",
           "ex": "Sie arbeitet seit fünf Jahren bei einer internationalen Firma.",
           "exZh": "她在一家國際公司工作了五年。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Furcht vor + D：害怕；恐懼",
           "en": "be afraid of / fear",
           "ex": "Die Furcht vor dem Scheitern blockiert manchmal die Kreativität.",
           "exZh": "對失敗的恐懼有時會阻礙創造力。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "führen zu + D：導致；帶來（某結果）",
           "en": "lead to",
           "ex": "Eine gute Kommunikation führt zu besseren Arbeitsergebnissen.",
           "exZh": "良好的溝通能帶來更好的工作成果。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0032",
@@ -1089,24 +1213,28 @@
           "en": "be annoyed at / annoyance / annoyed",
           "ex": "Sie ist verärgert über die kurzfristige Absage des Meetings.",
           "exZh": "她對會議的臨時取消感到不滿。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich engagieren gegen + A：積極反對某事",
           "en": "commit to / engage against / commitment / committed",
           "ex": "Das Team engagiert sich gegen Diskriminierung am Arbeitsplatz.",
           "exZh": "團隊積極反對職場歧視。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Neugier(de) auf + A：對…感到好奇",
           "en": "curiosity / curious about",
           "ex": "Die Neugier auf neue Technologien treibt ihn in der Forschung an.",
           "exZh": "對新技術的好奇心驅使他在研究中不斷前進。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0033",
@@ -1125,24 +1253,28 @@
           "en": "open-mindedness / open-minded towards",
           "ex": "Die Aufgeschlossenheit gegenüber neuen Ideen fördert die Innovation.",
           "exZh": "對新想法的開放態度促進了創新。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "erfahren in + D：在某領域的經驗；有經驗的",
           "en": "experience in / experienced in",
           "ex": "Sie ist sehr erfahren in der internationalen Vertragsverhandlung.",
           "exZh": "她在國際合約談判方面非常有經驗。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "bestehen aus + D：由…組成",
           "en": "consist of",
           "ex": "Das Team besteht aus fünf erfahrenen Fachkräften.",
           "exZh": "團隊由五名有經驗的專業人員組成。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0034",
@@ -1161,24 +1293,28 @@
           "en": "stop doing",
           "ex": "Er hört mit den Überstunden auf und achtet jetzt mehr auf die Work-Life-Balance.",
           "exZh": "他停止加班，現在更注重工作與生活的平衡。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich beteiligen an + D：參與（某事）",
           "en": "participate in / participation",
           "ex": "Alle Abteilungen beteiligen sich an der Jahresplanung.",
           "exZh": "所有部門都參與了年度規劃。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich ängstigen vor + D：擔心；害怕",
           "en": "be afraid of / fear",
           "ex": "Viele Bewerber ängstigen sich vor dem Vorstellungsgespräch.",
           "exZh": "許多求職者對面試感到緊張。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0035",
@@ -1197,24 +1333,28 @@
           "en": "watch over / be careful about",
           "ex": "Im Büro muss man auf die Datensicherheit aufpassen.",
           "exZh": "在辦公室必須注意資料安全。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "erfreut über + A：對某事感到高興",
           "en": "be happy about / joy / pleased",
           "ex": "Er ist erfreut über die erfolgreiche Zusammenarbeit.",
           "exZh": "他對成功的合作感到高興。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "besorgt um + A：擔心（某人/某事）",
           "en": "worry about / worry / worried",
           "ex": "Er ist besorgt um die Qualität der Arbeit.",
           "exZh": "他擔心工作的品質。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0036",
@@ -1233,24 +1373,28 @@
           "en": "get upset / excited / excitement / excited",
           "ex": "Er ist aufgeregt über die neue Beförderung.",
           "exZh": "他對新的晉升感到興奮。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Erwartung an + A：對某事的期待",
           "en": "expectation of / expect from",
           "ex": "Die Erwartungen an das neue Projekt sind sehr hoch.",
           "exZh": "對新專案的期待非常高。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "reagieren auf + A：對…做出反應",
           "en": "react to / reaction to",
           "ex": "Der Chef reagiert schnell auf alle E-Mails seiner Mitarbeiter.",
           "exZh": "主管對員工的電子郵件總是迅速回應。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0037",
@@ -1269,24 +1413,28 @@
           "en": "spend on / expenditure for",
           "ex": "Die Ausgaben für neue Software wurden im Budget eingeplant.",
           "exZh": "新軟體的費用已納入預算。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Reaktion auf + A：對…做出反應",
           "en": "react to / reaction to",
           "ex": "Die Reaktion auf den neuen Vorschlag war gemischt.",
           "exZh": "對新提案的反應是褒貶不一的。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "investieren in + A：投資（於某事）",
           "en": "invest in / investment",
           "ex": "Das Unternehmen investiert stark in die Weiterbildung der Mitarbeiter.",
           "exZh": "公司大力投資員工培訓。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0038",
@@ -1305,24 +1453,28 @@
           "en": "be familiar with / know one's way around",
           "ex": "Sie kennt sich gut mit dem neuen Buchhaltungsprogramm aus.",
           "exZh": "她很熟悉新的會計程式。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "beliebt bei + D：受…歡迎；在…中有人緣",
           "en": "popularity / popular with",
           "ex": "Sie ist sehr beliebt bei ihren Kollegen wegen ihrer Hilfsbereitschaft.",
           "exZh": "她因樂於助人而在同事中很受歡迎。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Warnung vor + D：警告（注意某事）",
           "en": "warn of / warning",
           "ex": "Die Warnung vor Überlastung wurde nicht ernst genommen.",
           "exZh": "對超負荷工作的警告沒有被認真對待。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0039",
@@ -1341,24 +1493,28 @@
           "en": "exchange ideas with / discuss about",
           "ex": "Wir tauschen uns über die Ergebnisse des Projekts aus.",
           "exZh": "我們就專案的成果進行交流。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Investition in + A：投資（於某事）",
           "en": "invest in / investment",
           "ex": "Die Investition in neue Technologien zahlt sich langfristig aus.",
           "exZh": "對新技術的投資從長遠來看是值得的。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich bewerben um + A：申請某職位",
           "en": "apply for (position) / apply at (company)",
           "ex": "Er bewirbt sich um die Stelle als Projektmanager.",
           "exZh": "他申請了專案經理的職位。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0040",
@@ -1377,24 +1533,28 @@
           "en": "affect / impact on",
           "ex": "Der Stress wirkt sich negativ auf die Gesundheit der Mitarbeiter aus.",
           "exZh": "壓力對員工健康產生負面影響。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "investieren in + A：投資（於某事）",
           "en": "invest in / investment",
           "ex": "Das Unternehmen investiert stark in die Weiterbildung der Mitarbeiter.",
           "exZh": "公司大力投資員工培訓。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "der Glaube an + A：相信（某事/某人）",
           "en": "believe in / belief in",
           "ex": "Der Glaube an den Erfolg des Projekts motiviert das gesamte Team.",
           "exZh": "對專案成功的信念激勵著整個團隊。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0041",
@@ -1413,24 +1573,28 @@
           "en": "be located in / be in a state",
           "ex": "Das Unternehmen befindet sich in einer Wachstumsphase.",
           "exZh": "公司正處於成長階段。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich erkundigen bei + D：向某人詢問",
           "en": "inquire at / inquire about",
           "ex": "Er erkundigt sich bei der Personalabteilung nach dem Verfahren.",
           "exZh": "他向人資部門詢問相關程序。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "bestehen aus + D：由…組成",
           "en": "consist of",
           "ex": "Das Team besteht aus fünf erfahrenen Fachkräften.",
           "exZh": "團隊由五名有經驗的專業人員組成。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0042",
@@ -1449,24 +1613,28 @@
           "en": "begin with",
           "ex": "Das Meeting beginnt mit einer kurzen Zusammenfassung der letzten Sitzung.",
           "exZh": "會議以上次會議的簡短總結開始。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich verpflichten zu + D：承擔義務；有責任（做某事）",
           "en": "commit to / obligation / obligated",
           "ex": "Der Arbeitnehmer verpflichtet sich zur Einhaltung der Arbeitszeiten.",
           "exZh": "員工有義務遵守工作時間規定。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "helfen bei + D：幫助（做某事）；有幫助的",
           "en": "help with / help / helpful",
           "ex": "Er hilft seinen Kollegen bei der Einarbeitung in das neue System.",
           "exZh": "他幫助同事熟悉新系統。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0043",
@@ -1485,24 +1653,28 @@
           "en": "insist on / persist in",
           "ex": "Er beharrt auf seiner Forderung nach einer Gehaltserhöhung.",
           "exZh": "他堅持要求加薪。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Teilnahme an + D：參加（某活動）",
           "en": "participate in / participation",
           "ex": "Die Teilnahme an Fortbildungen ist für die Karriere sehr wichtig.",
           "exZh": "參加進修課程對職業發展非常重要。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich erkundigen nach + D：詢問某事",
           "en": "inquire at / inquire about",
           "ex": "Sie erkundigt sich nach den Aufstiegsmöglichkeiten im Unternehmen.",
           "exZh": "她詢問公司內部的晉升機會。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0044",
@@ -1521,24 +1693,28 @@
           "en": "hinder at / obstacle / impaired",
           "ex": "Die Behinderung bei der Projektdurchführung muss beseitigt werden.",
           "exZh": "必須消除專案執行中的阻礙。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "verpflichtet zu + D：承擔義務；有責任（做某事）",
           "en": "commit to / obligation / obligated",
           "ex": "Als verpflichteter Mitarbeiter muss er an allen Pflichtschulungen teilnehmen.",
           "exZh": "作為有義務的員工，他必須參加所有強制培訓。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Erkundigung nach + D：詢問某事",
           "en": "inquire at / inquire about",
           "ex": "Die Erkundigung nach den Gehaltsmöglichkeiten ist beim Gespräch üblich.",
           "exZh": "在面試中詢問薪資水準是很正常的。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0045",
@@ -1557,24 +1733,28 @@
           "en": "known for / acquainted with",
           "ex": "Er ist bereits mit dem internen System bekannt.",
           "exZh": "他已經熟悉了內部系統。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "zwingen zu + D：強迫（做某事）；強迫的",
           "en": "force to / compulsion / forced",
           "ex": "Niemand sollte gezwungen werden, unbezahlte Überstunden zu leisten.",
           "exZh": "任何人都不應被迫進行無薪加班。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Frage nach + D：詢問（某事）",
           "en": "ask about / question about",
           "ex": "Die Frage nach dem Gehalt kommt oft am Ende des Gesprächs.",
           "exZh": "關於薪資的問題通常在面試末尾提出。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0046",
@@ -1593,24 +1773,28 @@
           "en": "complain about / complaint",
           "ex": "Er beklagt sich über die unklaren Arbeitsanweisungen.",
           "exZh": "他抱怨工作指示不清楚。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "investieren in + A：投資（於某事）",
           "en": "invest in / investment",
           "ex": "Das Unternehmen investiert stark in die Weiterbildung der Mitarbeiter.",
           "exZh": "公司大力投資員工培訓。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "streiten um + A：爭奪某事",
           "en": "argue about / compete for / quarrel with",
           "ex": "Zwei Abteilungen streiten um das Budget.",
           "exZh": "兩個部門在爭奪預算。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0047",
@@ -1629,24 +1813,28 @@
           "en": "popularity / popular with",
           "ex": "Sie ist sehr beliebt bei ihren Kollegen wegen ihrer Hilfsbereitschaft.",
           "exZh": "她因樂於助人而在同事中很受歡迎。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "suchen nach + D：尋找（某物/某人）",
           "en": "search for / look for",
           "ex": "Das Unternehmen sucht nach qualifizierten Fachkräften.",
           "exZh": "公司正在尋找合格的專業人員。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Änderung an + D：改變；修改（某事的一部分）",
           "en": "change / modify",
           "ex": "Die Änderung am Arbeitsvertrag muss schriftlich festgehalten werden.",
           "exZh": "對勞動合約的修改必須以書面形式記錄。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0048",
@@ -1665,24 +1853,28 @@
           "en": "strive for / effort / endeavoring",
           "ex": "Ihre Bemühungen um eine Lösung werden von allen geschätzt.",
           "exZh": "她為解決問題所付出的努力受到大家的讚賞。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "warten auf + A：等待（某人/某事）",
           "en": "wait for",
           "ex": "Er wartet auf eine Rückmeldung von der Personalabteilung.",
           "exZh": "他正在等待人資部門的回覆。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "der Tausch gegen + A：用…換取某物",
           "en": "exchange for / swap with",
           "ex": "Der Tausch gegen Überstunden ist im Betrieb geregelt.",
           "exZh": "以加班換假的做法在公司有明確規定。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0049",
@@ -1701,24 +1893,28 @@
           "en": "willingness / ready to",
           "ex": "Sie ist bereit zu Überstunden, wenn das Projekt es erfordert.",
           "exZh": "如果專案有需要，她願意加班。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "unterscheiden nach + D：依據某標準區分",
           "en": "differentiate by / differ from",
           "ex": "Die Stellen werden nach Qualifikation und Erfahrung unterschieden.",
           "exZh": "職位依資格和經驗加以區分。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "bestehen aus + D：由…組成",
           "en": "consist of",
           "ex": "Das Team besteht aus fünf erfahrenen Fachkräften.",
           "exZh": "團隊由五名有經驗的專業人員組成。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0050",
@@ -1737,24 +1933,28 @@
           "en": "report on / tell about",
           "ex": "Er berichtet von seinen Erfahrungen beim letzten Kundentermin.",
           "exZh": "他講述了上次拜訪客戶的經歷。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Unterscheidung nach + D：依據某標準區分",
           "en": "differentiate by / differ from",
           "ex": "Die Unterscheidung nach Vollzeit und Teilzeit ist im Vertrag klar.",
           "exZh": "合約中全職和兼職的區分非常清楚。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "beitragen zu + D：貢獻（於某事）",
           "en": "contribute to / contribution",
           "ex": "Jeder Mitarbeiter kann zum Erfolg des Teams beitragen.",
           "exZh": "每位員工都能為團隊的成功做出貢獻。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0051",
@@ -1773,24 +1973,28 @@
           "en": "deal with / be busy with / employment",
           "ex": "Er ist gerade beschäftigt mit der Vorbereitung der Präsentation.",
           "exZh": "他正忙於準備演示文稿。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "beharren auf + D：堅持（某立場）",
           "en": "insist on / persist in",
           "ex": "Er beharrt auf seiner Forderung nach einer Gehaltserhöhung.",
           "exZh": "他堅持要求加薪。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "erholt von + D：從…中恢復；休息",
           "en": "recover from / recovery / recovered",
           "ex": "Nach dem Urlaub kam er erholt von der Arbeit zurück.",
           "exZh": "度假後，他從工作中恢復精神回來了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0052",
@@ -1809,24 +2013,28 @@
           "en": "complain about / complain to",
           "ex": "Er beschwert sich bei der Personalabteilung über die Arbeitsbedingungen.",
           "exZh": "他向人資部門投訴工作條件問題。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Furcht vor + D：害怕；恐懼",
           "en": "be afraid of / fear",
           "ex": "Die Furcht vor dem Scheitern blockiert manchmal die Kreativität.",
           "exZh": "對失敗的恐懼有時會阻礙創造力。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "zufrieden mit + D：對某事感到滿意",
           "en": "satisfaction / satisfied with",
           "ex": "Sie ist zufrieden mit dem Ergebnis des Gesprächs.",
           "exZh": "她對面談的結果感到滿意。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0053",
@@ -1845,24 +2053,28 @@
           "en": "consist of",
           "ex": "Das Team besteht aus fünf erfahrenen Fachkräften.",
           "exZh": "團隊由五名有經驗的專業人員組成。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Erwartung von + D：對某人的期待",
           "en": "expectation of / expect from",
           "ex": "Die Erwartungen von der Führungskraft sind klar kommuniziert.",
           "exZh": "對領導者的期待已清楚地溝通。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "arbeiten bei + D：在某機構工作",
           "en": "work on (task) / work at (place)",
           "ex": "Sie arbeitet seit fünf Jahren bei einer internationalen Firma.",
           "exZh": "她在一家國際公司工作了五年。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0054",
@@ -1881,24 +2093,28 @@
           "en": "participate in / participation",
           "ex": "Die Beteiligung an dem Entscheidungsprozess stärkt das Engagement.",
           "exZh": "參與決策過程能增強員工的投入感。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "bringen zu + D：使…達到；帶來（某結果）",
           "en": "bring to / lead to",
           "ex": "Gute Führung bringt das Team zu Höchstleistungen.",
           "exZh": "良好的領導能使團隊達到最佳表現。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Frage nach + D：詢問（某事）",
           "en": "ask about / question about",
           "ex": "Die Frage nach dem Gehalt kommt oft am Ende des Gesprächs.",
           "exZh": "關於薪資的問題通常在面試末尾提出。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0055",
@@ -1917,24 +2133,28 @@
           "en": "concern / worried about",
           "ex": "Der Manager ist beunruhigt über die sinkenden Verkaufszahlen.",
           "exZh": "經理對下滑的銷售數字感到憂慮。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "glauben an + A：相信（某事/某人）",
           "en": "believe in / belief in",
           "ex": "Er glaubt an seine eigenen Fähigkeiten und tritt selbstbewusst auf.",
           "exZh": "他相信自己的能力，並自信地出現。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich kümmern um + A：關心；負責照料",
           "en": "take care of / look after",
           "ex": "Ein guter Vorgesetzter kümmert sich um das Wohlbefinden seiner Mitarbeiter.",
           "exZh": "一個好的上司會關心員工的身心狀況。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0056",
@@ -1953,24 +2173,28 @@
           "en": "apply for (position) / apply at (company)",
           "ex": "Sie bewirbt sich bei einem internationalen Unternehmen.",
           "exZh": "她向一家國際企業求職。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "einladen zu + D：邀請（參加某事）",
           "en": "invite to / invitation",
           "ex": "Der Chef lädt das Team zu einem gemeinsamen Mittagessen ein.",
           "exZh": "主管邀請團隊一起共進午餐。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Angst vor + D：擔心；害怕",
           "en": "be afraid of / fear",
           "ex": "Die Angst vor Fehlern kann die Arbeitsleistung beeinträchtigen.",
           "exZh": "對犯錯的恐懼可能會影響工作表現。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0057",
@@ -1989,24 +2213,28 @@
           "en": "designation / characteristic of",
           "ex": "Es ist bezeichnend für ihn, dass er immer pünktlich erscheint.",
           "exZh": "他總是準時出現，這正是他的典型特徵。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich engagieren gegen + A：積極反對某事",
           "en": "commit to / engage against / commitment / committed",
           "ex": "Das Team engagiert sich gegen Diskriminierung am Arbeitsplatz.",
           "exZh": "團隊積極反對職場歧視。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich austauschen über + A：就某主題交流",
           "en": "exchange ideas with / discuss about",
           "ex": "Wir tauschen uns über die Ergebnisse des Projekts aus.",
           "exZh": "我們就專案的成果進行交流。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0058",
@@ -2025,24 +2253,28 @@
           "en": "refer to / reference / with reference to",
           "ex": "Das Anschreiben bezieht sich auf die ausgeschriebene Stelle.",
           "exZh": "求職信涉及的是該招聘職位。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "der Austausch über + A：就某主題交流",
           "en": "exchange ideas with / discuss about",
           "ex": "Der Austausch über Best Practices verbessert die Arbeitsqualität.",
           "exZh": "就最佳實踐進行交流能提升工作質量。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "verweisen an + A：轉介給某人",
           "en": "refer to / refer to person",
           "ex": "Bei Fragen verweist er an die zuständige Abteilung.",
           "exZh": "有問題時，他將人轉介給相關部門。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0059",
@@ -2061,24 +2293,28 @@
           "en": "ask for / request",
           "ex": "Seine Bitte um mehr Verantwortung wurde positiv aufgenommen.",
           "exZh": "他請求承擔更多責任的要求被積極回應。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich beklagen über + A：抱怨（某事）",
           "en": "complain about / complaint",
           "ex": "Er beklagt sich über die unklaren Arbeitsanweisungen.",
           "exZh": "他抱怨工作指示不清楚。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "weiterleiten an + A：轉發；轉交（給某人）",
           "en": "forward to / redirect",
           "ex": "Er leitet die E-Mail an die zuständige Abteilung weiter.",
           "exZh": "他將電子郵件轉發給相關部門。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0060",
@@ -2097,24 +2333,28 @@
           "en": "angry at",
           "ex": "Der Chef ist böse auf den Mitarbeiter wegen der Verspätung.",
           "exZh": "主管因為員工遲到而生氣。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich entscheiden für + A：決定支持某事",
           "en": "decide for / against / decision / decisive",
           "ex": "Er hat sich für eine Stelle im Ausland entschieden.",
           "exZh": "他決定接受海外的職位。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Weiterleitung an + A：轉發；轉交（給某人）",
           "en": "forward to / redirect",
           "ex": "Die Weiterleitung an den Vorgesetzten erfolgte sofort.",
           "exZh": "轉交給上司的工作立即完成。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0061",
@@ -2133,24 +2373,28 @@
           "en": "bring to / lead to",
           "ex": "Gute Führung bringt das Team zu Höchstleistungen.",
           "exZh": "良好的領導能使團隊達到最佳表現。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "bestehen aus + D：由…組成",
           "en": "consist of",
           "ex": "Das Team besteht aus fünf erfahrenen Fachkräften.",
           "exZh": "團隊由五名有經驗的專業人員組成。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Teilnahme an + D：參加（某活動）",
           "en": "participate in / participation",
           "ex": "Die Teilnahme an Fortbildungen ist für die Karriere sehr wichtig.",
           "exZh": "參加進修課程對職業發展非常重要。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0062",
@@ -2169,24 +2413,28 @@
           "en": "characteristic of",
           "ex": "Pünktlichkeit ist charakteristisch für die deutsche Arbeitskultur.",
           "exZh": "準時是德國職場文化的典型特徵。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich entscheiden gegen + A：決定反對某事",
           "en": "decide for / against / decision / decisive",
           "ex": "Das Unternehmen hat sich gegen eine Fusion entschieden.",
           "exZh": "公司決定反對合併。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "investieren in + A：投資（於某事）",
           "en": "invest in / investment",
           "ex": "Das Unternehmen investiert stark in die Weiterbildung der Mitarbeiter.",
           "exZh": "公司大力投資員工培訓。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0063",
@@ -2205,24 +2453,28 @@
           "en": "thank for / thanks / grateful for",
           "ex": "Sie ist dankbar für das ehrliche Feedback ihres Vorgesetzten.",
           "exZh": "她對上司誠懇的反饋感到感激。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "eingehen auf + A：回應；針對；深入討論",
           "en": "respond to / address",
           "ex": "Der Vorgesetzte geht in der Besprechung auf alle Fragen ein.",
           "exZh": "上司在會議中針對所有問題一一回應。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "tauschen gegen + A：用…換取某物",
           "en": "exchange for / swap with",
           "ex": "Er tauscht seinen Urlaubstag gegen einen freien Montag.",
           "exZh": "他用假日換取一個週一休息日。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0064",
@@ -2241,24 +2493,28 @@
           "en": "think of / thought",
           "ex": "Er denkt oft an die nächste Karrierestufe.",
           "exZh": "他經常考慮下一個職業發展階段。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "der Tausch gegen + A：用…換取某物",
           "en": "exchange for / swap with",
           "ex": "Der Tausch gegen Überstunden ist im Betrieb geregelt.",
           "exZh": "以加班換假的做法在公司有明確規定。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Bewerbung um + A：申請某職位",
           "en": "apply for (position) / apply at (company)",
           "ex": "Die Bewerbung um die Führungsposition erfordert viel Vorbereitung.",
           "exZh": "申請管理職位需要充分的準備。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0065",
@@ -2277,24 +2533,28 @@
           "en": "discuss with / discuss about",
           "ex": "Im Meeting diskutieren wir über die neuen Arbeitszeitregelungen.",
           "exZh": "在會議中，我們討論新的工時規定。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich engagieren gegen + A：積極反對某事",
           "en": "commit to / engage against / commitment / committed",
           "ex": "Das Team engagiert sich gegen Diskriminierung am Arbeitsplatz.",
           "exZh": "團隊積極反對職場歧視。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich halten für + A：自認為是…",
           "en": "keep to (rules) / consider oneself as",
           "ex": "Er hält sich für einen guten Kommunikator.",
           "exZh": "他認為自己是一個很好的溝通者。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0066",
@@ -2313,24 +2573,28 @@
           "en": "be suited to / suitable for",
           "ex": "Er ist gut geeignet für eine Position in der internationalen Abteilung.",
           "exZh": "他非常適合國際部門的職位。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "der Gedanke an + A：想到；考慮",
           "en": "think of / thought",
           "ex": "Der Gedanke an einen Jobwechsel lässt ihn nicht los.",
           "exZh": "換工作的念頭一直在他腦海中縈繞。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Bitte um + A：請求（某物/某事）",
           "en": "ask for / request",
           "ex": "Seine Bitte um mehr Verantwortung wurde positiv aufgenommen.",
           "exZh": "他請求承擔更多責任的要求被積極回應。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0067",
@@ -2349,24 +2613,28 @@
           "en": "respond to / address",
           "ex": "Der Vorgesetzte geht in der Besprechung auf alle Fragen ein.",
           "exZh": "上司在會議中針對所有問題一一回應。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Investition in + A：投資（於某事）",
           "en": "invest in / investment",
           "ex": "Die Investition in neue Technologien zahlt sich langfristig aus.",
           "exZh": "對新技術的投資從長遠來看是值得的。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich erinnern an + A：記得；回憶起",
           "en": "remember / memory of",
           "ex": "Er erinnert sich an das erste Gespräch mit dem Kunden.",
           "exZh": "他記得與客戶的第一次談話。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0068",
@@ -2385,24 +2653,28 @@
           "en": "invite to / invitation",
           "ex": "Der Chef lädt das Team zu einem gemeinsamen Mittagessen ein.",
           "exZh": "主管邀請團隊一起共進午餐。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "das Einverständnis mit + D：同意；對…表示贊同",
           "en": "agreement / in agreement with",
           "ex": "Das Einverständnis mit dem neuen Arbeitsplan liegt schriftlich vor.",
           "exZh": "對新工作計畫的同意已以書面形式確認。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "unterstützen bei + D：在某事上提供支援；支持",
           "en": "support in / support",
           "ex": "Der Mentor unterstützt ihn bei der Einarbeitung.",
           "exZh": "導師在他入職培訓期間提供支援。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0069",
@@ -2421,24 +2693,28 @@
           "en": "agreement / in agreement with",
           "ex": "Das Einverständnis mit dem neuen Arbeitsplan liegt schriftlich vor.",
           "exZh": "對新工作計畫的同意已以書面形式確認。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "erfahren in + D：在某領域的經驗；有經驗的",
           "en": "experience in / experienced in",
           "ex": "Sie ist sehr erfahren in der internationalen Vertragsverhandlung.",
           "exZh": "她在國際合約談判方面非常有經驗。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "anrufen bei + D：打電話給（某機構）",
           "en": "call / phone call",
           "ex": "Er ruft bei der Personalabteilung an, um einen Termin zu vereinbaren.",
           "exZh": "他打電話給人資部門預約時間。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0070",
@@ -2457,24 +2733,28 @@
           "en": "indignation / outraged at",
           "ex": "Die Mitarbeiter sind empört über die kurzfristige Gehaltskürzung.",
           "exZh": "員工對臨時減薪感到憤慨。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Konzentration auf + A：專注（於某事）",
           "en": "concentrate on / concentration / focused",
           "ex": "Die Konzentration auf ein Projekt erhöht die Effizienz.",
           "exZh": "專注於一個專案能提高工作效率。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Investition in + A：投資（於某事）",
           "en": "invest in / investment",
           "ex": "Die Investition in neue Technologien zahlt sich langfristig aus.",
           "exZh": "對新技術的投資從長遠來看是值得的。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0071",
@@ -2493,24 +2773,28 @@
           "en": "commit to / engage against / commitment / committed",
           "ex": "Er engagiert sich sehr für eine bessere Vereinbarkeit von Beruf und Familie.",
           "exZh": "他非常投入地支持更好地平衡工作與家庭。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "konzentriert auf + A：專注（於某事）",
           "en": "concentrate on / concentration / focused",
           "ex": "Konzentrierte Arbeit führt zu besseren Ergebnissen.",
           "exZh": "專注的工作方式能帶來更好的成果。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "erstaunt über + A：對…感到驚訝",
           "en": "amazement / amazed at",
           "ex": "Die Vorgesetzte war erstaunt über die Qualität der Arbeit.",
           "exZh": "上司對工作品質感到驚訝。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0072",
@@ -2529,24 +2813,28 @@
           "en": "remove from / distance / distant from",
           "ex": "Diese Lösung ist weit entfernt von den ursprünglichen Anforderungen.",
           "exZh": "這個解決方案與最初的要求相差甚遠。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich ängstigen vor + D：擔心；害怕",
           "en": "be afraid of / fear",
           "ex": "Viele Bewerber ängstigen sich vor dem Vorstellungsgespräch.",
           "exZh": "許多求職者對面試感到緊張。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Interaktion mit + D：互動；與…交流",
           "en": "interact with / interaction",
           "ex": "Die Interaktion mit internationalen Partnern erfordert interkulturelle Kompetenz.",
           "exZh": "與國際夥伴的互動需要跨文化能力。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0073",
@@ -2565,24 +2853,28 @@
           "en": "decide for / against / decision / decisive",
           "ex": "Er hat sich für eine Stelle im Ausland entschieden.",
           "exZh": "他決定接受海外的職位。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "investieren in + A：投資（於某事）",
           "en": "invest in / investment",
           "ex": "Das Unternehmen investiert stark in die Weiterbildung der Mitarbeiter.",
           "exZh": "公司大力投資員工培訓。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Bemühung um + A：努力爭取；盡力",
           "en": "strive for / effort / endeavoring",
           "ex": "Ihre Bemühungen um eine Lösung werden von allen geschätzt.",
           "exZh": "她為解決問題所付出的努力受到大家的讚賞。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0074",
@@ -2601,24 +2893,28 @@
           "en": "decide to / resolution / determined",
           "ex": "Der Entschluss zu einer Neuorientierung kam nach langem Nachdenken.",
           "exZh": "重新定向職業方向的決心是經過長時間思考後做出的。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "behindern bei + D：阻礙（某人做某事）",
           "en": "hinder at / obstacle / impaired",
           "ex": "Die technischen Probleme behindern uns bei der Arbeit.",
           "exZh": "技術問題阻礙了我們的工作。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich fürchten vor + D：害怕；恐懼",
           "en": "be afraid of / fear",
           "ex": "Er fürchtet sich vor einem negativen Ergebnis der Prüfung.",
           "exZh": "他害怕考核結果不理想。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0075",
@@ -2637,24 +2933,28 @@
           "en": "apologize for / apologize to / apology",
           "ex": "Er entschuldigt sich für den Fehler im Bericht.",
           "exZh": "他為報告中的錯誤道歉。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "der Tausch gegen + A：用…換取某物",
           "en": "exchange for / swap with",
           "ex": "Der Tausch gegen Überstunden ist im Betrieb geregelt.",
           "exZh": "以加班換假的做法在公司有明確規定。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "verweisen an + A：轉介給某人",
           "en": "refer to / refer to person",
           "ex": "Bei Fragen verweist er an die zuständige Abteilung.",
           "exZh": "有問題時，他將人轉介給相關部門。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0076",
@@ -2673,24 +2973,28 @@
           "en": "develop into / development",
           "ex": "Die Entwicklung zu einem globalen Unternehmen dauerte zehn Jahre.",
           "exZh": "發展成為一家全球性企業花了十年時間。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "beharren auf + D：堅持（某立場）",
           "en": "insist on / persist in",
           "ex": "Er beharrt auf seiner Forderung nach einer Gehaltserhöhung.",
           "exZh": "他堅持要求加薪。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Schuld an + D：對某事負有責任；是…的原因",
           "en": "guilt / responsible for / at fault for",
           "ex": "Die Schuld an dem Missverständnis liegt auf beiden Seiten.",
           "exZh": "對這個誤解雙方都有責任。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0077",
@@ -2709,24 +3013,28 @@
           "en": "experience in / experienced in",
           "ex": "Die Erfahrung in der Projektleitung ist eine wichtige Voraussetzung.",
           "exZh": "專案管理方面的經驗是重要的前提條件。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "entfernt von + D：（使）遠離；距離；遙遠的",
           "en": "remove from / distance / distant from",
           "ex": "Diese Lösung ist weit entfernt von den ursprünglichen Anforderungen.",
           "exZh": "這個解決方案與最初的要求相差甚遠。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "bestehen aus + D：由…組成",
           "en": "consist of",
           "ex": "Das Team besteht aus fünf erfahrenen Fachkräften.",
           "exZh": "團隊由五名有經驗的專業人員組成。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0078",
@@ -2745,24 +3053,28 @@
           "en": "success in / successful in",
           "ex": "Das Team ist sehr erfolgreich in der Entwicklung neuer Produkte.",
           "exZh": "團隊在新產品開發方面非常成功。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Erkundigung nach + D：詢問某事",
           "en": "inquire at / inquire about",
           "ex": "Die Erkundigung nach den Gehaltsmöglichkeiten ist beim Gespräch üblich.",
           "exZh": "在面試中詢問薪資水準是很正常的。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Tendenz zu + D：傾向於（某事）",
           "en": "tend towards / tendency",
           "ex": "Die Tendenz zu mehr Homeoffice setzt sich in vielen Unternehmen durch.",
           "exZh": "更多居家辦公的趨勢在許多公司中持續發展。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0079",
@@ -2781,24 +3093,28 @@
           "en": "recover from / recovery / recovered",
           "ex": "Nach dem intensiven Projekt muss er sich von der Erschöpfung erholen.",
           "exZh": "在高強度的專案結束後，他必須從疲憊中恢復。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "überreden zu + D：說服（做某事）",
           "en": "persuade to",
           "ex": "Er überredet seinen Kollegen zu einer Zusammenarbeit am Projekt.",
           "exZh": "他說服同事合作這個專案。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "beharren auf + D：堅持（某立場）",
           "en": "insist on / persist in",
           "ex": "Er beharrt auf seiner Forderung nach einer Gehaltserhöhung.",
           "exZh": "他堅持要求加薪。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0080",
@@ -2817,24 +3133,28 @@
           "en": "remember / memory of",
           "ex": "Die Erinnerung an das erfolgreiche Projekt motiviert das Team.",
           "exZh": "對成功專案的回憶激勵著整個團隊。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "nachdenken über + A：思考；考慮",
           "en": "think about / reflect on",
           "ex": "Vor einer Entscheidung sollte man sorgfältig über die Konsequenzen nachdenken.",
           "exZh": "在做決定之前，應該仔細考慮後果。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich engagieren gegen + A：積極反對某事",
           "en": "commit to / engage against / commitment / committed",
           "ex": "Das Team engagiert sich gegen Diskriminierung am Arbeitsplatz.",
           "exZh": "團隊積極反對職場歧視。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0081",
@@ -2853,24 +3173,28 @@
           "en": "inquire at / inquire about",
           "ex": "Sie erkundigt sich nach den Aufstiegsmöglichkeiten im Unternehmen.",
           "exZh": "她詢問公司內部的晉升機會。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "bestehen aus + D：由…組成",
           "en": "consist of",
           "ex": "Das Team besteht aus fünf erfahrenen Fachkräften.",
           "exZh": "團隊由五名有經驗的專業人員組成。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "beharren auf + D：堅持（某立場）",
           "en": "insist on / persist in",
           "ex": "Er beharrt auf seiner Forderung nach einer Gehaltserhöhung.",
           "exZh": "他堅持要求加薪。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0082",
@@ -2889,24 +3213,28 @@
           "en": "amazement / amazed at",
           "ex": "Die Vorgesetzte war erstaunt über die Qualität der Arbeit.",
           "exZh": "上司對工作品質感到驚訝。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "ausgeben für + A：花費（在某事上）",
           "en": "spend on / expenditure for",
           "ex": "Das Unternehmen gibt viel für die Weiterbildung der Mitarbeiter aus.",
           "exZh": "公司在員工培訓上花費了很多。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "denken an + A：想到；考慮",
           "en": "think of / thought",
           "ex": "Er denkt oft an die nächste Karrierestufe.",
           "exZh": "他經常考慮下一個職業發展階段。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0083",
@@ -2925,24 +3253,28 @@
           "en": "expectation of / expect from",
           "ex": "Die Erwartungen von der Führungskraft sind klar kommuniziert.",
           "exZh": "對領導者的期待已清楚地溝通。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "bestehen aus + D：由…組成",
           "en": "consist of",
           "ex": "Das Team besteht aus fünf erfahrenen Fachkräften.",
           "exZh": "團隊由五名有經驗的專業人員組成。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Erfahrung in + D：在某領域的經驗；有經驗的",
           "en": "experience in / experienced in",
           "ex": "Die Erfahrung in der Projektleitung ist eine wichtige Voraussetzung.",
           "exZh": "專案管理方面的經驗是重要的前提條件。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0084",
@@ -2961,24 +3293,28 @@
           "en": "tell about / narrate",
           "ex": "Er erzählt von einem schwierigen Projekt, das er erfolgreich abgeschlossen hat.",
           "exZh": "他講述了一個他成功完成的困難專案。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "erfahren in + D：在某領域的經驗；有經驗的",
           "en": "experience in / experienced in",
           "ex": "Sie ist sehr erfahren in der internationalen Vertragsverhandlung.",
           "exZh": "她在國際合約談判方面非常有經驗。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "unterscheiden nach + D：依據某標準區分",
           "en": "differentiate by / differ from",
           "ex": "Die Stellen werden nach Qualifikation und Erfahrung unterschieden.",
           "exZh": "職位依資格和經驗加以區分。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0085",
@@ -2997,24 +3333,28 @@
           "en": "ability / capable of",
           "ex": "Sie ist fähig zu eigenständigen Entscheidungen.",
           "exZh": "她有能力做出獨立的決策。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "der Erfolg in + D：在某領域的成功；成功的",
           "en": "success in / successful in",
           "ex": "Der Erfolg in der Forschung setzt viel Ausdauer voraus.",
           "exZh": "研究方面的成功需要大量的毅力。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Angst vor + D：擔心；害怕",
           "en": "be afraid of / fear",
           "ex": "Die Angst vor Fehlern kann die Arbeitsleistung beeinträchtigen.",
           "exZh": "對犯錯的恐懼可能會影響工作表現。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0086",
@@ -3033,24 +3373,28 @@
           "en": "ask about / question about",
           "ex": "Die Frage nach dem Gehalt kommt oft am Ende des Gesprächs.",
           "exZh": "關於薪資的問題通常在面試末尾提出。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "erfolgreich in + D：在某領域的成功；成功的",
           "en": "success in / successful in",
           "ex": "Das Team ist sehr erfolgreich in der Entwicklung neuer Produkte.",
           "exZh": "團隊在新產品開發方面非常成功。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Arbeit an + D：從事某任務",
           "en": "work on (task) / work at (place)",
           "ex": "Die Arbeit an diesem Projekt verlangt viel Konzentration.",
           "exZh": "這個專案的工作需要高度專注。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0087",
@@ -3069,24 +3413,28 @@
           "en": "look forward to",
           "ex": "Er freut sich auf die neuen Herausforderungen in seiner neuen Stelle.",
           "exZh": "他期待在新職位中迎接新的挑戰。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "charakteristisch für + A：典型的；特徵性的",
           "en": "characteristic of",
           "ex": "Pünktlichkeit ist charakteristisch für die deutsche Arbeitskultur.",
           "exZh": "準時是德國職場文化的典型特徵。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich gewöhnen an + A：習慣；適應",
           "en": "get used to / habituation / accustomed to",
           "ex": "Es dauert eine Weile, bis man sich an den neuen Arbeitsrhythmus gewöhnt.",
           "exZh": "適應新的工作節奏需要一段時間。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0088",
@@ -3105,24 +3453,28 @@
           "en": "be happy about / joy / pleased",
           "ex": "Er ist erfreut über die erfolgreiche Zusammenarbeit.",
           "exZh": "他對成功的合作感到高興。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich engagieren gegen + A：積極反對某事",
           "en": "commit to / engage against / commitment / committed",
           "ex": "Das Team engagiert sich gegen Diskriminierung am Arbeitsplatz.",
           "exZh": "團隊積極反對職場歧視。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "danken für + A：感謝（某事）；感激的",
           "en": "thank for / thanks / grateful for",
           "ex": "Er dankt seinem Mentor für die wertvolle Unterstützung.",
           "exZh": "他感謝導師提供的寶貴支持。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0089",
@@ -3141,24 +3493,28 @@
           "en": "glad about",
           "ex": "Sie ist froh über die schnelle Lösung des Problems.",
           "exZh": "她為問題得到迅速解決而感到高興。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "vorbereitet auf + A：為某事做準備",
           "en": "prepare for / preparation / prepared",
           "ex": "Gut vorbereitete Kandidaten wirken selbstsicherer.",
           "exZh": "準備充分的候選人顯得更有自信。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Investition in + A：投資（於某事）",
           "en": "invest in / investment",
           "ex": "Die Investition in neue Technologien zahlt sich langfristig aus.",
           "exZh": "對新技術的投資從長遠來看是值得的。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0090",
@@ -3177,24 +3533,28 @@
           "en": "lead to",
           "ex": "Eine gute Kommunikation führt zu besseren Arbeitsergebnissen.",
           "exZh": "良好的溝通能帶來更好的工作成果。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "interessiert an + D：對某事有興趣（狀態）",
           "en": "be interested in / interest / interested",
           "ex": "Er wirkte sehr interessiert an der neuen Technologie.",
           "exZh": "他對新技術表現出非常濃厚的興趣。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Angst vor + D：擔心；害怕",
           "en": "be afraid of / fear",
           "ex": "Die Angst vor Fehlern kann die Arbeitsleistung beeinträchtigen.",
           "exZh": "對犯錯的恐懼可能會影響工作表現。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0091",
@@ -3213,24 +3573,28 @@
           "en": "be afraid of / fear",
           "ex": "Die Furcht vor dem Scheitern blockiert manchmal die Kreativität.",
           "exZh": "對失敗的恐懼有時會阻礙創造力。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "liegen an + D：在於；原因是",
           "en": "be due to / lie in",
           "ex": "Der Misserfolg liegt an der mangelnden Kommunikation im Team.",
           "exZh": "失敗的原因在於團隊溝通不足。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "unterscheiden von + D：與某人/事不同",
           "en": "differentiate by / differ from",
           "ex": "Das Arbeitsklima hier unterscheidet sich stark von dem in Taiwan.",
           "exZh": "這裡的工作氛圍與台灣的大相徑庭。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0092",
@@ -3249,24 +3613,28 @@
           "en": "belong to / be part of",
           "ex": "Pünktlichkeit gehört zu den wichtigsten Tugenden im Berufsleben.",
           "exZh": "準時是職業生涯中最重要的品德之一。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "bestehen aus + D：由…組成",
           "en": "consist of",
           "ex": "Das Team besteht aus fünf erfahrenen Fachkräften.",
           "exZh": "團隊由五名有經驗的專業人員組成。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich orientieren an + D：以…為導向；定向",
           "en": "orient oneself to / orientation",
           "ex": "Das Unternehmen orientiert sich an den Bedürfnissen seiner Kunden.",
           "exZh": "公司以客戶的需求為導向。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0093",
@@ -3285,24 +3653,28 @@
           "en": "get used to / habituation / accustomed to",
           "ex": "Die Gewöhnung an das neue System geht bei allen unterschiedlich schnell.",
           "exZh": "每個人適應新系統的速度各不相同。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "der Ärger über + A：生氣；對…感到惱火",
           "en": "be annoyed at / annoyance / annoyed",
           "ex": "Der Ärger über die schlechte Organisation ist verständlich.",
           "exZh": "對糟糕組織安排的不滿是可以理解的。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "tauschen gegen + A：用…換取某物",
           "en": "exchange for / swap with",
           "ex": "Er tauscht seinen Urlaubstag gegen einen freien Montag.",
           "exZh": "他用假日換取一個週一休息日。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0094",
@@ -3321,24 +3693,28 @@
           "en": "believe in / belief in",
           "ex": "Er glaubt an seine eigenen Fähigkeiten und tritt selbstbewusst auf.",
           "exZh": "他相信自己的能力，並自信地出現。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "das Engagement für + A：投入支持某事",
           "en": "commit to / engage against / commitment / committed",
           "ex": "Ihr Engagement für das Projekt ist für alle sichtbar.",
           "exZh": "她對專案的投入對所有人都是顯而易見的。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Sorge um + A：擔心（某人/某事）",
           "en": "worry about / worry / worried",
           "ex": "Die Sorge um die Arbeitsplatzsicherheit ist bei vielen groß.",
           "exZh": "許多人對工作保障的擔憂很大。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0095",
@@ -3357,24 +3733,28 @@
           "en": "indifference / indifferent towards",
           "ex": "Er ist gleichgültig gegenüber den neuen Richtlinien.",
           "exZh": "他對新的指導方針漠不關心。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Erkundigung nach + D：詢問某事",
           "en": "inquire at / inquire about",
           "ex": "Die Erkundigung nach den Gehaltsmöglichkeiten ist beim Gespräch üblich.",
           "exZh": "在面試中詢問薪資水準是很正常的。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "schuld an + D：對某事負有責任；是…的原因",
           "en": "guilt / responsible for / at fault for",
           "ex": "Er ist schuld an der Verspätung des Projekts.",
           "exZh": "他對專案延誤負有責任。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0096",
@@ -3393,24 +3773,28 @@
           "en": "happy about",
           "ex": "Sie ist glücklich über die Beförderung zur Abteilungsleiterin.",
           "exZh": "她對晉升為部門主管感到非常高興。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "antworten auf + A：回答；答覆",
           "en": "answer / reply",
           "ex": "Er antwortet sofort auf jede E-Mail seiner Kunden.",
           "exZh": "他立即回覆每位客戶的電子郵件。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich entscheiden gegen + A：決定反對某事",
           "en": "decide for / against / decision / decisive",
           "ex": "Das Unternehmen hat sich gegen eine Fusion entschieden.",
           "exZh": "公司決定反對合併。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0097",
@@ -3429,24 +3813,28 @@
           "en": "congratulate on / congratulation",
           "ex": "Das Team gratuliert ihr zu ihrer erfolgreichen Präsentation.",
           "exZh": "團隊祝賀她成功地完成了演示。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "bestehen aus + D：由…組成",
           "en": "consist of",
           "ex": "Das Team besteht aus fünf erfahrenen Fachkräften.",
           "exZh": "團隊由五名有經驗的專業人員組成。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "beharren auf + D：堅持（某立場）",
           "en": "insist on / persist in",
           "ex": "Er beharrt auf seiner Forderung nach einer Gehaltserhöhung.",
           "exZh": "他堅持要求加薪。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0098",
@@ -3465,24 +3853,28 @@
           "en": "think of / have an opinion on",
           "ex": "Was halten Sie von dem neuen Vorschlag?",
           "exZh": "您對這個新提案有什麼看法？",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich richten nach + D：遵照；依據；取決於",
           "en": "be guided by / follow",
           "ex": "Das Gehalt richtet sich nach der Berufserfahrung und Qualifikation.",
           "exZh": "薪資取決於工作經驗和資歷。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Abstimmung mit + D：協調；表決",
           "en": "coordinate with / vote",
           "ex": "Die Abstimmung mit der Personalabteilung dauert manchmal länger.",
           "exZh": "與人資部門的協調有時需要較長時間。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0099",
@@ -3501,24 +3893,28 @@
           "en": "keep to (rules) / consider oneself as",
           "ex": "Er hält sich für einen guten Kommunikator.",
           "exZh": "他認為自己是一個很好的溝通者。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "der Austausch über + A：就某主題交流",
           "en": "exchange ideas with / discuss about",
           "ex": "Der Austausch über Best Practices verbessert die Arbeitsqualität.",
           "exZh": "就最佳實踐進行交流能提升工作質量。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich engagieren gegen + A：積極反對某事",
           "en": "commit to / engage against / commitment / committed",
           "ex": "Das Team engagiert sich gegen Diskriminierung am Arbeitsplatz.",
           "exZh": "團隊積極反對職場歧視。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0100",
@@ -3537,24 +3933,28 @@
           "en": "trade with / trade",
           "ex": "Das Unternehmen handelt mit Industriemaschinen aus dem Ausland.",
           "exZh": "這家公司與國外進行工業機械的貿易。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "entschlossen zu + D：下定決心（做某事）；果斷的",
           "en": "decide to / resolution / determined",
           "ex": "Ein entschlossener Auftritt im Gespräch hinterlässt einen guten Eindruck.",
           "exZh": "在面試中表現果斷會留下好印象。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Warnung vor + D：警告（注意某事）",
           "en": "warn of / warning",
           "ex": "Die Warnung vor Überlastung wurde nicht ernst genommen.",
           "exZh": "對超負荷工作的警告沒有被認真對待。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0101",
@@ -3573,24 +3973,28 @@
           "en": "be about / concern",
           "ex": "Bei diesem Projekt handelt es sich um eine wichtige Kooperation.",
           "exZh": "這個專案涉及一項重要的合作。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Investition in + A：投資（於某事）",
           "en": "invest in / investment",
           "ex": "Die Investition in neue Technologien zahlt sich langfristig aus.",
           "exZh": "對新技術的投資從長遠來看是值得的。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "tauschen gegen + A：用…換取某物",
           "en": "exchange for / swap with",
           "ex": "Er tauscht seinen Urlaubstag gegen einen freien Montag.",
           "exZh": "他用假日換取一個週一休息日。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0102",
@@ -3609,24 +4013,28 @@
           "en": "help with / help / helpful",
           "ex": "Die Hilfe bei komplexen Aufgaben wird sehr geschätzt.",
           "exZh": "在複雜任務上的幫助非常受到讚賞。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "beharren auf + D：堅持（某立場）",
           "en": "insist on / persist in",
           "ex": "Er beharrt auf seiner Forderung nach einer Gehaltserhöhung.",
           "exZh": "他堅持要求加薪。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Unterscheidung nach + D：依據某標準區分",
           "en": "differentiate by / differ from",
           "ex": "Die Unterscheidung nach Vollzeit und Teilzeit ist im Vertrag klar.",
           "exZh": "合約中全職和兼職的區分非常清楚。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0103",
@@ -3645,24 +4053,28 @@
           "en": "point out / hint / note",
           "ex": "Der Hinweis auf mögliche Risiken wurde rechtzeitig gegeben.",
           "exZh": "對可能風險的提示是及時給出的。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich engagieren gegen + A：積極反對某事",
           "en": "commit to / engage against / commitment / committed",
           "ex": "Das Team engagiert sich gegen Diskriminierung am Arbeitsplatz.",
           "exZh": "團隊積極反對職場歧視。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Notwendigkeit für + A：對…的必要性；有必要的",
           "en": "necessity for / necessary for",
           "ex": "Die Notwendigkeit für klare Kommunikation ist unbestritten.",
           "exZh": "清晰溝通的必要性是毋庸置疑的。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0104",
@@ -3681,24 +4093,28 @@
           "en": "hope for / hope",
           "ex": "Das Team hofft auf eine positive Rückmeldung vom Kunden.",
           "exZh": "團隊希望得到客戶的正面回饋。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich entscheiden gegen + A：決定反對某事",
           "en": "decide for / against / decision / decisive",
           "ex": "Das Unternehmen hat sich gegen eine Fusion entschieden.",
           "exZh": "公司決定反對合併。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich handeln um + A：涉及；是關於",
           "en": "be about / concern",
           "ex": "Bei diesem Projekt handelt es sich um eine wichtige Kooperation.",
           "exZh": "這個專案涉及一項重要的合作。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0105",
@@ -3717,24 +4133,28 @@
           "en": "inform oneself about / information / informed",
           "ex": "Die Information über die Stelle steht in der Ausschreibung.",
           "exZh": "有關職位的資訊列在招聘公告中。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "tauschen gegen + A：用…換取某物",
           "en": "exchange for / swap with",
           "ex": "Er tauscht seinen Urlaubstag gegen einen freien Montag.",
           "exZh": "他用假日換取一個週一休息日。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Gewöhnung an + A：習慣；適應",
           "en": "get used to / habituation / accustomed to",
           "ex": "Die Gewöhnung an das neue System geht bei allen unterschiedlich schnell.",
           "exZh": "每個人適應新系統的速度各不相同。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0106",
@@ -3753,24 +4173,28 @@
           "en": "interact with / interaction",
           "ex": "Im Kundengespräch muss man aktiv mit dem Gegenüber interagieren.",
           "exZh": "在客戶對話中必須積極地與對方互動。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Warnung vor + D：警告（注意某事）",
           "en": "warn of / warning",
           "ex": "Die Warnung vor Überlastung wurde nicht ernst genommen.",
           "exZh": "對超負荷工作的警告沒有被認真對待。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Unterbrechung bei + D：在某事中打斷；中斷",
           "en": "interrupt at / interruption",
           "ex": "Die Unterbrechung bei einer wichtigen Aufgabe kostet Zeit.",
           "exZh": "在重要任務中被打斷會浪費時間。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0107",
@@ -3789,24 +4213,28 @@
           "en": "be interested in / interest / interested",
           "ex": "Sie interessiert sich sehr für die ausgeschriebene Stelle.",
           "exZh": "她對這個招聘職位非常感興趣。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "beunruhigt über + A：對…感到不安；憂慮",
           "en": "concern / worried about",
           "ex": "Der Manager ist beunruhigt über die sinkenden Verkaufszahlen.",
           "exZh": "經理對下滑的銷售數字感到憂慮。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Sorge um + A：擔心（某人/某事）",
           "en": "worry about / worry / worried",
           "ex": "Die Sorge um die Arbeitsplatzsicherheit ist bei vielen groß.",
           "exZh": "許多人對工作保障的擔憂很大。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0108",
@@ -3825,24 +4253,28 @@
           "en": "invest in / investment",
           "ex": "Das Unternehmen investiert stark in die Weiterbildung der Mitarbeiter.",
           "exZh": "公司大力投資員工培訓。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "besorgt um + A：擔心（某人/某事）",
           "en": "worry about / worry / worried",
           "ex": "Er ist besorgt um die Qualität der Arbeit.",
           "exZh": "他擔心工作的品質。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "hinweisen auf + A：指出；提示",
           "en": "point out / hint / note",
           "ex": "Die Führungskraft weist auf die wichtigen Deadlines hin.",
           "exZh": "領導者指出了重要的截止日期。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0109",
@@ -3861,24 +4293,28 @@
           "en": "concentrate on / concentration / focused",
           "ex": "Die Konzentration auf ein Projekt erhöht die Effizienz.",
           "exZh": "專注於一個專案能提高工作效率。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Diskussion über + A：就某事討論",
           "en": "discuss with / discuss about",
           "ex": "Die Diskussion über das Budget dauerte fast zwei Stunden.",
           "exZh": "關於預算的討論持續了將近兩個小時。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "tauschen gegen + A：用…換取某物",
           "en": "exchange for / swap with",
           "ex": "Er tauscht seinen Urlaubstag gegen einen freien Montag.",
           "exZh": "他用假日換取一個週一休息日。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0110",
@@ -3897,24 +4333,28 @@
           "en": "take care of / look after",
           "ex": "Ein guter Vorgesetzter kümmert sich um das Wohlbefinden seiner Mitarbeiter.",
           "exZh": "一個好的上司會關心員工的身心狀況。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Empörung über + A：對…感到義憤；憤慨",
           "en": "indignation / outraged at",
           "ex": "Die Empörung über die ungerechtfertigte Kündigung war groß.",
           "exZh": "對不公正解雇的憤慨情緒非常強烈。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "hoffen auf + A：希望（得到某事）",
           "en": "hope for / hope",
           "ex": "Das Team hofft auf eine positive Rückmeldung vom Kunden.",
           "exZh": "團隊希望得到客戶的正面回饋。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0111",
@@ -3933,24 +4373,28 @@
           "en": "be due to / lie in",
           "ex": "Der Misserfolg liegt an der mangelnden Kommunikation im Team.",
           "exZh": "失敗的原因在於團隊溝通不足。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Motivation zu + D：激勵（做某事）；動力；有積極性的",
           "en": "motivate to / motivation / motivated",
           "ex": "Die Motivation zur Weiterbildung ist bei ihm sehr ausgeprägt.",
           "exZh": "他進修的動力非常強烈。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "warnen vor + D：警告（注意某事）",
           "en": "warn of / warning",
           "ex": "Der Vorgesetzte warnt vor den Risiken des neuen Projekts.",
           "exZh": "上司對新專案的風險提出警告。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0112",
@@ -3969,24 +4413,28 @@
           "en": "mistrust / mistrustful towards",
           "ex": "Das Misstrauen gegenüber neuen Methoden bremst die Innovation.",
           "exZh": "對新方法的不信任阻礙了創新。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "motiviert zu + D：激勵（做某事）；動力；有積極性的",
           "en": "motivate to / motivation / motivated",
           "ex": "Motivierte Mitarbeiter sind bereit zu mehr Verantwortung.",
           "exZh": "有積極性的員工願意承擔更多責任。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Anwesenheit bei + D：出席；在場",
           "en": "presence / present at",
           "ex": "Die Anwesenheit bei der Pflichtveranstaltung wird überprüft.",
           "exZh": "強制活動的出席情況將受到核查。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0113",
@@ -4005,24 +4453,28 @@
           "en": "motivate to / motivation / motivated",
           "ex": "Motivierte Mitarbeiter sind bereit zu mehr Verantwortung.",
           "exZh": "有積極性的員工願意承擔更多責任。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich ängstigen vor + D：擔心；害怕",
           "en": "be afraid of / fear",
           "ex": "Viele Bewerber ängstigen sich vor dem Vorstellungsgespräch.",
           "exZh": "許多求職者對面試感到緊張。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "anwesend bei + D：出席；在場",
           "en": "presence / present at",
           "ex": "Alle Mitarbeiter müssen bei der Jahreshauptversammlung anwesend sein.",
           "exZh": "所有員工必須出席年度大會。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0114",
@@ -4041,24 +4493,28 @@
           "en": "think about / reflect on",
           "ex": "Vor einer Entscheidung sollte man sorgfältig über die Konsequenzen nachdenken.",
           "exZh": "在做決定之前，應該仔細考慮後果。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "konzentriert auf + A：專注（於某事）",
           "en": "concentrate on / concentration / focused",
           "ex": "Konzentrierte Arbeit führt zu besseren Ergebnissen.",
           "exZh": "專注的工作方式能帶來更好的成果。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Bewerbung um + A：申請某職位",
           "en": "apply for (position) / apply at (company)",
           "ex": "Die Bewerbung um die Führungsposition erfordert viel Vorbereitung.",
           "exZh": "申請管理職位需要充分的準備。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0115",
@@ -4077,24 +4533,28 @@
           "en": "curiosity / curious about",
           "ex": "Sie ist sehr neugierig auf die neuen Kollegen.",
           "exZh": "她對新同事非常好奇。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Investition in + A：投資（於某事）",
           "en": "invest in / investment",
           "ex": "Die Investition in neue Technologien zahlt sich langfristig aus.",
           "exZh": "對新技術的投資從長遠來看是值得的。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich freuen über + A：對某事感到高興",
           "en": "be happy about / joy / pleased",
           "ex": "Sie freut sich sehr über das positive Feedback ihrer Vorgesetzten.",
           "exZh": "她對上司的正面評價非常高興。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0116",
@@ -4113,24 +4573,28 @@
           "en": "necessity for / necessary for",
           "ex": "Die Notwendigkeit für klare Kommunikation ist unbestritten.",
           "exZh": "清晰溝通的必要性是毋庸置疑的。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "angepasst an + A：適應；調整",
           "en": "adapt to / adaptation / adapted",
           "ex": "Das Programm ist gut an die Bedürfnisse des Teams angepasst.",
           "exZh": "這個程式很好地適應了團隊的需求。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Bitte um + A：請求（某物/某事）",
           "en": "ask for / request",
           "ex": "Seine Bitte um mehr Verantwortung wurde positiv aufgenommen.",
           "exZh": "他請求承擔更多責任的要求被積極回應。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0117",
@@ -4149,24 +4613,28 @@
           "en": "use / benefit / useful for",
           "ex": "Diese Fähigkeit ist sehr nützlich für die tägliche Arbeit.",
           "exZh": "這項技能對日常工作非常有用。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "denken an + A：想到；考慮",
           "en": "think of / thought",
           "ex": "Er denkt oft an die nächste Karrierestufe.",
           "exZh": "他經常考慮下一個職業發展階段。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "tauschen gegen + A：用…換取某物",
           "en": "exchange for / swap with",
           "ex": "Er tauscht seinen Urlaubstag gegen einen freien Montag.",
           "exZh": "他用假日換取一個週一休息日。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0118",
@@ -4185,24 +4653,28 @@
           "en": "apply for / application",
           "ex": "Der Antrag auf Elternzeit muss rechtzeitig eingereicht werden.",
           "exZh": "育兒假的申請必須及時提交。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Einladung zu + D：邀請（參加某事）",
           "en": "invite to / invitation",
           "ex": "Die Einladung zu einem Vorstellungsgespräch kam per E-Mail.",
           "exZh": "面試邀請透過電子郵件寄來。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich erkundigen nach + D：詢問某事",
           "en": "inquire at / inquire about",
           "ex": "Sie erkundigt sich nach den Aufstiegsmöglichkeiten im Unternehmen.",
           "exZh": "她詢問公司內部的晉升機會。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0119",
@@ -4221,24 +4693,28 @@
           "en": "separate from / separation / separated",
           "ex": "Das Unternehmen hat sich von einem Teil seiner Mitarbeiter getrennt.",
           "exZh": "公司與部分員工分道揚鑣。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Furcht vor + D：害怕；恐懼",
           "en": "be afraid of / fear",
           "ex": "Die Furcht vor dem Scheitern blockiert manchmal die Kreativität.",
           "exZh": "對失敗的恐懼有時會阻礙創造力。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "bestehen aus + D：由…組成",
           "en": "consist of",
           "ex": "Das Team besteht aus fünf erfahrenen Fachkräften.",
           "exZh": "團隊由五名有經驗的專業人員組成。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0120",
@@ -4257,24 +4733,28 @@
           "en": "contact with / get in touch with",
           "ex": "Der Kontakt mit internationalen Kunden erfordert interkulturelle Kompetenz.",
           "exZh": "與國際客戶的聯繫需要跨文化能力。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Erfahrung in + D：在某領域的經驗；有經驗的",
           "en": "experience in / experienced in",
           "ex": "Die Erfahrung in der Projektleitung ist eine wichtige Voraussetzung.",
           "exZh": "專案管理方面的經驗是重要的前提條件。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "arbeiten bei + D：在某機構工作",
           "en": "work on (task) / work at (place)",
           "ex": "Sie arbeitet seit fünf Jahren bei einer internationalen Firma.",
           "exZh": "她在一家國際公司工作了五年。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0121",
@@ -4293,24 +4773,28 @@
           "en": "orient oneself to / orientation",
           "ex": "Das Unternehmen orientiert sich an den Bedürfnissen seiner Kunden.",
           "exZh": "公司以客戶的需求為導向。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "überreden zu + D：說服（做某事）",
           "en": "persuade to",
           "ex": "Er überredet seinen Kollegen zu einer Zusammenarbeit am Projekt.",
           "exZh": "他說服同事合作這個專案。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Warnung vor + D：警告（注意某事）",
           "en": "warn of / warning",
           "ex": "Die Warnung vor Überlastung wurde nicht ernst genommen.",
           "exZh": "對超負荷工作的警告沒有被認真對待。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0122",
@@ -4329,24 +4813,28 @@
           "en": "openness / open to",
           "ex": "Er ist offen für konstruktive Kritik und nutzt sie zur Verbesserung.",
           "exZh": "他對建設性批評持開放態度，並利用它來改進。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich informieren über + A：了解（某事）；資訊；了解情況的",
           "en": "inform oneself about / information / informed",
           "ex": "Vor dem Vorstellungsgespräch sollte man sich über das Unternehmen informieren.",
           "exZh": "面試前應該充分了解公司的相關資訊。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich erinnern an + A：記得；回憶起",
           "en": "remember / memory of",
           "ex": "Er erinnert sich an das erste Gespräch mit dem Kunden.",
           "exZh": "他記得與客戶的第一次談話。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0123",
@@ -4365,24 +4853,28 @@
           "en": "match / suit / suitable for",
           "ex": "Das Profil des Bewerbers passt gut zu den Anforderungen der Stelle.",
           "exZh": "應聘者的背景非常符合職位的要求。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "erfolgreich in + D：在某領域的成功；成功的",
           "en": "success in / successful in",
           "ex": "Das Team ist sehr erfolgreich in der Entwicklung neuer Produkte.",
           "exZh": "團隊在新產品開發方面非常成功。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "bestehen aus + D：由…組成",
           "en": "consist of",
           "ex": "Das Team besteht aus fünf erfahrenen Fachkräften.",
           "exZh": "團隊由五名有經驗的專業人員組成。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0124",
@@ -4401,24 +4893,28 @@
           "en": "profit from / benefit from",
           "ex": "Die Mitarbeiter profitieren von den internen Weiterbildungsprogrammen.",
           "exZh": "員工從內部培訓課程中獲益。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "verpflichtet zu + D：承擔義務；有責任（做某事）",
           "en": "commit to / obligation / obligated",
           "ex": "Als verpflichteter Mitarbeiter muss er an allen Pflichtschulungen teilnehmen.",
           "exZh": "作為有義務的員工，他必須參加所有強制培訓。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich erkundigen nach + D：詢問某事",
           "en": "inquire at / inquire about",
           "ex": "Sie erkundigt sich nach den Aufstiegsmöglichkeiten im Unternehmen.",
           "exZh": "她詢問公司內部的晉升機會。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0125",
@@ -4437,24 +4933,28 @@
           "en": "advise to / recommend",
           "ex": "Der Mentor rät ihm zu einem Auslandsaufenthalt für die Karriere.",
           "exZh": "導師建議他為了職業發展去海外待一段時間。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "beharren auf + D：堅持（某立場）",
           "en": "insist on / persist in",
           "ex": "Er beharrt auf seiner Forderung nach einer Gehaltserhöhung.",
           "exZh": "他堅持要求加薪。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Furcht vor + D：害怕；恐懼",
           "en": "be afraid of / fear",
           "ex": "Die Furcht vor dem Scheitern blockiert manchmal die Kreativität.",
           "exZh": "對失敗的恐懼有時會阻礙創造力。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0126",
@@ -4473,24 +4973,28 @@
           "en": "react to / reaction to",
           "ex": "Die Reaktion auf den neuen Vorschlag war gemischt.",
           "exZh": "對新提案的反應是褒貶不一的。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "reden über + A：討論某主題",
           "en": "talk about / speech about",
           "ex": "Wir müssen offen über die Konflikte im Team reden.",
           "exZh": "我們必須公開討論團隊中的衝突。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Gewöhnung an + A：習慣；適應",
           "en": "get used to / habituation / accustomed to",
           "ex": "Die Gewöhnung an das neue System geht bei allen unterschiedlich schnell.",
           "exZh": "每個人適應新系統的速度各不相同。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0127",
@@ -4509,24 +5013,28 @@
           "en": "talk about / speech about",
           "ex": "Die Rede über die Unternehmensstrategie dauerte eine Stunde.",
           "exZh": "關於公司策略的演講持續了一個小時。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Bemühung um + A：努力爭取；盡力",
           "en": "strive for / effort / endeavoring",
           "ex": "Ihre Bemühungen um eine Lösung werden von allen geschätzt.",
           "exZh": "她為解決問題所付出的努力受到大家的讚賞。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "gewöhnt an + A：習慣；適應",
           "en": "get used to / habituation / accustomed to",
           "ex": "Nach einem Monat ist er schon gewöhnt an die Unternehmenskultur.",
           "exZh": "一個月後，他已經習慣了公司文化。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0128",
@@ -4545,24 +5053,28 @@
           "en": "be guided by / follow",
           "ex": "Das Gehalt richtet sich nach der Berufserfahrung und Qualifikation.",
           "exZh": "薪資取決於工作經驗和資歷。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "gezwungen zu + D：強迫（做某事）；強迫的",
           "en": "force to / compulsion / forced",
           "ex": "Er fühlte sich gezwungen zu einer Entscheidung ohne genügend Zeit.",
           "exZh": "他感到被迫在沒有足夠時間的情況下做出決定。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "behilflich / hilfreich bei + D：幫助（做某事）；有幫助的",
           "en": "help with / help / helpful",
           "ex": "Sie ist immer behilflich bei der Organisation von Veranstaltungen.",
           "exZh": "她在組織活動時總是給予幫助。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0129",
@@ -4581,24 +5093,28 @@
           "en": "damage / harmful to",
           "ex": "Der Schaden für das Unternehmensimage ist kaum zu reparieren.",
           "exZh": "對公司形象的損害幾乎無法修復。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "das Vertrauen auf + A：信任；依賴",
           "en": "trust in / confidence",
           "ex": "Das Vertrauen auf bewährte Methoden hilft in unsicheren Zeiten.",
           "exZh": "在不確定的時期，信任久經考驗的方法是有幫助的。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich bewerben um + A：申請某職位",
           "en": "apply for (position) / apply at (company)",
           "ex": "Er bewirbt sich um die Stelle als Projektmanager.",
           "exZh": "他申請了專案經理的職位。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0130",
@@ -4617,24 +5133,28 @@
           "en": "guilt / responsible for / at fault for",
           "ex": "Er ist schuld an der Verspätung des Projekts.",
           "exZh": "他對專案延誤負有責任。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich verabreden mit + D：與某人約定見面",
           "en": "arrange to meet / appointment / arranged",
           "ex": "Sie verabredet sich mit dem Personaler für Montag.",
           "exZh": "她與人資人員約好週一見面。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "abhängig von + D：取決於；依賴",
           "en": "depend on / dependency / dependent",
           "ex": "Er ist abhängig von der Entscheidung seines Vorgesetzten.",
           "exZh": "他的行動取決於上司的決定。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0131",
@@ -4653,24 +5173,28 @@
           "en": "skepticism / skeptical towards",
           "ex": "Die Skepsis gegenüber dem neuen System ist im Team verbreitet.",
           "exZh": "團隊中對新系統的懷疑態度很普遍。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "beitragen zu + D：貢獻（於某事）",
           "en": "contribute to / contribution",
           "ex": "Jeder Mitarbeiter kann zum Erfolg des Teams beitragen.",
           "exZh": "每位員工都能為團隊的成功做出貢獻。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "beharren auf + D：堅持（某立場）",
           "en": "insist on / persist in",
           "ex": "Er beharrt auf seiner Forderung nach einer Gehaltserhöhung.",
           "exZh": "他堅持要求加薪。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0132",
@@ -4689,24 +5213,28 @@
           "en": "ensure / provide for",
           "ex": "Der Personalchef sorgt für eine gute Einarbeitung neuer Mitarbeiter.",
           "exZh": "人資主管負責確保新員工的妥善入職培訓。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "verzichten auf + A：放棄（某事）",
           "en": "forgo / give up / renunciation",
           "ex": "Er verzichtet auf Überstunden, um mehr Zeit für die Familie zu haben.",
           "exZh": "他放棄加班，以便有更多時間陪伴家人。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Bitte um + A：請求（某物/某事）",
           "en": "ask for / request",
           "ex": "Seine Bitte um mehr Verantwortung wurde positiv aufgenommen.",
           "exZh": "他請求承擔更多責任的要求被積極回應。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0133",
@@ -4725,24 +5253,28 @@
           "en": "worry about / worry / worried",
           "ex": "Er ist besorgt um die Qualität der Arbeit.",
           "exZh": "他擔心工作的品質。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "der Tausch gegen + A：用…換取某物",
           "en": "exchange for / swap with",
           "ex": "Der Tausch gegen Überstunden ist im Betrieb geregelt.",
           "exZh": "以加班換假的做法在公司有明確規定。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "der Verzicht auf + A：放棄（某事）",
           "en": "forgo / give up / renunciation",
           "ex": "Der Verzicht auf Urlaub ist langfristig nicht gesund.",
           "exZh": "長期放棄假期對健康不利。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0134",
@@ -4761,24 +5293,28 @@
           "en": "specialize in / specialization / specialized",
           "ex": "Er hat sich auf Personalmanagement spezialisiert.",
           "exZh": "他專攻人力資源管理領域。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich wenden an + A：向某人求助；聯繫某人",
           "en": "turn to / contact",
           "ex": "Bei Fragen wenden Sie sich bitte an die Personalabteilung.",
           "exZh": "如有問題，請聯繫人資部門。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich engagieren gegen + A：積極反對某事",
           "en": "commit to / engage against / commitment / committed",
           "ex": "Das Team engagiert sich gegen Diskriminierung am Arbeitsplatz.",
           "exZh": "團隊積極反對職場歧視。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0135",
@@ -4797,24 +5333,28 @@
           "en": "argue about / compete for / quarrel with",
           "ex": "Zwei Abteilungen streiten um das Budget.",
           "exZh": "兩個部門在爭奪預算。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Vorbereitung auf + A：為某事做準備",
           "en": "prepare for / preparation / prepared",
           "ex": "Eine gute Vorbereitung auf das Gespräch ist der Schlüssel zum Erfolg.",
           "exZh": "充分的面試準備是成功的關鍵。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "anpassen an + A：適應；調整",
           "en": "adapt to / adaptation / adapted",
           "ex": "Neue Mitarbeiter müssen sich schnell an die Unternehmenskultur anpassen.",
           "exZh": "新員工必須迅速適應公司文化。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0136",
@@ -4833,24 +5373,28 @@
           "en": "search for / look for",
           "ex": "Die Suche nach einer geeigneten Stelle dauert manchmal Monate.",
           "exZh": "尋找合適職位有時需要幾個月的時間。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "beharren auf + D：堅持（某立場）",
           "en": "insist on / persist in",
           "ex": "Er beharrt auf seiner Forderung nach einer Gehaltserhöhung.",
           "exZh": "他堅持要求加薪。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich eignen zu + D：適合擔任某職（書面）",
           "en": "be suited to / suitable for",
           "ex": "Sie eignet sich gut zur Teamleiterin.",
           "exZh": "她很適合擔任團隊負責人。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0137",
@@ -4869,24 +5413,28 @@
           "en": "exchange for / swap with",
           "ex": "Sie tauscht ihre Schicht mit einem Kollegen.",
           "exZh": "她與同事交換班次。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Einladung zu + D：邀請（參加某事）",
           "en": "invite to / invitation",
           "ex": "Die Einladung zu einem Vorstellungsgespräch kam per E-Mail.",
           "exZh": "面試邀請透過電子郵件寄來。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "warnen vor + D：警告（注意某事）",
           "en": "warn of / warning",
           "ex": "Der Vorgesetzte warnt vor den Risiken des neuen Projekts.",
           "exZh": "上司對新專案的風險提出警告。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0138",
@@ -4905,24 +5453,28 @@
           "en": "participate in / participation",
           "ex": "Alle Mitarbeiter müssen an der Pflichtschulung teilnehmen.",
           "exZh": "所有員工必須參加強制培訓。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "entfernt von + D：（使）遠離；距離；遙遠的",
           "en": "remove from / distance / distant from",
           "ex": "Diese Lösung ist weit entfernt von den ursprünglichen Anforderungen.",
           "exZh": "這個解決方案與最初的要求相差甚遠。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Einstellung zu + D：態度（對某事）；被錄用的",
           "en": "attitude towards / hired",
           "ex": "Seine Einstellung zur Arbeit ist sehr positiv.",
           "exZh": "他對工作的態度非常積極。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0139",
@@ -4941,24 +5493,28 @@
           "en": "tend towards / tendency",
           "ex": "Die Tendenz zu mehr Homeoffice setzt sich in vielen Unternehmen durch.",
           "exZh": "更多居家辦公的趨勢在許多公司中持續發展。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "der Vergleich mit + D：與某事比較；類似的",
           "en": "compare with / comparison / comparable",
           "ex": "Im Vergleich mit anderen Bewerbern hat sie mehr Erfahrung.",
           "exZh": "與其他應聘者相比，她擁有更多的經驗。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "bestehen aus + D：由…組成",
           "en": "consist of",
           "ex": "Das Team besteht aus fünf erfahrenen Fachkräften.",
           "exZh": "團隊由五名有經驗的專業人員組成。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0140",
@@ -4977,24 +5533,28 @@
           "en": "meet with / meeting",
           "ex": "Er trifft sich wöchentlich mit seinem Mentor.",
           "exZh": "他每週與導師會面。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "beharren auf + D：堅持（某立場）",
           "en": "insist on / persist in",
           "ex": "Er beharrt auf seiner Forderung nach einer Gehaltserhöhung.",
           "exZh": "他堅持要求加薪。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Erholung von + D：從…中恢復；休息",
           "en": "recover from / recovery / recovered",
           "ex": "Die Erholung vom Stress ist für die Arbeitsleistung entscheidend.",
           "exZh": "從壓力中恢復對工作表現至關重要。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0141",
@@ -5013,24 +5573,28 @@
           "en": "typical of",
           "ex": "Diese Arbeitsweise ist typisch für die deutsche Unternehmenskultur.",
           "exZh": "這種工作方式是德國企業文化的典型特徵。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Aufregung über + A：激動；對…感到興奮或不滿",
           "en": "get upset / excited / excitement / excited",
           "ex": "Die Aufregung über die neue Unternehmensstrategie ist groß.",
           "exZh": "對新公司策略的激動反應很強烈。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich bewerben um + A：申請某職位",
           "en": "apply for (position) / apply at (company)",
           "ex": "Er bewirbt sich um die Stelle als Projektmanager.",
           "exZh": "他申請了專案經理的職位。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0142",
@@ -5049,24 +5613,28 @@
           "en": "surprise / surprised at",
           "ex": "Die Überraschung über den unerwarteten Erfolg war groß.",
           "exZh": "對意外成功的驚喜非常大。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich entscheiden gegen + A：決定反對某事",
           "en": "decide for / against / decision / decisive",
           "ex": "Das Unternehmen hat sich gegen eine Fusion entschieden.",
           "exZh": "公司決定反對合併。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "investieren in + A：投資（於某事）",
           "en": "invest in / investment",
           "ex": "Das Unternehmen investiert stark in die Weiterbildung der Mitarbeiter.",
           "exZh": "公司大力投資員工培訓。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0143",
@@ -5085,24 +5653,28 @@
           "en": "persuade to",
           "ex": "Er überredet seinen Kollegen zu einer Zusammenarbeit am Projekt.",
           "exZh": "他說服同事合作這個專案。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Zufriedenheit mit + D：對某事感到滿意",
           "en": "satisfaction / satisfied with",
           "ex": "Die Zufriedenheit mit den Arbeitsbedingungen ist hoch.",
           "exZh": "對工作條件的滿意度很高。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Erwartung von + D：對某人的期待",
           "en": "expectation of / expect from",
           "ex": "Die Erwartungen von der Führungskraft sind klar kommuniziert.",
           "exZh": "對領導者的期待已清楚地溝通。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0144",
@@ -5121,24 +5693,28 @@
           "en": "be convinced of / convinced",
           "ex": "Im Vorstellungsgespräch muss man den Arbeitgeber von seinen Fähigkeiten überzeugen.",
           "exZh": "在面試中必須讓雇主相信自己的能力。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Arbeit an + D：從事某任務",
           "en": "work on (task) / work at (place)",
           "ex": "Die Arbeit an diesem Projekt verlangt viel Konzentration.",
           "exZh": "這個專案的工作需要高度專注。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Warnung vor + D：警告（注意某事）",
           "en": "warn of / warning",
           "ex": "Die Warnung vor Überlastung wurde nicht ernst genommen.",
           "exZh": "對超負荷工作的警告沒有被認真對待。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0145",
@@ -5157,24 +5733,28 @@
           "en": "deal with / handle / dealing with",
           "ex": "Der Umgang mit schwierigen Kunden erfordert viel Geduld.",
           "exZh": "應對棘手客戶需要很大的耐心。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich ängstigen vor + D：擔心；害怕",
           "en": "be afraid of / fear",
           "ex": "Viele Bewerber ängstigen sich vor dem Vorstellungsgespräch.",
           "exZh": "許多求職者對面試感到緊張。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "erfahren in + D：在某領域的經驗；有經驗的",
           "en": "experience in / experienced in",
           "ex": "Sie ist sehr erfahren in der internationalen Vertragsverhandlung.",
           "exZh": "她在國際合約談判方面非常有經驗。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0146",
@@ -5193,24 +5773,28 @@
           "en": "interrupt at / interruption",
           "ex": "Die Unterbrechung bei einer wichtigen Aufgabe kostet Zeit.",
           "exZh": "在重要任務中被打斷會浪費時間。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "fähig zu + D：能力；有能力（做某事）",
           "en": "ability / capable of",
           "ex": "Sie ist fähig zu eigenständigen Entscheidungen.",
           "exZh": "她有能力做出獨立的決策。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "beharren auf + D：堅持（某立場）",
           "en": "insist on / persist in",
           "ex": "Er beharrt auf seiner Forderung nach einer Gehaltserhöhung.",
           "exZh": "他堅持要求加薪。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0147",
@@ -5229,24 +5813,28 @@
           "en": "chat with / talk about",
           "ex": "Die Unterhaltung mit dem Kunden verlief sehr angenehm.",
           "exZh": "與客戶的交談進行得非常愉快。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Hilfe bei + D：幫助（做某事）；有幫助的",
           "en": "help with / help / helpful",
           "ex": "Die Hilfe bei komplexen Aufgaben wird sehr geschätzt.",
           "exZh": "在複雜任務上的幫助非常受到讚賞。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "erfolgreich in + D：在某領域的成功；成功的",
           "en": "success in / successful in",
           "ex": "Das Team ist sehr erfolgreich in der Entwicklung neuer Produkte.",
           "exZh": "團隊在新產品開發方面非常成功。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0148",
@@ -5265,24 +5853,28 @@
           "en": "differentiate by / differ from",
           "ex": "Die Stellen werden nach Qualifikation und Erfahrung unterschieden.",
           "exZh": "職位依資格和經驗加以區分。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich befinden in + D：位於；處於（某狀態）",
           "en": "be located in / be in a state",
           "ex": "Das Unternehmen befindet sich in einer Wachstumsphase.",
           "exZh": "公司正處於成長階段。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "aufhören mit + D：停止（做某事）",
           "en": "stop doing",
           "ex": "Er hört mit den Überstunden auf und achtet jetzt mehr auf die Work-Life-Balance.",
           "exZh": "他停止加班，現在更注重工作與生活的平衡。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0149",
@@ -5301,24 +5893,28 @@
           "en": "support in / support",
           "ex": "Die Unterstützung bei der Jobsuche kommt vom Jobcenter.",
           "exZh": "求職方面的支援來自就業中心。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "bestehen aus + D：由…組成",
           "en": "consist of",
           "ex": "Das Team besteht aus fünf erfahrenen Fachkräften.",
           "exZh": "團隊由五名有經驗的專業人員組成。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "interessiert an + D：對某事有興趣（狀態）",
           "en": "be interested in / interest / interested",
           "ex": "Er wirkte sehr interessiert an der neuen Technologie.",
           "exZh": "他對新技術表現出非常濃厚的興趣。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0150",
@@ -5337,24 +5933,28 @@
           "en": "arrange to meet / appointment / arranged",
           "ex": "Der Termin ist verabredet mit allen Beteiligten.",
           "exZh": "這個時間已與所有相關人員確認。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "liegen an + D：在於；原因是",
           "en": "be due to / lie in",
           "ex": "Der Misserfolg liegt an der mangelnden Kommunikation im Team.",
           "exZh": "失敗的原因在於團隊溝通不足。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "erfahren in + D：在某領域的經驗；有經驗的",
           "en": "experience in / experienced in",
           "ex": "Sie ist sehr erfahren in der internationalen Vertragsverhandlung.",
           "exZh": "她在國際合約談判方面非常有經驗。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0151",
@@ -5373,24 +5973,28 @@
           "en": "say goodbye to / farewell",
           "ex": "Die Verabschiedung von den Kollegen nach der Kündigung fiel ihm schwer.",
           "exZh": "辭職後與同事道別對他來說很難。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Gratulation zu + D：祝賀（某人某事）",
           "en": "congratulate on / congratulation",
           "ex": "Die Gratulation zur Beförderung kam von allen Kollegen.",
           "exZh": "所有同事都祝賀她的晉升。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich orientieren an + D：以…為導向；定向",
           "en": "orient oneself to / orientation",
           "ex": "Das Unternehmen orientiert sich an den Bedürfnissen seiner Kunden.",
           "exZh": "公司以客戶的需求為導向。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0152",
@@ -5409,24 +6013,28 @@
           "en": "responsibility for / responsible for",
           "ex": "Die Verantwortung für das Projekt liegt beim Teamleiter.",
           "exZh": "專案的責任由團隊負責人承擔。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "investieren in + A：投資（於某事）",
           "en": "invest in / investment",
           "ex": "Das Unternehmen investiert stark in die Weiterbildung der Mitarbeiter.",
           "exZh": "公司大力投資員工培訓。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich freuen auf + A：期待（某事）",
           "en": "look forward to",
           "ex": "Er freut sich auf die neuen Herausforderungen in seiner neuen Stelle.",
           "exZh": "他期待在新職位中迎接新的挑戰。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0153",
@@ -5445,24 +6053,28 @@
           "en": "connect with / connection / connected",
           "ex": "Er ist eng verbunden mit der Unternehmenskultur.",
           "exZh": "他與公司文化緊密相連。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "beharren auf + D：堅持（某立場）",
           "en": "insist on / persist in",
           "ex": "Er beharrt auf seiner Forderung nach einer Gehaltserhöhung.",
           "exZh": "他堅持要求加薪。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Schuld an + D：對某事負有責任；是…的原因",
           "en": "guilt / responsible for / at fault for",
           "ex": "Die Schuld an dem Missverständnis liegt auf beiden Seiten.",
           "exZh": "對這個誤解雙方都有責任。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0154",
@@ -5481,24 +6093,28 @@
           "en": "arrange / compatibility / compatible with",
           "ex": "Einen Termin mit dem Kunden zu vereinbaren ist Aufgabe der Assistenz.",
           "exZh": "與客戶預約是助理的職責。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "motiviert zu + D：激勵（做某事）；動力；有積極性的",
           "en": "motivate to / motivation / motivated",
           "ex": "Motivierte Mitarbeiter sind bereit zu mehr Verantwortung.",
           "exZh": "有積極性的員工願意承擔更多責任。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "schuld an + D：對某事負有責任；是…的原因",
           "en": "guilt / responsible for / at fault for",
           "ex": "Er ist schuld an der Verspätung des Projekts.",
           "exZh": "他對專案延誤負有責任。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0155",
@@ -5517,24 +6133,28 @@
           "en": "compare with / comparison / comparable",
           "ex": "Die Anforderungen sind vergleichbar mit meiner bisherigen Tätigkeit.",
           "exZh": "這些要求與我以前的工作內容相當。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "der Anruf bei + D：打電話給（某機構）",
           "en": "call / phone call",
           "ex": "Ein Anruf beim Kundenservice löst das Problem schnell.",
           "exZh": "打電話給客服能迅速解決問題。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "warnen vor + D：警告（注意某事）",
           "en": "warn of / warning",
           "ex": "Der Vorgesetzte warnt vor den Risiken des neuen Projekts.",
           "exZh": "上司對新專案的風險提出警告。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0156",
@@ -5553,24 +6173,28 @@
           "en": "demand from / expect of",
           "ex": "Der Arbeitgeber verlangt von seinen Mitarbeitern Zuverlässigkeit.",
           "exZh": "雇主對員工要求可靠性。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Teilnahme an + D：參加（某活動）",
           "en": "participate in / participation",
           "ex": "Die Teilnahme an Fortbildungen ist für die Karriere sehr wichtig.",
           "exZh": "參加進修課程對職業發展非常重要。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "beharren auf + D：堅持（某立場）",
           "en": "insist on / persist in",
           "ex": "Er beharrt auf seiner Forderung nach einer Gehaltserhöhung.",
           "exZh": "他堅持要求加薪。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0157",
@@ -5589,24 +6213,28 @@
           "en": "rely on / count on",
           "ex": "Man kann sich auf ihn verlassen – er hält immer seine Versprechen.",
           "exZh": "可以依靠他，他總是遵守承諾。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich engagieren gegen + A：積極反對某事",
           "en": "commit to / engage against / commitment / committed",
           "ex": "Das Team engagiert sich gegen Diskriminierung am Arbeitsplatz.",
           "exZh": "團隊積極反對職場歧視。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich erinnern an + A：記得；回憶起",
           "en": "remember / memory of",
           "ex": "Er erinnert sich an das erste Gespräch mit dem Kunden.",
           "exZh": "他記得與客戶的第一次談話。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0158",
@@ -5625,24 +6253,28 @@
           "en": "communicate with / communication",
           "ex": "Eine gute Verständigung mit dem Kunden ist Voraussetzung für Erfolg.",
           "exZh": "與客戶的良好溝通是成功的前提。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Tendenz zu + D：傾向於（某事）",
           "en": "tend towards / tendency",
           "ex": "Die Tendenz zu mehr Homeoffice setzt sich in vielen Unternehmen durch.",
           "exZh": "更多居家辦公的趨勢在許多公司中持續發展。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "verzweifelt an + D：對…產生懷疑；絕望的",
           "en": "doubt / doubt / desperate",
           "ex": "Verzweifelte Bewerber neigen dazu, jeden Kompromiss einzugehen.",
           "exZh": "走投無路的求職者往往傾向於接受任何妥協。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0159",
@@ -5661,24 +6293,28 @@
           "en": "trust in / confidence",
           "ex": "Er vertraut auf die Kompetenz seines Teams.",
           "exZh": "他信任自己團隊的能力。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Ausgabe für + A：花費（在某事上）",
           "en": "spend on / expenditure for",
           "ex": "Die Ausgaben für neue Software wurden im Budget eingeplant.",
           "exZh": "新軟體的費用已納入預算。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich sorgen um + A：擔心（某人/某事）",
           "en": "worry about / worry / worried",
           "ex": "Die Chefin sorgt sich um das Wohlbefinden ihrer Mitarbeiter.",
           "exZh": "主管擔心員工的身心健康。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0160",
@@ -5697,24 +6333,28 @@
           "en": "refer to / refer to person",
           "ex": "Bei Fragen verweist er an die zuständige Abteilung.",
           "exZh": "有問題時，他將人轉介給相關部門。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "bekannt für + A：因…而知名",
           "en": "known for / acquainted with",
           "ex": "Das Unternehmen ist bekannt für seine innovative Unternehmenskultur.",
           "exZh": "這家公司以其創新的企業文化而聞名。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich engagieren gegen + A：積極反對某事",
           "en": "commit to / engage against / commitment / committed",
           "ex": "Das Team engagiert sich gegen Diskriminierung am Arbeitsplatz.",
           "exZh": "團隊積極反對職場歧視。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0161",
@@ -5733,24 +6373,28 @@
           "en": "forgo / give up / renunciation",
           "ex": "Er verzichtet auf Überstunden, um mehr Zeit für die Familie zu haben.",
           "exZh": "他放棄加班，以便有更多時間陪伴家人。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "investieren in + A：投資（於某事）",
           "en": "invest in / investment",
           "ex": "Das Unternehmen investiert stark in die Weiterbildung der Mitarbeiter.",
           "exZh": "公司大力投資員工培訓。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "gewöhnt an + A：習慣；適應",
           "en": "get used to / habituation / accustomed to",
           "ex": "Nach einem Monat ist er schon gewöhnt an die Unternehmenskultur.",
           "exZh": "一個月後，他已經習慣了公司文化。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0162",
@@ -5769,24 +6413,28 @@
           "en": "prepare for / preparation / prepared",
           "ex": "Eine gute Vorbereitung auf das Gespräch ist der Schlüssel zum Erfolg.",
           "exZh": "充分的面試準備是成功的關鍵。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "streiten um + A：爭奪某事",
           "en": "argue about / compete for / quarrel with",
           "ex": "Zwei Abteilungen streiten um das Budget.",
           "exZh": "兩個部門在爭奪預算。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "glauben an + A：相信（某事/某人）",
           "en": "believe in / belief in",
           "ex": "Er glaubt an seine eigenen Fähigkeiten und tritt selbstbewusst auf.",
           "exZh": "他相信自己的能力，並自信地出現。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0163",
@@ -5805,24 +6453,28 @@
           "en": "warn of / warning",
           "ex": "Der Vorgesetzte warnt vor den Risiken des neuen Projekts.",
           "exZh": "上司對新專案的風險提出警告。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "bestehen aus + D：由…組成",
           "en": "consist of",
           "ex": "Das Team besteht aus fünf erfahrenen Fachkräften.",
           "exZh": "團隊由五名有經驗的專業人員組成。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich bewerben bei + D：向某機構求職",
           "en": "apply for (position) / apply at (company)",
           "ex": "Sie bewirbt sich bei einem internationalen Unternehmen.",
           "exZh": "她向一家國際企業求職。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0164",
@@ -5841,24 +6493,28 @@
           "en": "wait for",
           "ex": "Er wartet auf eine Rückmeldung von der Personalabteilung.",
           "exZh": "他正在等待人資部門的回覆。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich engagieren gegen + A：積極反對某事",
           "en": "commit to / engage against / commitment / committed",
           "ex": "Das Team engagiert sich gegen Diskriminierung am Arbeitsplatz.",
           "exZh": "團隊積極反對職場歧視。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Investition in + A：投資（於某事）",
           "en": "invest in / investment",
           "ex": "Die Investition in neue Technologien zahlt sich langfristig aus.",
           "exZh": "對新技術的投資從長遠來看是值得的。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0165",
@@ -5877,24 +6533,28 @@
           "en": "forward to / redirect",
           "ex": "Er leitet die E-Mail an die zuständige Abteilung weiter.",
           "exZh": "他將電子郵件轉發給相關部門。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Reaktion auf + A：對…做出反應",
           "en": "react to / reaction to",
           "ex": "Die Reaktion auf den neuen Vorschlag war gemischt.",
           "exZh": "對新提案的反應是褒貶不一的。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "bemüht um + A：努力爭取；盡力",
           "en": "strive for / effort / endeavoring",
           "ex": "Er ist stets bemüht um eine pünktliche Abgabe der Berichte.",
           "exZh": "他始終努力確保報告按時提交。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0166",
@@ -5913,24 +6573,28 @@
           "en": "turn to / contact",
           "ex": "Bei Fragen wenden Sie sich bitte an die Personalabteilung.",
           "exZh": "如有問題，請聯繫人資部門。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich bewerben um + A：申請某職位",
           "en": "apply for (position) / apply at (company)",
           "ex": "Er bewirbt sich um die Stelle als Projektmanager.",
           "exZh": "他申請了專案經理的職位。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "nachdenken über + A：思考；考慮",
           "en": "think about / reflect on",
           "ex": "Vor einer Entscheidung sollte man sorgfältig über die Konsequenzen nachdenken.",
           "exZh": "在做決定之前，應該仔細考慮後果。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0167",
@@ -5949,24 +6613,28 @@
           "en": "advertise for / promote / advertising",
           "ex": "Das Unternehmen wirbt für offene Stellen auf Jobmessen.",
           "exZh": "公司在招聘博覽會上為空缺職位做宣傳。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Weiterleitung an + A：轉發；轉交（給某人）",
           "en": "forward to / redirect",
           "ex": "Die Weiterleitung an den Vorgesetzten erfolgte sofort.",
           "exZh": "轉交給上司的工作立即完成。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Spezialisierung auf + A：專攻（某領域）；專業化",
           "en": "specialize in / specialization / specialized",
           "ex": "Die Spezialisierung auf ein Fachgebiet erhöht die Berufsaussichten.",
           "exZh": "在某一專業領域的深耕能提升就業前景。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0168",
@@ -5985,24 +6653,28 @@
           "en": "have an effect on / effect",
           "ex": "Die Wirkung auf das Team war sofort spürbar.",
           "exZh": "對團隊的影響立竿見影。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Investition in + A：投資（於某事）",
           "en": "invest in / investment",
           "ex": "Die Investition in neue Technologien zahlt sich langfristig aus.",
           "exZh": "對新技術的投資從長遠來看是值得的。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich wenden an + A：向某人求助；聯繫某人",
           "en": "turn to / contact",
           "ex": "Bei Fragen wenden Sie sich bitte an die Personalabteilung.",
           "exZh": "如有問題，請聯繫人資部門。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0169",
@@ -6021,24 +6693,28 @@
           "en": "be surprised at / wonder / surprised",
           "ex": "Die Verwunderung über das Ergebnis war allgemein.",
           "exZh": "對這個結果的驚訝是普遍的。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "geeignet für + A：適合某用途",
           "en": "be suited to / suitable for",
           "ex": "Er ist gut geeignet für eine Position in der internationalen Abteilung.",
           "exZh": "他非常適合國際部門的職位。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Bitte um + A：請求（某物/某事）",
           "en": "ask for / request",
           "ex": "Seine Bitte um mehr Verantwortung wurde positiv aufgenommen.",
           "exZh": "他請求承擔更多責任的要求被積極回應。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0170",
@@ -6057,24 +6733,28 @@
           "en": "count as / be among",
           "ex": "Er zählt zu den besten Kandidaten für diese Stelle.",
           "exZh": "他被認為是這個職位最優秀的候選人之一。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Unterbrechung bei + D：在某事中打斷；中斷",
           "en": "interrupt at / interruption",
           "ex": "Die Unterbrechung bei einer wichtigen Aufgabe kostet Zeit.",
           "exZh": "在重要任務中被打斷會浪費時間。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "erholt von + D：從…中恢復；休息",
           "en": "recover from / recovery / recovered",
           "ex": "Nach dem Urlaub kam er erholt von der Arbeit zurück.",
           "exZh": "度假後，他從工作中恢復精神回來了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0171",
@@ -6093,24 +6773,28 @@
           "en": "satisfaction / satisfied with",
           "ex": "Die Zufriedenheit mit den Arbeitsbedingungen ist hoch.",
           "exZh": "對工作條件的滿意度很高。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Schuld an + D：對某事負有責任；是…的原因",
           "en": "guilt / responsible for / at fault for",
           "ex": "Die Schuld an dem Missverständnis liegt auf beiden Seiten.",
           "exZh": "對這個誤解雙方都有責任。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Bereitschaft zu + D：願意；準備好（做某事）",
           "en": "willingness / ready to",
           "ex": "Die Bereitschaft zur Zusammenarbeit ist im Team sehr hoch.",
           "exZh": "團隊中合作的意願非常高。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0172",
@@ -6129,24 +6813,28 @@
           "en": "restraint / reserved towards",
           "ex": "Er ist zurückhaltend gegenüber Risiken ohne ausreichende Daten.",
           "exZh": "他對沒有充分數據支撐的風險持保守態度。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "warnen vor + D：警告（注意某事）",
           "en": "warn of / warning",
           "ex": "Der Vorgesetzte warnt vor den Risiken des neuen Projekts.",
           "exZh": "上司對新專案的風險提出警告。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "schuld an + D：對某事負有責任；是…的原因",
           "en": "guilt / responsible for / at fault for",
           "ex": "Er ist schuld an der Verspätung des Projekts.",
           "exZh": "他對專案延誤負有責任。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0173",
@@ -6165,24 +6853,28 @@
           "en": "jurisdiction / responsible / in charge of",
           "ex": "Die Zuständigkeit für diesen Bereich liegt bei der IT-Abteilung.",
           "exZh": "這個領域的管轄權在IT部門。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Sorge um + A：擔心（某人/某事）",
           "en": "worry about / worry / worried",
           "ex": "Die Sorge um die Arbeitsplatzsicherheit ist bei vielen groß.",
           "exZh": "許多人對工作保障的擔憂很大。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "der Verweis auf + A：指出；引用",
           "en": "refer to / refer to person",
           "ex": "Der Verweis auf frühere Erfolge stärkt das Argument.",
           "exZh": "引用過去的成功案例能增強論點。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0174",
@@ -6201,24 +6893,28 @@
           "en": "doubt / doubt / desperate",
           "ex": "Zweifel an der eigenen Eignung sind in der Bewerbungsphase normal.",
           "exZh": "在求職階段對自身能力的懷疑是很正常的。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "bestehen aus + D：由…組成",
           "en": "consist of",
           "ex": "Das Team besteht aus fünf erfahrenen Fachkräften.",
           "exZh": "團隊由五名有經驗的專業人員組成。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "beharren auf + D：堅持（某立場）",
           "en": "insist on / persist in",
           "ex": "Er beharrt auf seiner Forderung nach einer Gehaltserhöhung.",
           "exZh": "他堅持要求加薪。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-praep-0175",
@@ -6237,24 +6933,28 @@
           "en": "force to / compulsion / forced",
           "ex": "Der Zwang zu ständiger Erreichbarkeit belastet viele Arbeitnehmer.",
           "exZh": "隨時保持聯繫的強迫性要求給許多員工帶來壓力。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "bestehen aus + D：由…組成",
           "en": "consist of",
           "ex": "Das Team besteht aus fünf erfahrenen Fachkräften.",
           "exZh": "團隊由五名有經驗的專業人員組成。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sich trennen von + D：與…分開；分離",
           "en": "separate from / separation / separated",
           "ex": "Das Unternehmen hat sich von einem Teil seiner Mitarbeiter getrennt.",
           "exZh": "公司與部分員工分道揚鑣。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     }
   ]
 }

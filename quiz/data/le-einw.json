@@ -16,15 +16,18 @@
       "why": "錯誤：員工不是自己調整工作位，而是要在第一週聯繫健康專員 Meisner 先生協助調整。",
       "gloss": [
         {
-          "zh": "正確（richtig）"
+          "zh": "正確（richtig）",
+          "src": "notes"
         },
         {
           "zh": "錯誤（falsch）",
           "ex": "Der Gesundheitsbeauftragte hilft dabei – man soll ihn in der ersten Arbeitswoche kontaktieren.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0002",
@@ -41,18 +44,22 @@
       "why": "較長的談話要到各樓層的溝通隔間（Kommunikationsboxen）進行，也就是要離開自己的座位。",
       "gloss": [
         {
-          "zh": "與短文內容不符"
+          "zh": "與短文內容不符",
+          "src": "notes"
         },
         {
           "zh": "正確答案",
           "ex": "Für längere Gespräche soll man die Kommunikationsboxen aufsuchen, also den Schreibtisch verlassen.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "與短文內容不符"
+          "zh": "與短文內容不符",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0003",
@@ -70,13 +77,16 @@
         {
           "zh": "正確（richtig）",
           "ex": "Die Sicherheitsbestimmungen wurden angepasst an die neuen Richtlinien laut Arbeitsschutzgesetz vom Januar.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "錯誤（falsch）"
+          "zh": "錯誤（falsch）",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0004",
@@ -93,18 +103,22 @@
       "why": "Scholz 女士是故障、事故、火災及不明狀況的聯絡窗口，所以遇到危險要通知她。",
       "gloss": [
         {
-          "zh": "與短文內容不符"
+          "zh": "與短文內容不符",
+          "src": "notes"
         },
         {
           "zh": "正確答案",
           "ex": "Frau Scholz ist die Kontaktstelle für Störungen, Unfälle, Brand und unklare Situationen.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "與短文內容不符"
+          "zh": "與短文內容不符",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0005",
@@ -122,13 +136,16 @@
         {
           "zh": "正確（richtig）",
           "ex": "Der Eintritt erfolgt immer über die Hygieneschleuse – das ist der einzige erlaubte Eingang.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "錯誤（falsch）"
+          "zh": "錯誤（falsch）",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0006",
@@ -147,16 +164,20 @@
         {
           "zh": "正確答案",
           "ex": "Die Anwesenheit bei Hygieneschulungen ist für alle Mitarbeiter/innen im Produktionsbereich Pflicht.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "與短文內容不符"
+          "zh": "與短文內容不符",
+          "src": "notes"
         },
         {
-          "zh": "與短文內容不符"
+          "zh": "與短文內容不符",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0007",
@@ -174,13 +195,16 @@
         {
           "zh": "正確（richtig）",
           "ex": "Es sind lange Hosen zu tragen und die Haare müssen durch eine Haube bedeckt bzw. zu einem Zopf gebunden sein.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "錯誤（falsch）"
+          "zh": "錯誤（falsch）",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0008",
@@ -197,18 +221,22 @@
       "why": "使用化學物質的工作結束後，手套應該脫下（abgelegt werden）。",
       "gloss": [
         {
-          "zh": "與短文內容不符"
+          "zh": "與短文內容不符",
+          "src": "notes"
         },
         {
-          "zh": "與短文內容不符"
+          "zh": "與短文內容不符",
+          "src": "notes"
         },
         {
           "zh": "正確答案",
           "ex": "Nach durchgeführter Arbeit mit chemischen Substanzen sollten die Handschuhe stets abgelegt werden.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0009",
@@ -224,15 +252,18 @@
       "why": "錯誤：只有夏季慶典可以邀請合作夥伴作為來賓，公司旅遊不行。",
       "gloss": [
         {
-          "zh": "正確（richtig）"
+          "zh": "正確（richtig）",
+          "src": "notes"
         },
         {
           "zh": "錯誤（falsch）",
           "ex": "Nur beim Sommerfest können Geschäftspartner als geladene Gäste teilnehmen – beim Betriebsausflug nicht.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0010",
@@ -249,18 +280,22 @@
       "why": "因為年底聖誕節前行程太多（hohe Termindichte），所以選擇辦夏季慶典。",
       "gloss": [
         {
-          "zh": "與短文內容不符"
+          "zh": "與短文內容不符",
+          "src": "notes"
         },
         {
-          "zh": "與短文內容不符"
+          "zh": "與短文內容不符",
+          "src": "notes"
         },
         {
           "zh": "正確答案",
           "ex": "Aufgrund der hohen Termindichte in der Vorweihnachtszeit wurde das Sommerfest gewählt.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0011",
@@ -278,13 +313,16 @@
         {
           "zh": "正確（richtig）",
           "ex": "Wir wollen uns und unsere Produkte der Öffentlichkeit vorstellen (Information) und es gibt Unterhaltungsprogramm.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "錯誤（falsch）"
+          "zh": "錯誤（falsch）",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0012",
@@ -301,18 +339,22 @@
       "why": "所有員工都要參與規劃，也就是積極參加準備工作。",
       "gloss": [
         {
-          "zh": "與短文內容不符"
+          "zh": "與短文內容不符",
+          "src": "notes"
         },
         {
-          "zh": "與短文內容不符"
+          "zh": "與短文內容不符",
+          "src": "notes"
         },
         {
           "zh": "正確答案",
           "ex": "Alle Mitarbeitenden sollen in die Planung mitbezogen werden – sie sollen aktiv bei der Vorbereitung mitmachen.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0013",
@@ -328,15 +370,18 @@
       "why": "錯誤：核心時段（10–15 點）所有人都必須在場，所以不能隨意開始上班。",
       "gloss": [
         {
-          "zh": "正確（richtig）"
+          "zh": "正確（richtig）",
+          "src": "notes"
         },
         {
           "zh": "錯誤（falsch）",
           "ex": "In der Kernzeit (10–15 Uhr) müssen alle anwesend sein – man kann also nicht beliebig anfangen.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0014",
@@ -353,18 +398,22 @@
       "why": "加班時數應在月底前消化；如果做不到，會盡快討論解決方式。",
       "gloss": [
         {
-          "zh": "與短文內容不符"
+          "zh": "與短文內容不符",
+          "src": "notes"
         },
         {
           "zh": "正確答案",
           "ex": "Überstunden sollten vor Monatsende abgebaut werden; wenn nicht möglich, wird schnellstmöglich eine Lösung besprochen.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "與短文內容不符"
+          "zh": "與短文內容不符",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0015",
@@ -382,13 +431,16 @@
         {
           "zh": "正確（richtig）",
           "ex": "Es gibt verschiedene Wochenstunden (36,5 für Produktion, 39 für Verwaltung) und das Sabbatical als Sondermodell.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "錯誤（falsch）"
+          "zh": "錯誤（falsch）",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0016",
@@ -405,18 +457,22 @@
       "why": "Sabbatical 結束回來後，原本的勞動契約重新生效，員工回到原職位繼續工作。",
       "gloss": [
         {
-          "zh": "與短文內容不符"
+          "zh": "與短文內容不符",
+          "src": "notes"
         },
         {
           "zh": "正確答案",
           "ex": "Nach der Rückkehr tritt der ursprüngliche Arbeitsvertrag wieder in Kraft – man wird in der gleichen Position weiterbeschäftigt.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "與短文內容不符"
+          "zh": "與短文內容不符",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0017",
@@ -434,13 +490,16 @@
         {
           "zh": "正確（richtig）",
           "ex": "Der Text betont sowohl den Schutz von Firmendaten als auch den Schutz persönlicher Daten der Mitarbeitenden.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "錯誤（falsch）"
+          "zh": "錯誤（falsch）",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0018",
@@ -459,16 +518,20 @@
         {
           "zh": "正確答案",
           "ex": "Die Teilnahme an den Datenschutzschulungen ist verpflichtend.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "與短文內容不符"
+          "zh": "與短文內容不符",
+          "src": "notes"
         },
         {
-          "zh": "與短文內容不符"
+          "zh": "與短文內容不符",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0019",
@@ -486,13 +549,16 @@
         {
           "zh": "正確（richtig）",
           "ex": "Die Fortbildungen finden während der Arbeitszeit statt und der Betrieb übernimmt selbstverständlich die Kosten.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "錯誤（falsch）"
+          "zh": "錯誤（falsch）",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0020",
@@ -511,16 +577,20 @@
         {
           "zh": "正確答案",
           "ex": "Man kann den Gesundheitskurs wählen, der den eigenen Bedürfnissen entspricht. Die Fortbildungen selbst sind verpflichtend.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "與短文內容不符"
+          "zh": "與短文內容不符",
+          "src": "notes"
         },
         {
-          "zh": "與短文內容不符"
+          "zh": "與短文內容不符",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0021",
@@ -538,13 +608,16 @@
         {
           "zh": "正確（richtig）",
           "ex": "Es heißt \"zurzeit noch kostenlos\" – das impliziert, dass es sich ändern könnte.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "錯誤（falsch）"
+          "zh": "錯誤（falsch）",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0022",
@@ -561,18 +634,22 @@
       "why": "停車場兩側都有加蓋的腳踏車停車位。",
       "gloss": [
         {
-          "zh": "與短文內容不符"
+          "zh": "與短文內容不符",
+          "src": "notes"
         },
         {
-          "zh": "與短文內容不符"
+          "zh": "與短文內容不符",
+          "src": "notes"
         },
         {
           "zh": "正確答案",
           "ex": "Es gibt überdachte Fahrradstellplätze an beiden Seiten des Firmenparkplatzes.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0023",
@@ -590,13 +667,16 @@
         {
           "zh": "正確（richtig）",
           "ex": "Auch im Nachbarland sind bereits Stellen ausgeschrieben – die Firma sucht also international.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "錯誤（falsch）"
+          "zh": "錯誤（falsch）",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0024",
@@ -615,16 +695,20 @@
         {
           "zh": "正確答案",
           "ex": "Man erhält eine Vermittlungsprämie, wenn man erfolgreich neue Mitarbeitende wirbt und ein Arbeitsvertrag abgeschlossen wird.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "與短文內容不符"
+          "zh": "與短文內容不符",
+          "src": "notes"
         },
         {
-          "zh": "與短文內容不符"
+          "zh": "與短文內容不符",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0025",
@@ -642,13 +726,16 @@
         {
           "zh": "正確（richtig）",
           "ex": "Das Unternehmen betreibt die Kantine, stellt Pausenräume mit Geräten bereit und stellt Kaffee, Milch und Wasser kostenfrei zur Verfügung.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "錯誤（falsch）"
+          "zh": "錯誤（falsch）",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0026",
@@ -665,18 +752,22 @@
       "why": "同事要定期啟動並清空洗碗機。",
       "gloss": [
         {
-          "zh": "與短文內容不符"
+          "zh": "與短文內容不符",
+          "src": "notes"
         },
         {
-          "zh": "與短文內容不符"
+          "zh": "與短文內容不符",
+          "src": "notes"
         },
         {
           "zh": "正確答案",
           "ex": "Die Spülmaschine ist von den Kolleginnen und Kollegen regelmäßig anzustellen bzw. auszuräumen.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0027",
@@ -694,13 +785,16 @@
         {
           "zh": "正確（richtig）",
           "ex": "Bis zum Donnerstag der Vorwoche muss man angeben, welche Mittagsmenüs man in der folgenden Woche essen möchte.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "錯誤（falsch）"
+          "zh": "錯誤（falsch）",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0028",
@@ -717,18 +811,22 @@
       "why": "優惠餐券只能由員工本人使用；訪客另有訪客卡。",
       "gloss": [
         {
-          "zh": "與短文內容不符"
+          "zh": "與短文內容不符",
+          "src": "notes"
         },
         {
           "zh": "正確答案",
           "ex": "Die Gutscheine dürfen nur durch Mitarbeiter eingelöst werden. Für Gäste gibt es Gästekarten.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "與短文內容不符"
+          "zh": "與短文內容不符",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0029",
@@ -744,15 +842,18 @@
       "why": "錯誤：只有 2 樓的廚房有微波爐，另一間廚房沒有加熱設備。",
       "gloss": [
         {
-          "zh": "正確（richtig）"
+          "zh": "正確（richtig）",
+          "src": "notes"
         },
         {
           "zh": "錯誤（falsch）",
           "ex": "Nur die Küche im 2. OG verfügt über eine Mikrowelle – die andere Küche hat keine Kochmöglichkeit.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0030",
@@ -771,16 +872,20 @@
         {
           "zh": "正確答案",
           "ex": "Die Einteilung erfolgt automatisch in alphabetischer Reihenfolge nach den Nachnamen – das ist ein festes System.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "與短文內容不符"
+          "zh": "與短文內容不符",
+          "src": "notes"
         },
         {
-          "zh": "與短文內容不符"
+          "zh": "與短文內容不符",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0031",
@@ -798,13 +903,16 @@
         {
           "zh": "正確（richtig）",
           "ex": "Die Krankmeldung muss unverzüglich erfolgen – spätestens zu Beginn der Arbeitszeit am ersten Krankheitstag.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "錯誤（falsch）"
+          "zh": "錯誤（falsch）",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0032",
@@ -821,18 +929,22 @@
       "why": "請病假超過三天才需要繳交醫生的無法工作證明（AU-Bescheinigung）。",
       "gloss": [
         {
-          "zh": "與短文內容不符"
+          "zh": "與短文內容不符",
+          "src": "notes"
         },
         {
           "zh": "正確答案",
           "ex": "Erst nach mehr als drei Tagen Arbeitsunfähigkeit ist eine Arbeitsunfähigkeitsbescheinigung (AU) vorzulegen.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "與短文內容不符"
+          "zh": "與短文內容不符",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0033",
@@ -850,13 +962,16 @@
         {
           "zh": "正確（richtig）",
           "ex": "Vor dem Urlaub findet eine Übergabe statt; nach dem Urlaub soll man einen Termin mit der Vertretung vereinbaren, um auf den aktuellen Stand gebracht zu werden.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "錯誤（falsch）"
+          "zh": "錯誤（falsch）",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0034",
@@ -873,18 +988,22 @@
       "why": "自動回覆建議使用標準文字，但員工可以自己決定確切的措辭。",
       "gloss": [
         {
-          "zh": "與短文內容不符"
+          "zh": "與短文內容不符",
+          "src": "notes"
         },
         {
-          "zh": "與短文內容不符"
+          "zh": "與短文內容不符",
+          "src": "notes"
         },
         {
           "zh": "正確答案",
           "ex": "Für die Abwesenheitsnotiz wird ein Standardtext empfohlen – die genaue Formulierung können die Mitarbeitenden aber selbst gestalten.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0035",
@@ -902,13 +1021,16 @@
         {
           "zh": "正確（richtig）",
           "ex": "Ein Schreibtisch soll nur belegt werden, wenn man wirklich daran arbeitet – bei längeren Pausen muss er geräumt werden.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "錯誤（falsch）"
+          "zh": "錯誤（falsch）",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0036",
@@ -927,16 +1049,20 @@
         {
           "zh": "正確答案",
           "ex": "Der Pausenraum kann außerhalb der Mittagszeit für informelle Meetings genutzt werden.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "與短文內容不符"
+          "zh": "與短文內容不符",
+          "src": "notes"
         },
         {
-          "zh": "與短文內容不符"
+          "zh": "與短文內容不符",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0037",
@@ -954,13 +1080,16 @@
         {
           "zh": "正確（richtig）",
           "ex": "Im Text wird beschrieben, dass es in der dritten Etage einen großen Raum mit mehreren Schreibtischen gibt.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "錯誤（falsch）"
+          "zh": "錯誤（falsch）",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0038",
@@ -977,18 +1106,22 @@
       "why": "公司請員工講電話或開視訊會議時不要太大聲。",
       "gloss": [
         {
-          "zh": "與短文內容不符"
+          "zh": "與短文內容不符",
+          "src": "notes"
         },
         {
-          "zh": "與短文內容不符"
+          "zh": "與短文內容不符",
+          "src": "notes"
         },
         {
           "zh": "正確答案",
           "ex": "Man soll beim Telefonieren oder Videokonferenz nicht zu laut sprechen.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0039",
@@ -1006,13 +1139,16 @@
         {
           "zh": "正確（richtig）",
           "ex": "Die Karte dient sowohl für den Zugang zum Firmengebäude (= Schlüsselfunktion) als auch für die Zeiterfassung.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "錯誤（falsch）"
+          "zh": "錯誤（falsch）",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0040",
@@ -1029,18 +1165,22 @@
       "why": "系統故障時，可以向 Sangkam 先生申請修正記錄的時間。",
       "gloss": [
         {
-          "zh": "與短文內容不符"
+          "zh": "與短文內容不符",
+          "src": "notes"
         },
         {
           "zh": "正確答案",
           "ex": "Bei Fehlfunktionen können Anpassungen der erfassten Zeit bei Herrn Sangkam beantragt werden.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "與短文內容不符"
+          "zh": "與短文內容不符",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0041",
@@ -1058,13 +1198,16 @@
         {
           "zh": "正確（richtig）",
           "ex": "Es gibt monatliche Treffen, eine wöchentliche Laufgruppe, eine Wandergruppe und Fitnessangebote – alles regelmäßige Aktivitäten.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "錯誤（falsch）"
+          "zh": "錯誤（falsch）",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0042",
@@ -1083,16 +1226,20 @@
         {
           "zh": "正確答案",
           "ex": "Das Unternehmen beteiligt sich an den Kosten für das Fitnesscenter – das entspricht einer Ermäßigung für die Mitarbeitenden.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "與短文內容不符"
+          "zh": "與短文內容不符",
+          "src": "notes"
         },
         {
-          "zh": "與短文內容不符"
+          "zh": "與短文內容不符",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0043",
@@ -1123,7 +1270,8 @@
           "en": "to contact / get in touch"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0044",
@@ -1154,7 +1302,8 @@
           "en": "centrally regulated"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0045",
@@ -1185,7 +1334,8 @@
           "en": "adapted to / updated according to"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0046",
@@ -1216,7 +1366,8 @@
           "en": "measure / step"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0047",
@@ -1247,7 +1398,8 @@
           "en": "centrally regulated"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0048",
@@ -1278,7 +1430,8 @@
           "en": "centrally regulated"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0049",
@@ -1309,7 +1462,8 @@
           "en": "regulation / rule"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0050",
@@ -1340,7 +1494,8 @@
           "en": "source of danger / hazard"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0051",
@@ -1371,7 +1526,8 @@
           "en": "measure / step"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0052",
@@ -1402,7 +1558,8 @@
           "en": "measure / step"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0053",
@@ -1433,7 +1590,8 @@
           "en": "source of danger / hazard"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0054",
@@ -1464,7 +1622,8 @@
           "en": "hygiene airlock / entry checkpoint"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0055",
@@ -1495,7 +1654,8 @@
           "en": "to contact / get in touch"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0056",
@@ -1526,7 +1686,8 @@
           "en": "to take off / discard"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0057",
@@ -1557,7 +1718,8 @@
           "en": "to be used / deployed"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0058",
@@ -1588,7 +1750,8 @@
           "en": "quickly / rapidly"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0059",
@@ -1619,7 +1782,8 @@
           "en": "additionally / incidentally"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0060",
@@ -1650,7 +1814,8 @@
           "en": "additionally / in addition"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0061",
@@ -1681,7 +1846,8 @@
           "en": "on one hand … on the other hand"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0062",
@@ -1712,7 +1878,8 @@
           "en": "quickly / rapidly"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0063",
@@ -1743,7 +1910,8 @@
           "en": "additionally / in addition"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0064",
@@ -1774,7 +1942,8 @@
           "en": "to be used / deployed"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0065",
@@ -1805,7 +1974,8 @@
           "en": "when handling / working with"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0066",
@@ -1836,7 +2006,8 @@
           "en": "when handling / working with"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0067",
@@ -1867,7 +2038,8 @@
           "en": "appropriate / suitable"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0068",
@@ -1898,7 +2070,8 @@
           "en": "additionally / incidentally"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0069",
@@ -1929,7 +2102,8 @@
           "en": "cap / hair net"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0070",
@@ -1960,7 +2134,8 @@
           "en": "appropriate / suitable"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0071",
@@ -1991,7 +2166,8 @@
           "en": "additionally / in addition"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0072",
@@ -2022,7 +2198,8 @@
           "en": "quickly / rapidly"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0073",
@@ -2053,7 +2230,8 @@
           "en": "to include / involve"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0074",
@@ -2084,7 +2262,8 @@
           "en": "project group / task force"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0075",
@@ -2115,7 +2294,8 @@
           "en": "long-term / well in advance"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0076",
@@ -2146,7 +2326,8 @@
           "en": "workload density"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0077",
@@ -2177,7 +2358,8 @@
           "en": "to organize / hold (an event)"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0078",
@@ -2208,7 +2390,8 @@
           "en": "workload density"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0079",
@@ -2239,7 +2422,8 @@
           "en": "to include / involve"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0080",
@@ -2270,7 +2454,8 @@
           "en": "to include / involve"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0081",
@@ -2301,7 +2486,8 @@
           "en": "employee benefit / welfare benefit"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0082",
@@ -2332,7 +2518,8 @@
           "en": "to include / involve"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0083",
@@ -2363,7 +2550,8 @@
           "en": "company outing / team excursion"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0084",
@@ -2394,7 +2582,8 @@
           "en": "due to operational reasons"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0085",
@@ -2425,7 +2614,8 @@
           "en": "management / executive board"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0086",
@@ -2456,7 +2646,8 @@
           "en": "remuneration / salary"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0087",
@@ -2487,7 +2678,8 @@
           "en": "voluntary pay waiver"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0088",
@@ -2518,7 +2710,8 @@
           "en": "management / executive board"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0089",
@@ -2549,7 +2742,8 @@
           "en": "limited / fixed-term"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0090",
@@ -2580,7 +2774,8 @@
           "en": "limited / fixed-term"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0091",
@@ -2611,7 +2806,8 @@
           "en": "limited / fixed-term"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0092",
@@ -2642,7 +2838,8 @@
           "en": "to credit / add to account"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0093",
@@ -2673,7 +2870,8 @@
           "en": "management / executive board"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0094",
@@ -2704,7 +2902,8 @@
           "en": "to credit / add to account"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0095",
@@ -2735,7 +2934,8 @@
           "en": "working hours"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0096",
@@ -2766,7 +2966,8 @@
           "en": "to credit / add to account"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0097",
@@ -2797,7 +2998,8 @@
           "en": "flexible working time management"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0098",
@@ -2828,7 +3030,8 @@
           "en": "limited / fixed-term"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0099",
@@ -2859,7 +3062,8 @@
           "en": "access code"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0100",
@@ -2890,7 +3094,8 @@
           "en": "cybercrime"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0101",
@@ -2921,7 +3126,8 @@
           "en": "to treat confidentially"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0102",
@@ -2952,7 +3158,8 @@
           "en": "to pass on / share"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0103",
@@ -2983,7 +3190,8 @@
           "en": "access code"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0104",
@@ -3014,7 +3222,8 @@
           "en": "consent / approval"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0105",
@@ -3045,7 +3254,8 @@
           "en": "access code"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0106",
@@ -3076,7 +3286,8 @@
           "en": "required / necessary"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0107",
@@ -3107,7 +3318,8 @@
           "en": "health promotion"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0108",
@@ -3138,7 +3350,8 @@
           "en": "overview / summary"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0109",
@@ -3169,7 +3382,8 @@
           "en": "to enable / qualify"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0110",
@@ -3200,7 +3414,8 @@
           "en": "overview / summary"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0111",
@@ -3231,7 +3446,8 @@
           "en": "of course / naturally"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0112",
@@ -3262,7 +3478,8 @@
           "en": "of course / naturally"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0113",
@@ -3293,7 +3510,8 @@
           "en": "covered / roofed"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0114",
@@ -3324,7 +3542,8 @@
           "en": "covered / roofed"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0115",
@@ -3355,7 +3574,8 @@
           "en": "covered / roofed"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0116",
@@ -3386,7 +3606,8 @@
           "en": "to switch to / change over to"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0117",
@@ -3417,7 +3638,8 @@
           "en": "for official / business purposes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0118",
@@ -3448,7 +3670,8 @@
           "en": "to switch to / change over to"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0119",
@@ -3479,7 +3702,8 @@
           "en": "for official / business purposes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0120",
@@ -3510,7 +3734,8 @@
           "en": "limited"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0121",
@@ -3541,7 +3766,8 @@
           "en": "bonus / premium / reward"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0122",
@@ -3572,7 +3798,8 @@
           "en": "motivated"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0123",
@@ -3603,7 +3830,8 @@
           "en": "branch / subsidiary"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0124",
@@ -3634,7 +3862,8 @@
           "en": "bonus / premium / reward"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0125",
@@ -3665,7 +3894,8 @@
           "en": "qualified / skilled"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0126",
@@ -3696,7 +3926,8 @@
           "en": "to find in / take from a source"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0127",
@@ -3727,7 +3958,8 @@
           "en": "to expand / enlarge"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0128",
@@ -3758,7 +3990,8 @@
           "en": "job offer / vacancy"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0129",
@@ -3789,7 +4022,8 @@
           "en": "kitchen duty"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0130",
@@ -3820,7 +4054,8 @@
           "en": "cancellation / deregistration"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0131",
@@ -3851,7 +4086,8 @@
           "en": "to be exchanged / replaced"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0132",
@@ -3882,7 +4118,8 @@
           "en": "canteen / cafeteria"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0133",
@@ -3913,7 +4150,8 @@
           "en": "cancellation / deregistration"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0134",
@@ -3944,7 +4182,8 @@
           "en": "salad bar / salad buffet"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0135",
@@ -3975,7 +4214,8 @@
           "en": "salad bar / salad buffet"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0136",
@@ -4006,7 +4246,8 @@
           "en": "break room"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0137",
@@ -4037,7 +4278,8 @@
           "en": "break room"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0138",
@@ -4068,7 +4310,8 @@
           "en": "catering / food provision"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0139",
@@ -4099,7 +4342,8 @@
           "en": "catering / food provision"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0140",
@@ -4130,7 +4374,8 @@
           "en": "to offer / provide"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0141",
@@ -4161,7 +4406,8 @@
           "en": "canteen / cafeteria"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0142",
@@ -4192,7 +4438,8 @@
           "en": "cancellation / deregistration"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0143",
@@ -4223,7 +4470,8 @@
           "en": "return to work"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0144",
@@ -4254,7 +4502,8 @@
           "en": "out-of-office reply / absence note"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0145",
@@ -4285,7 +4534,8 @@
           "en": "to take into account / consider"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0146",
@@ -4316,7 +4566,8 @@
           "en": "to credit / give back"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0147",
@@ -4347,7 +4598,8 @@
           "en": "out-of-office reply / absence note"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0148",
@@ -4378,7 +4630,8 @@
           "en": "handover / transfer of duties"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0149",
@@ -4409,7 +4662,8 @@
           "en": "return to work"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0150",
@@ -4440,7 +4694,8 @@
           "en": "return to work"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0151",
@@ -4471,7 +4726,8 @@
           "en": "to forward / redirect"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0152",
@@ -4502,7 +4758,8 @@
           "en": "immediately / without delay"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0153",
@@ -4533,7 +4790,8 @@
           "en": "medical certificate (sick note)"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0154",
@@ -4564,7 +4822,8 @@
           "en": "to credit / give back"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0155",
@@ -4595,7 +4854,8 @@
           "en": "handover log / minutes of handover"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0156",
@@ -4626,7 +4886,8 @@
           "en": "entitlement / claim / right"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0157",
@@ -4657,7 +4918,8 @@
           "en": "reader / scanner"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0158",
@@ -4688,7 +4950,8 @@
           "en": "mobile pedestal / rolling cabinet"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0159",
@@ -4719,7 +4982,8 @@
           "en": "home office / working from home"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0160",
@@ -4750,7 +5014,8 @@
           "en": "open-plan office"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0161",
@@ -4781,7 +5046,8 @@
           "en": "reader / scanner"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0162",
@@ -4812,7 +5078,8 @@
           "en": "reader / scanner"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0163",
@@ -4843,7 +5110,8 @@
           "en": "desk sharing"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0164",
@@ -4874,7 +5142,8 @@
           "en": "freely selectable / free choice"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0165",
@@ -4905,7 +5174,8 @@
           "en": "adjustment / correction"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0166",
@@ -4936,7 +5206,8 @@
           "en": "open-plan office"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0167",
@@ -4967,7 +5238,8 @@
           "en": "freely selectable / free choice"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0168",
@@ -4998,7 +5270,8 @@
           "en": "to be planned / scheduled"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0169",
@@ -5029,7 +5302,8 @@
           "en": "running group"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0170",
@@ -5060,7 +5334,8 @@
           "en": "hiking group"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0171",
@@ -5091,7 +5366,8 @@
           "en": "running group"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0172",
@@ -5122,7 +5398,8 @@
           "en": "to be planned / scheduled"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0173",
@@ -5153,7 +5430,8 @@
           "en": "notice board / bulletin board"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0174",
@@ -5184,7 +5462,8 @@
           "en": "informal / relaxed / casual"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0175",
@@ -5215,7 +5494,8 @@
           "en": "notice board / bulletin board"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0176",
@@ -5246,7 +5526,8 @@
           "en": "to be planned / scheduled"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "le-einw-0177",
@@ -5277,7 +5558,8 @@
           "en": "notice board / bulletin board"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     }
   ]
 }

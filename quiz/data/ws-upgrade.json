@@ -19,25 +19,29 @@
           "ex": "Der Kunde ist leider nicht zum Termin erschienen.",
           "en": "appeared, showed up",
           "exZh": "客戶很遺憾沒有出席約定的時間。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "erwerben 的 Partizip II（購得、取得）",
           "ex": "Das Unternehmen hat neue Maschinen erworben.",
           "en": "acquired",
           "exZh": "公司購入了新機器。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "begegnen 的 Partizip II（遇見、面對；接 Dativ，完成式用 sein）",
           "ex": "Im Beruf begegnet man häufig unerwarteten Herausforderungen.",
           "en": "encountered",
           "exZh": "在工作中經常會遇到意想不到的挑戰。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
       "legacy": "A13",
-      "added": "2026-10-12"
+      "added": "2026-10-12",
+      "srcq": true
     },
     {
       "id": "ws-upgrade-0002",
@@ -56,24 +60,28 @@
           "ex": "Sie ist seit drei Jahren in dieser Abteilung tätig.",
           "en": "active, employed",
           "exZh": "她在這個部門已任職三年。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "verrichten 執行、做（工作）；需要受詞",
           "ex": "Er verrichtet seine Arbeit stets sehr gründlich.",
           "en": "performs (a task)",
           "exZh": "他總是非常徹底地完成自己的工作。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "konsumieren 消費、飲用",
           "ex": "Die Mitarbeiter konsumieren während der Pause Kaffee.",
           "en": "consumes",
           "exZh": "員工在休息時間喝咖啡。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "wrong"
         }
       ],
-      "legacy": "A14"
+      "legacy": "A14",
+      "srcq": true
     },
     {
       "id": "ws-upgrade-0003",
@@ -92,24 +100,28 @@
           "ex": "Bitte verwenden Sie das aktuelle Formular.",
           "en": "to use",
           "exZh": "請使用最新的表格。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "需要",
           "ex": "Für diesen Antrag benötigen wir Ihre Unterschrift.",
           "en": "to need",
           "exZh": "這份申請我們需要您的簽名。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "收到、獲得",
           "ex": "Ich habe Ihre Nachricht erst gestern erhalten.",
           "en": "to receive",
           "exZh": "我昨天才收到您的訊息。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "legacy": "A16"
+      "legacy": "A16",
+      "srcq": true
     },
     {
       "id": "ws-upgrade-0004",
@@ -128,24 +140,28 @@
           "ex": "Wir gewährleisten eine pünktliche Lieferung.",
           "en": "to guarantee, to ensure",
           "exZh": "我們保證準時交貨。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "考量、顧及",
           "ex": "Bitte berücksichtigen Sie auch die Lieferzeiten.",
           "en": "to take into account",
           "exZh": "請也考量交貨時間。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "促使、安排進行",
           "ex": "Wir haben sofort eine Überprüfung veranlasst.",
           "en": "to arrange, to initiate",
           "exZh": "我們立即安排了檢查。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "legacy": "A17"
+      "legacy": "A17",
+      "srcq": true
     },
     {
       "id": "ws-upgrade-0005",
@@ -164,24 +180,28 @@
           "ex": "Wir konnten den vereinbarten Termin leider nicht einhalten.",
           "en": "to keep, to comply with",
           "exZh": "很遺憾我們無法遵守約定的期限。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "確定、訂定（規則、日期、價格）",
           "ex": "Wir müssen einen neuen Termin festlegen.",
           "en": "to set, to determine",
           "exZh": "我們必須訂一個新的日期。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "觀望、等待結果",
           "ex": "Wir sollten die Rückmeldung des Kunden abwarten.",
           "en": "to wait and see",
           "exZh": "我們應該等客戶的回覆。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "legacy": "A18"
+      "legacy": "A18",
+      "srcq": true
     },
     {
       "id": "ws-upgrade-0006",
@@ -200,24 +220,28 @@
           "ex": "Der Techniker hat den Fehler innerhalb einer Stunde behoben.",
           "en": "fixed, remedied",
           "exZh": "技術人員在一小時內排除了錯誤。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "bewältigen 的 Partizip II（克服、應付挑戰或工作量）",
           "ex": "Sie hat den hohen Arbeitsaufwand erfolgreich bewältigt.",
           "en": "coped with, managed",
           "exZh": "她成功應付了龐大的工作量。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "erledigen 的 Partizip II（處理、完成任務）",
           "ex": "Ich werde die Aufgabe noch heute erledigen.",
           "en": "done, handled",
           "exZh": "我今天就會把這項任務處理完。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "wrong"
         }
       ],
-      "legacy": "A19"
+      "legacy": "A19",
+      "srcq": true
     },
     {
       "id": "ws-upgrade-0007",
@@ -236,24 +260,28 @@
           "ex": "Der Termin ist verbindlich und kann nicht verschoben werden.",
           "en": "binding, definite",
           "exZh": "這個日期是確定的，不能改期。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "迅速且有效率地",
           "ex": "Der Antrag wird zügig bearbeitet.",
           "en": "swiftly",
           "exZh": "申請會被迅速處理。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "順利地、無摩擦地",
           "ex": "Die Zusammenarbeit verlief reibungslos.",
           "en": "smoothly",
           "exZh": "合作進行得很順利。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "legacy": "A20"
+      "legacy": "A20",
+      "srcq": true
     },
     {
       "id": "ws-upgrade-0008",
@@ -272,24 +300,28 @@
           "ex": "Ich kann den Standpunkt des Kunden gut nachvollziehen.",
           "en": "to understand, to comprehend",
           "exZh": "我能很好地理解客戶的立場。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "猜測、推測",
           "ex": "Ich vermute, dass die Lieferung sich verzögert.",
           "en": "to assume, to suspect",
           "exZh": "我猜測這次配送會延誤。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "發現",
           "ex": "Wir haben einen Fehler im System entdeckt.",
           "en": "to discover",
           "exZh": "我們在系統中發現了一個錯誤。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "legacy": "A21"
+      "legacy": "A21",
+      "srcq": true
     },
     {
       "id": "ws-upgrade-0009",
@@ -308,24 +340,28 @@
           "ex": "Der Kunde reklamiert die fehlerhafte Lieferung.",
           "en": "complains about, claims (a defect)",
           "exZh": "客戶針對有缺陷的貨品提出投訴。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "behaupten 的第三人稱（聲稱、主張）",
           "ex": "Der Kunde behauptet, das Paket nicht erhalten zu haben.",
           "en": "claims, asserts",
           "exZh": "客戶聲稱沒有收到包裹。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "erwidern 的第三人稱（回應、答覆）",
           "ex": "Auf die Kritik hat er ruhig erwidert.",
           "en": "replies",
           "exZh": "面對批評，他冷靜地做出了回應。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "legacy": "A22"
+      "legacy": "A22",
+      "srcq": true
     },
     {
       "id": "ws-upgrade-0010",
@@ -344,22 +380,26 @@
           "ex": "Wir führen die Schulung nächste Woche durch.",
           "en": "carried out",
           "exZh": "我們下週將進行培訓。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "extra"
         },
         {
           "zh": "auftreten 的 Partizip II（出現、發生；完成式用 sein）",
           "ex": "Bei der Lieferung sind mehrere Probleme aufgetreten.",
           "en": "occurred, appeared",
           "exZh": "這次配送出現了好幾個問題。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "erwidern 的 Partizip II（回應、答覆），語意不符",
           "note": "Schulung 搭配 durchführen",
-          "en": "(incorrect form)"
+          "en": "(incorrect form)",
+          "src": "notes"
         }
       ],
-      "legacy": "A23"
+      "legacy": "A23",
+      "srcq": false
     },
     {
       "id": "ws-upgrade-0011",
@@ -378,24 +418,28 @@
           "ex": "Ich möchte Ihnen mitteilen, dass der Termin sich ändert.",
           "en": "to inform, to notify",
           "exZh": "我想通知您，這個約定的時間有變動。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "撰寫（文章、信件）",
           "ex": "Ich habe den Beschwerdebrief sorgfältig verfasst.",
           "en": "to write, to compose",
           "exZh": "我仔細地撰寫了這份投訴信。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "發現",
           "ex": "Wir haben einen Fehler im System entdeckt.",
           "en": "to discover",
           "exZh": "我們在系統中發現了一個錯誤。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "legacy": "A24"
+      "legacy": "A24",
+      "srcq": true
     },
     {
       "id": "ws-upgrade-0012",
@@ -414,24 +458,28 @@
           "ex": "Bei der Lieferung sind mehrere Probleme aufgetreten.",
           "en": "occurred, appeared",
           "exZh": "這次配送出現了好幾個問題。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "erläutern 的 Partizip II（詳細說明、闡述）",
           "ex": "Der Lehrer erläutert die Regel anhand eines Beispiels.",
           "en": "explained in detail",
           "exZh": "老師透過一個例子詳細說明了這個規則。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "verfassen 的 Partizip II（撰寫）",
           "ex": "Ich habe den Beschwerdebrief sorgfältig verfasst.",
           "en": "written",
           "exZh": "我仔細地撰寫了這份投訴信。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "legacy": "A25"
+      "legacy": "A25",
+      "srcq": true
     },
     {
       "id": "ws-upgrade-0013",
@@ -451,24 +499,28 @@
           "en": "understand / grasp",
           "ex": "Ich kann diese Entscheidung nicht begreifen.",
           "exZh": "我無法理解這個決定。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "verfassen（撰寫）；A2 說法：schreiben",
           "en": "compose",
           "ex": "Ich habe den Beschwerdebrief sorgfältig verfasst.",
           "exZh": "我仔細地撰寫了這份投訴信。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "verzehren（食用、消耗）；A2 說法：essen",
           "en": "consume",
           "ex": "Bitte verzehren Sie die Speisen innerhalb von zwei Tagen.",
           "exZh": "請在兩天內食用完這些食物。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-upgrade-0014",
@@ -488,24 +540,28 @@
           "en": "weigh / consider",
           "ex": "Wir erwägen, das Projekt zu verschieben.",
           "exZh": "我們正在考慮將這個專案延後。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "behaupten（聲稱、主張）；A2 說法：sagen",
           "en": "claim",
           "ex": "Der Kunde behauptet, das Paket nicht erhalten zu haben.",
           "exZh": "客戶聲稱沒有收到包裹。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "veranlassen（促使、安排進行）；A2 說法：machen, dass",
           "en": "arrange / cause to happen",
           "ex": "Wir haben sofort eine Überprüfung veranlasst.",
           "exZh": "我們立刻安排進行了一次檢查。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-upgrade-0015",
@@ -525,24 +581,28 @@
           "en": "communicate",
           "ex": "Wir kommunizieren hauptsächlich per E-Mail.",
           "exZh": "我們主要透過電子郵件溝通。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "verweilen（停留、逗留）；A2 說法：bleiben",
           "en": "linger / stay",
           "ex": "Die Gäste verweilen gerne länger im Foyer.",
           "exZh": "客人們喜歡在大廳多停留一會兒。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "residieren（居住、駐留）；A2 說法：wohnen",
           "en": "reside",
           "ex": "Die Firma residiert seit Jahren in München.",
           "exZh": "這間公司多年來駐留在慕尼黑。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-upgrade-0016",
@@ -562,24 +622,28 @@
           "en": "transmit",
           "ex": "Wir übermitteln Ihnen die Unterlagen noch heute.",
           "exZh": "我們今天就會把文件傳送給您。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "verzehren（食用、消耗）；A2 說法：essen",
           "en": "consume",
           "ex": "Bitte verzehren Sie die Speisen innerhalb von zwei Tagen.",
           "exZh": "請在兩天內食用完這些食物。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "begleichen（結清、償付）；A2 說法：zahlen",
           "en": "settle (a bill)",
           "ex": "Die offene Rechnung wurde bereits begleichen.",
           "exZh": "未付的帳款已經結清了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-upgrade-0017",
@@ -599,24 +663,28 @@
           "en": "accept (a drawback)",
           "ex": "Dafür müssen wir eine kurze Verzögerung in Kauf nehmen.",
           "exZh": "為此我們必須接受短暫的延誤。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "verfassen（撰寫）；A2 說法：schreiben",
           "en": "compose",
           "ex": "Ich habe den Beschwerdebrief sorgfältig verfasst.",
           "exZh": "我仔細地撰寫了這份投訴信。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "verzehren（食用、消耗）；A2 說法：essen",
           "en": "consume",
           "ex": "Bitte verzehren Sie die Speisen innerhalb von zwei Tagen.",
           "exZh": "請在兩天內食用完這些食物。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-upgrade-0018",
@@ -636,24 +704,28 @@
           "en": "consume",
           "ex": "Bitte verzehren Sie die Speisen innerhalb von zwei Tagen.",
           "exZh": "請在兩天內食用完這些食物。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "begleichen（結清、償付）；A2 說法：zahlen",
           "en": "settle (a bill)",
           "ex": "Die offene Rechnung wurde bereits begleichen.",
           "exZh": "未付的帳款已經結清了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "verfassen（撰寫）；A2 說法：schreiben",
           "en": "compose",
           "ex": "Ich habe den Beschwerdebrief sorgfältig verfasst.",
           "exZh": "我仔細地撰寫了這份投訴信。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-upgrade-0019",
@@ -673,24 +745,28 @@
           "en": "linger / stay",
           "ex": "Die Gäste verweilen gerne länger im Foyer.",
           "exZh": "客人們喜歡在大廳多停留一會兒。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "erscheinen（出現、到場）；A2 說法：kommen",
           "en": "appear",
           "ex": "Der Kunde ist leider nicht zum Termin erschienen.",
           "exZh": "客戶很遺憾並沒有出席這次約定。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "begleichen（結清、償付）；A2 說法：zahlen",
           "en": "settle (a bill)",
           "ex": "Die offene Rechnung wurde bereits begleichen.",
           "exZh": "未付的帳款已經結清了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-upgrade-0020",
@@ -710,24 +786,28 @@
           "en": "optimize",
           "ex": "Wir möchten den Arbeitsablauf weiter optimieren.",
           "exZh": "我們想要進一步優化工作流程。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "verzehren（食用、消耗）；A2 說法：essen",
           "en": "consume",
           "ex": "Bitte verzehren Sie die Speisen innerhalb von zwei Tagen.",
           "exZh": "請在兩天內食用完這些食物。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "begleichen（結清、償付）；A2 說法：zahlen",
           "en": "settle (a bill)",
           "ex": "Die offene Rechnung wurde bereits begleichen.",
           "exZh": "未付的帳款已經結清了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-upgrade-0021",
@@ -747,24 +827,28 @@
           "en": "effortless",
           "ex": "Die Aufgabe lässt sich mühelos erledigen.",
           "exZh": "這項任務可以輕鬆完成。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "erneut（再次）；A2 說法：wieder",
           "en": "again",
           "ex": "Bitte prüfen Sie die Angaben erneut.",
           "exZh": "請再次檢查這些資料。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "beinahe（幾乎）；A2 說法：fast",
           "en": "almost",
           "ex": "Wir haben das Ziel beinahe erreicht.",
           "exZh": "我們幾乎達成了目標。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-upgrade-0022",
@@ -784,24 +868,28 @@
           "en": "indispensable",
           "ex": "Gute Kommunikation ist im Team unverzichtbar.",
           "exZh": "良好的溝通在團隊中是不可或缺的。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "winzig（微小的）；A2 說法：klein",
           "en": "tiny",
           "ex": "Es gab nur einen winzigen Unterschied zwischen den beiden Versionen.",
           "exZh": "兩個版本之間只有一個微小的差異。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "lärmend（吵雜的）；A2 說法：laut",
           "en": "noisy",
           "ex": "Die lärmende Maschine wurde inzwischen ausgetauscht.",
           "exZh": "那台吵雜的機器目前已經被換掉了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-upgrade-0023",
@@ -821,24 +909,28 @@
           "en": "huge",
           "ex": "Die Nachfrage nach diesem Produkt ist enorm gestiegen.",
           "exZh": "這項產品的需求大幅增加了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "winzig（微小的）；A2 說法：klein",
           "en": "tiny",
           "ex": "Es gab nur einen winzigen Unterschied zwischen den beiden Versionen.",
           "exZh": "兩個版本之間只有一個微小的差異。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "mangelhaft（有缺陷的、不足的）；A2 說法：schlecht",
           "en": "deficient",
           "ex": "Die Qualitätskontrolle war in diesem Fall mangelhaft.",
           "exZh": "這次的品質管控有所不足。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-upgrade-0024",
@@ -858,24 +950,28 @@
           "en": "completely",
           "ex": "Das Formular muss vollständig ausgefüllt werden.",
           "exZh": "這份表格必須完整填寫。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "gelegentlich（偶爾）；A2 說法：manchmal",
           "en": "occasionally",
           "ex": "Gelegentlich kommt es zu kurzen Verzögerungen.",
           "exZh": "偶爾會出現短暫的延誤。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "umgehend（立即地（正式用語））；A2 說法：sofort",
           "en": "immediately (formal)",
           "ex": "Wir werden uns umgehend um Ihr Anliegen kümmern.",
           "exZh": "我們會立即處理您的事情。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-upgrade-0025",
@@ -895,24 +991,28 @@
           "en": "sufficient",
           "ex": "Es stehen ausreichend Mitarbeiter zur Verfügung.",
           "exZh": "目前有足夠的員工可以調度。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "erneut（再次）；A2 說法：wieder",
           "en": "again",
           "ex": "Bitte prüfen Sie die Angaben erneut.",
           "exZh": "請再次檢查這些資料。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "bedauerlicherweise（遺憾地）；A2 說法：leider",
           "en": "unfortunately",
           "ex": "Bedauerlicherweise können wir den Termin nicht einhalten.",
           "exZh": "很遺憾，我們無法遵守這個期限。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-upgrade-0026",
@@ -932,24 +1032,28 @@
           "en": "almost",
           "ex": "Wir haben das Ziel beinahe erreicht.",
           "exZh": "我們幾乎達成了目標。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "gelegentlich（偶爾）；A2 說法：manchmal",
           "en": "occasionally",
           "ex": "Gelegentlich kommt es zu kurzen Verzögerungen.",
           "exZh": "偶爾會出現短暫的延誤。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "selbstverständlich（不言而喻地、自然地）；A2 說法：natürlich",
           "en": "naturally / of course",
           "ex": "Selbstverständlich kümmern wir uns sofort um Ihr Anliegen.",
           "exZh": "我們當然會立即處理您的事情。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-upgrade-0027",
@@ -969,24 +1073,28 @@
           "en": "daily",
           "ex": "Ich überprüfe die Bestellungen täglich.",
           "exZh": "我每天都會檢查訂單。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "beinahe（幾乎）；A2 說法：fast",
           "en": "almost",
           "ex": "Wir haben das Ziel beinahe erreicht.",
           "exZh": "我們幾乎達成了目標。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "vollständig（完整地）；A2 說法：ganz",
           "en": "completely",
           "ex": "Das Formular muss vollständig ausgefüllt werden.",
           "exZh": "這份表格必須完整填寫。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-upgrade-0028",
@@ -1006,24 +1114,28 @@
           "en": "constantly",
           "ex": "Die Anforderungen ändern sich ständig.",
           "exZh": "這些需求一直在不斷變化。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "mühelos（輕鬆地、不費力）；A2 說法：einfach",
           "en": "effortless",
           "ex": "Die Aufgabe lässt sich mühelos erledigen.",
           "exZh": "這項任務可以輕鬆完成。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "vollständig（完整地）；A2 說法：ganz",
           "en": "completely",
           "ex": "Das Formular muss vollständig ausgefüllt werden.",
           "exZh": "這份表格必須完整填寫。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-upgrade-0029",
@@ -1043,24 +1155,28 @@
           "en": "frequently",
           "ex": "Diese Frage wird häufig gestellt.",
           "exZh": "這個問題經常被提出。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "vollständig（完整地）；A2 說法：ganz",
           "en": "completely",
           "ex": "Das Formular muss vollständig ausgefüllt werden.",
           "exZh": "這份表格必須完整填寫。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "mangelhaft（有缺陷的、不足的）；A2 說法：schlecht",
           "en": "deficient",
           "ex": "Die Qualitätskontrolle war in diesem Fall mangelhaft.",
           "exZh": "這次的品質管控有所不足。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-upgrade-0030",
@@ -1080,24 +1196,28 @@
           "en": "again",
           "ex": "Bitte prüfen Sie die Angaben erneut.",
           "exZh": "請再次檢查這些資料。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "beinahe（幾乎）；A2 說法：fast",
           "en": "almost",
           "ex": "Wir haben das Ziel beinahe erreicht.",
           "exZh": "我們幾乎達成了目標。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "rasch（迅速地）；A2 說法：schnell",
           "en": "quickly",
           "ex": "Wir haben rasch auf die Beschwerde reagiert.",
           "exZh": "我們對這項投訴迅速做出了反應。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-upgrade-0031",
@@ -1117,24 +1237,28 @@
           "en": "already",
           "ex": "Die Unterlagen sind bereits versendet worden.",
           "exZh": "這些文件已經寄出了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "ebenfalls（同樣地、也）；A2 說法：auch",
           "en": "likewise",
           "ex": "Die zweite Abteilung ist ebenfalls betroffen.",
           "exZh": "第二個部門同樣也受到了影響。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "demnächst（近期、不久）；A2 說法：bald",
           "en": "soon",
           "ex": "Die neuen Richtlinien werden demnächst veröffentlicht.",
           "exZh": "新的規範將在近期公布。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-upgrade-0032",
@@ -1154,24 +1278,28 @@
           "en": "quickly",
           "ex": "Wir haben rasch auf die Beschwerde reagiert.",
           "exZh": "我們對這項投訴迅速做出了反應。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "gelegentlich（偶爾）；A2 說法：manchmal",
           "en": "occasionally",
           "ex": "Gelegentlich kommt es zu kurzen Verzögerungen.",
           "exZh": "偶爾會出現短暫的延誤。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "erneut（再次）；A2 說法：wieder",
           "en": "again",
           "ex": "Bitte prüfen Sie die Angaben erneut.",
           "exZh": "請再次檢查這些資料。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-upgrade-0033",
@@ -1191,24 +1319,28 @@
           "en": "immediately (formal)",
           "ex": "Wir werden uns umgehend um Ihr Anliegen kümmern.",
           "exZh": "我們會立即處理您的事情。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "gelegentlich（偶爾）；A2 說法：manchmal",
           "en": "occasionally",
           "ex": "Gelegentlich kommt es zu kurzen Verzögerungen.",
           "exZh": "偶爾會出現短暫的延誤。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "ebenfalls（同樣地、也）；A2 說法：auch",
           "en": "likewise",
           "ex": "Die zweite Abteilung ist ebenfalls betroffen.",
           "exZh": "第二個部門同樣也受到了影響。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-upgrade-0034",
@@ -1228,24 +1360,28 @@
           "en": "right away (on the first try)",
           "ex": "Das Problem konnte auf Anhieb gelöst werden.",
           "exZh": "這個問題一次就被解決了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "ständig（不斷地、持續地）；A2 說法：immer",
           "en": "constantly",
           "ex": "Die Anforderungen ändern sich ständig.",
           "exZh": "這些需求一直在不斷變化。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "ebenfalls（同樣地、也）；A2 說法：auch",
           "en": "likewise",
           "ex": "Die zweite Abteilung ist ebenfalls betroffen.",
           "exZh": "第二個部門同樣也受到了影響。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-upgrade-0035",
@@ -1265,24 +1401,28 @@
           "en": "soon",
           "ex": "Die neuen Richtlinien werden demnächst veröffentlicht.",
           "exZh": "新的規範將在近期公布。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "mühelos（輕鬆地、不費力）；A2 說法：einfach",
           "en": "effortless",
           "ex": "Die Aufgabe lässt sich mühelos erledigen.",
           "exZh": "這項任務可以輕鬆完成。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "gelegentlich（偶爾）；A2 說法：manchmal",
           "en": "occasionally",
           "ex": "Gelegentlich kommt es zu kurzen Verzögerungen.",
           "exZh": "偶爾會出現短暫的延誤。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-upgrade-0036",
@@ -1302,24 +1442,28 @@
           "en": "punctually / in time",
           "ex": "Die Ware wurde rechtzeitig geliefert.",
           "exZh": "貨品有及時送達。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "mangelhaft（有缺陷的、不足的）；A2 說法：schlecht",
           "en": "deficient",
           "ex": "Die Qualitätskontrolle war in diesem Fall mangelhaft.",
           "exZh": "這次的品質管控有所不足。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "vollständig（完整地）；A2 說法：ganz",
           "en": "completely",
           "ex": "Das Formular muss vollständig ausgefüllt werden.",
           "exZh": "這份表格必須完整填寫。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-upgrade-0037",
@@ -1339,24 +1483,28 @@
           "en": "exhausted",
           "ex": "Nach der langen Schicht war ich völlig erschöpft.",
           "exZh": "經過長時間的班次後，我感到非常疲憊。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "zuverlässig（可靠的）；A2 說法：gut",
           "en": "reliable",
           "ex": "Unser Lieferant arbeitet sehr zuverlässig.",
           "exZh": "我們的供應商工作非常可靠。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "faszinierend（引人入勝的）；A2 說法：interessant",
           "en": "fascinating",
           "ex": "Die Forschungsergebnisse waren wirklich faszinierend.",
           "exZh": "這些研究結果真的非常引人入勝。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-upgrade-0038",
@@ -1376,24 +1524,28 @@
           "en": "content",
           "ex": "Der Kunde war mit der Lösung sehr zufrieden.",
           "exZh": "客戶對這個解決方案非常滿意。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "erschöpft（疲憊不堪）；A2 說法：müde",
           "en": "exhausted",
           "ex": "Nach der langen Schicht war ich völlig erschöpft.",
           "exZh": "經過長時間的班次後，我感到非常疲憊。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "einwandfrei（無瑕的、完美無缺的）；A2 說法：gut",
           "en": "flawless / impeccable",
           "ex": "Die Ausführung der Arbeiten war einwandfrei.",
           "exZh": "這些工作的執行完美無缺。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-upgrade-0039",
@@ -1413,24 +1565,28 @@
           "en": "fascinating",
           "ex": "Die Forschungsergebnisse waren wirklich faszinierend.",
           "exZh": "這些研究結果真的非常引人入勝。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "erschöpft（疲憊不堪）；A2 說法：müde",
           "en": "exhausted",
           "ex": "Nach der langen Schicht war ich völlig erschöpft.",
           "exZh": "經過長時間的班次後，我感到非常疲憊。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "geräuscharm（低噪音的）；A2 說法：leise",
           "en": "quiet / low-noise",
           "ex": "Die neue Anlage arbeitet deutlich geräuschärmer.",
           "exZh": "這套新設備運作起來明顯更安靜。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-upgrade-0040",
@@ -1450,24 +1606,28 @@
           "en": "affordable",
           "ex": "Die Materialien sind preiswert und qualitativ hochwertig.",
           "exZh": "這些材料價格實惠且品質優良。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "lärmend（吵雜的）；A2 說法：laut",
           "en": "noisy",
           "ex": "Die lärmende Maschine wurde inzwischen ausgetauscht.",
           "exZh": "那台吵雜的機器目前已經被換掉了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "geräuscharm（低噪音的）；A2 說法：leise",
           "en": "quiet / low-noise",
           "ex": "Die neue Anlage arbeitet deutlich geräuschärmer.",
           "exZh": "這套新設備運作起來明顯更安靜。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-upgrade-0041",
@@ -1487,24 +1647,28 @@
           "en": "deficient",
           "ex": "Die Qualitätskontrolle war in diesem Fall mangelhaft.",
           "exZh": "這次的品質管控有所不足。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "faszinierend（引人入勝的）；A2 說法：interessant",
           "en": "fascinating",
           "ex": "Die Forschungsergebnisse waren wirklich faszinierend.",
           "exZh": "這些研究結果真的非常引人入勝。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "geräuscharm（低噪音的）；A2 說法：leise",
           "en": "quiet / low-noise",
           "ex": "Die neue Anlage arbeitet deutlich geräuschärmer.",
           "exZh": "這套新設備運作起來明顯更安靜。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-upgrade-0042",
@@ -1524,24 +1688,28 @@
           "en": "reliable",
           "ex": "Unser Lieferant arbeitet sehr zuverlässig.",
           "exZh": "我們的供應商工作非常可靠。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "lärmend（吵雜的）；A2 說法：laut",
           "en": "noisy",
           "ex": "Die lärmende Maschine wurde inzwischen ausgetauscht.",
           "exZh": "那台吵雜的機器目前已經被換掉了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "erschöpft（疲憊不堪）；A2 說法：müde",
           "en": "exhausted",
           "ex": "Nach der langen Schicht war ich völlig erschöpft.",
           "exZh": "經過長時間的班次後，我感到非常疲憊。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-upgrade-0043",
@@ -1561,24 +1729,28 @@
           "en": "appropriate",
           "ex": "Das Vorgehen war in dieser Situation angemessen.",
           "exZh": "這樣的做法在這個情況下是恰當的。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "lärmend（吵雜的）；A2 說法：laut",
           "en": "noisy",
           "ex": "Die lärmende Maschine wurde inzwischen ausgetauscht.",
           "exZh": "那台吵雜的機器目前已經被換掉了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "erschöpft（疲憊不堪）；A2 說法：müde",
           "en": "exhausted",
           "ex": "Nach der langen Schicht war ich völlig erschöpft.",
           "exZh": "經過長時間的班次後，我感到非常疲憊。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-upgrade-0044",
@@ -1598,24 +1770,28 @@
           "en": "flawless / impeccable",
           "ex": "Die Ausführung der Arbeiten war einwandfrei.",
           "exZh": "這些工作的執行完美無缺。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "lärmend（吵雜的）；A2 說法：laut",
           "en": "noisy",
           "ex": "Die lärmende Maschine wurde inzwischen ausgetauscht.",
           "exZh": "那台吵雜的機器目前已經被換掉了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "winzig（微小的）；A2 說法：klein",
           "en": "tiny",
           "ex": "Es gab nur einen winzigen Unterschied zwischen den beiden Versionen.",
           "exZh": "兩個版本之間只有一個微小的差異。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-upgrade-0045",
@@ -1635,24 +1811,28 @@
           "en": "likewise",
           "ex": "Die zweite Abteilung ist ebenfalls betroffen.",
           "exZh": "第二個部門同樣也受到了影響。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "mühelos（輕鬆地、不費力）；A2 說法：einfach",
           "en": "effortless",
           "ex": "Die Aufgabe lässt sich mühelos erledigen.",
           "exZh": "這項任務可以輕鬆完成。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "winzig（微小的）；A2 說法：klein",
           "en": "tiny",
           "ex": "Es gab nur einen winzigen Unterschied zwischen den beiden Versionen.",
           "exZh": "兩個版本之間只有一個微小的差異。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-upgrade-0046",
@@ -1672,24 +1852,28 @@
           "en": "precisely",
           "ex": "Bitte beschreiben Sie das Problem möglichst präzise.",
           "exZh": "請盡可能精確地描述這個問題。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "erneut（再次）；A2 說法：wieder",
           "en": "again",
           "ex": "Bitte prüfen Sie die Angaben erneut.",
           "exZh": "請再次檢查這些資料。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "gelegentlich（偶爾）；A2 說法：manchmal",
           "en": "occasionally",
           "ex": "Gelegentlich kommt es zu kurzen Verzögerungen.",
           "exZh": "偶爾會出現短暫的延誤。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-upgrade-0047",
@@ -1709,24 +1893,28 @@
           "en": "however",
           "ex": "Der Plan war gut, jedoch fehlte die Zeit zur Umsetzung.",
           "exZh": "這個計畫很好，然而卻缺乏執行的時間。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "beinahe（幾乎）；A2 說法：fast",
           "en": "almost",
           "ex": "Wir haben das Ziel beinahe erreicht.",
           "exZh": "我們幾乎達成了目標。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "rechtzeitig（及時、準時）；A2 說法：pünktlich",
           "en": "punctually / in time",
           "ex": "Die Ware wurde rechtzeitig geliefert.",
           "exZh": "貨品有及時送達。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     }
   ]
 }

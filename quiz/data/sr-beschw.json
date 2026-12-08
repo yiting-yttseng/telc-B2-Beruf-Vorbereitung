@@ -19,20 +19,24 @@
           "ex": "Der Grund dafür war ein Fehler in unserer Logistik, bei dem die falsche Ware kommissioniert wurde.",
           "en": "in which",
           "exZh": "原因是我們物流部門的失誤，導致錯誤的商品被揀貨。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "bei der 是陰性 Dativ，與陽性的 Fehler 不符",
           "note": "正確：ein Fehler, bei dem …",
-          "en": "(incorrect form)"
+          "en": "(incorrect form)",
+          "src": "notes"
         },
         {
           "zh": "bei denen 是複數 Dativ，與單數的 Fehler 不符",
           "note": "正確：ein Fehler, bei dem …",
-          "en": "(incorrect form)"
+          "en": "(incorrect form)",
+          "src": "wrong"
         }
       ],
-      "legacy": "C34"
+      "legacy": "C34",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0002",
@@ -50,16 +54,20 @@
           "zh": "in Bezug auf + Akk. = 就…，關於…",
           "ex": "Ich schreibe Ihnen in Bezug auf Ihre Beschwerde über die fehlerhafte Lieferung vom 22. April.",
           "exSrc": "notes",
-          "exZh": "我就您4月22日關於送錯貨品的投訴寫信給您。"
+          "exZh": "我就您4月22日關於送錯貨品的投訴寫信給您。",
+          "src": "notes"
         },
         {
-          "zh": "Bezug 搭配 auf，不是 an"
+          "zh": "Bezug 搭配 auf，不是 an",
+          "src": "notes"
         },
         {
-          "zh": "Bezug 搭配 auf，不是 zu"
+          "zh": "Bezug 搭配 auf，不是 zu",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0003",
@@ -77,16 +85,20 @@
           "zh": "bezüglich + Genitiv；Beschwerde 是陰性，Genitiv 為 Ihrer",
           "ex": "Ich schreibe Ihnen bezüglich Ihrer Beschwerde über die verspätete Lieferung der Lastenfahrräder.",
           "exSrc": "notes",
-          "exZh": "我就您關於貨運腳踏車延遲交貨的投訴寫信給您。"
+          "exZh": "我就您關於貨運腳踏車延遲交貨的投訴寫信給您。",
+          "src": "notes"
         },
         {
-          "zh": "Akkusativ 陰性，bezüglich 後面不接 Akkusativ"
+          "zh": "Akkusativ 陰性，bezüglich 後面不接 Akkusativ",
+          "src": "notes"
         },
         {
-          "zh": "Dativ 陽性／中性，與陰性名詞 Beschwerde 不符"
+          "zh": "Dativ 陽性／中性，與陰性名詞 Beschwerde 不符",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0004",
@@ -103,16 +115,20 @@
         {
           "zh": "bezugnehmend auf + Akk.",
           "ex": "Bezugnehmend auf Ihre Beschwerde vom heutigen Tag bedanken wir uns für Ihre Mitteilung.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "bezugnehmend 搭配 auf"
+          "zh": "bezugnehmend 搭配 auf",
+          "src": "notes"
         },
         {
-          "zh": "bezugnehmend 搭配 auf"
+          "zh": "bezugnehmend 搭配 auf",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0005",
@@ -129,16 +145,20 @@
         {
           "zh": "sich bedanken für + Akk.",
           "ex": "Wir bedanken uns für die offene Darstellung in Ihrem Schreiben.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "sich bedanken 搭配 für，不是 über"
+          "zh": "sich bedanken 搭配 für，不是 über",
+          "src": "notes"
         },
         {
-          "zh": "sich bedanken 搭配 für，不是 an"
+          "zh": "sich bedanken 搭配 für，不是 an",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0006",
@@ -156,16 +176,20 @@
           "zh": "sich entschuldigen für + Akk.",
           "ex": "Wir entschuldigen uns für den mangelhaften Service.",
           "exSrc": "notes",
-          "exZh": "我們為服務不周道歉。"
+          "exZh": "我們為服務不周道歉。",
+          "src": "notes"
         },
         {
-          "zh": "sich entschuldigen 搭配 für"
+          "zh": "sich entschuldigen 搭配 für",
+          "src": "notes"
         },
         {
-          "zh": "sich entschuldigen 搭配 für"
+          "zh": "sich entschuldigen 搭配 für",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0007",
@@ -183,16 +207,20 @@
           "zh": "dass 引導內容子句（對…感到抱歉）",
           "ex": "Es tut uns leid, dass Sie Unannehmlichkeiten hatten.",
           "exSrc": "notes",
-          "exZh": "很抱歉給您帶來了不便。"
+          "exZh": "很抱歉給您帶來了不便。",
+          "src": "notes"
         },
         {
-          "zh": "ob 是「是否」，不能接在 leid tun 後面"
+          "zh": "ob 是「是否」，不能接在 leid tun 後面",
+          "src": "notes"
         },
         {
-          "zh": "weil 是「因為」，語意不符"
+          "zh": "weil 是「因為」，語意不符",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0008",
@@ -210,16 +238,20 @@
           "zh": "Probleme mit + Dativ",
           "ex": "Wir bedauern sehr, dass es zu Problemen mit Ihrer Lieferung gekommen ist.",
           "exSrc": "notes",
-          "exZh": "我們對您的交貨發生問題深感遺憾。"
+          "exZh": "我們對您的交貨發生問題深感遺憾。",
+          "src": "notes"
         },
         {
-          "zh": "Probleme 不搭配 für"
+          "zh": "Probleme 不搭配 für",
+          "src": "notes"
         },
         {
-          "zh": "zu 已用在 es zu … gekommen，這裡要用 mit"
+          "zh": "zu 已用在 es zu … gekommen，這裡要用 mit",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0009",
@@ -237,16 +269,20 @@
           "zh": "dass 子句，說明可以理解的內容",
           "ex": "Wir können gut nachvollziehen, dass Sie verärgert sind.",
           "exSrc": "notes",
-          "exZh": "我們完全能夠感同身受地理解您的不滿。"
+          "exZh": "我們完全能夠感同身受地理解您的不滿。",
+          "src": "notes"
         },
         {
-          "zh": "ob 是「是否」，語意不符"
+          "zh": "ob 是「是否」，語意不符",
+          "src": "notes"
         },
         {
-          "zh": "wann 是「何時」，語意不符"
+          "zh": "wann 是「何時」，語意不符",
+          "src": "wrong"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0010",
@@ -264,16 +300,20 @@
           "zh": "Grund für + Akk.",
           "ex": "Grund für die Beanstandung waren zahlreiche Krankheitsfälle unserer Mitarbeiter.",
           "exSrc": "notes",
-          "exZh": "客訴的原因是我們員工大量請病假。"
+          "exZh": "客訴的原因是我們員工大量請病假。",
+          "src": "notes"
         },
         {
-          "zh": "Grund 搭配 für"
+          "zh": "Grund 搭配 für",
+          "src": "notes"
         },
         {
-          "zh": "Grund 搭配 für"
+          "zh": "Grund 搭配 für",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0011",
@@ -291,16 +331,20 @@
           "zh": "bei + Dativ 陽性 → bei dem（指 Fehler）",
           "ex": "Der Grund dafür war ein interner Fehler in unserer Rechnungsabteilung, bei dem der Skontoabzug nicht korrekt verbucht wurde.",
           "exSrc": "notes",
-          "exZh": "原因是我們帳務部門的內部失誤，現金折扣未被正確入帳。"
+          "exZh": "原因是我們帳務部門的內部失誤，現金折扣未被正確入帳。",
+          "src": "notes"
         },
         {
-          "zh": "bei der 是陰性（指 Rechnungsabteilung），但這裡指的是 Fehler"
+          "zh": "bei der 是陰性（指 Rechnungsabteilung），但這裡指的是 Fehler",
+          "src": "notes"
         },
         {
-          "zh": "bei denen 是複數，與 Fehler 不符"
+          "zh": "bei denen 是複數，與 Fehler 不符",
+          "src": "wrong"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0012",
@@ -318,16 +362,20 @@
           "zh": "aufgrund + Genitiv = 由於…",
           "ex": "Aufgrund eines technischen Defekts in unserer Produktionsanlage kam es zu Verzögerungen.",
           "exSrc": "notes",
-          "exZh": "由於我們生產設備的技術故障，導致了延誤。"
+          "exZh": "由於我們生產設備的技術故障，導致了延誤。",
+          "src": "notes"
         },
         {
-          "zh": "trotz 是「儘管」，語意相反"
+          "zh": "trotz 是「儘管」，語意相反",
+          "src": "wrong"
         },
         {
-          "zh": "während 是「在…期間」，不表原因"
+          "zh": "während 是「在…期間」，不表原因",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0013",
@@ -345,16 +393,20 @@
           "zh": "Genitiv 陰性單數 der",
           "ex": "Aufgrund der hohen Krankheitsrate unserer Mitarbeiter konnten wir Ihre Bestellung nicht rechtzeitig bearbeiten.",
           "exSrc": "notes",
-          "exZh": "由於員工高病假率，我們未能及時處理您的訂單。"
+          "exZh": "由於員工高病假率，我們未能及時處理您的訂單。",
+          "src": "notes"
         },
         {
-          "zh": "Nominativ／Akkusativ，aufgrund 後面要接 Genitiv"
+          "zh": "Nominativ／Akkusativ，aufgrund 後面要接 Genitiv",
+          "src": "notes"
         },
         {
-          "zh": "Dativ，aufgrund 後面要接 Genitiv"
+          "zh": "Dativ，aufgrund 後面要接 Genitiv",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0014",
@@ -371,16 +423,20 @@
         {
           "zh": "Gründe für + Akk.",
           "ex": "Ich habe mich natürlich sofort nach den Gründen für die Verzögerung erkundigt.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "Grund 搭配 für，不是 über"
+          "zh": "Grund 搭配 für，不是 über",
+          "src": "notes"
         },
         {
-          "zh": "Grund 搭配 für，不是 von"
+          "zh": "Grund 搭配 für，不是 von",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0015",
@@ -398,16 +454,20 @@
           "zh": "dadurch, dass … = 因為…（說明原因）",
           "ex": "Zu den Verzögerungen kam es dadurch, dass mehrere Bauteile nicht rechtzeitig geliefert wurden.",
           "exSrc": "notes",
-          "exZh": "延遲是由於幾個零件未能及時交貨而發生的。"
+          "exZh": "延遲是由於幾個零件未能及時交貨而發生的。",
+          "src": "notes"
         },
         {
-          "zh": "trotzdem 是「儘管如此」，語意不符"
+          "zh": "trotzdem 是「儘管如此」，語意不符",
+          "src": "notes"
         },
         {
-          "zh": "außerdem 是「此外」，語意不符"
+          "zh": "außerdem 是「此外」，語意不符",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0016",
@@ -424,16 +484,20 @@
         {
           "zh": "werden + Infinitiv（未來式）",
           "ex": "Wir werden den Vorgang intern überprüfen.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "Partizip II 要搭配 haben／sein，不搭配 werden 表示未來"
+          "zh": "Partizip II 要搭配 haben／sein，不搭配 werden 表示未來",
+          "src": "notes"
         },
         {
-          "zh": "werden 後面接不帶 zu 的不定詞"
+          "zh": "werden 後面接不帶 zu 的不定詞",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0017",
@@ -451,16 +515,20 @@
           "zh": "um … zu + Infinitiv 表示目的",
           "ex": "Um das Problem zu beheben, haben wir unsere Qualitätskontrolle verschärft.",
           "exSrc": "notes",
-          "exZh": "為了解決這個問題，我們已加強了品質管控。"
+          "exZh": "為了解決這個問題，我們已加強了品質管控。",
+          "src": "notes"
         },
         {
-          "zh": "damit 是連接詞，後面要接完整子句，不能接單獨的動詞"
+          "zh": "damit 是連接詞，後面要接完整子句，不能接單獨的動詞",
+          "src": "notes"
         },
         {
-          "zh": "dass 是連接詞，後面要接完整子句"
+          "zh": "dass 是連接詞，後面要接完整子句",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0018",
@@ -477,16 +545,20 @@
         {
           "zh": "jmdm. versichern, dass … = 向某人保證…",
           "ex": "Wir können Ihnen versichern, dass solche Fehler in Zukunft nicht mehr passieren werden.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "verraten 是「洩漏」，語意不符"
+          "zh": "verraten 是「洩漏」，語意不符",
+          "src": "wrong"
         },
         {
-          "zh": "versuchen 是「嘗試」，語意不符"
+          "zh": "versuchen 是「嘗試」，語意不符",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0019",
@@ -503,16 +575,20 @@
         {
           "zh": "zurückerstatten = 退款",
           "ex": "Wir werden den entsprechenden Betrag umgehend auf Ihr Konto zurückerstatten.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "ersetzen 是「替換」，不是退款"
+          "zh": "ersetzen 是「替換」，不是退款",
+          "src": "notes"
         },
         {
-          "zh": "abholen 是「取回」，不是退款"
+          "zh": "abholen 是「取回」，不是退款",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0020",
@@ -529,16 +605,20 @@
         {
           "zh": "Entgegenkommen = 善意的補償、通融",
           "ex": "Als Entgegenkommen für die Unannehmlichkeiten bieten wir Ihnen bei einer Folgebestellung 10% Rabatt an.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "Erwartung 是「期待」，不是補償"
+          "zh": "Erwartung 是「期待」，不是補償",
+          "src": "notes"
         },
         {
-          "zh": "Verzögerung 是「延遲」，不是補償"
+          "zh": "Verzögerung 是「延遲」，不是補償",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0021",
@@ -556,16 +636,20 @@
           "zh": "關係代名詞，Nominativ 陽性（Kollege 是 beheben 的主詞）",
           "ex": "Wir werden Ihnen sofort einen erfahrenen Kollegen schicken, der die Mängel an den Fenstern beheben wird.",
           "exSrc": "notes",
-          "exZh": "我們將立即派一位有經驗的同事前往處理窗戶瑕疵。"
+          "exZh": "我們將立即派一位有經驗的同事前往處理窗戶瑕疵。",
+          "src": "notes"
         },
         {
-          "zh": "Akkusativ，但 Kollege 在關係子句中是主詞"
+          "zh": "Akkusativ，但 Kollege 在關係子句中是主詞",
+          "src": "notes"
         },
         {
-          "zh": "Dativ，但 Kollege 在關係子句中是主詞"
+          "zh": "Dativ，但 Kollege 在關係子句中是主詞",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0022",
@@ -582,16 +666,20 @@
         {
           "zh": "ersetzen durch + Akk. = 以…替換",
           "ex": "Die fehlerhafte Lieferung werden wir schnellstmöglich bei Ihnen abholen und durch die richtige Ware ersetzen.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "zurückerstatten 是退款，不是替換"
+          "zh": "zurückerstatten 是退款，不是替換",
+          "src": "notes"
         },
         {
-          "zh": "beheben 用於修復問題，不是替換商品"
+          "zh": "beheben 用於修復問題，不是替換商品",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0023",
@@ -608,16 +696,20 @@
         {
           "zh": "mit etw. einverstanden sein = 同意、接受",
           "ex": "Wir hoffen, Sie sind mit dieser Lösung einverstanden.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "einverstehen 不是德文動詞"
+          "zh": "einverstehen 不是德文動詞",
+          "src": "wrong"
         },
         {
-          "zh": "einverständlich 不是這個意思的常用形容詞"
+          "zh": "einverständlich 不是這個意思的常用形容詞",
+          "src": "wrong"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0024",
@@ -635,16 +727,20 @@
           "zh": "zur Verfügung stehen = 隨時可供使用",
           "ex": "Bei Rückfragen stehen wir Ihnen selbstverständlich zur Verfügung.",
           "exSrc": "notes",
-          "exZh": "【結尾①】如有疑問，我們當然隨時為您服務。"
+          "exZh": "【結尾①】如有疑問，我們當然隨時為您服務。",
+          "src": "notes"
         },
         {
-          "zh": "haben 不能搭配 zur Verfügung 表示「待命」"
+          "zh": "haben 不能搭配 zur Verfügung 表示「待命」",
+          "src": "notes"
         },
         {
-          "zh": "geben 不能搭配 zur Verfügung 表示「待命」"
+          "zh": "geben 不能搭配 zur Verfügung 表示「待命」",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0025",
@@ -661,16 +757,20 @@
         {
           "zh": "danken für + Akk.",
           "ex": "Wir danken Ihnen für Ihr Verständnis in dieser Angelegenheit.",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
-          "zh": "danken 搭配 für"
+          "zh": "danken 搭配 für",
+          "src": "notes"
         },
         {
-          "zh": "danken 搭配 für"
+          "zh": "danken 搭配 für",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0026",
@@ -688,16 +788,20 @@
           "zh": "zu etw. kommen 的完成式用 sein",
           "ex": "Wir bedauern zutiefst, dass es zu einer solchen Situation gekommen ist.",
           "exSrc": "notes",
-          "exZh": "我們對發生這樣的情況深感遺憾。"
+          "exZh": "我們對發生這樣的情況深感遺憾。",
+          "src": "notes"
         },
         {
-          "zh": "kommen 的完成式用 sein，不是 haben"
+          "zh": "kommen 的完成式用 sein，不是 haben",
+          "src": "notes"
         },
         {
-          "zh": "wurde 是被動，不能搭配 gekommen"
+          "zh": "wurde 是被動，不能搭配 gekommen",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0027",
@@ -715,16 +819,20 @@
           "zh": "entstehen → entstand → ist entstanden",
           "ex": "Wir entschuldigen uns für die Unannehmlichkeiten, die Ihnen durch unseren Fehler entstanden sind.",
           "exSrc": "notes",
-          "exZh": "我們為因我方失誤而給您帶來的不便道歉。"
+          "exZh": "我們為因我方失誤而給您帶來的不便道歉。",
+          "src": "notes"
         },
         {
-          "zh": "不定詞，不能搭配助動詞 sind"
+          "zh": "不定詞，不能搭配助動詞 sind",
+          "src": "wrong"
         },
         {
-          "zh": "entstehen 沒有被動式"
+          "zh": "entstehen 沒有被動式",
+          "src": "wrong"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0028",
@@ -742,16 +850,20 @@
           "zh": "wechseln → hat gewechselt（更換）",
           "ex": "Wir haben inzwischen die Herstellerfirma gewechselt, um in Zukunft eine einwandfreie Qualität zu gewährleisten.",
           "exSrc": "notes",
-          "exZh": "我們已更換了製造商，以確保今後品質無虞。"
+          "exZh": "我們已更換了製造商，以確保今後品質無虞。",
+          "src": "notes"
         },
         {
-          "zh": "wählen 是「選擇、選舉」，語意不符"
+          "zh": "wählen 是「選擇、選舉」，語意不符",
+          "src": "wrong"
         },
         {
-          "zh": "wachsen 是「成長」，語意不符"
+          "zh": "wachsen 是「成長」，語意不符",
+          "src": "wrong"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0029",
@@ -769,16 +881,20 @@
           "zh": "anbieten 是可分動詞，字首 an 放句尾",
           "ex": "Als Entgegenkommen für die Unannehmlichkeiten bieten wir Ihnen bei einer Folgebestellung 10% Rabatt auf alle unsere Produkte an.",
           "exSrc": "notes",
-          "exZh": "作為對不便的補償，我們為您下次訂購提供九折優惠。"
+          "exZh": "作為對不便的補償，我們為您下次訂購提供九折優惠。",
+          "src": "notes"
         },
         {
-          "zh": "ab 不是 anbieten 的字首"
+          "zh": "ab 不是 anbieten 的字首",
+          "src": "notes"
         },
         {
-          "zh": "auf 不是 anbieten 的字首"
+          "zh": "auf 不是 anbieten 的字首",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0030",
@@ -796,16 +912,20 @@
           "zh": "überarbeiten → hat überarbeitet（不可分動詞，Partizip II 無 ge-）",
           "ex": "Um solche Fehler zu vermeiden, haben wir unsere internen Prozesse überarbeitet.",
           "exSrc": "notes",
-          "exZh": "【改善①】為避免此類失誤，我們已重新審查了內部流程。"
+          "exZh": "【改善①】為避免此類失誤，我們已重新審查了內部流程。",
+          "src": "notes"
         },
         {
-          "zh": "不定詞，不能搭配 haben 構成完成式"
+          "zh": "不定詞，不能搭配 haben 構成完成式",
+          "src": "wrong"
         },
         {
-          "zh": "第一人稱現在式，不能搭配 haben"
+          "zh": "第一人稱現在式，不能搭配 haben",
+          "src": "wrong"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0031",
@@ -823,16 +943,20 @@
           "zh": "主詞 Fehler 是複數 → vorkommen",
           "ex": "Durch regelmäßige Schulungen stellen wir sicher, dass solche Fehler nicht mehr vorkommen.",
           "exSrc": "notes",
-          "exZh": "透過定期培訓，我們確保此類失誤不再發生。"
+          "exZh": "透過定期培訓，我們確保此類失誤不再發生。",
+          "src": "notes"
         },
         {
-          "zh": "vorkommt 是單數形，與複數 Fehler 不符"
+          "zh": "vorkommt 是單數形，與複數 Fehler 不符",
+          "src": "notes"
         },
         {
-          "zh": "完成式需要 sein，這裡沒有助動詞"
+          "zh": "完成式需要 sein，這裡沒有助動詞",
+          "src": "wrong"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0032",
@@ -848,16 +972,20 @@
       "why": "Personalprobleme（員工相關的原因）：員工請病假 → Krankheitsfälle。",
       "gloss": [
         {
-          "zh": "員工請病假"
+          "zh": "員工請病假",
+          "src": "notes"
         },
         {
-          "zh": "生產瓶頸/人手不足"
+          "zh": "生產瓶頸/人手不足",
+          "src": "notes"
         },
         {
-          "zh": "我們的系統被病毒（木馬、垃圾郵件、惡意軟體……）感染"
+          "zh": "我們的系統被病毒（木馬、垃圾郵件、惡意軟體……）感染",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0033",
@@ -873,16 +1001,20 @@
       "why": "Personalprobleme（員工相關的原因）：流感潮 → die Grippewelle。",
       "gloss": [
         {
-          "zh": "流感潮"
+          "zh": "流感潮",
+          "src": "notes"
         },
         {
-          "zh": "塞車"
+          "zh": "塞車",
+          "src": "notes"
         },
         {
-          "zh": "帳務部門失誤，現金折扣未被正確入帳"
+          "zh": "帳務部門失誤，現金折扣未被正確入帳",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0034",
@@ -898,16 +1030,20 @@
       "why": "Personalprobleme（員工相關的原因）：意外事故 → der Unfall。",
       "gloss": [
         {
-          "zh": "意外事故"
+          "zh": "意外事故",
+          "src": "notes"
         },
         {
-          "zh": "帳務部門失誤，現金折扣未被正確入帳"
+          "zh": "帳務部門失誤，現金折扣未被正確入帳",
+          "src": "notes"
         },
         {
-          "zh": "我們的系統被病毒（木馬、垃圾郵件、惡意軟體……）感染"
+          "zh": "我們的系統被病毒（木馬、垃圾郵件、惡意軟體……）感染",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0035",
@@ -923,16 +1059,20 @@
       "why": "Personalprobleme（員工相關的原因）：病毒感染／身體部位受傷 → ein Virus / [Körperteil] verletzt。",
       "gloss": [
         {
-          "zh": "病毒感染／身體部位受傷"
+          "zh": "病毒感染／身體部位受傷",
+          "src": "notes"
         },
         {
-          "zh": "無法預見的水損/漏水損害"
+          "zh": "無法預見的水損/漏水損害",
+          "src": "notes"
         },
         {
-          "zh": "施工/工地"
+          "zh": "施工/工地",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0036",
@@ -948,16 +1088,20 @@
       "why": "Personalprobleme（員工相關的原因）：主廚/組長/員工生病 → der Chefkoch / der Teamleiter / der Mitarbeiter war krank。",
       "gloss": [
         {
-          "zh": "主廚/組長/員工生病"
+          "zh": "主廚/組長/員工生病",
+          "src": "notes"
         },
         {
-          "zh": "國外供應商出現較大的交貨短缺"
+          "zh": "國外供應商出現較大的交貨短缺",
+          "src": "notes"
         },
         {
-          "zh": "示威遊行"
+          "zh": "示威遊行",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0037",
@@ -973,16 +1117,20 @@
       "why": "Personalprobleme（員工相關的原因）：人手不足 → zu wenig Mitarbeiter。",
       "gloss": [
         {
-          "zh": "人手不足"
+          "zh": "人手不足",
+          "src": "notes"
         },
         {
-          "zh": "示威遊行"
+          "zh": "示威遊行",
+          "src": "notes"
         },
         {
-          "zh": "網路系統當機"
+          "zh": "網路系統當機",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0038",
@@ -998,16 +1146,20 @@
       "why": "Personalprobleme（員工相關的原因）：人員頻繁更替 → häufiger Personalwechsel。",
       "gloss": [
         {
-          "zh": "人員頻繁更替"
+          "zh": "人員頻繁更替",
+          "src": "notes"
         },
         {
-          "zh": "生產瓶頸/人手不足"
+          "zh": "生產瓶頸/人手不足",
+          "src": "notes"
         },
         {
-          "zh": "施工/工地"
+          "zh": "施工/工地",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0039",
@@ -1023,16 +1175,20 @@
       "why": "Verzögerungsgründe（交貨/服務延遲的原因）：塞車 → der Stau。",
       "gloss": [
         {
-          "zh": "塞車"
+          "zh": "塞車",
+          "src": "notes"
         },
         {
-          "zh": "帳務部門失誤，現金折扣未被正確入帳"
+          "zh": "帳務部門失誤，現金折扣未被正確入帳",
+          "src": "notes"
         },
         {
-          "zh": "我們的系統被病毒（木馬、垃圾郵件、惡意軟體……）感染"
+          "zh": "我們的系統被病毒（木馬、垃圾郵件、惡意軟體……）感染",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0040",
@@ -1048,16 +1204,20 @@
       "why": "Verzögerungsgründe（交貨/服務延遲的原因）：施工/工地 → Bauarbeiten / die Baustelle。",
       "gloss": [
         {
-          "zh": "施工/工地"
+          "zh": "施工/工地",
+          "src": "notes"
         },
         {
-          "zh": "人員頻繁更替"
+          "zh": "人員頻繁更替",
+          "src": "notes"
         },
         {
-          "zh": "意外事故"
+          "zh": "意外事故",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0041",
@@ -1073,16 +1233,20 @@
       "why": "Verzögerungsgründe（交貨/服務延遲的原因）：罷工 → der Streik。",
       "gloss": [
         {
-          "zh": "罷工"
+          "zh": "罷工",
+          "src": "notes"
         },
         {
-          "zh": "意外事故"
+          "zh": "意外事故",
+          "src": "notes"
         },
         {
-          "zh": "網路系統當機"
+          "zh": "網路系統當機",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0042",
@@ -1098,16 +1262,20 @@
       "why": "Verzögerungsgründe（交貨/服務延遲的原因）：示威遊行 → die Demonstration。",
       "gloss": [
         {
-          "zh": "示威遊行"
+          "zh": "示威遊行",
+          "src": "notes"
         },
         {
-          "zh": "帳務部門失誤，現金折扣未被正確入帳"
+          "zh": "帳務部門失誤，現金折扣未被正確入帳",
+          "src": "notes"
         },
         {
-          "zh": "突然的停電"
+          "zh": "突然的停電",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0043",
@@ -1123,16 +1291,20 @@
       "why": "Verzögerungsgründe（交貨/服務延遲的原因）：前往您處途中發生意外 → ein Unfall auf dem Weg zu Ihnen。",
       "gloss": [
         {
-          "zh": "前往您處途中發生意外"
+          "zh": "前往您處途中發生意外",
+          "src": "notes"
         },
         {
-          "zh": "主廚/組長/員工生病"
+          "zh": "主廚/組長/員工生病",
+          "src": "notes"
         },
         {
-          "zh": "流感潮"
+          "zh": "流感潮",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0044",
@@ -1148,16 +1320,20 @@
       "why": "Verzögerungsgründe（交貨/服務延遲的原因）：與製造商/供應商的交貨困難 → Lieferschwierigkeiten mit dem Hersteller / Anbieter。",
       "gloss": [
         {
-          "zh": "與製造商/供應商的交貨困難"
+          "zh": "與製造商/供應商的交貨困難",
+          "src": "notes"
         },
         {
-          "zh": "流感潮"
+          "zh": "流感潮",
+          "src": "notes"
         },
         {
-          "zh": "主廚/組長/員工生病"
+          "zh": "主廚/組長/員工生病",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0045",
@@ -1173,16 +1349,20 @@
       "why": "Verzögerungsgründe（交貨/服務延遲的原因）：生產瓶頸/人手不足 → Engpässe in der Produktion / zu wenig Mitarbeiter。",
       "gloss": [
         {
-          "zh": "生產瓶頸/人手不足"
+          "zh": "生產瓶頸/人手不足",
+          "src": "notes"
         },
         {
-          "zh": "無法預見的水損/漏水損害"
+          "zh": "無法預見的水損/漏水損害",
+          "src": "notes"
         },
         {
-          "zh": "病毒感染／身體部位受傷"
+          "zh": "病毒感染／身體部位受傷",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0046",
@@ -1198,16 +1378,20 @@
       "why": "Verzögerungsgründe（交貨/服務延遲的原因）：國外供應商出現較大的交貨短缺 → größere Lieferengpässe bei unseren Zulieferern aus dem Ausland。",
       "gloss": [
         {
-          "zh": "國外供應商出現較大的交貨短缺"
+          "zh": "國外供應商出現較大的交貨短缺",
+          "src": "notes"
         },
         {
-          "zh": "無法預見的水損/漏水損害"
+          "zh": "無法預見的水損/漏水損害",
+          "src": "notes"
         },
         {
-          "zh": "我們倉庫的疏失，型號被調換了"
+          "zh": "我們倉庫的疏失，型號被調換了",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0047",
@@ -1223,16 +1407,20 @@
       "why": "Technische Probleme（系統或技術相關的原因）：技術問題/技術故障 → ein technisches Problem / ein technischer Defekt。",
       "gloss": [
         {
-          "zh": "技術問題/技術故障"
+          "zh": "技術問題/技術故障",
+          "src": "notes"
         },
         {
-          "zh": "國外供應商出現較大的交貨短缺"
+          "zh": "國外供應商出現較大的交貨短缺",
+          "src": "notes"
         },
         {
-          "zh": "意外事故"
+          "zh": "意外事故",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0048",
@@ -1248,16 +1436,20 @@
       "why": "Technische Probleme（系統或技術相關的原因）：網路系統當機 → der Systemausfall des Netzwerks。",
       "gloss": [
         {
-          "zh": "網路系統當機"
+          "zh": "網路系統當機",
+          "src": "notes"
         },
         {
-          "zh": "罷工"
+          "zh": "罷工",
+          "src": "notes"
         },
         {
-          "zh": "國外供應商出現較大的交貨短缺"
+          "zh": "國外供應商出現較大的交貨短缺",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0049",
@@ -1273,16 +1465,20 @@
       "why": "Technische Probleme（系統或技術相關的原因）：突然的停電 → ein plötzlicher Stromausfall。",
       "gloss": [
         {
-          "zh": "突然的停電"
+          "zh": "突然的停電",
+          "src": "notes"
         },
         {
-          "zh": "員工請病假"
+          "zh": "員工請病假",
+          "src": "notes"
         },
         {
-          "zh": "與製造商/供應商的交貨困難"
+          "zh": "與製造商/供應商的交貨困難",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0050",
@@ -1298,16 +1494,20 @@
       "why": "Technische Probleme（系統或技術相關的原因）：無法預見的水損/漏水損害 → ein unvorhergesehener Wasserschaden。",
       "gloss": [
         {
-          "zh": "無法預見的水損/漏水損害"
+          "zh": "無法預見的水損/漏水損害",
+          "src": "notes"
         },
         {
-          "zh": "人員頻繁更替"
+          "zh": "人員頻繁更替",
+          "src": "notes"
         },
         {
-          "zh": "施工/工地"
+          "zh": "施工/工地",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0051",
@@ -1323,16 +1523,20 @@
       "why": "Technische Probleme（系統或技術相關的原因）：系統維護 → eine geplante Systemwartung。",
       "gloss": [
         {
-          "zh": "系統維護（計畫性的）"
+          "zh": "系統維護（計畫性的）",
+          "src": "notes"
         },
         {
-          "zh": "人手不足"
+          "zh": "人手不足",
+          "src": "notes"
         },
         {
-          "zh": "與製造商/供應商的交貨困難"
+          "zh": "與製造商/供應商的交貨困難",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0052",
@@ -1348,16 +1552,20 @@
       "why": "Technische Probleme（系統或技術相關的原因）：由於技術問題，顯示了錯誤的地址。 → Aufgrund eines technischen Problems wurde eine falsche Adresse angezeigt.。",
       "gloss": [
         {
-          "zh": "由於技術問題，顯示了錯誤的地址。"
+          "zh": "由於技術問題，顯示了錯誤的地址。",
+          "src": "notes"
         },
         {
-          "zh": "顯然我們在處理您的訂單時犯了錯誤。（offenbar = 顯然）"
+          "zh": "顯然我們在處理您的訂單時犯了錯誤。（offenbar = 顯然）",
+          "src": "notes"
         },
         {
-          "zh": "員工搞混了訂單編號/訂單/資訊。"
+          "zh": "員工搞混了訂單編號/訂單/資訊。",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0053",
@@ -1373,16 +1581,20 @@
       "why": "Technische Probleme（系統或技術相關的原因）：病毒入侵了我們的系統 → ein Virus hat sich in unser System eingeschlichen。",
       "gloss": [
         {
-          "zh": "病毒入侵了我們的系統"
+          "zh": "病毒入侵了我們的系統",
+          "src": "notes"
         },
         {
-          "zh": "帳務部門失誤，現金折扣未被正確入帳"
+          "zh": "帳務部門失誤，現金折扣未被正確入帳",
+          "src": "notes"
         },
         {
-          "zh": "員工請病假"
+          "zh": "員工請病假",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0054",
@@ -1398,16 +1610,20 @@
       "why": "Technische Probleme（系統或技術相關的原因）：我們的系統被病毒（木馬、垃圾郵件、惡意軟體……）感染 → unser System wurde mit einem Virus (Trojaner, Spam, Malware, …) infiziert。",
       "gloss": [
         {
-          "zh": "我們的系統被病毒（木馬、垃圾郵件、惡意軟體……）感染"
+          "zh": "我們的系統被病毒（木馬、垃圾郵件、惡意軟體……）感染",
+          "src": "notes"
         },
         {
-          "zh": "人員頻繁更替"
+          "zh": "人員頻繁更替",
+          "src": "notes"
         },
         {
-          "zh": "與製造商/供應商的交貨困難"
+          "zh": "與製造商/供應商的交貨困難",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0055",
@@ -1423,16 +1639,20 @@
       "why": "Technische Probleme（系統或技術相關的原因）：我們已導入新系統/安裝新軟體/更新/現代化訂購系統。 → Wir haben ein neues System eingeführt / eine neue Software installiert / unser Bestellsystem verändert/modernisiert.。",
       "gloss": [
         {
-          "zh": "我們已導入新系統/安裝新軟體/更新/現代化訂購系統。（改善措施）"
+          "zh": "我們已導入新系統/安裝新軟體/更新/現代化訂購系統。（改善措施）",
+          "src": "notes"
         },
         {
-          "zh": "顯然我們在處理您的訂單時犯了錯誤。（offenbar = 顯然）"
+          "zh": "顯然我們在處理您的訂單時犯了錯誤。（offenbar = 顯然）",
+          "src": "notes"
         },
         {
-          "zh": "員工搞混了訂單編號/訂單/資訊。"
+          "zh": "員工搞混了訂單編號/訂單/資訊。",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0056",
@@ -1448,16 +1668,20 @@
       "why": "Menschliche Fehler（員工操作失誤相關的原因）：員工搞混了訂單編號/訂單/資訊。 → Der Mitarbeiter hat die Auftragsnummer / Bestellung / Information verwechselt.。",
       "gloss": [
         {
-          "zh": "員工搞混了訂單編號/訂單/資訊。"
+          "zh": "員工搞混了訂單編號/訂單/資訊。",
+          "src": "notes"
         },
         {
-          "zh": "由於技術問題，顯示了錯誤的地址。"
+          "zh": "由於技術問題，顯示了錯誤的地址。",
+          "src": "notes"
         },
         {
-          "zh": "我們已導入新系統/安裝新軟體/更新/現代化訂購系統。（改善措施）"
+          "zh": "我們已導入新系統/安裝新軟體/更新/現代化訂購系統。（改善措施）",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0057",
@@ -1473,16 +1697,20 @@
       "why": "Menschliche Fehler（員工操作失誤相關的原因）：我們倉庫的疏失，型號被調換了 → ein Versehen in unserem Lager, bei dem die Modelle vertauscht wurden。",
       "gloss": [
         {
-          "zh": "我們倉庫的疏失，型號被調換了"
+          "zh": "我們倉庫的疏失，型號被調換了",
+          "src": "notes"
         },
         {
-          "zh": "人手不足"
+          "zh": "人手不足",
+          "src": "notes"
         },
         {
-          "zh": "意外事故"
+          "zh": "意外事故",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0058",
@@ -1498,16 +1726,20 @@
       "why": "Menschliche Fehler（員工操作失誤相關的原因）：帳務部門失誤，現金折扣未被正確入帳 → ein Fehler in unserer Rechnungsabteilung, bei dem der Skontoabzug nicht korrekt verbucht wurde。",
       "gloss": [
         {
-          "zh": "帳務部門失誤，現金折扣未被正確入帳"
+          "zh": "帳務部門失誤，現金折扣未被正確入帳",
+          "src": "notes"
         },
         {
-          "zh": "塞車"
+          "zh": "塞車",
+          "src": "notes"
         },
         {
-          "zh": "病毒入侵了我們的系統"
+          "zh": "病毒入侵了我們的系統",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0059",
@@ -1523,16 +1755,20 @@
       "why": "Menschliche Fehler（員工操作失誤相關的原因）：顯然我們在處理您的訂單時犯了錯誤。 → Offenbar haben wir bei Ihrer Bestellung einen Fehler gemacht.。",
       "gloss": [
         {
-          "zh": "顯然我們在處理您的訂單時犯了錯誤。（offenbar = 顯然）"
+          "zh": "顯然我們在處理您的訂單時犯了錯誤。（offenbar = 顯然）",
+          "src": "notes"
         },
         {
-          "zh": "我們已導入新系統/安裝新軟體/更新/現代化訂購系統。（改善措施）"
+          "zh": "我們已導入新系統/安裝新軟體/更新/現代化訂購系統。（改善措施）",
+          "src": "notes"
         },
         {
-          "zh": "由於技術問題，顯示了錯誤的地址。"
+          "zh": "由於技術問題，顯示了錯誤的地址。",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0060",
@@ -1547,17 +1783,21 @@
       "why": "beschädigt 強調「外力造成」的損壞（運輸、碰撞、操作不當）；defekt 是產品本身內部的故障。",
       "gloss": [
         {
-          "zh": "受外力損壞（beschädigen 的 Partizip II）"
+          "zh": "受外力損壞（beschädigen 的 Partizip II）",
+          "src": "notes"
         },
         {
-          "zh": "defekt 指產品本身功能失效，不是外力造成"
+          "zh": "defekt 指產品本身功能失效，不是外力造成",
+          "src": "notes"
         },
         {
-          "zh": "fehlerhaft 是「有錯誤的」，不強調外力損壞"
+          "zh": "fehlerhaft 是「有錯誤的」，不強調外力損壞",
+          "src": "notes"
         }
       ],
       "hint": "運輸中受外力損壞",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0061",
@@ -1572,17 +1812,21 @@
       "why": "Defekt 偏技術、機械語境，指產品內部的功能失效；Ein Defekt liegt vor. = 存在故障。",
       "gloss": [
         {
-          "zh": "Defekt = 功能性故障"
+          "zh": "Defekt = 功能性故障",
+          "src": "notes"
         },
         {
-          "zh": "Beschädigung 強調外力造成的損壞"
+          "zh": "Beschädigung 強調外力造成的損壞",
+          "src": "notes"
         },
         {
-          "zh": "Versehen 是「疏忽、失誤」，指人的過失"
+          "zh": "Versehen 是「疏忽、失誤」，指人的過失",
+          "src": "notes"
         }
       ],
       "hint": "功能失效、機器故障",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0062",
@@ -1597,17 +1841,21 @@
       "why": "Mängelanzeige 是較正式、常見於法律投訴語境的固定詞，意思是瑕疵通報。",
       "gloss": [
         {
-          "zh": "Mängelanzeige = 瑕疵通報"
+          "zh": "Mängelanzeige = 瑕疵通報",
+          "src": "notes"
         },
         {
-          "zh": "Fehleranzeige 不是投訴用語"
+          "zh": "Fehleranzeige 不是投訴用語",
+          "src": "notes"
         },
         {
-          "zh": "Defektanzeige 不是投訴用語"
+          "zh": "Defektanzeige 不是投訴用語",
+          "src": "notes"
         }
       ],
       "hint": "正式的瑕疵通報",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0063",
@@ -1622,17 +1870,21 @@
       "why": "Fehler 強調「做錯了什麼」：貨寄到了，但是錯的；fehlend 則是該有的東西不存在。",
       "gloss": [
         {
-          "zh": "fehlerhaft = 錯誤的（東西寄到了，但是錯的）"
+          "zh": "fehlerhaft = 錯誤的（東西寄到了，但是錯的）",
+          "src": "notes"
         },
         {
-          "zh": "fehlend 是「缺少的」，東西根本沒到或數量不足"
+          "zh": "fehlend 是「缺少的」，東西根本沒到或數量不足",
+          "src": "notes"
         },
         {
-          "zh": "beschädigt 是「受損的」，不是送錯貨"
+          "zh": "beschädigt 是「受損的」，不是送錯貨",
+          "src": "notes"
         }
       ],
       "hint": "送錯貨",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0064",
@@ -1647,17 +1899,21 @@
       "why": "fehlend 強調「該有的東西不存在」；fehlerhaft 則是東西存在但不對。",
       "gloss": [
         {
-          "zh": "fehlend = 缺少的（東西根本沒到或數量不足）"
+          "zh": "fehlend = 缺少的（東西根本沒到或數量不足）",
+          "src": "notes"
         },
         {
-          "zh": "fehlerhaft 是「錯誤的」，貨有寄到但是錯的"
+          "zh": "fehlerhaft 是「錯誤的」，貨有寄到但是錯的",
+          "src": "notes"
         },
         {
-          "zh": "mangelhaft 是「有瑕疵的」，貨有寄到"
+          "zh": "mangelhaft 是「有瑕疵的」，貨有寄到",
+          "src": "notes"
         }
       ],
       "hint": "貨根本沒寄到",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0065",
@@ -1672,17 +1928,21 @@
       "why": "mangelhaft 可以描述商品或服務品質不足（mangelhafter Service）；defekt、beschädigt 只用於物品。",
       "gloss": [
         {
-          "zh": "mangelhaft = 有缺失的（品質或服務不足）"
+          "zh": "mangelhaft = 有缺失的（品質或服務不足）",
+          "src": "notes"
         },
         {
-          "zh": "defekt 用於機器、設備的功能故障"
+          "zh": "defekt 用於機器、設備的功能故障",
+          "src": "notes"
         },
         {
-          "zh": "beschädigt 用於物品受外力損壞"
+          "zh": "beschädigt 用於物品受外力損壞",
+          "src": "notes"
         }
       ],
       "hint": "服務品質不足",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0066",
@@ -1697,17 +1957,21 @@
       "why": "道歉要具體，讀者要能從道歉句反推出問題。送錯貨 → die Lieferung der falschen Ware anstelle der bestellten。",
       "gloss": [
         {
-          "zh": "送了與訂購不同的商品"
+          "zh": "送了與訂購不同的商品",
+          "src": "notes"
         },
         {
-          "zh": "延誤交貨且未及時通知（這是「延誤」的寫法）"
+          "zh": "延誤交貨且未及時通知（這是「延誤」的寫法）",
+          "src": "notes"
         },
         {
-          "zh": "活動期間的服務不佳（這是「服務問題」的寫法）"
+          "zh": "活動期間的服務不佳（這是「服務問題」的寫法）",
+          "src": "notes"
         }
       ],
       "prompt": "寫作句型",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0067",
@@ -1722,17 +1986,21 @@
       "why": "延誤送貨 → die verspätete Lieferung ohne rechtzeitige Benachrichtigung，具體說出延誤與沒有通知。",
       "gloss": [
         {
-          "zh": "延誤交貨，而且沒有及時通知"
+          "zh": "延誤交貨，而且沒有及時通知",
+          "src": "notes"
         },
         {
-          "zh": "送錯貨（這是「送錯貨」的寫法）"
+          "zh": "送錯貨（這是「送錯貨」的寫法）",
+          "src": "notes"
         },
         {
-          "zh": "活動期間的服務不佳（這是「服務問題」的寫法）"
+          "zh": "活動期間的服務不佳（這是「服務問題」的寫法）",
+          "src": "notes"
         }
       ],
       "prompt": "寫作句型",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0068",
@@ -1747,17 +2015,21 @@
       "why": "服務問題 → den mangelhaften Service während Ihrer Veranstaltung；durch + Akkusativ，所以 den（陽性 Akkusativ）。",
       "gloss": [
         {
-          "zh": "您活動期間不佳的服務"
+          "zh": "您活動期間不佳的服務",
+          "src": "notes"
         },
         {
-          "zh": "送錯貨（這是「送錯貨」的寫法）"
+          "zh": "送錯貨（這是「送錯貨」的寫法）",
+          "src": "notes"
         },
         {
-          "zh": "延誤交貨（這是「延誤送貨」的寫法）"
+          "zh": "延誤交貨（這是「延誤送貨」的寫法）",
+          "src": "notes"
         }
       ],
       "prompt": "寫作句型",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0069",
@@ -1778,11 +2050,13 @@
           "zh": "正確的商品最遲在某日前送達（這是重新送貨）"
         },
         {
-          "zh": "已更換負責的員工（這是替換人員）"
+          "zh": "已更換負責的員工（這是替換人員）",
+          "src": "notes"
         }
       ],
       "prompt": "寫作句型",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0070",
@@ -1803,11 +2077,13 @@
           "zh": "最遲在某日前派技術人員（這是派人去修）"
         },
         {
-          "zh": "已更換負責的員工（這是替換人員）"
+          "zh": "已更換負責的員工（這是替換人員）",
+          "src": "notes"
         }
       ],
       "prompt": "寫作句型",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0071",
@@ -1822,17 +2098,21 @@
       "why": "員工訓練 → Durch regelmäßige Schulungen stellen wir sicher, dass …；sicherstellen 後面接 dass 子句，動詞放句尾。",
       "gloss": [
         {
-          "zh": "透過定期培訓確保錯誤不再發生"
+          "zh": "透過定期培訓確保錯誤不再發生",
+          "src": "notes"
         },
         {
-          "zh": "檢視並優化內部作業流程（這是流程改善）"
+          "zh": "檢視並優化內部作業流程（這是流程改善）",
+          "src": "notes"
         },
         {
-          "zh": "重新與先前的製造商合作（這是供應商更換）"
+          "zh": "重新與先前的製造商合作（這是供應商更換）",
+          "src": "notes"
         }
       ],
       "prompt": "寫作句型",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0072",
@@ -1847,17 +2127,21 @@
       "why": "供應鏈管理 → Lieferkette regelmäßig überprüfen、eng mit dem Lieferanten zusammenarbeiten。",
       "gloss": [
         {
-          "zh": "定期檢查供應鏈並與國內供應商密切合作"
+          "zh": "定期檢查供應鏈並與國內供應商密切合作",
+          "src": "notes"
         },
         {
-          "zh": "定期培訓（這是員工訓練）"
+          "zh": "定期培訓（這是員工訓練）",
+          "src": "notes"
         },
         {
-          "zh": "檢視並優化內部作業流程（這是流程改善）"
+          "zh": "檢視並優化內部作業流程（這是流程改善）",
+          "src": "notes"
         }
       ],
       "prompt": "寫作句型",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "sr-beschw-0073",
@@ -1872,17 +2156,21 @@
       "why": "流程改善 → interne Abläufe überprüfen und optimieren；Abläufe = 作業流程。",
       "gloss": [
         {
-          "zh": "檢視並優化內部作業流程"
+          "zh": "檢視並優化內部作業流程",
+          "src": "notes"
         },
         {
-          "zh": "供應鏈管理"
+          "zh": "供應鏈管理",
+          "src": "notes"
         },
         {
-          "zh": "重新與先前製造商合作（這是供應商更換）"
+          "zh": "重新與先前製造商合作（這是供應商更換）",
+          "src": "notes"
         }
       ],
       "prompt": "寫作句型",
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     }
   ]
 }

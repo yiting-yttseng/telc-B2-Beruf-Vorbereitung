@@ -19,24 +19,28 @@
           "ex": "Die Firma senkt die Preise.",
           "en": "lowers, reduces",
           "exZh": "公司降低價格。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sinken 下降（不及物）",
           "ex": "Der Preis sinkt.",
           "en": "falls, drops",
           "exZh": "價格下降。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sinken 的 Präteritum",
           "ex": "Im letzten Quartal sank der Umsatz.",
           "en": "fell (past)",
           "exZh": "上一季營業額下降。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "wrong"
         }
       ],
-      "legacy": "D1"
+      "legacy": "D1",
+      "srcq": true
     },
     {
       "id": "ws-verw-0002",
@@ -55,24 +59,28 @@
           "ex": "Der Preis sinkt.",
           "en": "falls, drops",
           "exZh": "價格下降。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "senken 降低（及物，需受詞）",
           "ex": "Die Firma senkt die Preise.",
           "en": "lowers, reduces",
           "exZh": "公司降低價格。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "senken 作反身動詞，語意不同（如：地面下陷）",
           "ex": "Der Boden senkt sich langsam.",
           "en": "sinks, goes down (reflexive)",
           "exZh": "地面慢慢下陷。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "wrong"
         }
       ],
-      "legacy": "D2"
+      "legacy": "D2",
+      "srcq": true
     },
     {
       "id": "ws-verw-0003",
@@ -91,24 +99,28 @@
           "ex": "Ich gehe heute Nachmittag einkaufen.",
           "en": "to shop",
           "exZh": "我今天下午去買東西。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "買某樣具體東西，需有受詞",
           "ex": "Ich kaufe einen neuen Laptop.",
           "en": "to buy",
           "exZh": "我買了一台新筆電。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "賣",
           "ex": "Wir verkaufen unsere Produkte weltweit.",
           "en": "to sell",
           "exZh": "我們把產品賣到全世界。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "wrong"
         }
       ],
-      "legacy": "D3"
+      "legacy": "D3",
+      "srcq": true
     },
     {
       "id": "ws-verw-0004",
@@ -127,24 +139,28 @@
           "ex": "Man kann Vertrauen nicht erzwingen.",
           "en": "to force (a result)",
           "exZh": "信任是無法強求的。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "強迫某人做某事（受詞是人）",
           "ex": "Niemand kann dich zwingen, die Stelle anzunehmen.",
           "en": "to force (a person)",
           "exZh": "沒有人能強迫你接受這份工作。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "制伏、戰勝",
           "ex": "Er bezwang den Gegner im Finale.",
           "en": "to defeat, to overcome",
           "exZh": "他在決賽中擊敗了對手。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "wrong"
         }
       ],
-      "legacy": "D4"
+      "legacy": "D4",
+      "srcq": true
     },
     {
       "id": "ws-verw-0005",
@@ -163,24 +179,28 @@
           "ex": "Für Urlaubsanträge ist die Personalabteilung zuständig.",
           "en": "responsible, in charge",
           "exZh": "休假申請由人事部負責。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "可靠的（個人特質）",
           "ex": "Sie ist eine zuverlässige Kollegin.",
           "en": "reliable",
           "exZh": "她是一位可靠的同事。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "滿意的",
           "ex": "Der Kunde ist mit dem Service zufrieden.",
           "en": "satisfied",
           "exZh": "客戶對服務感到滿意。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "wrong"
         }
       ],
-      "legacy": "D5"
+      "legacy": "D5",
+      "srcq": true
     },
     {
       "id": "ws-verw-0006",
@@ -199,24 +219,28 @@
           "ex": "Bitte prüfen Sie die beigefügte Rechnung.",
           "en": "attached (feminine)",
           "exZh": "請檢查附上的發票。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "中性詞尾（das Dokument）",
           "ex": "Bitte beachten Sie das beigefügte Dokument.",
           "en": "attached (neuter)",
           "exZh": "請留意附上的文件。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "wrong"
         },
         {
           "zh": "陽性主格詞尾（der Vertrag），與 die Rechnung 不符",
           "ex": "Der beigefügte Vertrag ist unterschrieben.",
           "en": "attached (masculine)",
           "exZh": "附上的合約已簽署。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "wrong"
         }
       ],
-      "legacy": "D6"
+      "legacy": "D6",
+      "srcq": true
     },
     {
       "id": "ws-verw-0007",
@@ -235,24 +259,28 @@
           "ex": "Die hohe Arbeitsbelastung belastet viele Mitarbeiter.",
           "en": "burdens, strains",
           "exZh": "高工作負荷讓許多員工吃不消。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "entlasten 減輕負擔",
           "ex": "Die neue Software entlastet das Team.",
           "en": "relieves",
           "exZh": "新軟體減輕了團隊的負擔。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "wrong"
         },
         {
           "zh": "抗壓的",
           "ex": "Im Schichtdienst muss man belastbar sein, da auch in Notsituationen ruhiges Handeln gefragt ist.",
           "en": "resilient, able to cope with stress",
           "exZh": "輪班工作必須抗壓，因為緊急情況下也需要冷靜行動。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "legacy": "D7"
+      "legacy": "D7",
+      "srcq": true
     },
     {
       "id": "ws-verw-0008",
@@ -271,24 +299,28 @@
           "ex": "Ich muss mich an das deutsche Wetter gewöhnen.",
           "en": "to get used to",
           "exZh": "我得習慣德國的天氣。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "通常的、一般的",
           "ex": "Gewöhnlich beginnt die Arbeit um acht Uhr.",
           "en": "usual, ordinary",
           "exZh": "通常工作八點開始。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "習慣（名詞）",
           "ex": "Früh aufzustehen ist für mich eine Gewohnheit.",
           "en": "habit",
           "exZh": "早起對我來說是一種習慣。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         }
       ],
-      "legacy": "D8"
+      "legacy": "D8",
+      "srcq": true
     },
     {
       "id": "ws-verw-0009",
@@ -307,24 +339,28 @@
           "ex": "Der Fahrer ist für den Unfall verantwortlich.",
           "en": "responsible, accountable",
           "exZh": "駕駛要為這起事故負責。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "有權責處理的（職掌範圍）",
           "ex": "Für Urlaubsanträge ist die Personalabteilung zuständig.",
           "en": "responsible, in charge",
           "exZh": "休假申請由人事部負責。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "可靠的（個人特質）",
           "ex": "Sie ist eine zuverlässige Kollegin.",
           "en": "reliable",
           "exZh": "她是一位可靠的同事。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         }
       ],
-      "legacy": "D13"
+      "legacy": "D13",
+      "srcq": true
     },
     {
       "id": "ws-verw-0010",
@@ -343,21 +379,25 @@
           "ex": "Die Firma senkt die Preise, deshalb sinkt der Umsatz nicht weiter.",
           "en": "lowers … falls",
           "exZh": "公司降價，所以營業額不會再下滑。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "extra"
         },
         {
           "zh": "第一格 sinkt 不能接受詞 die Preise",
           "note": "Die Firma senkt die Preise.",
-          "en": "(swapped verbs)"
+          "en": "(swapped verbs)",
+          "src": "wrong"
         },
         {
           "zh": "第二格 senkt 缺少受詞；Umsatz 是自己下降，要用 sinkt",
           "note": "Der Umsatz sinkt.",
-          "en": "(second verb incorrect)"
+          "en": "(second verb incorrect)",
+          "src": "wrong"
         }
       ],
       "legacy": "D14",
-      "added": "2026-10-13"
+      "added": "2026-10-13",
+      "srcq": false
     },
     {
       "id": "ws-verw-0011",
@@ -376,20 +416,24 @@
           "ex": "Beiliegend finden Sie die gewünschten Unterlagen.",
           "en": "enclosed, attached",
           "exZh": "隨函附上您需要的文件。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "加了詞尾的形式；句首副詞用法不加詞尾",
           "note": "正確：Beiliegend finden Sie …",
-          "en": "(incorrect form)"
+          "en": "(incorrect form)",
+          "src": "wrong"
         },
         {
           "zh": "加了詞尾的形式；句首副詞用法不加詞尾",
           "note": "正確：Beiliegend finden Sie …",
-          "en": "(incorrect form)"
+          "en": "(incorrect form)",
+          "src": "wrong"
         }
       ],
-      "legacy": "D15"
+      "legacy": "D15",
+      "srcq": true
     },
     {
       "id": "ws-verw-0012",
@@ -409,24 +453,28 @@
           "ex": "Sind Sie zurzeit verreist?",
           "en": "away, travelling (state)",
           "exZh": "您目前是不是人在外地？（常見於自動回覆信）",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "reisen 的 Partizip II（ist gereist），表示旅行這個動作，不是「人在外地」的狀態",
           "ex": "Wir sind letztes Jahr durch Asien gereist.",
           "en": "travelled",
           "exZh": "我們去年在亞洲各地旅行。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "reisen 的現在式第三人稱，泛指旅行",
           "ex": "Er reist beruflich sehr viel.",
           "en": "travels",
           "exZh": "他因為工作常常到處旅行。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "legacy": "D25"
+      "legacy": "D25",
+      "srcq": true
     },
     {
       "id": "ws-verw-0013",
@@ -445,24 +493,28 @@
           "en": "used to",
           "ex": "Jetzt bin ich daran gewöhnt.",
           "exZh": "現在我已經習慣了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "gewöhnlich 平常的、通常",
           "en": "usual, normally",
           "ex": "Das Wetter ist hier gewöhnlich ziemlich kühl.",
           "exZh": "這裡的天氣通常比較涼。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "gewöhnen 使習慣、習慣於（sich an + A. gewöhnen）",
           "en": "to get used to",
           "ex": "Ich muss mich an das deutsche Wetter gewöhnen.",
           "exZh": "我必須習慣德國的天氣。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-verw-0014",
@@ -481,24 +533,28 @@
           "en": "usual, normally",
           "ex": "Das Wetter ist hier gewöhnlich ziemlich kühl.",
           "exZh": "這裡的天氣通常比較涼。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "gewöhnt 習慣於……的（an + A. gewöhnt sein）；也是 gewöhnen 的 Partizip II",
           "en": "used to",
           "ex": "Jetzt bin ich daran gewöhnt.",
           "exZh": "現在我已經習慣了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Gewohnheit 習慣（名詞）",
           "en": "habit",
           "ex": "Jeden Morgen Kaffee zu trinken ist meine Gewohnheit.",
           "exZh": "每天早上喝咖啡是我的習慣。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-verw-0015",
@@ -517,24 +573,28 @@
           "en": "habit",
           "ex": "Jeden Morgen Kaffee zu trinken ist meine Gewohnheit.",
           "exZh": "每天早上喝咖啡是我的習慣。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "gewöhnlich 平常的、通常",
           "en": "usual, normally",
           "ex": "Das Wetter ist hier gewöhnlich ziemlich kühl.",
           "exZh": "這裡的天氣通常比較涼。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "gewöhnt 習慣於……的（an + A. gewöhnt sein）；也是 gewöhnen 的 Partizip II",
           "en": "used to",
           "ex": "Jetzt bin ich daran gewöhnt.",
           "exZh": "現在我已經習慣了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-verw-0016",
@@ -553,24 +613,28 @@
           "en": "stressful",
           "ex": "Diese Situation ist für alle Beteiligten sehr belastend.",
           "exZh": "這個情況對所有相關人員都很有壓力。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "belastbar 抗壓的、能承受負荷的（形容詞，描述人）",
           "en": "resilient",
           "ex": "In diesem Beruf sollte man psychisch belastbar sein.",
           "exZh": "從事這個職業應該具備良好的心理抗壓能力。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "die Belastung 壓力、負擔、負荷（名詞）",
           "en": "burden, strain",
           "ex": "Die Belastung im Außendienst ist wegen der vielen Reisen hoch.",
           "exZh": "外勤工作因為經常出差，負荷很高。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-verw-0017",
@@ -589,24 +653,28 @@
           "en": "resilient",
           "ex": "In diesem Beruf sollte man psychisch belastbar sein.",
           "exZh": "從事這個職業應該具備良好的心理抗壓能力。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "belastend 令人有壓力的（形容詞，描述事物）",
           "en": "stressful",
           "ex": "Diese Situation ist für alle Beteiligten sehr belastend.",
           "exZh": "這個情況對所有相關人員都很有壓力。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "überlastet 超負荷的（形容詞）",
           "en": "overloaded",
           "ex": "Das Support-Team ist seit Wochen überlastet.",
           "exZh": "客服團隊已經超負荷好幾個星期了。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-verw-0018",
@@ -625,24 +693,28 @@
           "en": "to relieve",
           "ex": "Wir suchen nach Maßnahmen, um das Team zu entlasten.",
           "exZh": "我們正在尋找方法減輕團隊負擔。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "überlasten 使超負荷（動詞）",
           "en": "to overload",
           "ex": "Der Chef sollte seine Mitarbeiter nicht überlasten.",
           "exZh": "老闆不應該讓員工超負荷工作。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "die Entlastung 減輕負擔、紓壓（名詞）",
           "en": "relief",
           "ex": "Die neue Software bringt eine spürbare Entlastung für die Buchhaltung.",
           "exZh": "新軟體為會計部門帶來明顯的減負。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-verw-0019",
@@ -661,22 +733,26 @@
           "en": "fallen, dropped",
           "ex": "Der Preis ist gesunken.",
           "exZh": "價格已經下降了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "senken 的 Partizip II（完成式用 haben）：hat gesenkt",
           "en": "lowered",
           "ex": "Die Firma hat die Preise gesenkt.",
           "exZh": "公司已經調降了價格。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "錯誤形式；sinken 的 Partizip II 是 gesunken",
           "en": "(incorrect form)",
-          "note": "錯誤形式；sinken 的 Partizip II 是 gesunken"
+          "note": "錯誤形式；sinken 的 Partizip II 是 gesunken",
+          "src": "wrong"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-verw-0020",
@@ -695,22 +771,26 @@
           "en": "lowered",
           "ex": "Die Firma hat die Preise gesenkt.",
           "exZh": "公司已經調降了價格。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sinken 的 Partizip II（完成式用 sein）：ist gesunken",
           "en": "fallen, dropped",
           "ex": "Der Preis ist gesunken.",
           "exZh": "價格已經下降了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "錯誤形式；sinken 的 Partizip II 是 gesunken",
           "en": "(incorrect form)",
-          "note": "錯誤形式；sinken 的 Partizip II 是 gesunken"
+          "note": "錯誤形式；sinken 的 Partizip II 是 gesunken",
+          "src": "wrong"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-verw-0021",
@@ -729,24 +809,28 @@
           "en": "to force",
           "ex": "Der Chef zwingt die Mitarbeiter zu Überstunden.",
           "exZh": "老闆強迫員工加班。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "erzwingen 強行促成（現在式第三人稱）",
           "en": "forces (an outcome)",
           "ex": "Der Streik erzwingt neue Verhandlungen.",
           "exZh": "罷工迫使雙方重新談判。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "bezwingen 征服、戰勝（現在式第三人稱）",
           "en": "conquers",
           "ex": "Das Team bezwingt den Konkurrenten im Finale.",
           "exZh": "團隊在決賽中擊敗了對手。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "wrong"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-verw-0022",
@@ -765,24 +849,28 @@
           "en": "forced",
           "ex": "Niemand darf zu unbezahlter Mehrarbeit gezwungen werden.",
           "exZh": "任何人都不應被強迫做無薪的額外工作。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "erzwingen 的 Partizip II：erzwungen（強迫而來的、被強行促成的）",
           "en": "forced (outcome)",
           "ex": "Die Einigung wurde durch den Druck erzwungen.",
           "exZh": "這個協議是在壓力下被迫達成的。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "bezwingen 的 Partizip II：bezwungen（被征服的）",
           "en": "conquered",
           "ex": "Der höchste Berg wurde noch nie bezwungen.",
           "exZh": "這座最高的山從未被征服過。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "wrong"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-verw-0023",
@@ -801,24 +889,28 @@
           "en": "to force (an outcome)",
           "ex": "Er versucht, eine schnelle Entscheidung zu erzwingen.",
           "exZh": "他試圖強行促成一個快速的決定。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "zwingen 強迫（受詞是人，搭配 zu + D.）",
           "en": "to force",
           "ex": "Niemand kann ihn zwingen, früher in Rente zu gehen.",
           "exZh": "沒有人能強迫他提早退休。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "bezwingen 征服、戰勝（對手、山峰、困難）",
           "en": "to conquer",
           "ex": "Die Bergsteiger bezwingen den Gipfel in drei Tagen.",
           "exZh": "登山者用三天征服了山頂。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "wrong"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-verw-0024",
@@ -837,24 +929,28 @@
           "en": "enclosed",
           "ex": "Die beigefügten Unterlagen enthalten weitere Informationen zu meiner Qualifikation.",
           "exZh": "附上的文件包含更多關於我資格的資訊。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "beigefügt 附上的（詞尾 -e：用於陰性主格／受格，或中性主格／受格加定冠詞）",
           "en": "enclosed",
           "ex": "Bitte prüfen Sie die beigefügte Rechnung.",
           "exZh": "請查看附上的發票。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "beigefügtes：詞尾 -es 只用於不帶冠詞的中性主格／受格（例如 ein beigefügtes Dokument）",
           "en": "enclosed",
           "ex": "Ein beigefügtes Dokument enthält die Preisliste.",
           "exZh": "附上的文件載有價目表。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "wrong"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-verw-0025",
@@ -873,24 +969,28 @@
           "en": "reliable",
           "ex": "Sie ist eine zuverlässige Kollegin, auf die man sich immer verlassen kann.",
           "exZh": "她是一位可靠的同事，總能讓人信賴。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "zuständig 負責受理的（職務分工）",
           "en": "in charge",
           "ex": "Bitte wenden Sie sich an die zuständige Abteilung.",
           "exZh": "請洽負責的部門。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "wrong"
         },
         {
           "zh": "zufrieden 滿意的（加詞尾）",
           "en": "satisfied",
           "ex": "Wir haben viele zufriedene Kunden.",
           "exZh": "我們有許多滿意的客戶。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "wrong"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-verw-0026",
@@ -909,24 +1009,28 @@
           "en": "habit",
           "ex": "Jeden Morgen Kaffee zu trinken ist meine Gewohnheit.",
           "exZh": "每天早上喝咖啡是我的習慣。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "gewöhnlich 平常的、通常",
           "en": "usual, normally",
           "ex": "Das Wetter ist hier gewöhnlich ziemlich kühl.",
           "exZh": "這裡的天氣通常比較涼。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "gewöhnt 習慣於……的（an + A. gewöhnt sein）；也是 gewöhnen 的 Partizip II",
           "en": "used to",
           "ex": "Jetzt bin ich daran gewöhnt.",
           "exZh": "現在我已經習慣了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-verw-0027",
@@ -945,24 +1049,28 @@
           "en": "used to",
           "ex": "Jetzt bin ich daran gewöhnt.",
           "exZh": "現在我已經習慣了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "gewöhnlich 平常的、通常",
           "en": "usual, normally",
           "ex": "Das Wetter ist hier gewöhnlich ziemlich kühl.",
           "exZh": "這裡的天氣通常比較涼。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "gewöhnen 使習慣、習慣於（sich an + A. gewöhnen）",
           "en": "to get used to",
           "ex": "Ich muss mich an das deutsche Wetter gewöhnen.",
           "exZh": "我必須習慣德國的天氣。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-verw-0028",
@@ -981,24 +1089,28 @@
           "en": "to get used to",
           "ex": "Ich muss mich an das deutsche Wetter gewöhnen.",
           "exZh": "我必須習慣德國的天氣。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "gewöhnt 習慣於……的（an + A. gewöhnt sein）；也是 gewöhnen 的 Partizip II",
           "en": "used to",
           "ex": "Jetzt bin ich daran gewöhnt.",
           "exZh": "現在我已經習慣了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "gewöhnlich 平常的、通常",
           "en": "usual, normally",
           "ex": "Das Wetter ist hier gewöhnlich ziemlich kühl.",
           "exZh": "這裡的天氣通常比較涼。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-verw-0029",
@@ -1017,24 +1129,28 @@
           "en": "to get used to",
           "ex": "Ich muss mich an das deutsche Wetter gewöhnen.",
           "exZh": "我必須習慣德國的天氣。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "gewöhnt 習慣於……的（an + A. gewöhnt sein）；也是 gewöhnen 的 Partizip II",
           "en": "used to",
           "ex": "Jetzt bin ich daran gewöhnt.",
           "exZh": "現在我已經習慣了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "gewöhnlich 平常的、通常",
           "en": "usual, normally",
           "ex": "Das Wetter ist hier gewöhnlich ziemlich kühl.",
           "exZh": "這裡的天氣通常比較涼。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-verw-0030",
@@ -1053,24 +1169,28 @@
           "en": "to burden",
           "ex": "Die hohe Arbeitsbelastung belastet viele Mitarbeiter.",
           "exZh": "高工作負荷讓許多員工承受壓力。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "belastend 令人有壓力的（形容詞，描述事物）",
           "en": "stressful",
           "ex": "Diese Situation ist für alle Beteiligten sehr belastend.",
           "exZh": "這個情況對所有相關人員都很有壓力。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "belastbar 抗壓的、能承受負荷的（形容詞，描述人）",
           "en": "resilient",
           "ex": "In diesem Beruf sollte man psychisch belastbar sein.",
           "exZh": "從事這個職業應該具備良好的心理抗壓能力。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-verw-0031",
@@ -1089,24 +1209,28 @@
           "en": "resilience",
           "ex": "Eine hohe Belastbarkeit ist in der Pflege unverzichtbar.",
           "exZh": "高抗壓能力在護理工作中不可或缺。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "belastbar 抗壓的、能承受負荷的（形容詞，描述人）",
           "en": "resilient",
           "ex": "In diesem Beruf sollte man psychisch belastbar sein.",
           "exZh": "從事這個職業應該具備良好的心理抗壓能力。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "überlastet 超負荷的（形容詞）",
           "en": "overloaded",
           "ex": "Das Support-Team ist seit Wochen überlastet.",
           "exZh": "客服團隊已經超負荷好幾個星期了。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-verw-0032",
@@ -1125,24 +1249,28 @@
           "en": "overloaded",
           "ex": "Das Support-Team ist seit Wochen überlastet.",
           "exZh": "客服團隊已經超負荷好幾個星期了。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "belastbar 抗壓的、能承受負荷的（形容詞，描述人）",
           "en": "resilient",
           "ex": "In diesem Beruf sollte man psychisch belastbar sein.",
           "exZh": "從事這個職業應該具備良好的心理抗壓能力。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "belastend 令人有壓力的（形容詞，描述事物）",
           "en": "stressful",
           "ex": "Diese Situation ist für alle Beteiligten sehr belastend.",
           "exZh": "這個情況對所有相關人員都很有壓力。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-verw-0033",
@@ -1161,24 +1289,28 @@
           "en": "to overload",
           "ex": "Der Chef sollte seine Mitarbeiter nicht überlasten.",
           "exZh": "老闆不應該讓員工超負荷工作。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "überlastet 超負荷的（形容詞）",
           "en": "overloaded",
           "ex": "Das Support-Team ist seit Wochen überlastet.",
           "exZh": "客服團隊已經超負荷好幾個星期了。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "die Überlastung 超負荷（名詞）",
           "en": "overload",
           "ex": "Dauerhafte Überlastung führt oft zu Krankheit.",
           "exZh": "長期超負荷經常導致生病。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "wrong"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-verw-0034",
@@ -1197,24 +1329,28 @@
           "en": "relief",
           "ex": "Die neue Software bringt eine spürbare Entlastung für die Buchhaltung.",
           "exZh": "新軟體為會計部門帶來明顯的減負。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "die Belastung 壓力、負擔、負荷（名詞）",
           "en": "burden, strain",
           "ex": "Die Belastung im Außendienst ist wegen der vielen Reisen hoch.",
           "exZh": "外勤工作因為經常出差，負荷很高。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "die Belastbarkeit 抗壓能力（名詞）",
           "en": "resilience",
           "ex": "Eine hohe Belastbarkeit ist in der Pflege unverzichtbar.",
           "exZh": "高抗壓能力在護理工作中不可或缺。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-verw-0035",
@@ -1233,24 +1369,28 @@
           "en": "burdened",
           "ex": "Viele Mitarbeiter sind durch die Umstrukturierung stark belastet.",
           "exZh": "許多員工因為重組而承受很大壓力。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "belastend 令人有壓力的（形容詞，描述事物）",
           "en": "stressful",
           "ex": "Diese Situation ist für alle Beteiligten sehr belastend.",
           "exZh": "這個情況對所有相關人員都很有壓力。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "belastbar 抗壓的、能承受負荷的（形容詞，描述人）",
           "en": "resilient",
           "ex": "In diesem Beruf sollte man psychisch belastbar sein.",
           "exZh": "從事這個職業應該具備良好的心理抗壓能力。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-verw-0036",
@@ -1269,24 +1409,28 @@
           "en": "stressful",
           "ex": "Diese Situation ist für alle Beteiligten sehr belastend.",
           "exZh": "這個情況對所有相關人員都很有壓力。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "belastbar 抗壓的、能承受負荷的（形容詞，描述人）",
           "en": "resilient",
           "ex": "In diesem Beruf sollte man psychisch belastbar sein.",
           "exZh": "從事這個職業應該具備良好的心理抗壓能力。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "entlastet 被減輕負擔的；entlasten 的 Partizip II",
           "en": "relieved",
           "ex": "Das Team wurde durch zwei neue Kollegen entlastet.",
           "exZh": "兩位新同事讓團隊的負擔減輕了。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "wrong"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-verw-0037",
@@ -1305,24 +1449,28 @@
           "en": "resilience",
           "ex": "Eine hohe Belastbarkeit ist in der Pflege unverzichtbar.",
           "exZh": "高抗壓能力在護理工作中不可或缺。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "die Belastung 壓力、負擔、負荷（名詞）",
           "en": "burden, strain",
           "ex": "Die Belastung im Außendienst ist wegen der vielen Reisen hoch.",
           "exZh": "外勤工作因為經常出差，負荷很高。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "die Entlastung 減輕負擔、紓壓（名詞）",
           "en": "relief",
           "ex": "Die neue Software bringt eine spürbare Entlastung für die Buchhaltung.",
           "exZh": "新軟體為會計部門帶來明顯的減負。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-verw-0038",
@@ -1341,24 +1489,28 @@
           "en": "to burden",
           "ex": "Die hohe Arbeitsbelastung belastet viele Mitarbeiter.",
           "exZh": "高工作負荷讓許多員工承受壓力。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "belastend 令人有壓力的（形容詞，描述事物）",
           "en": "stressful",
           "ex": "Diese Situation ist für alle Beteiligten sehr belastend.",
           "exZh": "這個情況對所有相關人員都很有壓力。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "belastbar 抗壓的、能承受負荷的（形容詞，描述人）",
           "en": "resilient",
           "ex": "In diesem Beruf sollte man psychisch belastbar sein.",
           "exZh": "從事這個職業應該具備良好的心理抗壓能力。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-verw-0039",
@@ -1377,24 +1529,28 @@
           "en": "to fall, to drop",
           "ex": "Der Preis sinkt.",
           "exZh": "價格正在下降。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "senken 降低（及物，使……下降，需受詞）：senkt · hat gesenkt",
           "en": "to lower, to reduce",
           "ex": "Die Firma senkt die Preise.",
           "exZh": "公司調降價格。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "senken 降低（及物，需受詞）",
           "en": "to lower, to reduce",
           "ex": "Wir wollen die Kosten um zehn Prozent senken.",
           "exZh": "我們想把成本降低百分之十。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-verw-0040",
@@ -1413,24 +1569,28 @@
           "en": "to lower, to reduce",
           "ex": "Wir wollen die Kosten um zehn Prozent senken.",
           "exZh": "我們想把成本降低百分之十。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "sinken 下降（不及物）",
           "en": "to fall, to drop",
           "ex": "Die Preise für Rohstoffe werden im nächsten Jahr sinken.",
           "exZh": "原料價格明年將會下降。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "sinken 的 Partizip II（完成式用 sein）：ist gesunken",
           "en": "fallen, dropped",
           "ex": "Der Preis ist gesunken.",
           "exZh": "價格已經下降了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-verw-0041",
@@ -1449,24 +1609,28 @@
           "en": "fallen, dropped",
           "ex": "Der Preis ist gesunken.",
           "exZh": "價格已經下降了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sinken 的 Präteritum：sank（單獨使用，不能放在 ist 後面）",
           "en": "fell",
           "ex": "Im letzten Quartal sank der Umsatz.",
           "exZh": "上一季營業額下降。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "wrong"
         },
         {
           "zh": "sinken 下降（不及物）",
           "en": "to fall, to drop",
           "ex": "Die Preise für Rohstoffe werden im nächsten Jahr sinken.",
           "exZh": "原料價格明年將會下降。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-verw-0042",
@@ -1485,24 +1649,28 @@
           "en": "to lower, to reduce",
           "ex": "Die Firma senkt die Preise.",
           "exZh": "公司調降價格。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sinken 下降（不及物，自己下降）：sinkt · ist gesunken",
           "en": "to fall, to drop",
           "ex": "Der Preis sinkt.",
           "exZh": "價格正在下降。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "sinken 下降（不及物）",
           "en": "to fall, to drop",
           "ex": "Die Preise für Rohstoffe werden im nächsten Jahr sinken.",
           "exZh": "原料價格明年將會下降。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-verw-0043",
@@ -1521,24 +1689,28 @@
           "en": "to fall, to drop",
           "ex": "Der Preis sinkt.",
           "exZh": "價格正在下降。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "senken 降低（及物，使……下降，需受詞）：senkt · hat gesenkt",
           "en": "to lower, to reduce",
           "ex": "Die Firma senkt die Preise.",
           "exZh": "公司調降價格。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "senken 降低（及物，需受詞）",
           "en": "to lower, to reduce",
           "ex": "Wir wollen die Kosten um zehn Prozent senken.",
           "exZh": "我們想把成本降低百分之十。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-verw-0044",
@@ -1557,24 +1729,28 @@
           "en": "to lower, to reduce",
           "ex": "Wir wollen die Kosten um zehn Prozent senken.",
           "exZh": "我們想把成本降低百分之十。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "sinken 下降（不及物）",
           "en": "to fall, to drop",
           "ex": "Die Preise für Rohstoffe werden im nächsten Jahr sinken.",
           "exZh": "原料價格明年將會下降。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "sinken 的 Partizip II（完成式用 sein）：ist gesunken",
           "en": "fallen, dropped",
           "ex": "Der Preis ist gesunken.",
           "exZh": "價格已經下降了。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-verw-0045",
@@ -1593,24 +1769,28 @@
           "en": "to shop",
           "ex": "Wir müssen noch Lebensmittel einkaufen.",
           "exZh": "我們還要去採買食物。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "kaufen 買（及物，買某個具體的東西）",
           "en": "to buy",
           "ex": "Ich kaufe mir ein neues Handy.",
           "exZh": "我要幫自己買一支新手機。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "verkaufen 賣、銷售",
           "en": "to sell",
           "ex": "Die Firma will ihre alten Maschinen verkaufen.",
           "exZh": "公司想賣掉舊機器。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "wrong"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-verw-0046",
@@ -1629,24 +1809,28 @@
           "en": "away on a trip",
           "ex": "Sind Sie zurzeit verreist?",
           "exZh": "您目前是不是人在外地？",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "gereist 旅行過（reisen 的 Partizip II）",
           "en": "traveled",
           "ex": "Wir sind letztes Jahr durch Asien gereist.",
           "exZh": "我們去年在亞洲各地旅行。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "reist 旅行（reisen 現在式；泛指旅行這件事）",
           "en": "travels",
           "ex": "Er reist beruflich sehr viel.",
           "exZh": "他因為工作常常到處旅行。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-verw-0047",
@@ -1665,24 +1849,28 @@
           "en": "to force",
           "ex": "Der Chef zwingt die Mitarbeiter zu Überstunden.",
           "exZh": "老闆強迫員工加班。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "erzwingen 強行促成（現在式第三人稱）",
           "en": "forces (an outcome)",
           "ex": "Der Streik erzwingt neue Verhandlungen.",
           "exZh": "罷工迫使雙方重新談判。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "bezwingen 征服、戰勝（現在式第三人稱）",
           "en": "conquers",
           "ex": "Das Team bezwingt den Konkurrenten im Finale.",
           "exZh": "團隊在決賽中擊敗了對手。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "wrong"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-verw-0048",
@@ -1701,24 +1889,28 @@
           "en": "to force",
           "ex": "Niemand kann ihn zwingen, früher in Rente zu gehen.",
           "exZh": "沒有人能強迫他提早退休。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "erzwingen 強行促成（受詞是事物或結果，不是人）",
           "en": "to force (an outcome)",
           "ex": "Er versucht, eine schnelle Entscheidung zu erzwingen.",
           "exZh": "他試圖強行促成一個快速的決定。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "bezwingen 征服、戰勝（對手、山峰、困難）",
           "en": "to conquer",
           "ex": "Die Bergsteiger bezwingen den Gipfel in drei Tagen.",
           "exZh": "登山者用三天征服了山頂。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "wrong"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-verw-0049",
@@ -1737,24 +1929,28 @@
           "en": "to force (an outcome)",
           "ex": "Er versucht, eine schnelle Entscheidung zu erzwingen.",
           "exZh": "他試圖強行促成一個快速的決定。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "zwingen 強迫（受詞是人，搭配 zu + D.）",
           "en": "to force",
           "ex": "Niemand kann ihn zwingen, früher in Rente zu gehen.",
           "exZh": "沒有人能強迫他提早退休。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "bezwingen 征服、戰勝（對手、山峰、困難）",
           "en": "to conquer",
           "ex": "Die Bergsteiger bezwingen den Gipfel in drei Tagen.",
           "exZh": "登山者用三天征服了山頂。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "wrong"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-verw-0050",
@@ -1773,24 +1969,28 @@
           "en": "forced",
           "ex": "Niemand darf zu unbezahlter Mehrarbeit gezwungen werden.",
           "exZh": "任何人都不應被強迫做無薪的額外工作。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "erzwingen 的 Partizip II：erzwungen（強迫而來的、被強行促成的）",
           "en": "forced (outcome)",
           "ex": "Die Einigung wurde durch den Druck erzwungen.",
           "exZh": "這個協議是在壓力下被迫達成的。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "bezwingen 的 Partizip II：bezwungen（被征服的）",
           "en": "conquered",
           "ex": "Der höchste Berg wurde noch nie bezwungen.",
           "exZh": "這座最高的山從未被征服過。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "wrong"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-verw-0051",
@@ -1809,24 +2009,28 @@
           "en": "to force",
           "ex": "Der Chef zwingt die Mitarbeiter zu Überstunden.",
           "exZh": "老闆強迫員工加班。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "erzwingen 強行促成（現在式第三人稱）",
           "en": "forces (an outcome)",
           "ex": "Der Streik erzwingt neue Verhandlungen.",
           "exZh": "罷工迫使雙方重新談判。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "bezwingen 征服、戰勝（現在式第三人稱）",
           "en": "conquers",
           "ex": "Das Team bezwingt den Konkurrenten im Finale.",
           "exZh": "團隊在決賽中擊敗了對手。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "wrong"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-verw-0052",
@@ -1845,24 +2049,28 @@
           "en": "in charge, responsible",
           "ex": "Für Urlaubsanträge ist die Personalabteilung zuständig.",
           "exZh": "休假申請由人資部門負責受理。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "zuverlässig 可靠的（個人特質；形容人或事物穩定可信）",
           "en": "reliable",
           "ex": "Unser Lieferant ist sehr zuverlässig: Die Ware kommt immer pünktlich.",
           "exZh": "我們的供應商非常可靠：貨物總是準時到達。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "zufrieden 滿意的",
           "en": "satisfied",
           "ex": "Der Kunde ist mit dem Service sehr zufrieden.",
           "exZh": "客戶對服務非常滿意。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "wrong"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-verw-0053",
@@ -1881,24 +2089,28 @@
           "en": "responsible",
           "ex": "Wer ist für diesen Fehler verantwortlich?",
           "exZh": "誰要為這個錯誤負責？",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "zuständig 負責受理的（職務分工，搭配 für + A.）",
           "en": "in charge, responsible",
           "ex": "Für Urlaubsanträge ist die Personalabteilung zuständig.",
           "exZh": "休假申請由人資部門負責受理。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "zuverlässig 可靠的（個人特質；形容人或事物穩定可信）",
           "en": "reliable",
           "ex": "Unser Lieferant ist sehr zuverlässig: Die Ware kommt immer pünktlich.",
           "exZh": "我們的供應商非常可靠：貨物總是準時到達。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-verw-0054",
@@ -1917,24 +2129,28 @@
           "en": "reliable",
           "ex": "Unser Lieferant ist sehr zuverlässig: Die Ware kommt immer pünktlich.",
           "exZh": "我們的供應商非常可靠：貨物總是準時到達。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "verantwortlich 負責的（道義／後果責任，搭配 für + A.）",
           "en": "responsible",
           "ex": "Wer ist für diesen Fehler verantwortlich?",
           "exZh": "誰要為這個錯誤負責？",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "zuständig 負責受理的（職務分工，搭配 für + A.）",
           "en": "in charge, responsible",
           "ex": "Für Urlaubsanträge ist die Personalabteilung zuständig.",
           "exZh": "休假申請由人資部門負責受理。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-verw-0055",
@@ -1953,24 +2169,28 @@
           "en": "in charge, responsible",
           "ex": "Für Urlaubsanträge ist die Personalabteilung zuständig.",
           "exZh": "休假申請由人資部門負責受理。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "zuverlässig 可靠的（個人特質；形容人或事物穩定可信）",
           "en": "reliable",
           "ex": "Unser Lieferant ist sehr zuverlässig: Die Ware kommt immer pünktlich.",
           "exZh": "我們的供應商非常可靠：貨物總是準時到達。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "zufrieden 滿意的",
           "en": "satisfied",
           "ex": "Der Kunde ist mit dem Service sehr zufrieden.",
           "exZh": "客戶對服務非常滿意。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "wrong"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-verw-0056",
@@ -1989,24 +2209,28 @@
           "en": "in charge, responsible",
           "ex": "Für Urlaubsanträge ist die Personalabteilung zuständig.",
           "exZh": "休假申請由人資部門負責受理。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "zuverlässig 可靠的（個人特質；形容人或事物穩定可信）",
           "en": "reliable",
           "ex": "Unser Lieferant ist sehr zuverlässig: Die Ware kommt immer pünktlich.",
           "exZh": "我們的供應商非常可靠：貨物總是準時到達。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "zufrieden 滿意的",
           "en": "satisfied",
           "ex": "Der Kunde ist mit dem Service sehr zufrieden.",
           "exZh": "客戶對服務非常滿意。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "wrong"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-verw-0057",
@@ -2025,24 +2249,28 @@
           "en": "responsible",
           "ex": "Wer ist für diesen Fehler verantwortlich?",
           "exZh": "誰要為這個錯誤負責？",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "zuverlässig 可靠的（個人特質；形容人或事物穩定可信）",
           "en": "reliable",
           "ex": "Unser Lieferant ist sehr zuverlässig: Die Ware kommt immer pünktlich.",
           "exZh": "我們的供應商非常可靠：貨物總是準時到達。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         },
         {
           "zh": "zufrieden 滿意的",
           "en": "satisfied",
           "ex": "Der Kunde ist mit dem Service sehr zufrieden.",
           "exZh": "客戶對服務非常滿意。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "wrong"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-verw-0058",
@@ -2061,24 +2289,28 @@
           "en": "enclosed",
           "ex": "Bitte prüfen Sie die beigefügte Rechnung.",
           "exZh": "請查看附上的發票。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "beigefügt 附上的（Partizip II，放在名詞前當形容詞；這裡是複數／陽性受格／第三格的詞尾 -en）",
           "en": "enclosed",
           "ex": "Die beigefügten Unterlagen enthalten weitere Informationen zu meiner Qualifikation.",
           "exZh": "附上的文件包含更多關於我資格的資訊。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "beigefügtes：詞尾 -es 只用於不帶冠詞的中性主格／受格（例如 ein beigefügtes Dokument）",
           "en": "enclosed",
           "ex": "Ein beigefügtes Dokument enthält die Preisliste.",
           "exZh": "附上的文件載有價目表。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "wrong"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     },
     {
       "id": "ws-verw-0059",
@@ -2097,24 +2329,28 @@
           "en": "enclosed",
           "ex": "Die beigefügten Unterlagen enthalten weitere Informationen zu meiner Qualifikation.",
           "exZh": "附上的文件包含更多關於我資格的資訊。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "beigefügt 附上的（詞尾 -e：用於陰性主格／受格，或中性主格／受格加定冠詞）",
           "en": "enclosed",
           "ex": "Bitte prüfen Sie die beigefügte Rechnung.",
           "exZh": "請查看附上的發票。",
-          "exSrc": "notes"
+          "exSrc": "notes",
+          "src": "notes"
         },
         {
           "zh": "beigefügt 附上的（Partizip II，已經被附加的狀態）",
           "en": "enclosed",
           "ex": "Die Preisliste ist beigefügt.",
           "exZh": "價目表已附上。",
-          "exSrc": "extra"
+          "exSrc": "extra",
+          "src": "notes"
         }
       ],
-      "added": "2026-11-14"
+      "added": "2026-11-14",
+      "srcq": true
     }
   ]
 }
