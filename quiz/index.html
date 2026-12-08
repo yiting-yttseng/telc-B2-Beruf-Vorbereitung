@@ -28,7 +28,10 @@
   --sh:none;color-scheme:dark;
 }
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
+html{-webkit-text-size-adjust:100%;overflow-x:hidden}
+body{overflow-x:hidden;max-width:100vw}
+*{overflow-wrap:anywhere}
+.opts{grid-template-columns:minmax(0,1fr)}.opt{min-width:0;width:100%}.opt span{min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
   padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
 #app{max-width:680px;margin:0 auto;padding:12px 14px 48px}
@@ -80,12 +83,12 @@ h2{font-size:.95rem;margin:22px 4px 8px;color:var(--mute);font-weight:600;letter
 .prompt{font-size:.85rem;color:var(--mute);margin-bottom:6px}
 .passage{background:var(--soft);border-radius:10px;padding:12px 14px;margin:6px 0 14px;font-size:.95rem;max-height:46vh;overflow:auto}
 .passage p{margin:0 0 .7em}.passage p:last-child{margin:0}
-.q{font-size:1.15rem;line-height:1.6;margin:4px 0 6px;word-wrap:break-word}
+.q{font-size:1.3rem;line-height:1.55;margin:4px 0 8px;word-wrap:break-word}
 .blank{display:inline-block;min-width:3.2em;border-bottom:2px solid var(--acc);text-align:center;color:transparent}
 .fill{background:var(--blank);border-radius:4px;padding:0 3px;font-weight:700;color:inherit;border:0}
 .hint{font-size:.88rem;color:var(--warn);margin-bottom:6px}
 .opts{display:grid;gap:8px;margin-top:12px}
-.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;border:1.5px solid var(--line);background:var(--card);border-radius:12px;padding:11px 12px;font-size:1rem}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;border:1.5px solid var(--line);background:var(--card);border-radius:12px;padding:13px 14px;font-size:1.12rem}
 .opt:hover:not(:disabled){border-color:var(--acc)}
 .opt b{flex:none;width:24px;height:24px;border-radius:7px;background:var(--soft);display:inline-flex;align-items:center;justify-content:center;font-size:.8rem;color:var(--mute)}
 .opt:disabled{cursor:default}
@@ -96,17 +99,17 @@ h2{font-size:.95rem;margin:22px 4px 8px;color:var(--mute);font-weight:600;letter
 .opt.dim{opacity:.6}
 .verdict{font-weight:700;font-size:1.05rem;margin:16px 0 6px}
 .verdict.ok{color:var(--ok)}.verdict.bad{color:var(--bad)}
-.why{background:var(--soft);border-radius:10px;padding:10px 12px;font-size:.95rem}
+.why{background:var(--soft);border-radius:10px;padding:10px 12px;font-size:1rem}
 .gl{margin-top:10px;display:grid;gap:8px}
-.gi{border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:.92rem}
+.gi{border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:1rem}
 .gi.is-ans{border-color:var(--ok)}
 .gi.picked{border-color:var(--bad)}
 .gi .h{display:flex;align-items:center;gap:6px;font-weight:700}
 .gi .h .l{font-size:.75rem;color:var(--mute);font-weight:600}
-.gi .en{color:var(--mute);font-size:.85rem}
+.gi .en{color:var(--mute);font-size:.92rem}
 .ex{margin-top:6px;padding-left:10px;border-left:3px solid var(--line);cursor:pointer}
 .ex:hover{border-color:var(--acc)}
-.exzh{color:var(--mute);font-size:.85rem;padding-left:13px}
+.exzh{color:var(--mute);font-size:.92rem;padding-left:13px}
 .src{font-size:.7rem;color:var(--mute);border:1px solid var(--line);border-radius:4px;padding:0 4px;margin-right:5px;vertical-align:1px}
 .spk{border:0;background:transparent;padding:2px 4px;font-size:.95rem;line-height:1;border-radius:6px;opacity:.75}
 .spk:hover{opacity:1;background:var(--soft)}
@@ -141,11 +144,13 @@ textarea{width:100%;min-height:90px;font:13px/1.4 ui-monospace,monospace;border:
 .lg{display:inline-block;width:11px;height:11px;border-radius:3px;vertical-align:-1px;margin-right:3px}
 .lg.g{background:#7cc59b}.lg.y{background:#e3c55a}.lg.r{background:#e28b7e}
 .gi .h .pos{font-size:.7rem;font-weight:500;color:var(--mute);border:1px solid var(--line);border-radius:4px;padding:0 5px}
-.gi .tr{color:var(--mute);font-weight:300;font-size:.88rem;margin-top:2px}
+.gi .tr{color:var(--mute);font-weight:300;font-size:.95rem;margin-top:2px}
 .gi .h b.w{font-weight:700}
 .foot{text-align:center;font-size:.78rem;color:var(--mute);margin-top:26px}
 details summary{cursor:pointer;color:var(--acc);font-size:.9rem}
-@media (max-width:420px){.stats.four .big{font-size:1.2rem}.q{font-size:1.08rem}}
+@media (max-width:420px){.stats.four .big{font-size:1.2rem}.q{font-size:1.25rem}.wrap{padding-left:14px;padding-right:14px}}
+@media (hover:none){.kbd{display:none}}
+.quizcard{min-height:calc(100dvh - 120px)}
 </style>
 </head>
 <body>
@@ -156,7 +161,7 @@ details summary{cursor:pointer;color:var(--acc);font-size:.9rem}
 /* ============ 設定 ============ */
 const GH = "https://yiting-yttseng.github.io/telc-B2-Beruf-Vorbereitung/"; // 筆記頁網址
 const LS = "b2quiz.progress.v1";
-const DEFAULTS = { dailyGoal: 20, session: 10, theme: "auto", rate: 0.9, weekly: [0, 3, 3, 3, 3, 3, 5], recOnly: false, recKinds: ["teacher", "mine", "ai"] }; // weekly[0]=週日 … weekly[6]=週六
+const DEFAULTS = { dailyGoal: 20, session: 10, theme: "auto", rate: 0.9, weekly: [0, 3, 3, 3, 3, 3, 5], showTranslate: false, recOnly: false, recKinds: ["teacher", "mine", "ai"] }; // weekly[0]=週日 … weekly[6]=週六
 const WD = ["日", "一", "二", "三", "四", "五", "六"];
 
 /* ============ 小工具 ============ */
@@ -428,7 +433,7 @@ function itemHTML(q, res) {
 
 /* ============ 練習 ============ */
 function buildPool(src) {
-  const f = a => { if (!recOn()) return a; const r = recSet(); return a.filter(q => r.has(q.id)); };
+  const f = a => { if (!P.settings.showTranslate) a = a.filter(q => q.kind !== "translate"); if (!recOn()) return a; const r = recSet(); return a.filter(q => r.has(q.id)); };
   if (src.type === "topic") return f(poolTopic(src.topic, src.sub));
   if (src.type === "all") return f(Object.values(DATA).flat());
   if (src.type === "wrong") return wrongIds().filter(id => !src.topic || topicOf(id) === src.topic).map(id => QI[id]).filter(Boolean);
@@ -469,7 +474,7 @@ function renderQuiz() {
   let h = `<div class="qtop"><button class="icon" id="quit" aria-label="結束練習" title="結束">✕</button>
     <div class="bar"><i style="width:${pct(S.i, S.list.length)}%"></i></div><span class="cnt">${S.i + 1} / ${S.list.length}</span>
     <button class="icon" id="star" aria-label="收藏" title="收藏">${isStar(q.id) ? "★" : "☆"}</button></div>
-  <div class="card">
+  <div class="card quizcard">
     <span class="tag">${esc(t.title)}${sub ? "・" + esc(sub) : ""}</span>${recTags(q.id).map(k => `<span class="tag rec ${k}">${REC_LABEL[k]}</span>`).join("")}`;
   if (q.prompt) h += `<div class="prompt">${esc(q.prompt)}</div>`;
   if (q.passage) h += `<div class="passage">${q.passage.split(/\n\s*\n/).map(p => `<p>${esc(p)}</p>`).join("")}</div>`;
@@ -619,6 +624,7 @@ function renderSettings() {
     <div class="set"><span>每日目標</span><select id="goal">${opt(s.dailyGoal, [10, 20, 30, 50, 100], x => x + " 題")}</select></div>
     <div class="set" style="display:block"><div>每日練習題數（0 = 休息）</div><div class="wkgrid">${WD.slice(1).concat(WD[0]).map((w, k) => { const di = (k + 1) % 7; return `<label>週${w}<select data-wd="${di}">${opt(s.weekly[di], [0, 1, 2, 3, 4, 5, 6, 8, 10, 15, 20])}</select></label>`; }).join("")}</div></div>
     <div class="set" style="display:block"><div>推薦題包含哪些（開啟「只練推薦題」時）</div><div class="chips" style="margin-top:8px">${["teacher", "mine", "ai"].map(k => `<button class="chip" data-rk="${k}" aria-pressed="${s.recKinds.includes(k)}">${REC_LABEL[k]}</button>`).join("")}</div><div class="mute small" style="margin-top:6px">「我的推薦」包含口說對話題，以及你按 ★ 收藏的題目。</div></div>
+    <div class="set"><span>顯示單字翻譯題<br><span class="mute small">德翻中／中翻德，之後會改成句子題</span></span><button class="chip" id="showtr" aria-pressed="${!!s.showTranslate}">${s.showTranslate ? "顯示" : "隱藏"}</button></div>
     <div class="set"><span>每組題數</span><select id="ses">${opt(s.session, [5, 10, 15, 20, 30], x => x + " 題")}</select></div>
     <div class="set"><span>外觀</span><select id="theme">${opt(s.theme, ["auto", "light", "dark"], x => ({ auto: "跟隨系統", light: "淺色", dark: "深色" })[x])}</select></div>
     <div class="set"><span>朗讀速度 <span class="mute small" id="rv">${s.rate}</span></span><span class="row"><input type="range" id="rate" min="0.6" max="1.2" step="0.05" value="${s.rate}"><button class="spk" data-say="Ich freue mich auf Ihre Antwort.">🔊</button></span></div>
@@ -646,6 +652,7 @@ function renderSettings() {
   const set = (k, v) => { P.settings[k] = v; saveP(); };
   $("#goal").onchange = e => set("dailyGoal", +e.target.value);
   $("#ses").onchange = e => set("session", +e.target.value);
+  $("#showtr").onclick = () => { set("showTranslate", !P.settings.showTranslate); renderSettings(); };
   $$("[data-rk]").forEach(b => b.onclick = () => { const k = b.dataset.rk, a = P.settings.recKinds.includes(k) ? P.settings.recKinds.filter(x => x !== k) : [...P.settings.recKinds, k]; set("recKinds", a); b.setAttribute("aria-pressed", a.includes(k)); });
   $$("[data-wd]").forEach(el => el.onchange = () => { const w = P.settings.weekly.slice(); w[+el.dataset.wd] = +el.value; set("weekly", w); });
   $("#theme").onchange = e => { set("theme", e.target.value); applyTheme(); };
